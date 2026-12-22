@@ -49,6 +49,7 @@ A public, timestamped repository recording independently verified mathematical t
 | [34_erdos158_b22_nondegenerate_and_slope_barriers](results/34_erdos158_b22_nondegenerate_and_slope_barriers/README.md) | Erdos Problem #158 (Infinite B_2[2] Sets, liminf A(x)/sqrt(x) = 0) | Verified Open-Problem Advance (Clean-Room Certified with Zero Critical/Major Defects) | Zero-Float Python Verifier |
 | [35_jc2_all_q_2mod4_and_erdos889_47328_parents](results/35_jc2_all_q_2mod4_and_erdos889_47328_parents/README.md) | 2D Jacobian Conjecture (All q = 2 mod 4, q = 22 d = 44, B = b*t); Erdos #889 (A(7,7,7) Five-Slab 99.999992% & 47,328 Parents) | Verified Frontier Breakthroughs (Both Clean-Room Certified with Zero Critical/Major Defects) | Zero-Float Python Verifier |
 | [36_vizing_delta3_n_ge_13q32](results/36_vizing_delta3_n_ge_13q32/README.md) | Vizing Independence Conjecture for Connected Delta = 3 Edge-Critical Graphs (13*alpha(G) <= 7n - 16) | Verified Open-Problem Advance (Clean-Room Certified 0 Critical/Major Defects on Vizing Target) | Zero-Float Python Verifier |
+| [37_hajos_10cut_and_erdos889_a777_11layer_crt](results/37_hajos_10cut_and_erdos889_a777_11layer_crt/README.md) | Hajos Cycle Decomposition Conjecture (All-Order Odd-Clique 10-Cut Joins & Even-Clique Skeletons); Erdos-Selfridge #889 (A(7,7,7) 11-Layer CRT Certificate) | Verified Frontier Advances (Both Clean-Room Certified with Zero Critical/Major Defects) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
