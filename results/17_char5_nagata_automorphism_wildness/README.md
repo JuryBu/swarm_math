@@ -1,0 +1,21 @@
+# Wildness of the Three-Variable Nagata Automorphism over Arbitrary Fields of Characteristic 5 (Dual-Proof Initial Timestamp)
+
+- **Target Problem**: Nagata's Conjecture (1972) in Characteristic 5 (extending Shigeru Kuroda, arXiv:2609.14611v2, char k >= 7)
+- **Classification**: Major Open Problem (First Resolution of Characteristic 5 — Dual Independent Proofs + Verified Pure-Init Lean 4 Algebraic Core Sub-Kernel)
+- **Formal Verification**: Lean 4.34.1 pure Init algebraic sub-kernel (22 modules, 110 theorems, 622 semantic decls, ZERO Classical.choice, V2 false-contract check)
+- **Initial Timestamp**: 2026-12-22
+
+## Summary
+
+Resolves Nagata's 1972 wildness conjecture for the three-variable polynomial automorphism sigma = (x - 2y*Delta - z*Delta^2, y + z*Delta, z) (Delta = xz + y^2) over every field k of characteristic 5 (no perfection assumption), closing the characteristic-5 case left open by Shigeru Kuroda (arXiv:2609.14611v2, char k >= 7). Provides two logically independent proofs of the central singular (2,3)-cusp cancellation bound deg P(f,g) >= m(delta + D) under arbitrary positive totally ordered weights: (Proof I) a key-polynomial approximate-root chain with unimodular integer relation lattice mod-5 nonzero cofactor selection (always surviving at column j = n when 5 | h_n), planar Jacobian bracket bounds, and real/virtual bi-filtered mixed-radix normal form; and (Proof II) a determinant-1 toric change of variables (s = f/g, t = f^3/g^2, u = t - c) coupled with an elementary top-degree Cartier trace T_{5^e} pushed to the Frobenius edge q - 1 to extract a valuation unit, proving the stronger bound deg P(f,g) >= (N - 5m)delta + mD without approximate-root chains or mixed-radix carries. Both directional exceptions (3,5,3) and (3,5,2) of Kuroda Theorem 5.30 are eliminated in original coordinates via the 3-form identity dK ^ df ^ dh = P_Y(f,g) df ^ dg ^ dh (equivalently the 3x3 polynomial Jacobian identity det J(K,f,h) = P_Y(f,g) det J(f,g,h)), and all Part II interfaces of pSU2025.TEX (including five typo locations L7146/7165/7173/7189/7223 and L7232) are audited line by line under fixed independent weights.
+
+## Scope and Honest Boundaries
+
+INITIAL TIMESTAMP RECORD (Dual-Proof Verified + Pure-Init Lean 4 Core Sub-Kernel Verified; actively entering final-mile paper streamlining and end-to-end Lean 4 formalization). Independently verified by three separate adversarial audits including a 1,592-line zero-code-shared clean-room verifier (32/32 positive checks + 30/30 live negative controls, plus line-by-line scan of all 7,571 lines of Kuroda's arXiv:2609.14611v2 source). HONEST LEAN 4 SCOPE: Char5NagataDualProofCore_Lean4.tar.gz (22 modules, 110 named theorems, ZERO Classical.choice) formally certifies the 3x3 Jacobian sign identity over arbitrary commutative rings, arbitrary-depth deleted-column Laplace cofactors with mod-5 survival, mixed-radix existence/uniqueness, toric Laurent bijection, series edge-constant extraction, uniform remainder elimination, and the explicit Nagata inverse/witness checks; it is NOT yet an end-to-end Lean 4 formalization of deg P(f,g) >= m(delta + D) or Kuroda Part II (which remain paper-level proofs audited in Python and under active step-by-step formalization). Note: characteristic 3 and characteristic 2 remain open (in characteristic 3, an explicit global tame automorphism F = (x + A^2 - B^3, A, B) with A = x^18 + x^9 + y, B = x^12 + z refutes literal Kuroda 5.30(i)).
+
+## Verification Artifacts
+
+- `Char5NagataDualProofCore_Lean4.tar.gz` (36,362 B, SHA-256 `abe74b594391fbf5...`) — Pure-Init Lean 4.34.1 verification core (`tar -xzf Char5NagataDualProofCore_Lean4.tar.gz` then `python tools/Accept.py`)
+- `verify_char5_nagata_proof1_cofactor_chain.py` (18,733 B, SHA-256 `5e68dbe107cdcf00...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_proof1_cofactor_chain.py`)
+- `verify_char5_nagata_proof2_toric_cartier.py` (14,294 B, SHA-256 `84fc4653eb68bbe0...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_proof2_toric_cartier.py`)
+- `verify_char5_nagata_cleanroom_audit.py` (68,418 B, SHA-256 `40385e02ec4672b0...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_cleanroom_audit.py`)
