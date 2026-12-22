@@ -17,4 +17,4 @@ All three scripts run deterministically with zero floating-point arithmetic. Poi
 
 - `verify_erdos889_5start_6start_closure.py` (30,452 B, SHA-256 `c5af46bfd3103635...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_5start_6start_closure.py`)
 - `verify_jc2_twopow_even_endpoints_and_d2q.py` (27,855 B, SHA-256 `68b02a658a92d6e4...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_twopow_even_endpoints_and_d2q.py`)
-- `verify_erdos889_jc2_twopow_cleanroom_audit.py` (88,147 B, SHA-256 `554a083ee407c792...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_jc2_twopow_cleanroom_audit.py`)
+- `verify_erdos889_jc2_twopow_cleanroom_audit.py` (88,158 B, SHA-256 `ca04a1bbc6568cac...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_jc2_twopow_cleanroom_audit.py`)

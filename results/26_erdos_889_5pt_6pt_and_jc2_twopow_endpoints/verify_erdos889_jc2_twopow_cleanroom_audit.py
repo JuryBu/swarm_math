@@ -1880,7 +1880,7 @@ def audit_target_b_sec5_macaulay():
 
 
 # ==============================================================================
-# 5. Unified small-prime loop patch check for M10 & 32 Production Mutations
+# 5. Unified small-prime loop patch check for odd-prime lift & 32 Production Mutations
 # ==============================================================================
 
 MUTATIONS = (

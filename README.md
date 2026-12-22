@@ -7,7 +7,7 @@ A public, timestamped repository recording independently verified mathematical t
 1. **Honest Scope Separation**: Every entry explicitly separates what is mechanically certified (pure-Init Lean 4.34.1 kernel theorems or exact integer/rational Python certificates) from paper-level analytical or algebraic-geometric bridges, as well as remaining open cases.
 2. **Priority Transparency**: Any entry for which prior external resolution is known is explicitly labeled as an *Independent Compact Reproof (Non-Priority)* with full attribution.
 3. **Reproducibility**: All Lean 4 archives are self-contained (`packages: []`, Lean `v4.34.1`, zero `sorry`, zero custom axioms) and include `SHA256SUMS` and `tools/Accept.py`. All Python verifiers use only the standard library with zero floating-point arithmetic.
-4. **Original Archive Integrity**: Historical Lean 4 `.tar.gz` bundles are archived byte-identical to their original native-Windows verification builds so that embedded `SHA256SUMS` and `tools/Accept.py` checks remain reproducible verbatim; all `.tar.gz` archives are scanned in memory for personal data, local paths, and credentials (`TAR_PRIVACY_HITS = 0`), while newly sealed phases (Phase 11+) also contain English-only documentation.
+4. **Original Archive Integrity**: Historical Lean 4 `.tar.gz` bundles are archived byte-identical to their original native-Windows verification builds so that embedded `SHA256SUMS` and `tools/Accept.py` checks remain reproducible verbatim; all `.tar.gz` archives are scanned in memory for personal data, local paths, and credentials (`TAR_PRIVACY_HITS = 0`), while Phase 11+ archives contain English-only documentation and Phase 13+ archives additionally contain zero internal task identifiers.
 
 ## Catalog (2026-12-22)
 

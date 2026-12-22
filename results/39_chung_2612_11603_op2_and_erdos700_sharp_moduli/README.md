@@ -15,4 +15,4 @@ The standalone verifier runs deterministically with zero floating-point arithmet
 
 ## Verification Artifacts
 
-- `verify_chung_op2_and_erdos700_sharp_moduli.py` (57,479 B, SHA-256 `e110897b30534050...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_chung_op2_and_erdos700_sharp_moduli.py`)
+- `verify_chung_op2_and_erdos700_sharp_moduli.py` (57,562 B, SHA-256 `55575a7b32cc2e4e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_chung_op2_and_erdos700_sharp_moduli.py`)

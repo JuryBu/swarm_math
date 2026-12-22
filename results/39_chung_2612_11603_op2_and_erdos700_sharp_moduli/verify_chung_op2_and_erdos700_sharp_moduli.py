@@ -141,11 +141,11 @@ def classify_cowan_4q_8q_9q(d: int, q: int) -> int:
     return 3 if nine_hit else 9
 
 
-def agustin_and_m59_moduli(cap_r: int) -> Tuple[int, int]:
+def agustin_and_kummer_moduli(cap_r: int) -> Tuple[int, int]:
     require(cap_r >= 4, "moduli cap_r>=4")
     pf = prime_factorization(cap_r)
     mod_agustin = 1
-    mod_m59 = 1
+    mod_kummer = 1
     for (p, a_p, _) in pf:
         floor_s = 0
         pw_f = 1
@@ -158,8 +158,8 @@ def agustin_and_m59_moduli(cap_r: int) -> Tuple[int, int]:
             pw_c = pw_c * p
             ceil_r = ceil_r + 1
         mod_agustin = mod_agustin * (p ** floor_s)
-        mod_m59 = mod_m59 * (p ** (ceil_r + a_p - 1))
-    return (mod_agustin, mod_m59)
+        mod_kummer = mod_kummer * (p ** (ceil_r + a_p - 1))
+    return (mod_agustin, mod_kummer)
 
 
 def agustin_classify_6r(r: int) -> int:
@@ -633,15 +633,15 @@ def require(cond: bool, msg: str) -> None:
         raise VerifyError(msg)
 
 
-def verify_sharp_2adic_drop_and_b32() -> Tuple[int, int]:
-    b32_pairs = ((6, 17, 3), (10, 19, 5), (12, 47, 4), (18, 53, 9), (30, 59, 6))
-    for (m_val, q_val, exp_f) in b32_pairs:
-        require((q_val + 1) % m_val == 0, "b32 naive mod m")
+def verify_sharp_2adic_drop_and_carry_barrier() -> Tuple[int, int]:
+    carry_break_pairs = ((6, 17, 3), (10, 19, 5), (12, 47, 4), (18, 53, 9), (30, 59, 6))
+    for (m_val, q_val, exp_f) in carry_break_pairs:
+        require((q_val + 1) % m_val == 0, "naive carry-barrier mod m")
         got_f = compute_cowan_mul_prime_red(m_val, q_val)
-        require(got_f == exp_f and got_f < m_val, "b32 carry break")
-    require(agustin_and_m59_moduli(8) == (8, 32), "R=8 moduli 8 vs 32")
-    require(agustin_and_m59_moduli(9) == (9, 27), "R=9 moduli 9 vs 27")
-    mod_ag12, mod_m59_12 = agustin_and_m59_moduli(12)
+        require(got_f == exp_f and got_f < m_val, "carry-barrier break")
+    require(agustin_and_kummer_moduli(8) == (8, 32), "R=8 moduli 8 vs 32")
+    require(agustin_and_kummer_moduli(9) == (9, 27), "R=9 moduli 9 vs 27")
+    mod_ag12, mod_m59_12 = agustin_and_kummer_moduli(12)
     require(mod_ag12 == 72 and mod_m59_12 == 864, "R=12 moduli 72 vs 864")
     sharp_mod12 = 36
     tested_36 = 0
@@ -724,7 +724,7 @@ def verify_case_a_suite() -> Tuple[int, int, int]:
         "P(n)^2|n iff prime square",
     )
     require(red_diverge >= 20, "d>q mul_prime_reduction divergence")
-    sharp_m12, cnt_36 = verify_sharp_2adic_drop_and_b32()
+    sharp_m12, cnt_36 = verify_sharp_2adic_drop_and_carry_barrier()
     require(sharp_m12 == 36 and cnt_36 >= 15, "sharp m12 check")
     return (len(hits_8q), len(q2_div_hits), red_diverge)
 
@@ -1129,7 +1129,7 @@ def verify_case_d_suite() -> Tuple[int, int, int]:
     sub12, bn_odd = verify_chung_odd_counterexample()
     require(sub12 == 12 and bn_odd == 62, "Chung odd Conj 5.2 disproof")
     fam_cnt, trap_8202 = verify_chung_open_problem2_family()
-    require(fam_cnt == 8 and trap_8202 == 8202, "Chung Open Problem 2 solved")
+    require(fam_cnt == 8 and trap_8202 == 8202, "Chung Open Problem 2 independent reproof")
     u3, u4, u5 = verify_erdos1088_exponent_gap()
     require((u3, u4, u5) == (22, 1174, 20929), "1088 bounds")
     cls7 = verify_erdos1055_epad_classes()
@@ -1166,7 +1166,7 @@ MUTATION_SPECS: List[Tuple[str, str, str, str, str]] = [
     ('classify_cowan_4q_8q_9q_m1', 'if d == 4:\n  ', '      return 4', 'if d == 4:\n  ', '      return 2'),
     ('classify_cowan_4q_8q_9q_m2', 'return 3 if n', 'ine_hit else 9', 'return 9 if n', 'ine_hit else 3'),
     ('agustin_and_m59_moduli_m1', 'while (pw_f *', ' p) <= cap_r:', 'while (pw_f ', '* p) < cap_r:'),
-    ('agustin_and_m59_moduli_m2', 'mod_m59 = mod_m59 * (p', ' ** (ceil_r + a_p - 1))', 'mod_m59 = mod_m59 * ', '(p ** (ceil_r + a_p))'),
+    ('agustin_and_m59_moduli_m2', 'mod_kummer = mod_kummer * (p', ' ** (ceil_r + a_p - 1))', 'mod_kummer = mod_kummer * ', '(p ** (ceil_r + a_p))'),
     ('agustin_classify_6r_m1', 'if (cur3 ', '% 3) == 2:', 'if (cur3 ', '% 3) == 1:'),
     ('agustin_classify_6r_m2', 'if not has_adj_one', 's:\n        return 3', 'if not has_adj_one', 's:\n        return 6'),
     ('max_unordered_sum_mult_m1', 'for j in ran', 'ge(i, total):', 'for j in range', '(i + 1, total):'),
@@ -1336,7 +1336,7 @@ def run_mutation_gate(self_path: Path) -> Tuple[int, int]:
         require(owner != "", "mutation outside production function: " + m_name)
         hits_per_func[owner] = hits_per_func[owner] + 1
         mutated_src = src.replace(old_anchor, new_anchor, 1)
-        ns: Dict[str, object] = {"__name__": "__mutated_CHUNG_OP2_E700_AUTOPSY__"}
+        ns: Dict[str, object] = {"__name__": "__mutated_CHUNG_OP2_E700_VERIFIER__"}
         exec(compile(mutated_src, "<mutated:" + m_name + ">", "exec"), ns)
         err_cls = ns["VerifyError"]
         if not (isinstance(err_cls, type) and issubclass(err_cls, Exception)):
@@ -1371,7 +1371,7 @@ def main() -> None:
     res_c = verify_case_c_suite()
     res_d = verify_case_d_suite()
     cov_fns, killed_muts = run_mutation_gate(self_path)
-    print("CHUNG_OP2_E700_AUTOPSY WAVE-4 EXTERNAL AUTOPSY & BUGHUNT VERIFIER: PASS")
+    print("CHUNG_OP2_REPROOF_AND_E700_SHARP_MODULI_VERIFIER: PASS")
     print(
         "HYGIENE_GATE: prod_funcs="
         + str(fn_cnt)
