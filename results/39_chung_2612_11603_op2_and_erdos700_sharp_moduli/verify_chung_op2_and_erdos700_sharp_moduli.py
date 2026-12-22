@@ -641,8 +641,8 @@ def verify_sharp_2adic_drop_and_carry_barrier() -> Tuple[int, int]:
         require(got_f == exp_f and got_f < m_val, "carry-barrier break")
     require(agustin_and_kummer_moduli(8) == (8, 32), "R=8 moduli 8 vs 32")
     require(agustin_and_kummer_moduli(9) == (9, 27), "R=9 moduli 9 vs 27")
-    mod_ag12, mod_m59_12 = agustin_and_kummer_moduli(12)
-    require(mod_ag12 == 72 and mod_m59_12 == 864, "R=12 moduli 72 vs 864")
+    mod_ag12, mod_kummer_12 = agustin_and_kummer_moduli(12)
+    require(mod_ag12 == 72 and mod_kummer_12 == 864, "R=12 moduli 72 vs 864")
     sharp_mod12 = 36
     tested_36 = 0
     for q_p in range(35, 2200, sharp_mod12):
@@ -1165,8 +1165,8 @@ MUTATION_SPECS: List[Tuple[str, str, str, str, str]] = [
     ('is_exact_prime_power_base_m2', 'return ', 'cur == 1', 'return ', 'cur != 1'),
     ('classify_cowan_4q_8q_9q_m1', 'if d == 4:\n  ', '      return 4', 'if d == 4:\n  ', '      return 2'),
     ('classify_cowan_4q_8q_9q_m2', 'return 3 if n', 'ine_hit else 9', 'return 9 if n', 'ine_hit else 3'),
-    ('agustin_and_m59_moduli_m1', 'while (pw_f *', ' p) <= cap_r:', 'while (pw_f ', '* p) < cap_r:'),
-    ('agustin_and_m59_moduli_m2', 'mod_kummer = mod_kummer * (p', ' ** (ceil_r + a_p - 1))', 'mod_kummer = mod_kummer * ', '(p ** (ceil_r + a_p))'),
+    ('agustin_and_kummer_moduli_m1', 'while (pw_f *', ' p) <= cap_r:', 'while (pw_f ', '* p) < cap_r:'),
+    ('agustin_and_kummer_moduli_m2', 'mod_kummer = mod_kummer * (p', ' ** (ceil_r + a_p - 1))', 'mod_kummer = mod_kummer * ', '(p ** (ceil_r + a_p))'),
     ('agustin_classify_6r_m1', 'if (cur3 ', '% 3) == 2:', 'if (cur3 ', '% 3) == 1:'),
     ('agustin_classify_6r_m2', 'if not has_adj_one', 's:\n        return 3', 'if not has_adj_one', 's:\n        return 6'),
     ('max_unordered_sum_mult_m1', 'for j in ran', 'ge(i, total):', 'for j in range', '(i + 1, total):'),
