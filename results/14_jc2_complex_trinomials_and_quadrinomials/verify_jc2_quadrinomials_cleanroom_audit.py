@@ -3,7 +3,7 @@
 
 Pure Python 3.9 standard library, zero floating-point operations, zero assert,
 zero true-division operator, pure UTF-8 LF, dual-stream reconfigured.
-Independently reconstructs and stress-tests all four knife-edges plus 24 real
+Independently reconstructs and stress-tests all four Boundary-Stresss plus 24 real
 adversarial negative controls against core verification routines.
 """
 
@@ -1176,7 +1176,7 @@ def expect_negative_control(nc_id, fn):
 
 
 def run_all_audits():
-    # --- Knife-Edge 1 & 4: Algebraic Truncation, Operator Order & Degeneracy ---
+    # --- Boundary-Stress 1 & 4: Algebraic Truncation, Operator Order & Degeneracy ---
     h, g = compute_exact_moments_and_g(45)
     p0_ser = [Fraction(-1)] + h[1:35]
     e0 = raw_riccati_eval(p0_ser, [Fraction(0)], 35)
@@ -1312,7 +1312,7 @@ def run_all_audits():
         "common complex root in lambda_0..lambda_7",
     )
 
-    # --- Knife-Edge 2: Q=2048 Newton Cone, Bernstein Boxes & Tail Mass ---
+    # --- Boundary-Stress 2: Q=2048 Newton Cone, Bernstein Boxes & Tail Mass ---
     d_vals, p_prim, cone_sha = build_newton_cone_at_Q(int_rows, q_base=2048)
     require(
         cone_sha == EXPECTED_P_CONE_SHA256,
@@ -1363,7 +1363,7 @@ def run_all_audits():
     )
     require(theta_lb == Fraction(3, 100), "theta_3_100", f"got {theta_lb}")
 
-    # --- Knife-Edge 3A: All 1,017 Orders m=10..1026 (q=15,17,..,2047) ---
+    # --- Boundary-Stress 3A: All 1,017 Orders m=10..1026 (q=15,17,..,2047) ---
     def eval_pq_from_interp(q_val):
         q_pows = [1] * 9
         for k in range(1, 9):
@@ -1402,7 +1402,7 @@ def run_all_audits():
         lb_ho, _ = enclose_scaled_Jq(eval_pq_from_interp(q_ho), q_ho, ell, upp)
         require(lb_ho > 0, "handoff_pos", f"q={q_ho} not positive")
 
-    # --- Knife-Edge 3B: m=4..9 Manuscript Table + 2 Independent Prime Sets ---
+    # --- Boundary-Stress 3B: m=4..9 Manuscript Table + 2 Independent Prime Sets ---
     for m_val, p, w_exp, rw_exp, rnw_exp, rzp_exp, rzn_exp in (
         MANUSCRIPT_PREFIX_TABLE
     ):

@@ -1339,7 +1339,7 @@ def run_negative_controls():
     return len(controls)
 
 
-# --- Self-hygiene AST & byte scanner (prompt_hygiene_py39.md) ---
+# --- Self-hygiene AST & byte scanner (Python 3.9 cross-platform hygiene) ---
 
 def run_self_hygiene_scan():
     me = pathlib.Path(__file__)

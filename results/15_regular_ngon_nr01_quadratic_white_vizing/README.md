@@ -1,7 +1,7 @@
 # Verified Frontier Advances: Regular n-Gon Nonnegative Rank (NR-01), Quadratic White Rank 6, and Vizing Independence
 
 - **Target Problem**: OpenProblemsInNLA NR-01 (33<=n<=42); White's Conjecture (1980); Vizing Independence Conjecture
-- **Classification**: Verified Open-Problem Advances (Three Independent independent_audited Results)
+- **Classification**: Verified Open-Problem Advances (Three Independently Audited Results)
 - **Formal Verification**: Independent zero-float deterministic Python verifier & clean-room independent audit
 - **Initial Timestamp**: 2026-12-22
 
@@ -11,7 +11,7 @@
 
 ## Scope and Honest Boundaries
 
-Each advance is independently independent_audited with zero-float verification scripts; full resolutions of NR-01 (irrational 5D realizations), general non-representable White's Conjecture, and general Vizing Independence (Delta = 3 for odd n >= 31 / even n >= 44) remain open.
+Each advance is independently audited with zero-float verification scripts; full resolutions of NR-01 (irrational 5D realizations), general non-representable White's Conjecture, and general Vizing Independence (Delta = 3 for odd n >= 31 / even n >= 44) remain open.
 
 ## Verification Artifacts
 
