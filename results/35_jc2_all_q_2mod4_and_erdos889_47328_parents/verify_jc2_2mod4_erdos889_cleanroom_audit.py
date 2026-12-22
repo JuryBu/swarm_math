@@ -978,7 +978,7 @@ def main():
     egf_old, egf_new = audit_egf_square_carry()
     n_funcs, n_muts, min_hits = audit_self_hygiene_and_mutations(ctx)
     summary = {
-        "audit": "jc2_e889_2m4_aud-independent audit-e889_47328-jc2_2mod4",
+        "audit": "jc2_e889_2m4_aud-cold-cleanroom-e889_47328-jc2_2mod4",
         "verdict": "ALL_INDEPENDENT_CHECKS_PASS",
         "target_a_erdos889": {
             "palettes_base_union_max_dsum": list(pal_res),

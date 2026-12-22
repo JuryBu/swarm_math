@@ -19,4 +19,4 @@ Both theorems are independently verified by zero-float deterministic Python scri
 - `verify_tutte_3flow_shore13_triangle_free.py` (24,531 B, SHA-256 `47aa990b8e0c7031...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore13_triangle_free.py`)
 - `verify_vizing_tutte_cleanroom_audit.py` (94,873 B, SHA-256 `787c08bee3f0f328...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_tutte_cleanroom_audit.py`)
 - `verify_tutte_3flow_shore13_all_simple.py` (15,372 B, SHA-256 `e61c132afae1e493...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore13_all_simple.py`)
-- `verify_tutte_3flow_shore15_all_simple.py` (20,411 B, SHA-256 `ef3e99feff734c50...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore15_all_simple.py`)
+- `verify_tutte_3flow_shore15_all_simple.py` (20,418 B, SHA-256 `3b660e356711760a...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore15_all_simple.py`)

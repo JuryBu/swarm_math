@@ -1577,7 +1577,7 @@ def main():
     n_fp = verify_manuscript_fingerprints()
     n_mut = run_mutations()
 
-    print("jc2_e889_aud ZERO-SHARED independent audit VERIFIER: PASS")
+    print("jc2_e889_aud ZERO-SHARED COLD cleanroom VERIFIER: PASS")
     print(
         "TARGET_A_jc2_modd: resp=" + str(n_resp)
         + " odd_parts=" + str(n_odd)

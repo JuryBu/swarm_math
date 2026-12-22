@@ -1509,7 +1509,7 @@ def main():
     sec5_ok = check_sec5_spectral_collapse()
     killed = run_mutation_negative_controls(src_path)
 
-    sys.stdout.write("jc2_2adic_linear_audit VERIFIER: PASS\n")
+    sys.stdout.write("jc2_2adic_linear_audit COLD cleanroom VERIFIER: PASS\n")
     sys.stdout.write(f"HYGIENE_PY39: lines={n_lines} max_line_bytes={max_b} ast=CLEAN\n")
     sys.stdout.write(
         f"SEC1_SEC2_2ADIC: rings={rings_ok} eq5_trials={eq5_ok} dyadic_checks={dyadic_ok}\n"

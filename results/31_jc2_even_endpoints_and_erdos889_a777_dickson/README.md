@@ -17,4 +17,4 @@ All three scripts run deterministically with zero floating-point arithmetic (the
 
 - `verify_jc2_even_endpoints_multi_odd_part.py` (25,442 B, SHA-256 `74a34d3d82760aa2...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_even_endpoints_multi_odd_part.py`)
 - `verify_erdos889_a777_47856_and_dickson_wall.py` (13,325 B, SHA-256 `1ec627c2fdd9b1f2...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_a777_47856_and_dickson_wall.py`)
-- `verify_jc2_erdos889_a777_cleanroom_audit.py` (63,445 B, SHA-256 `5a2718010cfe2224...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_erdos889_a777_cleanroom_audit.py`)
+- `verify_jc2_erdos889_a777_cleanroom_audit.py` (63,442 B, SHA-256 `a2734720b6c3cc7f...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_erdos889_a777_cleanroom_audit.py`)

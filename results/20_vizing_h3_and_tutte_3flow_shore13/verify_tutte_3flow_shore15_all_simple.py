@@ -1,4 +1,4 @@
-"""Simple order-15 five-coronas; exact reductions and finite census."""
+"""stage: simple order-15 five-coronas; exact reductions and finite census."""
 import argparse
 import hashlib
 import sys

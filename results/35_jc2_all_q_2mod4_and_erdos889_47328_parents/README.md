@@ -17,4 +17,4 @@ All three scripts run deterministically with zero floating-point arithmetic (not
 
 - `verify_jc2_all_q_2mod4_and_q22_closure.py` (28,917 B, SHA-256 `957951b66d841807...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_all_q_2mod4_and_q22_closure.py`)
 - `verify_erdos889_120col_b55_and_47328_parents.py` (824,446 B, SHA-256 `2c546e0ec1a3ec50...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_120col_b55_and_47328_parents.py`)
-- `verify_jc2_2mod4_erdos889_cleanroom_audit.py` (42,923 B, SHA-256 `25ebb52e77acf786...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_2mod4_erdos889_cleanroom_audit.py`)
+- `verify_jc2_2mod4_erdos889_cleanroom_audit.py` (42,920 B, SHA-256 `656c228af827f1db...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_2mod4_erdos889_cleanroom_audit.py`)

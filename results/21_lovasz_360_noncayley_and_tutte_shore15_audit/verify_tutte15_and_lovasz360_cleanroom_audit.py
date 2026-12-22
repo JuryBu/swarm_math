@@ -2,7 +2,7 @@
 """Clean-room zero-float Python 3.9 verifier for tutte15_lovasz360_audit.
 
 Targets audited without sharing a single byte of author scripts:
-- Target A: tutte_shore15_simple_report.md
+- Target A: tutte_shore15_simple-open_problems_track-tutte-shore15-stage.md
 - Target B: lovasz_360_noncayley_report.md
 """
 

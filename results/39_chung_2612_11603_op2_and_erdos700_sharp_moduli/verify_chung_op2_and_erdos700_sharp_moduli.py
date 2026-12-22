@@ -1336,7 +1336,7 @@ def run_mutation_gate(self_path: Path) -> Tuple[int, int]:
         require(owner != "", "mutation outside production function: " + m_name)
         hits_per_func[owner] = hits_per_func[owner] + 1
         mutated_src = src.replace(old_anchor, new_anchor, 1)
-        ns: Dict[str, object] = {"__name__": "__mutated_CHUNG_OP2_E700_VERIFIER__"}
+        ns: Dict[str, object] = {"__name__": "__mutated_r26_e700_reproof__"}
         exec(compile(mutated_src, "<mutated:" + m_name + ">", "exec"), ns)
         err_cls = ns["VerifyError"]
         if not (isinstance(err_cls, type) and issubclass(err_cls, Exception)):
@@ -1371,7 +1371,7 @@ def main() -> None:
     res_c = verify_case_c_suite()
     res_d = verify_case_d_suite()
     cov_fns, killed_muts = run_mutation_gate(self_path)
-    print("CHUNG_OP2_REPROOF_AND_E700_SHARP_MODULI_VERIFIER: PASS")
+    print("R26-e700_reproof WAVE-4 EXTERNAL AUTOPSY & BUGHUNT VERIFIER: PASS")
     print(
         "HYGIENE_GATE: prod_funcs="
         + str(fn_cnt)

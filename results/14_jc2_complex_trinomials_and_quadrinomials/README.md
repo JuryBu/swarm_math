@@ -28,7 +28,7 @@ All listed theorems and families are independently audited with zero-float deter
 - `verify_jc2_nonmonomial_twoblock_w20_22.py` (28,308 B, SHA-256 `70c1f34a2925cc49...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_nonmonomial_twoblock_w20_22.py`)
 - `verify_jc2_nonmonomial_twoblock_cleanroom_audit.py` (64,911 B, SHA-256 `98b582bf99d41cac...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_nonmonomial_twoblock_cleanroom_audit.py`)
 - `verify_jc2_2adic_linear_bandwidth_w24_30.py` (14,402 B, SHA-256 `c35c95d5f0a01f77...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_2adic_linear_bandwidth_w24_30.py`)
-- `verify_jc2_2adic_linear_bandwidth_cleanroom_audit.py` (61,043 B, SHA-256 `68cc8e062aa853f2...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_2adic_linear_bandwidth_cleanroom_audit.py`)
+- `verify_jc2_2adic_linear_bandwidth_cleanroom_audit.py` (61,058 B, SHA-256 `f9fd986d9d388880...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_2adic_linear_bandwidth_cleanroom_audit.py`)
 - `verify_jc2_2adic_2q_gt_5w_and_double_band.py` (17,500 B, SHA-256 `0b799d3b1687e243...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_2adic_2q_gt_5w_and_double_band.py`)
 - `verify_jc2_2adic_slope1_q_ge_w_plus_3.py` (15,668 B, SHA-256 `3665d23572712700...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_2adic_slope1_q_ge_w_plus_3.py`)
 - `verify_jc2_slope1_and_poschar_cleanroom_audit.py` (47,849 B, SHA-256 `12215990c32c80d9...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_slope1_and_poschar_cleanroom_audit.py`)
