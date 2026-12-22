@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""clean-room independent INDEPENDENT VERIFIER for jc2_sqrt_bandwidth_audit (auditing jc2_sqrt_bandwidth).
+"""clean-room independent VERIFIER for jc2_sqrt_bandwidth_audit (auditing jc2_sqrt_bandwidth).
 
 Strictly Python 3.9 compatible, pure standard library, zero float, zero assert,
 zero true-division (/), UTF-8 LF-only, dual-mode (-B -S vs -B -S -O) byte-identical.
