@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clean-room zero-float verifier for jc2_general_bandwidth_cleanroom_audit cold audit of jc2_general_bandwidth."""
+"""Clean-room zero-float verifier for jc2_general_bandwidth_audit independent_audit of jc2_general_bandwidth."""
 
 import ast
 from fractions import Fraction
@@ -116,7 +116,7 @@ def affine_ab_tables(n, h, g, drop_j_shift=False, drop_gth=False):
     return a_mat, b_mat
 
 
-def conv_entry_a275(k, j, q_val, h, g):
+def conv_entry_quad_zg(k, j, q_val, h, g):
     if j > k:
         return Fraction(0)
     l = k - j
@@ -368,7 +368,7 @@ def full_nonlinear_g_times_e(p0, g_ser, u_vec, t0_vec, q_val, max_deg):
     return series_mul_trunc(g_ser, e_ser, max_deg)
 
 
-def check_pos01_a226_and_analytic_constants():
+def check_pos01_trin_zg_and_analytic_constants():
     r = Fraction(1, 4)
     n_steps = 128
     rs_map = Fraction(0)
@@ -385,7 +385,7 @@ def check_pos01_a226_and_analytic_constants():
     rs_map = fdiv(rs_map, r * r)
     rs_lip = fdiv(rs_lip, r * r)
     if not (rs_map < Fraction(646, 1000) and rs_lip < Fraction(243, 1000)):
-        return False, "TRINOMIAL_ZERO_GAP Riemann sums failed"
+        return False, "TRINOMIAL_ZG Riemann sums failed"
 
     lr = Fraction(5, 9) - 2 * r * r
     delta = fdiv(r + r * r, lr)
@@ -393,14 +393,14 @@ def check_pos01_a226_and_analytic_constants():
     r_max = Fraction(2, 9)
     sr = Fraction(23, 100)
     if not (delta == Fraction(45, 62) and re_a_min == Fraction(62, 321)):
-        return False, "TRINOMIAL_ZERO_GAP delta/Re(A) mismatch"
+        return False, "TRINOMIAL_ZG delta/Re(A) mismatch"
     if not (fdiv(r * r * re_a_min, r_max) > sr * sr):
-        return False, "TRINOMIAL_ZERO_GAP Rouche s_r bound failed"
+        return False, "TRINOMIAL_ZG Rouche s_r bound failed"
 
     q1_sq_min = 3 * Fraction(5, 27)
     q1_sq_max = 3 * Fraction(2, 9)
     if not (Fraction(49, 100) < q1_sq_min and q1_sq_max < 1):
-        return False, "TRINOMIAL_ZERO_GAP Q1 range failed"
+        return False, "TRINOMIAL_ZG Q1 range failed"
 
     t_max = Fraction(1, 100)
     inv_sr = Fraction(100, 23)
@@ -465,7 +465,7 @@ def check_pos02_sec1_identities(h, g, q_offset=1, drop_gth=False):
                 k = n + i
                 for j in range(2 * n + 1):
                     lhs = q_val * a_mat[i][j] + b_mat[i][j]
-                    rhs = conv_entry_a275(k, j, q_val, h, g)
+                    rhs = conv_entry_quad_zg(k, j, q_val, h, g)
                     if lhs != rhs:
                         return False, f"affine!=conv at W={w}"
 
@@ -1110,7 +1110,7 @@ def main():
         sys.stderr.write(f"HYGIENE_FAIL: {msg_hyg}\n")
         return 1
 
-    ok01, msg01 = check_pos01_a226_and_analytic_constants()
+    ok01, msg01 = check_pos01_trin_zg_and_analytic_constants()
     if not ok01:
         sys.stderr.write(f"POS01_FAIL: {msg01}\n")
         return 1
@@ -1188,9 +1188,9 @@ def main():
         (f"{exp_w8}|{exp_w10}|{qw_bits}").encode("utf-8")
     ).hexdigest()
 
-    sys.stdout.write("R26_N177_COLD_REDTEAM_VERIFIER=PASS\n")
+    sys.stdout.write("JC2_GENERAL_BANDWIDTH_VERIFIER=PASS\n")
     sys.stdout.write(f"HYGIENE_PY39_ZERO_FLOAT_AST=PASS ({msg_hyg})\n")
-    sys.stdout.write("POS01_A226_SEC2_AND_SEC3_SEC4_CONSTANTS=PASS\n")
+    sys.stdout.write("POS01_TRINOMIAL_SEC2_AND_SEC3_SEC4_CONSTANTS=PASS\n")
     sys.stdout.write("POS02_SEC1_AFFINE_CONV_AND_NONLINEAR_MOD2Q=PASS\n")
     sys.stdout.write("POS03_SEC2_ETA_ORTHO_STURM_AND_SUBLEADING_QN=PASS\n")
     sys.stdout.write(f"POS04_QW_BITLENGTHS_W1_10={qw_bits}\n")

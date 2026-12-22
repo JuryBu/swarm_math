@@ -277,7 +277,7 @@ def bot_need(ok, why):
         raise ValueError(why)
 
 
-def bottom_a226(r=_F(1, 4), steps=128, tball=_F(2, 3), sr=_F(23, 100),
+def bottom_trin_zg(r=_F(1, 4), steps=128, tball=_F(2, 3), sr=_F(23, 100),
                 a=_F(1, 25), kmin=4098, c1=110, c2=400, cut=_F(1, 64)):
     n = kmin-2
     bot_need(steps >= 1 and r > 0 and tball > 0 and 0 < a < 1, "bottom radius parameters")
@@ -332,7 +332,7 @@ def bottom_a226(r=_F(1, 4), steps=128, tball=_F(2, 3), sr=_F(23, 100),
     bot_need((275+24)/qk**3 <= c1, "transferred rho error")
     bot_need((1750+63)/qk**4 <= c2, "transferred rho difference")
     return (c1, c2, kmin, (B*1000).__floor__(), (L*1000).__floor__())
-def gamma_a226(cap=860000):
+def gamma_trin_zg(cap=860000):
     n,k=4096,4098
     tail=F(123,125)
     check(54*n**7*tail**(n-1)<1 and F(n+1,n)**7*tail<1,"gamma cutoff tail")
@@ -591,7 +591,7 @@ def fin_row(m, p, h, check_syl=False):
     return (m, p, z[0], z[1])
 
 
-def finite_a226(end=16384, return_rows=False):
+def finite_trin_zg(end=16384, return_rows=False):
     fin_need(3 <= end <= 16384, "finite stated run outside authorized replay range")
     ps = (1000003, 1000033)
     H = {}
@@ -655,7 +655,7 @@ def extra_controls():
         ("invalid transfer interval", {"cut":F(1,32)}),
         ("uncontrolled tail after tiny cutoff", {"a":F(1,4000)}),
     ):
-        must_fail(label, lambda kw=kw:bottom_a226(**kw))
+        must_fail(label, lambda kw=kw:bottom_trin_zg(**kw))
     must_fail("composite as finite prime",lambda:fin_mom(5,15))
     must_fail("finite base characteristic too small",lambda:fin_mom(8,13))
     must_fail("ramified quadratic source",lambda:FinRing(7,7))
@@ -664,7 +664,7 @@ def extra_controls():
     c=ring.ca
     X=[c(1),c(1)]
     must_fail("planted common factor",lambda:ring.res(ring.pmul(X,X),X))
-    must_fail("understated cubic-corrected remainder",lambda:gamma_a226(800000))
+    must_fail("understated cubic-corrected remainder",lambda:gamma_trin_zg(800000))
     h=fin_mom(20,1000003)
     h[8]=(h[8]+1)%1000003
     must_fail("corrupt moment table",lambda:fin_direct(h,1000003))
@@ -677,12 +677,12 @@ def main():
     sys.stderr.reconfigure(encoding="utf-8",newline="\n")
     args=sys.argv[1:]
     check(all(v in ("--rows","--top-polys") for v in args),"unknown option")
-    print("TRINOMIAL_ZERO_GAP integer and rational replay")
-    print("BOTTOM C1 C2 kmin floor(1000*map) floor(1000*contraction)",bottom_a226())
-    print("BOTTOM corrected and adjacent fourth-order bounds",gamma_a226())
+    print("TRINOMIAL_ZG integer and rational replay")
+    print("BOTTOM C1 C2 kmin floor(1000*map) floor(1000*contraction)",bottom_trin_zg())
+    print("BOTTOM corrected and adjacent fourth-order bounds",gamma_trin_zg())
     top_certificate("--top-polys" in args)
     finite_prefix_check()
-    count,digest,freq,rows=finite_a226(return_rows="--rows" in args)
+    count,digest,freq,rows=finite_trin_zg(return_rows="--rows" in args)
     if rows:
         for row in rows:
             print(*row)

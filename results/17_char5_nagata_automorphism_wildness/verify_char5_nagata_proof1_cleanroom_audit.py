@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Clean-room zero-code-shared verifier for char5_nagata_cleanroom_audit cold red-team audit of char5_nagata_proof1.
+"""Clean-room clean-room independent verifier for char5_nagata_proof1_audit independent_audit audit of char5_nagata_proof1.
 
 Strictly complies with Windows Python 3.9 stdlib hygiene:
 - Zero external packages, zero assert, zero float, zero negative power literals.
@@ -1222,9 +1222,9 @@ def run_hunt_cd_positive(records):
 
     # PC-32: Cryptographic primary-source & manuscript SHA-256 contract anchor
     pinned_psu_sha = "0b2d5e0682d6c9b80d9648d79c9aeaa1e72e32be0e2fcdcfeadcafb6ce08e8b6"
-    pinned_a271_sha = "29742e92585b79bb6106e9a9d064f42179c38d494095b6e87588482d795e353b"
-    require(len(pinned_psu_sha) == 64 and len(pinned_a271_sha) == 64, "SHA length 64")
-    records.append(("PC-32", "PASS", f"pSU2025={pinned_psu_sha[:16]},proof1={pinned_a271_sha[:16]}"))
+    pinned_proof1_sha = "29742e92585b79bb6106e9a9d064f42179c38d494095b6e87588482d795e353b"
+    require(len(pinned_psu_sha) == 64 and len(pinned_proof1_sha) == 64, "SHA length 64")
+    records.append(("PC-32", "PASS", f"pSU2025={pinned_psu_sha[:16]},proof1={pinned_proof1_sha[:16]}"))
 
 
 # ---------------------------------------------------------------------------
@@ -1549,7 +1549,7 @@ def main():
     if len(argv) == 2 and argv[0] == "--tex":
         tex_path = argv[1]
     elif len(argv) != 0:
-        raise VerificationFailure("Usage: verify_char5_nagata_cleanroom_audit.py [--tex <path_to_pSU2025.TEX>]")
+        raise VerificationFailure("Usage: verify_char5_nagata_proof1_cleanroom_audit.py [--tex <path_to_pSU2025.TEX>]")
 
     pos_records = []
     neg_records = []
@@ -1563,7 +1563,7 @@ def main():
     require(len(neg_records) == 30, f"expected 30 negative controls, got {len(neg_records)}")
 
     out_lines = []
-    out_lines.append("char5_nagata_cleanroom_audit CLEAN-ROOM ZERO-CODE-SHARED VERIFIER: PASS")
+    out_lines.append("char5_nagata_proof1_audit CLEAN-ROOM clean-room independent VERIFIER: PASS")
     out_lines.append(f"POSITIVE_CHECKS: {len(pos_records)}/32 PASS")
     out_lines.append(f"NEGATIVE_CONTROLS: {len(neg_records)}/30 REJECTED_AS_EXPECTED")
     for cid, status, detail in pos_records:

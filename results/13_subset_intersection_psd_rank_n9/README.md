@@ -2,7 +2,7 @@
 
 - **Target Problem**: OpenProblemsInNLA Problem PF-01
 - **Classification**: Open Problem Progress (New Unconditional World Record: [5, 6] for n = 9)
-- **Formal Verification**: Independent zero-float deterministic Python verifier & cold adversarial audit
+- **Formal Verification**: Independent zero-float deterministic Python verifier & clean-room independent audit
 - **Initial Timestamp**: 2026-12-22
 
 ## Summary

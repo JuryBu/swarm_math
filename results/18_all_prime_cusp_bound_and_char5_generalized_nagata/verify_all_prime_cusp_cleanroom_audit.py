@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clean-room zero-float Python 3.9 verifier for all_prime_cusp_cleanroom_audit audit of all_prime_cusp_char5_sigma_k.
+"""Clean-room zero-float Python 3.9 verifier for all_prime_cusp_audit audit of all_prime_cusp_char5_sigma_k.
 
 Author script verify_all_prime_cusp_and_char5_sigma_k.py was withheld (zero code sharing).
 Covers:
@@ -1246,9 +1246,9 @@ def run_suite_boundaries_and_interface(claim_n0_wild=False):
     w_tot = ((1,), (1,), (1,))
     deg_u1, _ = poly_deg_and_lead(U1, w_tot)
     check(deg_u1 == (27,), "char3_counterexample deg(U1) != 27 in char 3")
-    tame_b24 = (poly_add(x3, U1, p3), A1, B1)
-    check(jacobian_det_3d(tame_b24, p=p3) == poly_const((1, 0), 3), "char3_counterexample J != 1")
-    reduced_x = poly_sub(tame_b24[0], poly_sub(poly_pow(tame_b24[1], 2, p3, 3), poly_pow(tame_b24[2], 3, p3, 3), p3), p3)
+    tame_char3_ex = (poly_add(x3, U1, p3), A1, B1)
+    check(jacobian_det_3d(tame_char3_ex, p=p3) == poly_const((1, 0), 3), "char3_counterexample J != 1")
+    reduced_x = poly_sub(tame_char3_ex[0], poly_sub(poly_pow(tame_char3_ex[1], 2, p3, 3), poly_pow(tame_char3_ex[2], 3, p3, 3), p3), p3)
     deg_red, _ = poly_deg_and_lead(reduced_x, w_tot)
     check(reduced_x == x3 and deg_red == (1,), "char3_counterexample reduction to deg 1 failed")
     # Confirm d_Y(X^2 - Y^3) == 0 mod 3
@@ -1383,13 +1383,13 @@ def main():
     c_bnd = run_suite_boundaries_and_interface()
     c_nc = run_negative_controls()
 
-    sys.stdout.write("R26_N182_CLEANROOM_VERIFIER=PASS\n")
+    sys.stdout.write("ALL_PRIME_CUSP_VERIFIER=PASS\n")
     sys.stdout.write(
         "POSITIVE_SUITES: A1_CUSP=" + str(c_a1)
         + " A4_CARTIER=" + str(c_a4)
         + " WEIGHT_PROJ=" + str(c_wt)
         + " CHAR5_FHC=" + str(c_nag)
-        + " BOUNDARY_A282=" + str(c_bnd) + "\n"
+        + " BOUNDARY_DUAL_FINAL=" + str(c_bnd) + "\n"
     )
     sys.stdout.write("DESTRUCTIVE_NEGATIVE_CONTROLS=" + str(c_nc) + "/16_CAUGHT\n")
     sys.stdout.write(

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clean-room zero-shared red-team verifier for jc2_quadrinomials_zero_gap (mission jc2_quadrinomials_cleanroom_audit).
+"""Clean-room zero-shared independent_audit verifier for jc2_quadrinomials_zero_gap (mission jc2_quadrinomials_audit).
 
 Pure Python 3.9 standard library, zero floating-point operations, zero assert,
 zero true-division operator, pure UTF-8 LF, dual-stream reconfigured.
@@ -59,7 +59,7 @@ INDEP_PRIME_SET_B = [
 
 
 class AuditFailure(Exception):
-    """Raised when any positive or negative red-team gate fails."""
+    """Raised when any positive or negative independent_audit gate fails."""
 
 
 def require(cond, tag, detail):
@@ -1189,7 +1189,7 @@ def run_all_audits():
     for k in range(1, 20):
         require(prod_g[k] == 0, "g_inv_k", f"g*(1-2H) nonzero at {k}")
 
-    # Check TRINOMIAL_ZERO_GAP §2 integral fixed-point and real radius barriers 5/27 <= R <= 2/9
+    # Check TRINOMIAL_ZG §2 integral fixed-point and real radius barriers 5/27 <= R <= 2/9
     g1 = [Fraction(0)] * 20
     g1[0] = Fraction(1)
     for k in range(1, 20):
@@ -1197,14 +1197,14 @@ def run_all_audits():
     for k in range(19):
         require(
             h[k + 1] == Fraction(3, 2 * k + 1) * g1[k],
-            "a226_integral_fp",
+            "trin_zg_integral_fp",
             f"mismatch at {k}",
         )
     r_lo = Fraction(1, 3) - Fraction(1, 9) - Fraction(1, 27)
     r_hi = Fraction(1, 3) - Fraction(1, 9)
     require(
         r_lo == Fraction(5, 27) and r_hi == Fraction(2, 9),
-        "a226_radius_barriers",
+        "trin_zg_radius_barriers",
         "real radius barriers mismatch",
     )
 
@@ -1695,7 +1695,7 @@ def main():
     sys.stdout.reconfigure(encoding="utf-8", newline="\n")
     sys.stderr.reconfigure(encoding="utf-8", newline="\n")
     res = run_all_audits()
-    print("jc2_quadrinomials_cleanroom_audit COLD RED-TEAM VERIFIER FOR jc2_quadrinomials_zero_gap: PASS")
+    print("jc2_quadrinomials_audit INDEPENDENT VERIFIER FOR jc2_quadrinomials_zero_gap: PASS")
     print("KE1_EQ3_NONCOMM_ROW_LCMS_COPRIME_LAMBDA: PASS (8 rows, gcd=1)")
     print("KE2_NEWTON_CONE_SHA256: " + res["cone_sha"])
     print(

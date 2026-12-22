@@ -2,7 +2,7 @@
 
 - **Target Problem**: Positive-Characteristic Shestakov-Umirbaev Cusp Cancellation (all primes p > 0) & Generalized Nagata Automorphisms sigma_k / F_{h,c} in Characteristic 5
 - **Classification**: Major Open Problem Extension (Universal All-Prime Theorem + Infinite Family in Characteristic 5 — Clean-Room Certified)
-- **Formal Verification**: Independent zero-float deterministic Python verifier & cold adversarial audit
+- **Formal Verification**: Independent zero-float deterministic Python verifier & clean-room independent audit
 - **Initial Timestamp**: 2026-12-22
 
 ## Summary
@@ -11,9 +11,9 @@ Generalizes the determinant-1 toric Cartier-trace method to EVERY prime characte
 
 ## Scope and Honest Boundaries
 
-Independently certified by a 1,404-line zero-code-shared clean-room audit (0 critical/major defects, F_{p^2}-valued dual-chart Cartier checks for p in {2,3,5,7} with p|r and p|m, imperfect-field K = F_p(v) tests, degenerate weight-projection tests, and 16/16 live destructive source mutations). Characteristic-5 wildness depends on the characteristic-5 fixed-weight first-move theorem in directory 17_char5_nagata_automorphism_wildness; sharp boundary deg_z(h) = 0 or c = 0 is tame. Characteristic 2 and characteristic 3 wildness remain open.
+Independently certified by a 1,404-line clean-room independent clean-room audit (0 critical/major defects, F_{p^2}-valued dual-chart Cartier checks for p in {2,3,5,7} with p|r and p|m, imperfect-field K = F_p(v) tests, degenerate weight-projection tests, and 16/16 live destructive source mutations). Characteristic-5 wildness depends on the characteristic-5 fixed-weight first-move theorem in directory 17_char5_nagata_automorphism_wildness; sharp boundary deg_z(h) = 0 or c = 0 is tame. Characteristic 2 and characteristic 3 wildness remain open.
 
 ## Verification Artifacts
 
 - `verify_all_prime_cusp_and_char5_sigma_k.py` (14,820 B, SHA-256 `5b312241c54f0cc2...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_prime_cusp_and_char5_sigma_k.py`)
-- `verify_all_prime_cusp_cleanroom_audit.py` (53,671 B, SHA-256 `f256f0ff7f95e5f2...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_prime_cusp_cleanroom_audit.py`)
+- `verify_all_prime_cusp_cleanroom_audit.py` (53,688 B, SHA-256 `3b8aa2618634fee7...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_prime_cusp_cleanroom_audit.py`)

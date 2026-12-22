@@ -1,4 +1,4 @@
-## jc2_power_bandwidth_cleanroom_audit clean-room verifier ##
+## jc2_power_bandwidth_audit clean-room verifier ##
 import ast
 import fractions
 import math
@@ -199,7 +199,7 @@ def det_frac(mat):
     return det if sgn == 1 else -det
 
 
-def a277_kernel_poly_frac(n, q, g, gt):
+def gen_bw_kernel_poly_frac(n, q, g, gt):
     # A_{kj} = (q+j)(g_{k-j} + d0) - d0 - 2 gt_{k-j}, n <= k <= 2n, 0 <= j <= 2n
     rows = []
     for k in range(n, 2 * n + 1):
@@ -221,7 +221,7 @@ def a277_kernel_poly_frac(n, q, g, gt):
     return coeffs
 
 
-def build_a285_bilinear(n, q, e, k_ser):
+def build_power_bw_bilinear(n, q, e, k_ser):
     # Returns matrix B_{i, r} = b_N(x^i, x^r) for 0 <= i <= n, 0 <= r < n
     N = q + n - 1
     # Operator T_c on polynomials up to degree n:
@@ -285,33 +285,33 @@ def check_pos2_blade1_equivalence(max_n=11):
         Ln = L_of_n(n)
         q_list = [2 * n + 1, 2 * n * n, (1 << 78) * (n ** 3) * (Ln ** 2)]
         for q in q_list:
-            p_raw = a277_kernel_poly_frac(n, q, g, gt)
+            p_raw = gen_bw_kernel_poly_frac(n, q, g, gt)
             lc = p_raw[n]
-            require(lc != 0, "POS2 zero leading coeff in general_bandwidth")
+            require(lc != 0, "POS2 zero leading coeff in gen_bw")
             inv_lc = Fraction(lc.denominator, lc.numerator)
-            p_monic_a277 = [c * inv_lc for c in p_raw]
+            p_monic_gen_bw = [c * inv_lc for c in p_raw]
 
-            b_mat, fn_mat, mpos, t_em = build_a285_bilinear(n, q, e, k_ser)
-            # Check p_monic_a277 is in left kernel of b_mat
+            b_mat, fn_mat, mpos, t_em = build_power_bw_bilinear(n, q, e, k_ser)
+            # Check p_monic_gen_bw is in left kernel of b_mat
             for r in range(n):
                 s = frac(0)
                 for i in range(n + 1):
-                    s += p_monic_a277[i] * b_mat[i][r]
-                require(s == 0, "POS2 general_bandwidth monic kernel not orthogonal in b_N")
+                    s += p_monic_gen_bw[i] * b_mat[i][r]
+                require(s == 0, "POS2 gen_bw monic kernel not orthogonal in b_N")
 
-            # Reconstruct p_monic_a285 independently by solving H_0^T c = -b_{n,:}^T
+            # Reconstruct p_monic_power_bw independently by solving H_0^T c = -b_{n,:}^T
             h0_t = [[b_mat[i][r] for i in range(n)] for r in range(n)]
             rhs_n = [-b_mat[n][r] for r in range(n)]
             c_low = solve_linear_frac(h0_t, rhs_n)
-            p_monic_a285 = c_low + [frac(1)]
-            require(p_monic_a285 == p_monic_a277, "POS2 monic kernel mismatch")
+            p_monic_power_bw = c_low + [frac(1)]
+            require(p_monic_power_bw == p_monic_gen_bw, "POS2 monic kernel mismatch")
 
             # For small q where moments h_{q+n+v} fit in need_k, check forced moment identity
             if q + 2 * n <= need_k:
                 N = q + n - 1
-                j_a277 = sum(p_raw[v] * h[N + 1 + v] for v in range(n + 1))
-                j_a285 = sum(p_monic_a285[v] * h[N + 1 + v] for v in range(n + 1))
-                require(j_a277 == lc * j_a285, "POS2 forced moment scalar mismatch")
+                j_gen_bw = sum(p_raw[v] * h[N + 1 + v] for v in range(n + 1))
+                j_power_bw = sum(p_monic_power_bw[v] * h[N + 1 + v] for v in range(n + 1))
+                require(j_gen_bw == lc * j_power_bw, "POS2 forced moment scalar mismatch")
 
                 # Check negative-part pairing eq before (1) on f = x^i, R = x^r
                 # int x^N (F_N f) d_mu == sum_a fn_mat[a][i] h_{N+1+a}
@@ -1222,8 +1222,8 @@ def main():
 
     neg_cnt = run_negative_controls(src_path.read_text(encoding="utf-8"))
 
-    print("jc2_power_bandwidth_cleanroom_audit CLEAN-ROOM RED-TEAM VERIFIER: ALL CHECKS PASSED")
-    print(f"POS1-2 Blade1 Laurent/general_bandwidth exact Fraction pairs={pairs}")
+    print("jc2_power_bandwidth_audit CLEAN-ROOM independent_audit VERIFIER: ALL CHECKS PASSED")
+    print(f"POS1-2 Blade1 Laurent/gen_bw exact Fraction pairs={pairs}")
     print(f"POS3 Blade2 ODE & divided-diff rational moments={moms}")
     print("POS4-5 Blade3-4 Chebyshev & 2^78*n^3*L^2 & d^(1/3) chains=OK")
     print(f"POS6 Blade5 D0=2^200 tilted ratio={tilt}")

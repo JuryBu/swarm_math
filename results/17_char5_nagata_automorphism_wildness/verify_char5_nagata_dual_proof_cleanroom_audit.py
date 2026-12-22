@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Clean-room zero-float Python 3.9 verifier for char5_nagata_dual_cleanroom_audit cold red-team audit of char5_nagata_dual_final v2."""
+"""Clean-room zero-float Python 3.9 verifier for char5_nagata_dual_audit independent_audit audit of char5_nagata_dual_final v2."""
 
 import hashlib
 import math
@@ -1444,7 +1444,7 @@ def main():
     neg_count = run_negative_controls(binom5, lhs_2f, rhs_2f, reachable, ch_dw, ch_v1)
     require(neg_count >= 15, f"expected >= 15 negative controls, got {neg_count}")
 
-    print("R26_N179_CLEANROOM_VERIFIER: PASS")
+    print("CHAR5_NAGATA_DUAL_VERIFIER: PASS")
     print("POS_01_02_TORIC_BOUNDARY_AND_DIFF: PASS (m in {0,1,2,3,5}, sign=+1)")
     print("POS_03_FROBENIUS_PSI_TOP_COHOM: PASS (exact_dim=124, obs=x^4*y^4*z^4)")
     print("POS_04_DUAL_CARTIER_TRACE: PASS (source==toric for q=5,25,125 incl 5|m)")
