@@ -1,4 +1,4 @@
-# Clean-room Python 3.9 zero-float verifier for aud_236..
+# Clean-room Python 3.9 zero-float verifier for quadruple Vizing/Erdos889/Erdos158/JC2.
 import ast
 import hashlib
 import json

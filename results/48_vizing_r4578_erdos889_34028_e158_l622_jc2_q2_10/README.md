@@ -19,4 +19,4 @@ All five scripts run deterministically with zero floating-point arithmetic. All 
 - `verify_erdos889_common3_zeroing_34028.py` (2,703,817 B, SHA-256 `abcb5c6aa8cb929a...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_common3_zeroing_34028.py`)
 - `verify_erdos158_exact_L622_and_star_forest.py` (15,368 B, SHA-256 `8868a30a471b13e0...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos158_exact_L622_and_star_forest.py`)
 - `verify_jc2_supercritical_q2_10_and_v2b_extension.py` (11,695 B, SHA-256 `41b531ee0574274c...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_supercritical_q2_10_and_v2b_extension.py`)
-- `verify_quadruple_vizing_e889_e158_jc2_cleanroom_audit.py` (81,828 B, SHA-256 `fa17cf0f149a1a86...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_quadruple_vizing_e889_e158_jc2_cleanroom_audit.py`)
+- `verify_quadruple_vizing_e889_e158_jc2_cleanroom_audit.py` (81,858 B, SHA-256 `4c5009f6abb98a9e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_quadruple_vizing_e889_e158_jc2_cleanroom_audit.py`)

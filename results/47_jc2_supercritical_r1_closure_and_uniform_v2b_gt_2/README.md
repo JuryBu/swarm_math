@@ -16,4 +16,4 @@ Both scripts run deterministically with zero floating-point arithmetic. Applies 
 ## Verification Artifacts
 
 - `verify_jc2_supercritical_r1_and_v2b_gt_2.py` (8,845 B, SHA-256 `1ec29feb527908a8...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_supercritical_r1_and_v2b_gt_2.py`)
-- `verify_jc2_r1_and_e700_carry_automaton_cleanroom_audit.py` (53,827 B, SHA-256 `74638f81bf72a68e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_r1_and_e700_carry_automaton_cleanroom_audit.py`)
+- `verify_jc2_r1_and_e700_carry_automaton_cleanroom_audit.py` (53,814 B, SHA-256 `5eb6674025e115da...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_r1_and_e700_carry_automaton_cleanroom_audit.py`)

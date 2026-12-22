@@ -15,5 +15,5 @@ Both theorems are verified by independent zero-float deterministic Python script
 
 ## Verification Artifacts
 
-- `verify_lovasz_360_noncayley_and_spokes.py` (43,680 B, SHA-256 `e7393284137e5631...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_lovasz_360_noncayley_and_spokes.py`)
+- `verify_lovasz_360_noncayley_and_spokes.py` (43,694 B, SHA-256 `47db15856409445c...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_lovasz_360_noncayley_and_spokes.py`)
 - `verify_tutte15_and_lovasz360_cleanroom_audit.py` (53,389 B, SHA-256 `e84071b7155327d0...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte15_and_lovasz360_cleanroom_audit.py`)

@@ -1565,7 +1565,7 @@ def mutations(src_text):
             "acc = qb_add(acc, qb_scale(Fraction(6), yp))",
         ),
         (
-            "MUT52",
+            "F2_CARTIER_MUT",
             "ggv_eval_qb",
             "acc = qb_add(acc, qb_scale(Fraction(3), yy))",
             "acc = qb_sub(acc, qb_scale(Fraction(3), yy))",

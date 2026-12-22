@@ -17,5 +17,5 @@ All four scripts run deterministically with zero floating-point arithmetic. Our 
 
 - `verify_highdim_poschar_nagata_route4b.py` (18,388 B, SHA-256 `673836723ad2c296...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_highdim_poschar_nagata_route4b.py`)
 - `verify_kotzig_fixed_path_enumeration_and_kempe.py` (32,046 B, SHA-256 `21f3c7034cacb37b...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_kotzig_fixed_path_enumeration_and_kempe.py`)
-- `verify_highdim_nagata_vizing_e1094_cleanroom_audit.py` (80,780 B, SHA-256 `d4f5316a66b5f219...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_highdim_nagata_vizing_e1094_cleanroom_audit.py`)
+- `verify_highdim_nagata_vizing_e1094_cleanroom_audit.py` (80,772 B, SHA-256 `82cc9884a6e3b427...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_highdim_nagata_vizing_e1094_cleanroom_audit.py`)
 - `verify_jc2_e158_kotzig_cleanroom_audit.py` (73,762 B, SHA-256 `88ef257c5a5b1e84...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_e158_kotzig_cleanroom_audit.py`)

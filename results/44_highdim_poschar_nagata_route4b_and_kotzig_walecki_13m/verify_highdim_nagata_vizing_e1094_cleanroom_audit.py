@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """clean-room independent VERIFIER (HIGHDIM_NAGATA_AUD).
 
-Audits Target A (r26-viz_u3_prior Vizing stage), Target B (r26-e1094_prior Erdos #1094/#1093),
+Audits Target A (viz_u3_prior Vizing stage), Target B (e1094_prior Erdos #1094/#1093),
 and Target C (nagata_r4b Route 4B High-Dim Nagata). Pure Python 3.9+ stdlib,
 zero floats, zero assert, zero Div, zero negative powers, <=240B lines, LF.
 """

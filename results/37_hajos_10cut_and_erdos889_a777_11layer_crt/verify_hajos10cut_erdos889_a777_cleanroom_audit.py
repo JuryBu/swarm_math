@@ -2016,12 +2016,12 @@ def main():
 
     lines = [
         "hajos_e889_aud independent audit INDEPENDENT ZERO-FLOAT VERIFIER",
-        "OVERALL_VERDICT=VALID_WITH_MINOR_FIXES",
+        "OVERALL_VERDICT=INDEPENDENT_CHECKS_PASS_WITH_NOTES",
         "hajos_10c_VERDICT=ALL_INDEPENDENT_CHECKS_PASS",
         "hajos_10c_CHECKS=49_pairs:177811200,k3_bad:" + str(res[0]) + ",L3_common:" + str(res[1]) + ",636_bad_3plus3:PASS,ThmB_skeletons:" + str(res[2]),
         "e889_11lay_VERDICT=ALL_INDEPENDENT_CHECKS_PASS",
         "e889_11lay_CHECKS=G:660,Zsigmondy_z:" + str(res[3]) + ",P:150,pairs:1088,low_w:" + str(res[4]) + ",s120_rem:" + str(res[5]) + ",CRT11_mod23_121:PASS",
-        "kotz_pole_VERDICT=VALID_WITH_MINOR_FIXES",
+        "kotz_pole_VERDICT=INDEPENDENT_CHECKS_PASS_WITH_NOTES",
         "kotz_pole_CHECKS=Thm1_2_good_sum:" + str(res[6]) + ",Thm3_tmin:7_4_11,k3_uniq:PASS,std_max_sum:" + str(res[7]) + ",K96_disp046:3968",
         "HYGIENE=py39_stdlib_zero_float_zero_assert_zero_negpow_pure_lf_le240B",
         "MUTATION_COVERAGE=all_ast_prod_funcs:" + str(n_prod) + ",min_per_func:2,killed:" + str(killed) + "_of_" + str(total_mut),

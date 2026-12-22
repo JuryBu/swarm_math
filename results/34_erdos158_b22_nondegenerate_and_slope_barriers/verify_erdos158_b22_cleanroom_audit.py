@@ -440,7 +440,7 @@ def verify_infinite_chrom_and_wing_counterexample():
     return wing_m3[21]
 
 
-def verify_m57_window_variance():
+def verify_bessel_window_variance():
     # 3a. Exhaustive pure-integer check of global_bessel_method exact cross-band variance identity:
     # 2 sum_s w_s^2 - sum_E (sum_{s in E} w_s)^2 / |E|
     #   == sum_s (2 - deg(s)) w_s^2 + sum_E (1/|E|) sum_{s<t in E} (w_s - w_t)^2
@@ -844,14 +844,14 @@ def run_all_checks():
     m3_ledger = verify_all_prefix_and_moments()
     orig_stats = verify_origin_bipartite_transfer()
     wing21_m3 = verify_infinite_chrom_and_wing_counterexample()
-    m57_cnt = verify_m57_window_variance()
+    bessel_cnt = verify_bessel_window_variance()
     mult_edges = verify_multiplicative_slot_twocolor()
     plateau_rows = verify_prefix_plateaus()
     return {
         "m3_4s": m3_ledger,
         "origin": orig_stats,
         "wing21_m3": wing21_m3,
-        "m57_identities": m57_cnt,
+        "bessel_identities": bessel_cnt,
         "mult_edges": mult_edges,
         "plateau_rows": plateau_rows,
     }
@@ -875,8 +875,8 @@ MUTATIONS = (
     ("verify_origin_bipartite_transfer", "fail_if(len(inter) != 1,", "fail_if(len(inter) == 1,"),
     ("verify_infinite_chrom_and_wing_counterexample", "t_shift = span_new + 2 * m_old + 1", "t_shift = m_old + 1"),
     ("verify_infinite_chrom_and_wing_counterexample", "fail_if(wing_m3[21] != 1485,", "fail_if(wing_m3[21] != 1484,"),
-    ("verify_m57_window_variance", "lhs_num = 2 * lcm_den * sum(", "lhs_num = 1 * lcm_den * sum("),
-    ("verify_m57_window_variance", "fail_if(sep_deg[s_lbl] != 2,", "fail_if(sep_deg[s_lbl] != 1,"),
+    ("verify_bessel_window_variance", "lhs_num = 2 * lcm_den * sum(", "lhs_num = 1 * lcm_den * sum("),
+    ("verify_bessel_window_variance", "fail_if(sep_deg[s_lbl] != 2,", "fail_if(sep_deg[s_lbl] != 1,"),
     ("build_comm_box", "tot_len = base_len + a_exp", "tot_len = base_len"),
     ("build_comm_box", "fail_if((nxt_map[val] & 1) != par,", "fail_if((nxt_map[val] & 1) == par,"),
     ("verify_multiplicative_slot_twocolor", "fail_if(surv_slots != 88,", "fail_if(surv_slots != 89,"),
@@ -1011,7 +1011,7 @@ def main():
 
     digest_payload = (
         f"m3_4s={summary['m3_4s']}|origin={summary['origin']}|"
-        f"wing21={summary['wing21_m3']}|m57={summary['m57_identities']}|"
+        f"wing21={summary['wing21_m3']}|bessel={summary['bessel_identities']}|"
         f"mult={summary['mult_edges']}|plateaus={summary['plateau_rows']}|"
         f"funcs={n_funcs}|kills={n_kills}"
     )
@@ -1021,7 +1021,7 @@ def main():
     print(f"HYGIENE: max_line_bytes={max_line}<=240, floats=0, asserts=0, div=0, neg_pow=0")
     print(f"SEC1_4S_M3: {summary['m3_4s']}")
     print(f"SEC2_ORIGIN: {summary['origin']}, WING_T21_M3={summary['wing21_m3']}")
-    print(f"SEC3_global_bessel_method_ROWS: {summary['m57_identities']}, SEC4_MULT_EDGES: {summary['mult_edges']}")
+    print(f"SEC3_global_bessel_method_ROWS: {summary['bessel_identities']}, SEC4_MULT_EDGES: {summary['mult_edges']}")
     print(f"SEC5_PLATEAUS_117_264: {summary['plateau_rows']}/14 EXACT (F_261=3, F_262=392/131, F_264=98/33)")
     print(f"MUTATION_AUDIT: {n_kills}/{n_kills} AuditFailure-only kills across {n_funcs}/{n_funcs} core functions (>=2 each)")
     print(f"CERT_SHA256: {cert_sha}")

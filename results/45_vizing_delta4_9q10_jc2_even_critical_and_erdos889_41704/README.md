@@ -18,4 +18,4 @@ All four scripts run deterministically with zero floating-point arithmetic. The 
 - `verify_erdos889_41704_parents_and_gcd3_j81.py` (1,408,881 B, SHA-256 `122e91ea284ff9df...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_41704_parents_and_gcd3_j81.py`)
 - `verify_vizing_delta4_n_ge_9q10.py` (12,181 B, SHA-256 `ae3f9e5bef72303c...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_delta4_n_ge_9q10.py`)
 - `verify_jc2_even_critical_2_30_and_odd_2500.py` (26,166 B, SHA-256 `a726c9206e41bea1...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_even_critical_2_30_and_odd_2500.py`)
-- `verify_vizing_d4_jc2_e889_cleanroom_audit.py` (142,552 B, SHA-256 `4ce634afb4063bf3...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_d4_jc2_e889_cleanroom_audit.py`)
+- `verify_vizing_d4_jc2_e889_cleanroom_audit.py` (142,567 B, SHA-256 `b4f217df8429d464...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_d4_jc2_e889_cleanroom_audit.py`)

@@ -1015,12 +1015,12 @@ def audit_macaulay_and_probes(quick):
         if (y44_c, p44_c) != (exp_y, exp_p):
             raise AuditFailure("q=22, d=44 mod 127 quadratic probe (68,11)/(59,77) mismatch")
     # 2. split_flattening_method F_2[x,y] Cartier exterior derivative probe
-    f_m52 = {(1, 0): 1, (2, 1): 1, (4, 0): 1, (6, 2): 1}
-    g_m52 = {(0, 1): 1, (5, 0): 1, (6, 1): 1, (7, 2): 1, (8, 3): 1}
-    dc_m52, jac_m52 = f2_cartier_exterior(f_m52, g_m52)
+    f_cart = {(1, 0): 1, (2, 1): 1, (4, 0): 1, (6, 2): 1}
+    g_cart = {(0, 1): 1, (5, 0): 1, (6, 1): 1, (7, 2): 1, (8, 3): 1}
+    dc_cart, jac_cart = f2_cartier_exterior(f_cart, g_cart)
     exp_dc = {(0, 0): 1, (3, 0): 1, (4, 1): 1}
-    if jac_m52 != {(0, 0): 1} or dc_m52 != exp_dc:
-        raise AuditFailure("MUT52 F_2 Cartier exterior derivative 1 + x^3 + x^4*y mismatch")
+    if jac_cart != {(0, 0): 1} or dc_cart != exp_dc:
+        raise AuditFailure("F2_CARTIER_MUT F_2 Cartier exterior derivative 1 + x^3 + x^4*y mismatch")
     dc_shear, jac_shear = f2_cartier_exterior({(1, 0): 1, (0, 2): 1}, {(0, 1): 1})
     if jac_shear != {(0, 0): 1} or dc_shear != {}:
         raise AuditFailure("true shear (x+y^2, y) failed zero Cartier exterior derivative check")
@@ -1034,7 +1034,7 @@ def audit_macaulay_and_probes(quick):
     if m6 != (9, 35, 15, True) or m14 != (25, 388, 31, False):
         raise AuditFailure("q=6/q=14 Macaulay dual control check failed")
     if quick:
-        return {"q22_probe": True, "m52_cartier": True, "macaulay_rows": 1}
+        return {"q22_probe": True, "f2_cartier": True, "macaulay_rows": 1}
     cases = (
         (26, 109, 34, (49, 1360, 55, False)),
         (26, 109, 103, (49, 1360, 55, False)),
@@ -1046,7 +1046,7 @@ def audit_macaulay_and_probes(quick):
         got_tup = macaulay_cubic_closure(q_v, p_v, g_v)
         if got_tup != exp_tup:
             raise AuditFailure("Macaulay cubic closure table mismatch")
-    return {"q22_probe": True, "m52_cartier": True, "macaulay_rows": len(cases)}
+    return {"q22_probe": True, "f2_cartier": True, "macaulay_rows": len(cases)}
 
 
 # --- Target B Clean-Room F_5[x, y, z] Sparse Polynomial Engine ---
@@ -1888,7 +1888,7 @@ PRODUCTION_MUTATIONS = (
      "add_prod_lin(row, y_lin[i], y_lin[n - i], 1)"),
     ("q22_probe_87g", "y44_c = ((-direct_num) * mod_p_inv(3 * (87 * g_val + 3), p127)) % p127",
      "y44_c = ((-direct_num) * mod_p_inv(3 * (87 * g_val - 3), p127)) % p127"),
-    ("m52_cartier_ext_d", "return f2_add(f2_partial(cy, 0), f2_partial(cx, 1)), f2_add(",
+    ("f2_cartier_ext_d", "return f2_add(f2_partial(cy, 0), f2_partial(cx, 1)), f2_add(",
      "return f2_add(f2_partial(cy, 1), f2_partial(cx, 1)), f2_add("),
     # Module 4: Target B Clean-Room F_5 Algebra & Char-5 Invariant Ring (9)
     ("elem_inv_neg_b", "bwd[axis] = f5_add(f5_scale(b_inv, vars3[axis]), f5_scale((5 - b_inv) % 5, p_val))",

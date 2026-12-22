@@ -18,4 +18,4 @@ All four scripts run deterministically with zero floating-point arithmetic (`eng
 - `verify_hajos_odd_clique_10cut_and_euler_skeleton.py` (20,176 B, SHA-256 `d17326f3c8ab3394...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos_odd_clique_10cut_and_euler_skeleton.py`)
 - `engine_hajos_10cut_bags.py` (14,679 B, SHA-256 `6cb04b99bbe8b32e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S engine_hajos_10cut_bags.py --smoke`)
 - `verify_erdos889_a777_11layer_crt_and_zsigmondy.py` (288,522 B, SHA-256 `e243fdb2798b7525...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_a777_11layer_crt_and_zsigmondy.py`)
-- `verify_hajos10cut_erdos889_a777_cleanroom_audit.py` (74,783 B, SHA-256 `93a052d65f54ab14...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos10cut_erdos889_a777_cleanroom_audit.py`)
+- `verify_hajos10cut_erdos889_a777_cleanroom_audit.py` (74,807 B, SHA-256 `f0fde424377f1de7...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos10cut_erdos889_a777_cleanroom_audit.py`)

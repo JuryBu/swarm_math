@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Zero-code-sharing independent VERIFIER for aud_235 (Targets: jc2_r1 & e700_reproof)."""
+"""Zero-code-sharing independent VERIFIER for (Targets: jc2_r1 & e700_reproof)."""
 
 import ast
 from collections import deque
@@ -1485,7 +1485,7 @@ def main() -> int:
     gate_res = audit_hygiene_and_mutations(Path(__file__).resolve())
     report = {
         "status": "PASS",
-        "task": "aud_235-cold-cleanroom-jc2_r1-e700_reproof",
+        "task": "cleanroom-jc2_r1-e700_reproof",
         "target1_jc2_r1_verdict": "ALL_INDEPENDENT_CHECKS_PASS",
         "target2_e700_reproof_verdict": "NEEDS_PATCH",
         "hygiene": gate_res,

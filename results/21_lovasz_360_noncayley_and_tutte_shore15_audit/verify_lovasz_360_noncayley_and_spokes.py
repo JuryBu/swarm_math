@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""R26 lovasz_360. Offline deterministic verifier. No third-party imports."""
+"""Lovasz 360-vertex non-Cayley. Offline deterministic verifier. No third-party imports."""
 import ast
 import base64
 import hashlib

@@ -17,5 +17,5 @@ All four scripts run deterministically with zero floating-point arithmetic. The 
 
 - `verify_jc2_even_endpoints_and_odd_blocks.py` (22,363 B, SHA-256 `f1e3bb03cc7ed401...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_even_endpoints_and_odd_blocks.py`)
 - `verify_jc2_squared_coord_log_threshold.py` (20,573 B, SHA-256 `5cdc1967945cb68c...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_squared_coord_log_threshold.py`)
-- `verify_jc2_and_phase10_cleanroom_audit.py` (82,794 B, SHA-256 `9993cf07b442bb78...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_and_phase10_cleanroom_audit.py`)
-- `verify_jc2_log_threshold_cleanroom_audit.py` (65,274 B, SHA-256 `fef616ff57cbeb8f...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_log_threshold_cleanroom_audit.py`)
+- `verify_jc2_and_phase10_cleanroom_audit.py` (82,808 B, SHA-256 `85ccc89bdfa68d6e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_and_phase10_cleanroom_audit.py`)
+- `verify_jc2_log_threshold_cleanroom_audit.py` (65,283 B, SHA-256 `b696b8fd5753a556...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_log_threshold_cleanroom_audit.py`)

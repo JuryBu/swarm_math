@@ -3515,7 +3515,7 @@ def main():
     n_funcs, n_killed, max_line_b = run_hygiene_and_mutation_gate(boards, old_45724, jc2_resp)
 
     report = {
-        "audit": "aud_231",
+        "audit": "vizing_d4_jc2_e889_audit",
         "verdict": "ALL_INDEPENDENT_CHECKS_PASS",
         "target_A_e889_41704": {
             "gates": gates_ok,
@@ -3545,7 +3545,7 @@ def main():
     payload = json.dumps(report, sort_keys=True, separators=(",", ":"))
     digest = hashlib.sha256(payload.encode("utf-8")).hexdigest()[:16]
     sys.stdout.write(payload + "\n")
-    sys.stdout.write("aud_231_CERT_SHA256_16=" + digest + "\n")
+    sys.stdout.write("AUDIT_CERT_SHA256_16=" + digest + "\n")
 
 
 if __name__ == "__main__":

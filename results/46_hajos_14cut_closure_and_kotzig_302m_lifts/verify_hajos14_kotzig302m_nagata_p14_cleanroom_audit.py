@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""clean-room independent adversarial INDEPENDENT VERIFIER for aud_234 (hajos_14c, kotzig_302m, nagata_p14)."""
+"""clean-room independent adversarial INDEPENDENT VERIFIER for (hajos_14c, kotzig_302m, nagata_p14)."""
 
 import ast
 import hashlib

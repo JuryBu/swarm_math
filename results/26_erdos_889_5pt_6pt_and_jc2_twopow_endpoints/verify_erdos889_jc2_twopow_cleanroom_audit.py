@@ -483,7 +483,7 @@ def e889_56st_verify_cat_row(row):
     return max_b_bound
 
 
-class A363PeriodCtx(object):
+class PeriodModCtx(object):
     def __init__(self, h_per):
         self.h_per = h_per
         self.e12 = h_per // 12
@@ -1624,9 +1624,9 @@ def audit_target_a_tail_and_final_layer():
             max_b = rb
     require(max_b == expected_b and max_b < (10 ** 60), "Binomial S-unit bound mismatch")
 
-    ctx_7920 = A363PeriodCtx(7920)
-    ctx_237k = A363PeriodCtx(237600)
-    ctx_475k = A363PeriodCtx(475200)
+    ctx_7920 = PeriodModCtx(7920)
+    ctx_237k = PeriodModCtx(237600)
+    ctx_475k = PeriodModCtx(475200)
 
     w6_parents = ((9563, 135947), (68963, 17147), (68963, 135947), (128363, 17147))
     w6_closed = 0
