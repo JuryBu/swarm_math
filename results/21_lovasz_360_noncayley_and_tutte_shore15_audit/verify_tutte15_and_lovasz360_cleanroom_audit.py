@@ -2,8 +2,8 @@
 """Clean-room zero-float Python 3.9 verifier for tutte15_lovasz360_audit.
 
 Targets audited without sharing a single byte of author scripts:
-- Target A: tutte_shore15_simple-f03-tutte-shore15-wave5.md
-- Target B: lovasz_360_noncayley-f03-lovasz-2716-wave3-noncayley-vt.md
+- Target A: tutte_shore15_simple_report.md
+- Target B: lovasz_360_noncayley_report.md
 """
 
 import base64
@@ -1193,7 +1193,7 @@ def verify_target_b_sec4(fast):
 
     grp = sorted(way_b)
     invols = [p for p in grp if p != ident and perm_comp(p, p) == ident]
-    req(len(invols) == 45, "M10 must have exactly 45 non-identity involutions")
+    req(len(invols) == 45, "MUT10 must have exactly 45 non-identity involutions")
     h_inv = invols[0]
     req(h_inv == (0, 1, 9, 4, 3, 8, 7, 6, 5, 2), "lex-min involution != 0194387652")
 
@@ -1249,7 +1249,7 @@ def verify_target_b_sec4(fast):
                 adj_sets[v].add(u)
         adj = [sorted(s) for s in adj_sets]
         exp_deg = 4 if idx < 2 else 5
-        req(all(len(row) == exp_deg for row in adj), "M10 coset degree mismatch")
+        req(all(len(row) == exp_deg for row in adj), "MUT10 coset degree mismatch")
 
         off = idx * 360 * 2
         cyc = [
@@ -1260,10 +1260,10 @@ def verify_target_b_sec4(fast):
         for k in range(360):
             u = cyc[k]
             v = cyc[(k + 1) % 360]
-            req(v in adj_sets[u], "M10 Hamiltonian cycle uses non-edge")
+            req(v in adj_sets[u], "MUT10 Hamiltonian cycle uses non-edge")
 
         if (not fast) or (idx in (0, 2)):
-            req(rooted_stab_ub(adj, 360, 0) == 2, "M10 full Aut stabilizer UB != 2")
+            req(rooted_stab_ub(adj, 360, 0) == 2, "MUT10 full Aut stabilizer UB != 2")
 
         w_steps = 8 if fast else 12
         dp = [0] * 360
@@ -1430,7 +1430,7 @@ def main():
         "S2(2..7)&S3(2..11)=EXACT | 3FLOW_ROUND&GIRTH_BALL=PASS"
     )
     print(
-        "TARGET_B_LOVASZ_WAVE3: M10_720_DUAL=EXACT | "
+        "TARGET_B_LOVASZ_LOVASZ_360: M10_720_DUAL=EXACT | "
         "15x360_NONCAYLEY_AUT720_HC=PASS | GP_8CYC_2612&SPOKE_BOUNDS=PASS"
     )
     print("NEGATIVE_CONTROLS_KILLED: " + str(killed) + "/" + str(len(MUTATIONS)))

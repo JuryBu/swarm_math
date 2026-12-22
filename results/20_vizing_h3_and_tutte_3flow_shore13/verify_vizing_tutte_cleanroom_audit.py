@@ -1180,7 +1180,7 @@ def check_tutte_s13_full():
 
 
 # ============================================================================
-# Boundary-Stress 3: aux_planar_w3 (Erdos #1082(i) prior_case Sharp Regular-Pentagon N<=15)
+# Boundary-Stress 3: aux_planar_w3 (Erdos #1082(i) stage Sharp Regular-Pentagon N<=15)
 # ============================================================================
 
 # Q(w) with w^4 + w^3 + w^2 + w + 1 = 0 represented as 5-tuple (n0, n1, n2, n3, den)
@@ -1724,7 +1724,7 @@ def check_aux_p3_full():
 
 
 # ============================================================================
-# Boundary-Stress 4: aux_planar_w4 (Erdos #1082(i) prior_case Degree<=7 & Cocircular<=8)
+# Boundary-Stress 4: aux_planar_w4 (Erdos #1082(i) stage Degree<=7 & Cocircular<=8)
 # ============================================================================
 
 def is_prime_int(n):

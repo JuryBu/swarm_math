@@ -176,12 +176,12 @@ def independent_group():
                 seen.add(v)
                 todo.append(v)
     gg=sorted(seen)
-    need(len(gg)==720,"M10 size")
+    need(len(gg)==720,"MUT10 size")
     inv=[g for g in gg if g!=e and perm(g,g)==e]
-    need(len(inv)==45,"M10 involutions")
+    need(len(inv)==45,"MUT10 involutions")
     h=inv[0]
     cosets=sorted(set(min(g,perm(g,h)) for g in gg))
-    need(len(cosets)==360,"M10 index")
+    need(len(cosets)==360,"MUT10 index")
     lookup={z:i for i,g in enumerate(cosets) for z in (g,perm(g,h))}
     action=[tuple(lookup[perm(g,r)] for r in cosets) for g in gg]
     need(len(set(action))==720,"faithful")
@@ -702,7 +702,7 @@ def main():
     need(len(noniso)==len(sat)==15 and degrees=={4:2,5:13},"distinct graphs")
     need(len(r)==47 and rooted_exhaust(set_graph(2))==(24,0) and rooted_exhaust(set_graph(3,True))==(600,0),"critical cases")
     print("47 connected labelled graphs; HP=47 HC=43 noHC=4; rooted P=24/0 C=600/0")
-    print("M10: order=720 index=360 root=2 involutions=45 fixed-point-free=0; 15 nonisomorphic (2x4,13x5), 30 HC witnesses")
+    print("MUT10: order=720 index=360 root=2 involutions=45 fixed-point-free=0; 15 nonisomorphic (2x4,13x5), 30 HC witnesses")
     print("Coxeter: fullAut=%d Sylow7=%d normalizer=42"% (cox,syl))
     print("strand brute=%d rectangle endpoints=%d exact extrema checked source-mutants=%d"% (exact,ends,muts))
     print("max HC spokes: GP(17,4)=14/17; GP(37,6)=30/37; nine further endpoint spectra")

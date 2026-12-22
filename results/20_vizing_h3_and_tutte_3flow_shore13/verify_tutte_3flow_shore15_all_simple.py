@@ -1,4 +1,4 @@
-"""Wave 5: simple order-15 five-coronas; exact reductions and finite census."""
+"""Simple order-15 five-coronas; exact reductions and finite census."""
 import argparse
 import hashlib
 import sys

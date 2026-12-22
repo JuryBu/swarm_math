@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Independent zero-shared-code INDEPENDENT VERIFIER for jc2_2adic_linear (jc2_mainline JC2).
+"""Independent zero-shared-code INDEPENDENT VERIFIER for jc2_2adic_linear (jc2_track JC2).
 
 Strictly complies with Python 3.9 cross-platform hygiene:
 - Pure Python 3.9+ stdlib only, UTF-8 no BOM, pure LF, every line <= 240 B.

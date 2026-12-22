@@ -17,6 +17,6 @@ Both theorems are independently verified by zero-float deterministic Python scri
 
 - `verify_vizing_h3_4of5_classes.py` (19,658 B, SHA-256 `8801391efd4dfc74...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_h3_4of5_classes.py`)
 - `verify_tutte_3flow_shore13_triangle_free.py` (24,531 B, SHA-256 `47aa990b8e0c7031...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore13_triangle_free.py`)
-- `verify_vizing_tutte_cleanroom_audit.py` (94,883 B, SHA-256 `dce87051e56c3014...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_tutte_cleanroom_audit.py`)
+- `verify_vizing_tutte_cleanroom_audit.py` (94,873 B, SHA-256 `787c08bee3f0f328...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_tutte_cleanroom_audit.py`)
 - `verify_tutte_3flow_shore13_all_simple.py` (15,372 B, SHA-256 `e61c132afae1e493...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore13_all_simple.py`)
-- `verify_tutte_3flow_shore15_all_simple.py` (20,419 B, SHA-256 `dfdb803221dd806c...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore15_all_simple.py`)
+- `verify_tutte_3flow_shore15_all_simple.py` (20,411 B, SHA-256 `ef3e99feff734c50...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore15_all_simple.py`)
