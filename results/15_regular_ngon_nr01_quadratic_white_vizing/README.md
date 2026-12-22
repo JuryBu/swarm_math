@@ -17,4 +17,4 @@ Each advance is independently cold-audited with zero-float verification scripts;
 
 - `verify_nr01_real_cyclotomic_33_42.py` (10,648 B, SHA-256 `664348cd3d176264...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_nr01_real_cyclotomic_33_42.py`)
 - `verify_quadratic_white_rank6_cocircuit5.py` (16,167 B, SHA-256 `853917d16155b927...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_quadratic_white_rank6_cocircuit5.py`)
-- `verify_vizing_independence_d3_d8.py` (14,315 B, SHA-256 `1affaef13b10e100...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_independence_d3_d8.py`)
+- `verify_vizing_independence_d3_d8.py` (14,316 B, SHA-256 `edd3657b286c178c...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_independence_d3_d8.py`)

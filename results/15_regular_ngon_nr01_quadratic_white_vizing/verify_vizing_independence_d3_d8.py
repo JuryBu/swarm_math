@@ -283,7 +283,7 @@ def fixtures():
     for tag in ("adjacent","hall","triangle","theta"):
         E,rows,F = make_fixture(tag)
         d = degree(29,E)
-        must(tag+" B13 equality fixture", len(simple(E)) == len(E) and d == [3]*14+[2]*7+[3]*8 and all(min(a,b)<14 for a,b in E))
+        must(tag+" 7/13 equality fixture", len(simple(E)) == len(E) and d == [3]*14+[2]*7+[3]*8 and all(min(a,b)<14 for a,b in E))
         must(tag+" explicit 3-color witness", valid(29,E,coloring(29,E)))
         if tag != "adjacent":
             X = set(it.chain.from_iterable(F))
