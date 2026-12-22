@@ -17,4 +17,4 @@ All three scripts run deterministically with zero floating-point arithmetic. K_9
 
 - `verify_hajos_odd_clique_14cut_closure.py` (24,978 B, SHA-256 `ee72b7f862eefddb...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos_odd_clique_14cut_closure.py`)
 - `verify_kotzig_33class_302m_lift_exclusion.py` (38,423 B, SHA-256 `b92f6386cb4efcfa...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_kotzig_33class_302m_lift_exclusion.py`)
-- `verify_hajos14_kotzig302m_nagata_p14_cleanroom_audit.py` (74,207 B, SHA-256 `1d246ff3e6456279...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos14_kotzig302m_nagata_p14_cleanroom_audit.py`)
+- `verify_hajos14_kotzig302m_nagata_p14_cleanroom_audit.py` (74,197 B, SHA-256 `e6e6512d12dc291b...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos14_kotzig302m_nagata_p14_cleanroom_audit.py`)

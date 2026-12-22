@@ -1719,7 +1719,7 @@ def main():
         "ast_funcs": n_funcs,
         "max_line_bytes": max_b,
         "mutants_killed": n_killed,
-        "status": "aud_234_independent audit_VERIFIED",
+        "status": "CLEANROOM_AUDIT_VERIFIED",
     }
     sys.stdout.write(json.dumps(out, sort_keys=True, separators=(",", ":")) + "\n")
 
