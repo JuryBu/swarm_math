@@ -729,7 +729,7 @@ def check_b1_toric_cartier_method_nd_cartier_and_chart():
     a_exp, b_exp, m_mult, n_wt, eta = 1, 3, 1, 3, 2
     bound1_2 = (n_wt - (a_exp + b_exp) * m_mult) * eta + m_mult * d_val
     bound2_2 = m_mult * ((a_exp * b_exp - a_exp - b_exp) * eta + d_val)
-    req(fpoly_deg(p_fg, w2) >= bound1_2 >= bound2_2, "toric_cartier_method-nD n=2,a=1 edge bound failed")
+    req(fpoly_deg(p_fg, w2) >= bound1_2 >= bound2_2, "MUT41-nD n=2,a=1 edge bound failed")
     f_tight = {(2, 0): 1, (0, 1): 1}
     g_tight = {(3, 0): 1}
     d_tight = wedge2_deg(f_tight, g_tight, 2, (1, 1), 5)
@@ -737,8 +737,8 @@ def check_b1_toric_cartier_method_nd_cartier_and_chart():
     # MUT_B1_toric_cartier_method_FORMULA
     ab_sum = 2 + 3
     bound_tight = (6 - ab_sum * 1) * 1 + 1 * d_tight
-    req(fpoly_deg(c_tight, (1, 1)) >= bound_tight, "toric_cartier_method-nD tight lower bound violated")
-    req(fpoly_deg(c_tight, (1, 1)) == bound_tight, "toric_cartier_method-nD tight witness mismatch")
+    req(fpoly_deg(c_tight, (1, 1)) >= bound_tight, "MUT41-nD tight lower bound violated")
+    req(fpoly_deg(c_tight, (1, 1)) == bound_tight, "MUT41-nD tight witness mismatch")
     pos_vecs = [(1, 0), (0, 1), (1, -2), (0, 3)]
     lam = (10, 1)
     for pv in pos_vecs:
