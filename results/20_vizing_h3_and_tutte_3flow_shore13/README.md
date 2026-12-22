@@ -17,4 +17,4 @@ Both theorems are independently verified by zero-float deterministic Python scri
 
 - `verify_vizing_h3_4of5_classes.py` (19,658 B, SHA-256 `8801391efd4dfc74...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_h3_4of5_classes.py`)
 - `verify_tutte_3flow_shore13_triangle_free.py` (24,531 B, SHA-256 `47aa990b8e0c7031...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_tutte_3flow_shore13_triangle_free.py`)
-- `verify_vizing_tutte_cleanroom_audit.py` (94,875 B, SHA-256 `7cf18e68132e5624...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_tutte_cleanroom_audit.py`)
+- `verify_vizing_tutte_cleanroom_audit.py` (94,883 B, SHA-256 `dce87051e56c3014...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_vizing_tutte_cleanroom_audit.py`)

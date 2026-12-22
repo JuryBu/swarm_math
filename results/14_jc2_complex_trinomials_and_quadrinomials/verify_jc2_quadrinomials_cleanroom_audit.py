@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clean-room zero-shared independent_audit verifier for jc2_quadrinomials_zero_gap (mission jc2_quadrinomials_audit).
+"""Clean-room zero-shared independent audit verifier for jc2_quadrinomials_zero_gap (mission jc2_quadrinomials_audit).
 
 Pure Python 3.9 standard library, zero floating-point operations, zero assert,
 zero true-division operator, pure UTF-8 LF, dual-stream reconfigured.
@@ -59,7 +59,7 @@ INDEP_PRIME_SET_B = [
 
 
 class AuditFailure(Exception):
-    """Raised when any positive or negative independent_audit gate fails."""
+    """Raised when any positive or negative independent audit gate fails."""
 
 
 def require(cond, tag, detail):

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clean-room zero-float verifier for jc2_general_bandwidth_audit independent_audit of jc2_general_bandwidth."""
+"""Clean-room zero-float verifier for jc2_general_bandwidth_audit of jc2_general_bandwidth."""
 
 import ast
 from fractions import Fraction

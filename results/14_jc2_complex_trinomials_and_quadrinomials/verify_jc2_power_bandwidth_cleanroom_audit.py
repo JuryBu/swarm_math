@@ -1222,7 +1222,7 @@ def main():
 
     neg_cnt = run_negative_controls(src_path.read_text(encoding="utf-8"))
 
-    print("jc2_power_bandwidth_audit CLEAN-ROOM independent_audit VERIFIER: ALL CHECKS PASSED")
+    print("jc2_power_bandwidth_audit CLEAN-ROOM independent audit VERIFIER: ALL CHECKS PASSED")
     print(f"POS1-2 Blade1 Laurent/gen_bw exact Fraction pairs={pairs}")
     print(f"POS3 Blade2 ODE & divided-diff rational moments={moms}")
     print("POS4-5 Blade3-4 Chebyshev & 2^78*n^3*L^2 & d^(1/3) chains=OK")

@@ -16,4 +16,4 @@ Independently certified by a 1,096-line clean-room independent verifier (0 criti
 ## Verification Artifacts
 
 - `verify_all_pge5_generalized_nagata_frhc.py` (14,538 B, SHA-256 `613a7b9acd423423...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_pge5_generalized_nagata_frhc.py`)
-- `verify_all_pge5_generalized_nagata_cleanroom_audit.py` (41,330 B, SHA-256 `b86f26300aa8f972...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_pge5_generalized_nagata_cleanroom_audit.py`)
+- `verify_all_pge5_generalized_nagata_cleanroom_audit.py` (41,324 B, SHA-256 `c2ae84cb86d9db71...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_pge5_generalized_nagata_cleanroom_audit.py`)

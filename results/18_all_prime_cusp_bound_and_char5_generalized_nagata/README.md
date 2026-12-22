@@ -16,4 +16,4 @@ Independently certified by a 1,404-line clean-room independent audit (0 critical
 ## Verification Artifacts
 
 - `verify_all_prime_cusp_and_char5_sigma_k.py` (14,820 B, SHA-256 `5b312241c54f0cc2...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_prime_cusp_and_char5_sigma_k.py`)
-- `verify_all_prime_cusp_cleanroom_audit.py` (53,699 B, SHA-256 `1a6e9dfcdccd5662...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_prime_cusp_cleanroom_audit.py`)
+- `verify_all_prime_cusp_cleanroom_audit.py` (53,693 B, SHA-256 `2500b63d40e3aeaa...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_all_prime_cusp_cleanroom_audit.py`)

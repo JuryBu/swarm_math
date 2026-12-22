@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Clean-room zero-float Python 3.9 verifier for char5_nagata_dual_audit independent_audit audit of char5_nagata_dual_final v2."""
+"""Clean-room zero-float Python 3.9 verifier for char5_nagata_dual_audit of char5_nagata_dual_final v2."""
 
 import hashlib
 import math

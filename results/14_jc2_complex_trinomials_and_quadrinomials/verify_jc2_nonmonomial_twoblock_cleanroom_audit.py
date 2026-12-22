@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Clean-room zero-float Python 3.9+ verifier for jc2_nonmonomial_twoblock_audit independent_audit audit of jc2_nonmonomial_twoblock."""
+"""Clean-room zero-float Python 3.9+ verifier for jc2_nonmonomial_twoblock_audit of jc2_nonmonomial_twoblock."""
 
 import ast
 import hashlib

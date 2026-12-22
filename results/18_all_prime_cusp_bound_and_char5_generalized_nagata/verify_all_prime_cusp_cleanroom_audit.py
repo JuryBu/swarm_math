@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clean-room zero-float Python 3.9 verifier for all_prime_cusp_audit audit of all_prime_cusp_char5_sigma_k.
+"""Clean-room zero-float Python 3.9 verifier for all_prime_cusp_audit of all_prime_cusp_char5_sigma_k.
 
 Author script verify_all_prime_cusp_and_char5_sigma_k.py was withheld (zero code sharing).
 Covers:

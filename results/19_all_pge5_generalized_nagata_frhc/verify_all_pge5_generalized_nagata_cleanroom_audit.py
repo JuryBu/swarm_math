@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Clean-room zero-float Python 3.9 verifier for all_pge5_generalized_nagata_audit audit of all_pge5_generalized_nagata.
+"""Clean-room zero-float Python 3.9 verifier for all_pge5_generalized_nagata_audit of all_pge5_generalized_nagata.
 
 Independently verifies the generalized binomial Nagata family F_{r,h,c} over Z,
 zero-divisor rings, and F_p (p in {5, 7, 11}), including p | r, p | n, p | d,

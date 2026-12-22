@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Clean-room clean-room independent verifier for char5_nagata_proof1_audit independent_audit audit of char5_nagata_proof1.
+"""clean-room independent verifier for char5_nagata_proof1_audit of char5_nagata_proof1.
 
 Strictly complies with Windows Python 3.9 stdlib hygiene:
 - Zero external packages, zero assert, zero float, zero negative power literals.
@@ -1563,7 +1563,7 @@ def main():
     require(len(neg_records) == 30, f"expected 30 negative controls, got {len(neg_records)}")
 
     out_lines = []
-    out_lines.append("char5_nagata_proof1_audit CLEAN-ROOM clean-room independent VERIFIER: PASS")
+    out_lines.append("char5_nagata_proof1_audit clean-room independent VERIFIER: PASS")
     out_lines.append(f"POSITIVE_CHECKS: {len(pos_records)}/32 PASS")
     out_lines.append(f"NEGATIVE_CONTROLS: {len(neg_records)}/30 REJECTED_AS_EXPECTED")
     for cid, status, detail in pos_records:
