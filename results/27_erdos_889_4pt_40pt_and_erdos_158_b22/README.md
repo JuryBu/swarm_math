@@ -7,7 +7,7 @@
 
 ## Summary
 
-(1) Erdos-Selfridge Problem #889: Establishes a proved high-height 4-start cover with exact residual characterization per finite prime palette, and equips all seven inherited 40-start residue classes mod 223,092,870 with an unconditional height-independent common-exponent test; (2) Erdos Problem #158 (infinite B_2[2] sets): Proves that positive lower square-root density forces large short-difference multiplicity even after adaptively stripping popular differences, eliminates all finite unions of Sidon sets while constructing infinite non-finitely-Sidon-colorable examples, and identifies the exact sharp model threshold sqrt(6) - 2 in a relaxed double-label deletion model (explicitly separated from an integer-set exponent bound); (3) Both advances passed clean-room independent audit with 0 critical/major defects.
+(1) Erdos-Selfridge Problem #889: Establishes a proved high-height 4-start cover with exact residual characterization per finite prime palette, and equips all seven inherited 40-start residue classes mod 223,092,870 with an unconditional height-independent common-exponent test; (2) Erdos Problem #158 (infinite B_2[2] sets): Proves that positive lower square-root density forces large short-difference multiplicity even after adaptively stripping popular differences, eliminates all finite unions of Sidon sets while constructing infinite non-finitely-Sidon-colorable examples, and explicitly separates our modular slope-transition counterexample proving sharpness of sqrt(6) - 2 in the relaxed double-label deletion model from prior informal work by Cinna Davis (1337isnot1337/solved-conjectures, 2026-12-12, boxes.md / power.md, which introduced non-degenerate rectangle uniqueness and random-shift sqrt(6) - 2 arguments; explicitly separated from an integer-set exponent bound); (3) Both advances passed clean-room independent audit with 0 critical/major defects.
 
 ## Scope and Honest Boundaries
 
@@ -17,5 +17,5 @@ All scripts run deterministically with zero floating-point arithmetic (`engine_e
 
 - `verify_erdos889_4start_and_40start_bridge.py` (18,707 B, SHA-256 `6b59188fdb034ec1...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_4start_and_40start_bridge.py`)
 - `verify_erdos158_b22_dispersion_and_barriers.py` (23,262 B, SHA-256 `efa2354ebef06e61...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos158_b22_dispersion_and_barriers.py`)
-- `engine_erdos158_b22_block.py` (11,652 B, SHA-256 `a6f4190307a8754e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S engine_erdos158_b22_block.py`)
+- `engine_erdos158_b22_block.py` (11,652 B, SHA-256 `a6f4190307a8754e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S engine_erdos158_b22_block.py --smoke`)
 - `verify_erdos889_158_cleanroom_audit.py` (53,293 B, SHA-256 `0f90e3c32ba20543...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_158_cleanroom_audit.py`)

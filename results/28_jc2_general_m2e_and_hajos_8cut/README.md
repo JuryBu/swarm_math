@@ -17,5 +17,5 @@ All scripts run deterministically with zero floating-point arithmetic (`engine_h
 
 - `verify_jc2_general_m2e_and_7twopow.py` (25,323 B, SHA-256 `b4de0a8f3ae5e66e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_general_m2e_and_7twopow.py`)
 - `verify_hajos_odd_clique_6cut_8cut.py` (23,043 B, SHA-256 `1832604e764aef55...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos_odd_clique_6cut_8cut.py`)
-- `engine_hajos_8cut_bags.py` (23,732 B, SHA-256 `f3b78f7677c762fb...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S engine_hajos_8cut_bags.py`)
+- `engine_hajos_8cut_bags.py` (23,732 B, SHA-256 `f3b78f7677c762fb...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S engine_hajos_8cut_bags.py --smoke`)
 - `verify_jc2_hajos_cleanroom_audit.py` (91,906 B, SHA-256 `7d6ea6700c850203...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_hajos_cleanroom_audit.py`)

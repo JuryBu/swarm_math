@@ -11,7 +11,7 @@
 
 ## Scope and Honest Boundaries
 
-Both scripts run deterministically with zero floating-point arithmetic and passed clean-room independent audits (0 critical/major defects on each archived target). The full 2D Jacobian Conjecture and the full Kotzig P1F Conjecture (smallest open orders K_88, K_96, K_100) remain open.
+Both scripts run deterministically with zero floating-point arithmetic and passed independent clean-room audits (0 critical/major defects on each archived target; because the corresponding clean-room audit verifiers were bundled across multiple topics, they are not duplicated in this directory to preserve single-topic archival boundaries). The full 2D Jacobian Conjecture and the full Kotzig P1F Conjecture (smallest open orders K_88, K_96, K_100) remain open.
 
 ## Verification Artifacts
 

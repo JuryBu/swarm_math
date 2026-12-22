@@ -7,7 +7,7 @@
 
 ## Summary
 
-(1) Erdos-Selfridge Problem #889: Unconditionally sharpens the 3-vote window from 7 starts down to exact 6-start and 5-start 3-vote closures (relying on the published von Kanel-Matschke 23-smooth S-unit height bounds and explicit Matveev/finite certificates); (2) 2D Jacobian Conjecture (GGV zero-low-block slice B = 0): Introduces the factorial leading-term clock taken modulo full leading groups to unconditionally eliminate ALL power-of-two even endpoints q = 2^e (e >= 3) at d = 2q - 1 and all r > 1 branches at d = 2q, together with explicit collision exclusions at non-power-of-two q = 20, 24, 48; (3) Both advances passed clean-room independent audit with 0 critical/major defects.
+(1) Erdos-Selfridge Problem #889: Unconditionally sharpens the 3-vote window from 7 starts down to exact 6-start (for all n >= 214, tight barrier n = 213, lag k <= 384) and 5-start (for all n >= 4373, tight barrier n = 4372, lag k <= 385) 3-vote closures (relying on the published von Kanel-Matschke 23-smooth S-unit height bounds and explicit Matveev/finite certificates); (2) 2D Jacobian Conjecture (GGV zero-low-block slice B = 0): Introduces the factorial leading-term clock taken modulo full leading groups to unconditionally eliminate ALL power-of-two even endpoints q = 2^e (e >= 3) at d = 2q - 1 and all r > 1 branches at d = 2q, together with explicit collision exclusions at non-power-of-two q = 20, 24, 48; (3) Both advances passed clean-room independent audit with 0 critical/major defects.
 
 ## Scope and Honest Boundaries
 
