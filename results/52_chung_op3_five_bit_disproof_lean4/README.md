@@ -1,6 +1,6 @@
 # Complete Disproof of Chung (arXiv:2612.11603v1) Open Problem 3 via Explicit Five-Bit Counterexamples (Pure-Init Lean 4.34.1)
 
-- **Target Problem**: Fan Chung, arXiv:2612.11603v1 (December 2026), Section 5 Open Problem 3 (even-row 2-adic binomial gcd excess bound delta_2 <= 2)
+- **Target Problem**: Chan-Liang Chung, arXiv:2612.11603v1 (December 2026), Section 5 Open Problem 3 (even-row 2-adic binomial gcd excess bound delta_2 <= 2)
 - **Classification**: Open Problem (Complete Unconditional Disproof + Infinite Counterexample Family — Independently Audited & End-to-End Pure-Init Lean 4.34.1 Certified)
 - **Formal Verification**: Self-contained pure-Init Lean 4.34.1 archive (`packages: []`, 22 modules, 180 public theorems using at most `propext`/`Quot.sound`, ZERO `Classical.choice`, ZERO `sorry`, 22/22 `leanchecker` kernel replay, 22/22 physical source mutations rejected, native Windows verified `31.275s rc=0 stderr=""`, sentinel `CHUNG_OP3_DISPROOF_VERIFIED`) + independent zero-float Python 3.9+ verifier (18/18 semantic mutations killed)
 - **Initial Timestamp**: 2026-12-23
