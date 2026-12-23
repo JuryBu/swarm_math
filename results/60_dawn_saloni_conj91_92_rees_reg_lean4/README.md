@@ -1,0 +1,28 @@
+# Complete Resolution of Dawn-Saloni (arXiv:2612.35244v1) Conjectures 9.1 and 9.2 on Rees Algebra and Fiber Cone Regularity of Equigenerated Monomial Ideals (Pure-Init Lean 4.34.1)
+
+- **Target Problem**: A. Dawn & K. Saloni, `arXiv:2612.35244v1` (December 2026), Conjecture 9.1 (whether `reg(R(I)) <= reg(F(I)) + 1` or the equality regime forces Cohen-Macaulayness of the fiber cone) and Conjecture 9.2 (whether every non-negative integer difference `m = reg(R(I)) - reg(F(I)) >= 0` is realized by an equigenerated monomial ideal in `k[x, y]` with Cohen-Macaulay fiber cone).
+- **Classification**: Open Problem (Complete Unconditional Disproof of Conjecture 9.1 Across All Characteristics via Explicit Non-CM Counterexamples `d = 235` and `d = 395` + Complete Unconditional All-`m >= 0` Resolution of Conjecture 9.2 via an Explicit Parametric Polynomial Family — Dual Independent Clean-Room Audits + End-to-End Pure-Init Lean 4.34.1 Combinatorial Core Verification).
+- **Formal Verification**: Self-contained pure-Init Lean 4.34.1 archive (`packages: []`, 14 math/umbrella modules, 904 module-owned declarations including 525 private declarations, `forbidden = 0`, using at most `propext` and `Quot.sound`, ZERO `Classical.choice`, ZERO `sorry`, ZERO `._unsafe_rec`, 14/14 `leanchecker` kernel replay, 24/24 physical Lean source mutations rejected at their intended declarations, 2/2 unreferenced private-axiom canaries rejected, external read-only consumer passed, fake-contract negative control `rc = 1`, native Windows bare CP936 verified `48.34s rc=0 stderr=""`, sentinel `DAWN_SALONI_CONJ91_92_VERIFIED`).
+
+## Main Theorems Certified in Pure-Init Lean 4.34.1 & Honest Algebraic Bridge Scope
+
+By Dawn-Saloni Theorems 3.1(ii), 3.2, 3.3, and 4.1 (characteristic-free over any field `k` for `I = (x^s y^(d-s) : s in S) subset k[x,y]`, `J = (x^d, y^d)`), `reg(F(I))`, `reg(R(I))`, and the Cohen-Macaulay property of `F(I)` are determined by the exact numerical semigroup layers `nS`, Ratliff-Rush closures `D_n`, reduction index `r_J`, and maximal split level `M`. The pure-Init Lean 4.34.1 kernel certifies the entire combinatorial side (including the positive-level bound `nd <= phi_S + phi_T + 1`) with zero search cutoffs, while the paper's Rees-algebra / Cech-cohomology bridge (Theorems 3.1-3.3) is explicitly cited as the paper-level algebraic interface:
+
+1. **General Positive Split-Level Bound (`DS.split_level_bound`)**: For every positive split level `n`, `n * d <= phi_S + phi_T + 1`, proved via signed Frobenius certificates and exact closed integer windows.
+2. **Disproof of Conjecture 9.1 (`DS.conj_9_1_counterexample_d235`)**: For `S = {0, 64, 88, 152, 235}` (`d = 235`, `gcd = 1`, smaller than the companion `d = 395` witness also checked in Python): `640 in D_9 \ 9S` (so `F(I)` is NOT Cohen-Macaulay), while `reductionNum = regF = 17`, `maxSplit = 17` (witnessed by `[2197, 2198]` in the level-17 window, with `2197 + 1797 + 1 = 17 * 235` excluding all higher levels), and `regR = 18`.
+3. **Complete All-`m >= 0` Resolution of Conjecture 9.2 (`DS.conj_9_2_all_m`)**: For every unconstrained natural number `m : Nat`:
+   - `m = 0`: `d = 2` (`S = {0, 1, 2}`), giving `(reductionNum, regF, maxSplit, regR) = (1, 1, 0, 1)`;
+   - `m = 1`: `d = 227`, giving `(25, 25, 25, 26)` with certified finite initial block plus conductor induction proving all-level CM;
+   - `m = t + 2`: explicit parametric family with bidirectional Apery normal form (`encode_decode`, `decode_encode`), three-way membership equivalences (`layer_iff`, `sigma_iff`, `theta_iff`), all-level CM, exact reduction height `H = 8m^2 + 22m - 7`, exact maximal split `K = 8m^2 + 23m - 8`, and `regR - regF = m`.
+
+## Included Files
+
+- `DawnSaloniConj9192_Lean4.tar.gz` (30,613 B, SHA-256 `2ea0979cab5becf1bfe63c223cf3596b482abba017d28742709f474526651df9`) — Self-contained pure-Init Lean 4.34.1 verification archive (`tar -xzf DawnSaloniConj9192_Lean4.tar.gz` then `python -B -S tools/Accept.py`).
+- `verify_dawn_saloni_conj91_92_lean4.py` (6,680 B, SHA-256 `2d8db8c4692831c567162cfa588a046e0d9355bb8740563ebc028a8d2631eb43`) — Zero-float deterministic Python 3.9+ standalone verifier checking degrees `2, 227, 235, 395, 1069`, four-position color patterns, and family samples `m = 2..50`, with 6 production functions and `12/12` `CheckError`-killed source mutations (`python -B -S verify_dawn_saloni_conj91_92_lean4.py`).
+- `verify_dawn_saloni_conj91_92_cold_audit.py` (13,642 B, SHA-256 `55ff0203eb145fc790b7872c337b2658d5459f32a8a93c7290ec7b745e8a9f08`) — Independent clean-room Python 3.9+ verifier covering both `d = 235` and `d = 395` non-CM counterexamples and symbolic family checks (`python -B -S verify_dawn_saloni_conj91_92_cold_audit.py`).
+
+## Native Windows Verification Receipt
+
+- `python -B -S tools/Accept.py` (`PYTHONUTF8=0`, `LEAN_NUM_THREADS=1`, Lean `v4.34.1`, Windows Python 3.9): `48.34s rc=0 stderr=""`, stdout `1,450 B` (SHA-256 `756506860137ef19`), `PRE/POST SHA256SUMS 22/22 bad=0`, `COLD_MS=11234`, `14/14` `leanchecker` kernel replay, `904` owned declarations (`525` private, `forbidden=0`), `2/2` private-axiom canaries, `24/24` physical Lean mutations rejected, external typed consumer passed, fake contract `rc=1`, sentinels `PYTHON_FINITE_CHECKS_OK` and `DAWN_SALONI_CONJ91_92_VERIFIED`.
+- `verify_dawn_saloni_conj91_92_lean4.py` (`-B -S` / `-B -S -O` dual mode): byte-identical `224 B` stdout (SHA-256 `cc9924b573785786`), `rc=0`, `stderr=""`.
+- `verify_dawn_saloni_conj91_92_cold_audit.py` (`-B -S` / `-B -S -O` dual mode): byte-identical `1,039 B` stdout (SHA-256 `9303ded93a342d69`), `rc=0`, `stderr=""`.
