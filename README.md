@@ -9,7 +9,7 @@ A public, timestamped repository recording independently verified mathematical t
 3. **Reproducibility**: All Lean 4 archives are self-contained (`packages: []`, Lean `v4.34.1`, zero `sorry`, zero custom axioms) and include `SHA256SUMS` and `tools/Accept.py`. All Python verifiers use only the standard library with zero floating-point arithmetic.
 4. **Original Archive Integrity**: Historical Lean 4 `.tar.gz` bundles are archived byte-identical to their original native-Windows verification builds so that embedded `SHA256SUMS` and `tools/Accept.py` checks remain reproducible verbatim; all `.tar.gz` archives are scanned in memory for personal data, local paths, and credentials (`TAR_PRIVACY_HITS = 0`), while Phase 11+ archives contain English-only documentation and Phase 13+ archives additionally contain zero internal task identifiers.
 
-## Catalog (2026-12-22)
+## Catalog (2026-12-23)
 
 | Directory | Target Problem / Literature | Classification | Verification Artifact |
 |---|---|---|---|
@@ -64,6 +64,7 @@ A public, timestamped repository recording independently verified mathematical t
 | [49_jc2_even_supercrit_e158_19475_hajos16_e889_34010](results/49_jc2_even_supercrit_e158_19475_hajos16_e889_34010/README.md) | 2D Jacobian Conjecture (d = 2q + 1); Erdos #158; Hajos Cycle Decomposition (16-Cut); Erdos #889 | Open Problem Advances (Four Independent Results + Quadruple Clean-Room Audit with 0 Critical/Major Defects) | Zero-Float Python Verifier |
 | [50_vizing_d4_9q12_jc2_line2_e158_19313_hajos_2h_flow](results/50_vizing_d4_9q12_jc2_line2_e158_19313_hajos_2h_flow/README.md) | Vizing Independence (Delta = 4); 2D Jacobian Conjecture (d = 2q + 1, 2q + 2); Erdos #158; Hajos Arbitrary 2h-Cut | Open Problem Advances (New Quartic Vizing World Record + Three Clean-Room Certified Breakthroughs) | Zero-Float Python Verifier |
 | [51_erdos1094_exact_frontier_k357](results/51_erdos1094_exact_frontier_k357/README.md) | Erdos Problem #1094 (Least Prime Factor of Binomial Coefficients C(n, k) for n >= 2k) | Open Problem Progress (New Unconditional Computable Frontier Record: 1 <= k <= 357) | Zero-Float Python Verifier |
+| [52_chung_op3_five_bit_disproof_lean4](results/52_chung_op3_five_bit_disproof_lean4/README.md) | Fan Chung (arXiv:2612.11603v1) Section 5 Open Problem 3 (Even-Row Binomial GCD 2-Adic Excess) | Open Problem (Complete Unconditional Disproof + Infinite Counterexample Family) | Pure-Init Lean 4.34.1 |
 
 ## Integrity Checksums
 

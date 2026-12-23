@@ -2,7 +2,7 @@
 
 - **Target Problem**: Nagata's Conjecture (1972) in Characteristic 5 (extending Shigeru Kuroda, arXiv:2609.14611v2, char k >= 7)
 - **Classification**: Major Open Problem (First Resolution of Characteristic 5 — Both Independent Proofs Clean-Room Certified + Pure-Init Lean 4 Algebraic Core)
-- **Formal Verification**: Nineteen pure-Init Lean 4.34.1 archives (ZERO Classical.choice, ZERO ._unsafe_rec, ALL native Windows verified): Algebraic Dual-Proof Core (22 modules) + Phases 1-17 (21..95 modules) + Phase 18 Kuroda (99 modules, 1,756 public / 4,125 semantic / 835 private decls, 222/222 Lean mutants across 75 groups, native Windows verified `306.05s rc=0`); plus standalone Phase 19 symbolic verifier (103 modules verified locally)
+- **Formal Verification**: Twenty pure-Init Lean 4.34.1 archives (ZERO Classical.choice, ZERO ._unsafe_rec, ALL native Windows verified): Algebraic Dual-Proof Core (22 modules) + Phases 1-18 (21..99 modules) + Phase 21 Kuroda (111 modules, 1,964 public / 4,691 semantic / 939 private decls, 270/270 Lean mutants across 87 groups, native Windows verified `378.72s rc=0`, `TAR_PRIVACY_HITS = 0`); plus standalone Phase 19 & 21 symbolic verifiers (Phases 19-20 archives verified locally on native Windows and superseded by the clean cumulative Phase 21 archive)
 - **Initial Timestamp**: 2026-12-22
 
 ## Summary
@@ -34,6 +34,7 @@ DUAL-PROOF CLEAN-ROOM CERTIFIED (pure-Init Lean 4 formalization progressed throu
 - `Char5NagataPhase16Kuroda_Lean4.tar.gz` (667,533 B, SHA-256 `4d4b06c34a3de05c...`) — Pure-Init Lean 4.34.1 verification core (`tar -xzf Char5NagataPhase16Kuroda_Lean4.tar.gz` then `python tools/Accept.py`)
 - `Char5NagataPhase17Kuroda_Lean4.tar.gz` (728,122 B, SHA-256 `078bd5aa42352828...`) — Pure-Init Lean 4.34.1 verification core (`tar -xzf Char5NagataPhase17Kuroda_Lean4.tar.gz` then `python tools/Accept.py`)
 - `Char5NagataPhase18Kuroda_Lean4.tar.gz` (790,937 B, SHA-256 `ff18dad55624bf38...`) — Pure-Init Lean 4.34.1 verification core (`tar -xzf Char5NagataPhase18Kuroda_Lean4.tar.gz` then `python tools/Accept.py`)
+- `Char5NagataPhase21Kuroda_Lean4.tar.gz` (994,852 B, SHA-256 `59c5f68db2c9e2d7...`) — Pure-Init Lean 4.34.1 verification core, 111 modules, 270/270 Lean mutants, finite-menu single-letter elementary rank reduction & same-axis additive refill compression over arbitrary char-5 fields (`tar -xzf Char5NagataPhase21Kuroda_Lean4.tar.gz` then `python -B -S tools/Accept.py`)
 - `verify_char5_nagata_proof1_cofactor_chain.py` (18,733 B, SHA-256 `5e68dbe107cdcf00...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_proof1_cofactor_chain.py`)
 - `verify_char5_nagata_proof2_toric_cartier.py` (14,294 B, SHA-256 `84fc4653eb68bbe0...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_proof2_toric_cartier.py`)
 - `verify_char5_nagata_proof1_cleanroom_audit.py` (68,395 B, SHA-256 `81c2198193e5e2aa...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_proof1_cleanroom_audit.py`)
@@ -53,3 +54,4 @@ DUAL-PROOF CLEAN-ROOM CERTIFIED (pure-Init Lean 4 formalization progressed throu
 - `verify_char5_nagata_phase17_kuroda_symbolic.py` (8,140 B, SHA-256 `e0e4a0fb043908aa...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_phase17_kuroda_symbolic.py`)
 - `verify_char5_nagata_phase18_kuroda_symbolic.py` (7,134 B, SHA-256 `38ba2a06cd018a2e...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_phase18_kuroda_symbolic.py`)
 - `verify_char5_nagata_phase19_kuroda_symbolic.py` (6,043 B, SHA-256 `2760bbe393129fd3...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_phase19_kuroda_symbolic.py`)
+- `verify_char5_nagata_phase21_kuroda_symbolic.py` (8,483 B, SHA-256 `ad67568d5e5065a5...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_phase21_kuroda_symbolic.py`)
