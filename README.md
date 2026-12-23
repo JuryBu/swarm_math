@@ -68,6 +68,7 @@ A public, timestamped repository recording independently verified mathematical t
 | [53_homolya_szigeti_conj32_noncomm_sdet_lean4](results/53_homolya_szigeti_conj32_noncomm_sdet_lean4/README.md) | B. Homolya & J. Szigeti (arXiv:2612.34890v1) Conjecture 3.2 (Noncommutative Symmetric Characteristic Polynomial Coefficients) | Open Problem (Complete All-Order Resolution over Arbitrary Unital Associative Rings — Zero Axioms) | Pure-Init Lean 4.34.1 |
 | [54_agarwal_chbili_gupta_q64_crystallization_lean4](results/54_agarwal_chbili_gupta_q64_crystallization_lean4/README.md) | A. Agarwal, N. Chbili & S. Gupta (arXiv:2612.37195v1) Question 6.4 (Crystallization Color-Group Stabilizers & Minimum-Vertex Disproof) | Open Problem (Complete Unboundedness Dichotomy via Two Independent Proofs + Explicit L(5,2) Counterexample 100 < 128) | Pure-Init Lean 4.34.1 |
 | [55_yuan_si_lubell_conj15_lean4](results/55_yuan_si_lubell_conj15_lean4/README.md) | Yuan Si (arXiv:2612.37543v1) Conjecture 1.5 (Strong Lubell Bound & Complete Extremal Classification for All n >= 4) | Open Problem (Complete All-n Resolution, Exact Extremal Family Classification & Exact Count via Two Independent Proofs) | Pure-Init Lean 4.34.1 |
+| [56_kalita_saikia_conj61_lean4](results/56_kalita_saikia_conj61_lean4/README.md) | A. Kalita & N. Saikia (arXiv:2612.30858v1) Conjecture 6.1 (k-Colored Overpartition Congruences mod 32 & mod 128) | Open Problem (Complete All-k,N Resolution + Strengthened 4|k Clause + Sharpness Witnesses) | Pure-Init Lean 4.34.1 |
 
 ## Integrity Checksums
 
