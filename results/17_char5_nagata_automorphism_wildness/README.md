@@ -77,3 +77,4 @@ DUAL-PROOF CLEAN-ROOM CERTIFIED (pure-Init Lean 4 formalization progressed throu
 - `verify_char5_nagata_phase30_kuroda_symbolic.py` (6,187 B, SHA-256 `a666a3df11ccde7c...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_phase30_kuroda_symbolic.py`)
 - `verify_char5_nagata_phase31_kuroda_symbolic.py` (4,573 B, SHA-256 `4341884a8b5fd655...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_phase31_kuroda_symbolic.py`)
 - `verify_char5_nagata_phase32_kuroda_symbolic.py` (5,796 B, SHA-256 `fd9947a2e8051267...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_phase32_kuroda_symbolic.py`)
+- `verify_char5_nagata_phase33_kuroda_symbolic.py` (7,331 B, SHA-256 `8dc7caa395f9d4ed...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_char5_nagata_phase33_kuroda_symbolic.py`)
