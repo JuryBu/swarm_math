@@ -101,6 +101,8 @@ A public, timestamped repository recording independently verified mathematical t
 
 | [85_schnabel_2612_38562_gcd_graph_obstruction_hierarchy](results/85_schnabel_2612_38562_gcd_graph_obstruction_hierarchy/README.md) | Ofir Schnabel (arXiv:2612.38562v1, 23 Dec 2026) Weighted GCD-Graph Obstruction to $\mathbb{Z}$-Harmonic Tuples | Open Problem (Complete Five-Level Strict Inclusion Hierarchy, Arbitrary Composite Modulus $g \ge 2$ Extension, Exact 3-Element Minimality Dichotomy, 4-Element Minimal Cross-Layer Counterexample $\{10,12,28,44\}$ & 8-Element All-Integer Escape Counterexamples — Two Zero-Shared Native-Windows Verified Implementations, 18/18 + 18/18 Mutants) | Zero-Float Python Verifier |
 
+| [86_hatui_2612_36774_p2_heisenberg_projective_reps](results/86_hatui_2612_36774_p2_heisenberg_projective_reps/README.md) | Hatui (arXiv:2612.36774v1, 22 Dec 2026) §6 Question 6.4.4 (All Four Odd Prime-Square Order $p^2$ Unital Rings) | Open Problem (Complete Uniform Classification of Irreducible Projective Representations of $H_3(R)$ over All Four Odd-$p^2$ Unital Rings $R_0, R_1, R_2, R_3$ with 21-Stratum Burnside Polynomials & Exhaustive $p=3$ 19,683 / $p=5$ 1,171,875 Twisted Algebras — Two Zero-Shared Native-Windows Verified Implementations, Plus 6-Prime 63/63 Unimodular Covering) | Zero-Float Python Verifier |
+
 ## Integrity Checksums
 
 See [`SHA256SUMS.txt`](SHA256SUMS.txt) for SHA-256 digests of all archived files.
