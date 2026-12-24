@@ -94,6 +94,8 @@ A public, timestamped repository recording independently verified mathematical t
 | [79_cai_wse_irrational_lean4](results/79_cai_wse_irrational_lean4/README.md) | Huaiguang Cai (arXiv:2612.37030v1, 23 Dec 2026) Local WSE Irrationality for Rational-Payoff Games (All n >= 3) | Open Problem (Complete All-n >= 3 Irrational Core Construction & Uniqueness over Q(sqrt(210)), 14 Modules, 32 Lean + 23 Python Mutants) | Pure-Init Lean 4.34.1 |
 | [80_lim_unitriangular_conj216_lean4](results/80_lim_unitriangular_conj216_lean4/README.md) | Ming Yean Lim (arXiv:2612.35750v1, 21 Dec 2026) Conjecture 2.16, Characteristic-Free Theorem 2.15 & Section 4 Core for Unitriangular Supercharacters | Open Problem (Complete All-Characteristic Proof of Conj. 2.16 & Char-Free Thm. 2.15 via Descending Root-Word Trace Orthogonality; 14 Modules, 39 Lean + 18 Python Mutants; Section 4 Two-Block Full-Group Sum Bridge Paper-Level) | Pure-Init Lean 4.34.1 |
 
+| [81_tang_wang_lorentzian_conj16_lean4](results/81_tang_wang_lorentzian_conj16_lean4/README.md) | Hao Tang & Larry X. W. Wang (arXiv:2612.38194v1, Dec 2026) Conjecture 1.6 Order-7 Sharp Bound, General Q[i] Cubic Identity, Hermitian Hadamard & Zero-Mass Boundary Refutation | Open Problem (Pure-Init General Q[i] Cubic Identity, 10-Param 4x4 Hermitian Hadamard, Arbitrary-Length Normal Projection, Split Rational Order-7 Exact sup = 8 & s = 0 Strict-Inequality Counterexample; 14 Modules, 43 Lean Mutants + 2 Deletions; Real/Global Weighted/Quartic Kernel Scope Separated) | Pure-Init Lean 4.34.1 |
+
 ## Integrity Checksums
 
 See [`SHA256SUMS.txt`](SHA256SUMS.txt) for SHA-256 digests of all archived files.
