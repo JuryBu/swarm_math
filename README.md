@@ -95,3 +95,4 @@ A public, timestamped repository recording independently verified mathematical t
 ## Integrity Checksums
 
 See [`SHA256SUMS.txt`](SHA256SUMS.txt) for SHA-256 digests of all archived files.
+| [79_cai_wse_irrational_lean4](results/79_cai_wse_irrational_lean4/README.md) | Huaiguang Cai (arXiv:2612.37030v1, 23 Dec 2026) Local WSE Irrationality for Rational-Payoff Games (All n >= 3) | Open Problem (Complete All-n >= 3 Irrational Core Construction & Uniqueness over Q(sqrt(210)), 14 Modules, 32 Lean + 23 Python Mutants) | Pure-Init Lean 4.34.1 |
