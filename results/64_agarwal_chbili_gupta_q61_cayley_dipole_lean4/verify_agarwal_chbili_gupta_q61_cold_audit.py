@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Independent exact Cayley/dipole checks. Python 3.9+, stdlib, ASCII.
-python -B -S verify_r26_a511.py [--sources INBOX] [--mutations]
+python -B -S verify_q61_audit.py [--sources INBOX] [--mutations]
 No inputs needed for the mathematical finite tests. No network, no asserts.
 """
 import argparse
