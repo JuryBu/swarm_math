@@ -1,7 +1,7 @@
 # Huaiguang Cai (arXiv:2612.37030v1) — Rational-Payoff Local WSE Irrationality for All n >= 3 (Pure-Init Lean 4.34.1)
 
 ## Target Open Problem
-- **Source**: Huaiguang Cai, `arXiv:2612.37030v1`, concerning whether finite rational-payoff normal-form games admit rational local Weakly Stable Equilibria (WSE) for $n \ge 3$ players with parameters $\alpha > 1$, $\eta > 0$, $n\eta(\alpha - 1) < 1$.
+- **Source**: Huaiguang Cai, `arXiv:2612.37030v1`, concerning whether finite rational-payoff normal-form games admit rational local Welfare-Stability Equilibria (WSE) for $n \ge 3$ players with parameters $\alpha > 1$, $\eta > 0$, $n\eta(\alpha - 1) < 1$.
 - **Question**: Does every $n$-player ($n \ge 3$) rational-payoff game have a rational local WSE, or is there an explicit rational-payoff family whose unique 3-player core has strictly irrational equilibrium coordinates?
 
 ## Complete Resolution Summary (`CaiWse.concrete_no_rat_image` & `CaiWse.all_n_no_rat_image`)
