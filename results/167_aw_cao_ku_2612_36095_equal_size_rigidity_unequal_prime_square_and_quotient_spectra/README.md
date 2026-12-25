@@ -1,0 +1,21 @@
+# Complete Classification of Equal-Size Universal-Separator Partitions, Infinite Unequal-Block Prime-Square Family, and Quotient-Spectrum Escape for Aw-Cao-Ku (`arXiv:2612.36095v1`)
+
+## Target Problem & Exact Scope
+
+In **Wee Chong Aw, Xiwang Cao, and Cheng Yeaw Ku** (`arXiv:2612.36095v1`, submitted 22 Dec 2026, `cyclic_roots_v2.tex` lines 156-162, 485-545, 676-698, 834-1245, 1360-1383, 1837-1842), Section 6 asks to identify other partitions of $\mathbb{Z}_n$ admitting universal separators and to determine how analogous constraints behave for more general circulant graphs. Complementing Directory 150 (finite Farey capacity criterion and order-9 mixing exclusions), we establish four audited structural results:
+
+1. **All-Order Complement Symmetry & All-Divisor Equidistribution Necessity**: Over every $n \ge 2$, a subset $S \subseteq \mathbb{Z}_n$ ($0 < |S| < n$) is a universal sampling set iff its complement $\mathbb{Z}_n \setminus S$ is universal (via Jacobi's complementary-minor identity for $F^{-1} = F^*/n$). For every divisor $d \mid n$, the block-column Fourier rank bound forces $|S \cap C_u^{(d)}| \in \{\lfloor |S|/d \rfloor, \lceil |S|/d \rceil\}$ for all $u \in \mathbb{Z}_d$ (necessary at all $n$, not sufficient at general composite $n$).
+2. **Exact Rigidity of All Equal-Size Nondegenerate Partitions ($\forall n \ge 2, m \ge 2$)**: An equal-size partition $\mathcal{R}$ of $\mathbb{Z}_n$ into blocks of size $m \ge 2$ admits universal separators **if and only if** $n = p^e$ is a prime power, $m = p$, and $\mathcal{R}$ is the unique $p$-element subgroup coset partition $\mathcal{R}_{\mathrm{coset}}$ (with $\mathcal{R} = \{\mathbb{Z}_p\}$ for $e = 1$). In particular, no composite order $n$ with $\omega(n) \ge 2$ admits any equal-size ($m \ge 2$) universal-separator partition.
+3. **Infinite Non-Coset Unequal-Block Family on $\mathbb{Z}_{p^2}$ ($\forall$ odd prime $p \ge 3$) & Exact Low-Order Classification**: Take $Q_0$ intact (size $p$), remove one chosen element $x_a$ from each remaining mod-$p$ class $Q_a$ ($1 \le a \le p - 1$, leaving $p - 1$ cores of size $p - 1$), and pair the $p - 1$ extracted elements arbitrarily into $(p - 1)/2$ blocks of size $2$. This non-coset partition has **$(3p - 1)/2$ blocks** (all of size $\ge 2$; e.g., $4$ blocks at $p = 3$, shape $(3, 2, 2, 2)$), admits universal separators for **every odd prime $p \ge 3$** (with interval $[A_a, p - B_a]$ always intersecting $\{k, k + 1\}$ for $k = \lfloor (p - 1)t \rfloor$), and yields a **proper** block-product map $\mathcal{B}: \mathcal{V}_{p^2} \to (\mathbb{C}^\times)^{(3p-1)/2}$ with finite fibers and algebraic coordinates over algebraic targets (without claiming surjectivity). At $n = 4$, $\mathcal{R}_{\mathrm{coset}}$ is the unique nondegenerate universal-separator partition (`1/4`); at $n = 6$, **none** of the `41` nondegenerate partitions (including all `15` unequal $(4, 2)$ partitions) admits universal separators (`0/41`).
+4. **Quotient-Spectrum Law & Non-Unit Circulant Escape**: For $X = \mathrm{Cay}(\mathbb{Z}_{p^e}, D_{\mathrm{unit}} \sqcup D_p)$ ($q = p^{e-1}$), $\sum_{j \in R_a} \lambda_j(X) = p\,\lambda_a(X_p)$ where $X_p = \mathrm{Cay}(\mathbb{Z}_q, D_p/p)$. Thus $\prod_{j \in R_a} e^{it\lambda_j(X)} = 1$ for all $a \in \mathbb{Z}_q$ and all $t \in \mathbb{R}$ iff $D_p = \varnothing$. Coarsening blocks loses properness, witnessed on $\mathcal{V}_4$ by the unbounded curve $z(b) = (b, b^{-1}, b, -b^{-1})$ with $z_0 z_1 z_2 z_3 = -1$; and $K_4 = \mathrm{Cay}(\mathbb{Z}_4, \{1, 2, 3\})$ ($D_2 = \{2\}$) achieves uniform mixing at $t = \pi/4$ with coset products $(i, -i) \neq (1, 1)$.
+
+---
+
+## Independent Verification
+
+Run in standard-library Python 3.9+ (exact cyclotomic Fourier minor enumeration over all 4 and 41 nondegenerate partitions at $n = 4, 6$, Farey endpoint/midpoint capacity checks for $p \in \{3, 5, 7, 11\}$, prime-power quotient-spectrum identities, $n = 4$ unbounded curve and $K_4$ mixing phase checks; dual-mode `-B -S` and `-B -S -O` byte-identical stdout, 14/14 isolated physical subprocess mutations killed in both modes):
+
+```bash
+python -B -S verify_aw_cao_ku_2612_36095_partitions_spectra.py
+python -B -S -O verify_aw_cao_ku_2612_36095_partitions_spectra.py
+```
