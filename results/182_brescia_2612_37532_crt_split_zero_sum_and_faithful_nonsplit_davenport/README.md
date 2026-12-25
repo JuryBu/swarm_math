@@ -1,0 +1,12 @@
+# Short Product-One Constants for CRT Split Metacyclic Families and Multiwise Davenport Constants for All Faithful Cyclic-by-Cyclic Extensions (`arXiv:2612.37532v1`)
+
+## Target Problem & Exact Scope
+
+In **Mattia Brescia** (`arXiv:2612.37532v1`, submitted 22 Dec 2026), zero-sum constants $f(G)$, $\mathsf{s}_{\le n}(G)$, and multiwise small Davenport constants $\mathsf{d}_k(G)$ are studied for metacyclic groups $C_n \hookrightarrow G \twoheadrightarrow C_m$. We establish two unconditional extensions with explicit scope hypotheses:
+
+1. **CRT Split Metacyclic Family (Allowing Composite Odd $M \ge 3$)**: Let $G = \langle x, y \mid x^{2M} = y^n = 1, x^{-1} y x = y^\lambda \rangle$ be split with odd $M \ge 3$ (not required to be prime). Whenever $n$ has two distinct odd prime divisors $p, q$ with $\lambda \equiv -1 \pmod p$ and $\operatorname{ord}_q(\lambda) = M$, the quotient $D \times F = (C_p \rtimes C_2) \times (C_q \rtimes C_M)$ satisfies $f(G) = n$ and $\mathsf{s}_{\le n}(G) = n + 2M - 1$. The base case $n = pq$ splits by the reflection count $e$ ($e > 2M$ uses the dihedral alternative + $F$-short bound; $e \le 2M$ reserves $p - 1$ $F$-blocks of constant $D$-rotation $w \ne 0$ and cancels any reflection-pair sum via signed insertion $\{\pm jw : 0 \le j \le (p-1)/2\} = C_p$), and lifts to all multiples of $pq$.
+2. **All Faithful Exact Extensions $C_n \hookrightarrow G \twoheadrightarrow C_m$ (Split or Non-Split, Removing $m \mid n$ and $x^m \in N^m$)**: Let $x^{-1}yx = y^\lambda$ and $x^m = y^t$ with faithful action $\operatorname{ord}_n(\lambda) = m$. Removing both $m \mid n$ and $x^m \in N^m$ (and handling order-dropping quotients $m' = \operatorname{ord}_{n/h}(\lambda) < m$), we prove $\mathsf{d}_k(G) = kn + m - 2$ for every $k \ge 1$. Quotienting by the central subgroup $H = \langle x^m \rangle$ of order $h = n/\gcd(t, n)$ identifies $G/H \cong S/H_*$ for the faithful split mother group $S = C_n \rtimes_\lambda C_m$, yielding $\mathsf{d}_j(G/H) = j(n/h) + m - 2$ via Brescia's central-quotient corollary, and block-lifting $j = kh$ closes the upper bound. Explicit non-split witnesses: $(n, m, \lambda, t) = (28, 6, 11, 14)$ ($m \nmid n$, dropped quotient action order $3 < 6$) and $(6, 2, 5, 3)$ ($x^m \notin N^m$).
+
+## Verification
+
+Run `python -B -S verify_brescia_2612_37532_metacyclic_zero_sum.py` and `python -B -S -O verify_brescia_2612_37532_metacyclic_zero_sum.py` (standard library only, zero floating-point arithmetic, 16 physical source-level mutations verified and rejected).
