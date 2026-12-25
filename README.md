@@ -23,7 +23,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (358 Entries)
+## Complete Catalog (359 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -385,6 +385,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 356 | [356_icm2026_buzzi_p73_c1_surface_rigidity_and_circle_skew_quota](results/356_icm2026_buzzi_p73_c1_surface_rigidity_and_circle_skew_quota/README.md) | Pure $C^1$ Surface Critical-Entropy Rigidity and Quantitative Circle-Fiber Atomic Quotas for Buzzi's ICM 2026 Problem 7.3 | Zero-Float Python Verifier |
 | 357 | [357_afw_q731_kirby_337b_mixed_3manifold_uniform_real_linearity](results/357_afw_q731_kirby_337b_mixed_3manifold_uniform_real_linearity/README.md) | Uniform Real Linearity Bounds for Marked-Similarity Hyperbolic Graphs, Axis-Matched Mixed 3-Manifolds, and Their Identity Doubles (On AFW Q7.3.1 & Kirby Problem 3.37(b)) | Zero-Float Python Verifier |
 | 358 | [358_icm2026_markman_q114_abelian_surface_rank2_ordinary_bundle](results/358_icm2026_markman_q114_abelian_surface_rank2_ordinary_bundle/README.md) | Rank-Two Ordinary Vector Bundle Counterexample on an Abelian Surface to Weak Semiregularity on the Hochschild Evaluation Image (Markman ICM 2026 Question 11.4) | Zero-Float Python Verifier |
+| 359 | [359_icm2022_hausel_conj319_hecke_incidence_stein_factorization](results/359_icm2022_hausel_conj319_hecke_incidence_stein_factorization/README.md) | Scheme-Theoretic vs. Reduced Hecke Incidence Stein Factorizations for Hausel's ICM 2022 Conjecture 3.19(3) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
