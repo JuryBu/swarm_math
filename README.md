@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (377 Entries)
+## Complete Catalog (378 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -415,6 +415,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 375 | [375_fox_trapezoidal_conj310_l3_3braids_periodic_and_rank2_domains](results/375_fox_trapezoidal_conj310_l3_3braids_periodic_and_rank2_domains/README.md) | Local Alexander Differences at a Six-Sector Seifert Circle (`arXiv:2612.39215v1`, Conjecture 1.5 / 3.10 Beyond $\ell \le 2$) | Zero-Float Python Verifier |
 | 376 | [376_fhms_2612_40162_selflessness_implies_uniform_selflessness_noncontinuous](results/376_fhms_2612_40162_selflessness_implies_uniform_selflessness_noncontinuous/README.md) | Unconditional Equivalence of Selflessness and Uniform Selflessness Without Fiber-Norm Continuity (`arXiv:2612.40162v1`) | Zero-Float Python Verifier |
 | 377 | [377_piontkovski_zitan_2612_40145_q513_monogenic_rank5_dim5_genetic](results/377_piontkovski_zitan_2612_40145_q513_monogenic_rank5_dim5_genetic/README.md) | Geneticity of Five-Dimensional Monogenic Principal Train Algebras of Rank Five (`arXiv:2612.40145v1`, Question 5.13) | Zero-Float Python Verifier |
+| 378 | [378_mouffoki_cherif_2612_40951_bi_p_harmonic_m3_m4_two_curvatures](results/378_mouffoki_cherif_2612_40951_bi_p_harmonic_m3_m4_two_curvatures/README.md) | Local Minimality of Euclidean Bi-$p$-Harmonic Hypersurfaces in $\mathbb{R}^4$, $\mathbb{R}^5$ ($\le 3$ Principal Curvatures), and All Dimensions ($\le 2$ Principal Curvatures) (`arXiv:2612.40951v1`, Conjecture 2.1) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
