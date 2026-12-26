@@ -1,26 +1,40 @@
-# Complete Characteristic-Zero Degree-64 Primary Decomposition, Real Algebraic Witness, and Low-Rank Obstruction for Associative $5 \times 5$ Bimagic Squares (Boyer Main Enigma #2)
+# Order-Five Bimagic Squares (Boyer Main Enigma #2): Characteristic-Zero Degree-64 Associative Decomposition, Real Algebraic Witness, Unconditional Nonassociative Rational Rank-2 Exclusion, Minimal-Shell Lines, and Certified Span Bound
 
 ## Target Problem & Exact Scope
 
 **Christian Boyer, Main Enigma #2 (`multimagie.com`)**: Does there exist a $5 \times 5$ bimagic square of $25$ distinct positive integers (where all $5$ rows, $5$ columns, and $2$ main diagonals have both a common sum and a common sum of squares)?
 
-This archive entry settles the **associative** (centered half-turn odd) locus completely in characteristic zero and separates its real and rational geometry, while leaving the unrestricted nonassociative integer problem open.
+This archive entry combines two independently audited studies:
+- **Part I (`proof.md`)**: Completely settles the **associative** (centered half-turn odd) locus in characteristic zero and separates its real algebraic existence from rational/integer impossibility.
+- **Part II (`proof_nonassociative_rational_rank2.md` — In-Place Upgrade)**: Removes both associativity and equal-singular-value hypotheses to exclude *all* rational centered ranks $\le 2$ unconditionally, classifies all real affine lines through the $160$ minimal integral shell anchors, and establishes an exact finite span lower bound $\max Y - \min Y \ge 46g$.
 
-## Main Results (`proof.md`)
+The unrestricted nonassociative distinct-integer problem (in centered rational ranks $3$ and $4$) and real unequal-singular-value rank $2$ remain open.
 
-1. **Exact Scheme Degree-64 Primary Decomposition in $\mathbb{P}^7$ (Theorem 1)**: In the $8$-dimensional linear space of centered associative $5 \times 5$ magic arrays ($\mathbb{P}^7$), the six second-moment quadrics form a regular sequence defining a pure, unmixed, saturated Cohen–Macaulay curve of scheme degree $64$ and reduced union degree $60$ (proved via $N=0$ matrix determinant $-20$ across all $16$ sign spaces and $N \neq 0$ torus elimination with nonvanishing Sylvester resultant $53084160000000000$ at $v=2$). Its $17$ geometric primary components decompose the Bezout budget completely:
+## Main Results
+
+### Part I: Associative Degree-64 Curve & Real Algebraic Witness (`proof.md`)
+1. **Exact Scheme Degree-64 Primary Decomposition in $\mathbb{P}^7$ (Theorem 1)**: The six second-moment quadrics cut out a pure, unmixed, saturated curve of scheme degree $64$ and reduced union degree $60$ with $17$ geometric primary components:
    $$
    28 + 2(4) + 4(2) + 2(4) + 4(1) + 4(2) = 64,
    $$
-   identifying four previously missed mixed-sign collision conics on $N=0$, two collision quartics not contained in $N=0$, four reduced reflection lines, and four nonreduced quarter-turn lines certified to have exact generic length $2$ via explicit transverse dual-number deformations ($\eta^2 = 0$), alongside Younso's geometrically integral degree-$28$ residual curve $C = V(I : (N\Delta)^\infty)$.
-2. **Exact Real Algebraic Existence vs. Rational/Integer Impossibility (Theorem 2)**: Refuting the naive conjecture that associative $5 \times 5$ bimagic squares fail already over $\mathbb{R}$, we certify via an exact rational contraction box on the slice $a = 1, d = 3/4$ (Lipschitz constant $\le 154008157 / (25 \cdot 10^9) < 1/100$, minimum pairwise entry gap $> 0.02552507 > 1/40$) an **isolated reduced real algebraic point of that slice** giving $25$ distinct positive real algebraic numbers with exact line sum $10$ and square-sum $185/8$. Combining Theorem 1 with Younso's theorem on $C(\mathbb{Q})$ [1, Theorem 1] unconditionally rules out $25$-distinct-entry associative arrays over $\mathbb{Q}$ and $\mathbb{Z}$.
-3. **Local Nonassociative Family & Equal-Singular-Value Rank-2 Obstruction (§6)**: Exact odd/even linearization at the real witness (nonzero $4 \times 4$ even minor determinant $\approx -22.88075545$) yields a local $2$-parameter real-analytic family of genuinely nonassociative distinct positive bimagic arrays (not a rational parametrization). Independently of diagonals, any nonzero centered real $5 \times 5$ array with equal row/column square-sums and rank $2$ with equal singular values locks both frames to regular pentagons ($\le 5$ distinct values; impossible over $\mathbb{Q}$ since $2\cos(2\pi/5)$ is irrational).
+   identifying four mixed-sign collision conics on $N=0$, two collision quartics not contained in $N=0$, four reduced reflection lines, and four nonreduced quarter-turn lines of generic length $2$, alongside Younso's geometrically integral degree-$28$ residual curve $C = V(I : (N\Delta)^\infty)$.
+2. **Real Algebraic Existence vs. Rational/Integer Impossibility (Theorem 2)**: Certifies via an exact rational contraction box on $a=1, d=3/4$ (minimum gap $>1/40$, line sum $10$, square-sum $185/8$) an isolated reduced real algebraic point of that slice giving $25$ distinct positive entries, while combining Theorem 1 with Younso [1, Theorem 1] unconditionally rules out $25$-distinct-entry associative arrays over $\mathbb{Q}$ and $\mathbb{Z}$.
+3. **Local Nonassociative Real-Analytic Family & Equal-Singular-Value Rank-2 Obstruction (§6)**: Exact odd/even linearization yields a local $2$-parameter real-analytic nonassociative family; equal singular values at rank $2$ force regular-pentagon frames ($\le 5$ distinct values; impossible over $\mathbb{Q}$).
 
-## Honest Scope & Independent Audit
+### Part II: Unconditional Rational Rank-2 Exclusion, Minimal-Shell Lines & Span Bound (`proof_nonassociative_rational_rank2.md`)
+4. **Unconditional Nonassociative Rational Rank Obstruction (Theorem 1 & Corollary 2)**: Every nonzero rational $5 \times 5$ matrix with zero row/column sums, common row/column square-sum $R$, and the same square-sum on *even a single permutation transversal* (no associativity, no equal singular values, no first moment on the transversal!) has $\operatorname{rank}(X) \ge 3$ (hence every nonconstant positive rational bimagic square has centered rank $3$ or $4$ and ordinary rank $\ge 4$). Primitive integral reduction modulo $2$ leaves only binary supports of rank $\ge 3$ ($C_4 \cup C_6$, $C_{10}$, $J-P$) plus one $4 \times 4$ odd rectangle, which is eliminated modulo $8$ across all $3{,}000$ transversals ($600$ corner-hitting $\equiv 4 \pmod 8$, $2{,}400$ corner-missing $\equiv 3 \pmod 8$). Sharpness is attested by an explicit nonassociative integer rank-$3$ matrix $A$ with moments $(0,2)$.
+5. **Real Affine Pencils Through All $160$ Minimal Integral Anchors (Theorem 3)**: For every centered integer bimagic square $A = P - Q$ of minimal positive second moment $2$ ($32$ rank-$3$ and $128$ rank-$4$ signed anchors), every real affine line $A + tB$ in the bimagic variety produces at most $5$ distinct entries (even over $\mathbb{R}$). Through each of the $32$ rank-$3$ anchors, the union of all such centered lines equals a single $4$-dimensional linear subspace parametrized by five disjoint diagonal transversals (with explicit rank-$4$ rational pencil $t(20 - 120t + 720t^2 - 1461t^3)$ nonvanishing mod $7$).
+6. **Exact Certified Span Bound (Theorem 4)**: Any integral bimagic square $Y$ with $25$ distinct entries and pairwise difference gcd $g$ satisfies $\max Y - \min Y \ge 46g$ (proved by exact exhaustive incidence cover over $\{0,\ldots,45\}$: $1{,}370{,}754$ five-subsets, $104{,}628$ parity-filtered buckets, $27{,}815$ retained designated rows, $28{,}244$ disjoint five-column fans, $0$ completed grids).
 
-- **External arithmetic input**: Younso [1, Theorem 1] is explicitly imported for the geometric integrality/degree-$28$/genus-$29$ and $24$-rational-point exhaustion of the residual curve $C$; this work verifies the exact coordinate-change equivalence to Appendices A–B of [1] but does not reprove the arithmetic descent and does not solve the general nonassociative integer bounty.
-- **Independent zero-code blind audit**: Independently audited from the manuscript alone (zero shared code), passing with `0 P0 / 0 P1 / 3 P2` (all 3 precision P2 items incorporated verbatim into [`proof.md`](proof.md)).
-- **Deterministic zero-float verifier**: [`verify_boyer2_associative_64deg.py`](verify_boyer2_associative_64deg.py) (Python 3.9+ standard library only, zero floating-point arithmetic, zero `ast.Div`) independently verifies all eight exact algebraic/rational audit groups and kills **31/31** physical source-file mutants identically under `python -B -S` and `python -B -S -O`.
+## Honest Scope & Independent Audits
+
+- **External arithmetic input (Part I only)**: Younso [1, Theorem 1] is imported strictly in Part I for $C(\mathbb{Q})$; Part II is completely self-contained and does not use Younso's curve.
+- **Independent zero-code blind audits**:
+  - `proof.md` (Part I): Audited from the manuscript alone (`MINOR_REVISION`, `0 P0 / 0 P1 / 3 P2`, all integrated verbatim).
+  - `proof_nonassociative_rational_rank2.md` (Part II): Audited from the manuscript alone (`MINOR_REVISION`, `0 P0 / 0 P1 / 3 P2`, all integrated verbatim — standalone verifier fingerprint & positive-control scope, three side-by-side 2-regular ranks, and rank-$3$-only uniqueness of Latin refinement).
+- **Deterministic zero-float verifiers** (Python 3.9+ stdlib only, zero floating-point arithmetic, zero `ast.Div`):
+  - [`verify_boyer2_associative_64deg.py`](verify_boyer2_associative_64deg.py): `31/31` physical source mutants killed identically under `-B -S` and `-B -S -O`.
+  - [`verify_boyer2_rational_rank2_and_span46.py`](verify_boyer2_rational_rank2_and_span46.py): Exhaustively checks all $65{,}536$ even binary supports, all $3{,}000$ rectangle transversals mod $8$, all $160$ minimal-shell anchors, the explicit rational pencil, and the complete $\{0,\ldots,45\}$ exact-cover span-$45$ exclusion, killing `18/18` physical source mutants identically under `-B -S` and `-B -S -O`.
 
 ## Reproduction
 
@@ -28,4 +42,8 @@ This archive entry settles the **associative** (centered half-turn odd) locus co
 python -B -S verify_boyer2_associative_64deg.py
 python -B -S verify_boyer2_associative_64deg.py --mutate
 python -B -S -O verify_boyer2_associative_64deg.py --mutate
+
+python -B -S verify_boyer2_rational_rank2_and_span46.py
+python -B -S verify_boyer2_rational_rank2_and_span46.py --mutate
+python -B -S -O verify_boyer2_rational_rank2_and_span46.py --mutate
 ```
