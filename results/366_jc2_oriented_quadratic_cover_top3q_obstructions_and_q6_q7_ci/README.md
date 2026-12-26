@@ -103,3 +103,29 @@ Exact `--mutate` `stdout` (identical in `-B -S` and `-B -S -O`, trailing LF):
 ```text
 MUTATIONS: 38/38 physical source mutants killed (dual-mode 2/2 each) sha256=645fefb10b57078918bb76cd3492961a620749b434997f6e6c2a5c42381827da
 ```
+
+
+---
+
+## Upgrade (December 2026): All-Axis Classification, Arbitrary-$q$ Gapped Supports, and Degree $q = 8, 9$ Projective Finiteness
+
+Following independent second-round zero-code blind refereeing (**`MINOR_REVISION`, `0 P0 / 0 P1 / 3 P2`**, all three P2 terminology and reproducibility items closed in place), this directory now includes a major companion monograph and exact verifier advancing the top-$3q$ obstruction program far beyond $q \le 7$:
+
+- **Companion Monograph**: [`proof_all_axis_gapped_and_q9.md`](proof_all_axis_gapped_and_q9.md)
+- **Companion Standalone Verifier**: [`verify_jc2_all_axis_q8_q9.py`](verify_jc2_all_axis_q8_q9.py) (100% Python 3.9+ stdlib, pure ASCII/LF, zero floats, zero `ast.Div`, zero bare `assert`, dual-mode `-B -S` / `-B -S -O` byte-identical, `16/16` physical source mutations killed in both modes).
+
+### Summary of New Theorems (`proof_all_axis_gapped_and_q9.md`)
+
+1. **Theorem 1 (Complete All-Axis Classification for Every $q \ge 2$)**: On every coordinate axis $u = 1 + v_r T^r$ ($1 \le r < q$) and on both characteristic-zero branches, the first syzygy row $R_{2q+2}$ vanishes iff $r \nmid 2q+2$. In particular, **there are no exceptional degrees on the $v_1$-axis for any $q \ge 2$** (closing the $q \ge 81$ open boundary above!). Proved via a positive moving-diagonal comparison sequence for $q \ge 299$ (with exact terminal correction $R_N = \frac{2(N-K)}{x^2}(e_N + (B/a_N)e_d)$) plus exact finite-interval good-prime verification for all $2{,}130$ pairs across $2 \le q \le 298$ (`4,260` roots, max witness prime `1373`, canonical ASCII/LF digest `d7f963f26eb087a557c9e9a95fb304c48b6b2cd1181db5420c8d5b63830d6f7c`).
+2. **Theorem 2 (Arbitrary-$q$ Gapped Support Exclusion)**: Whenever $r \mid N$ is the least active weight and every off-axis active weight is congruent to $c \pmod r$ with minimum $s$ satisfying $sr / \gcd(r,c) > N$ (in particular, exact $\operatorname{lcm}(r,s) > N$ for two-weight supports), $v_r^{N/r}$ is the sole possible monomial of weight $N$ and $R_N$ never vanishes on the stratum—strictly transcending narrow width bounds for every $r \ge 6$.
+3. **Theorems 3 & 4 (Degrees $q = 8$ and $q = 9$ Full-Support Hypersurface, Boundary Exclusion & Projective Finiteness)**:
+   - At **$q = 8$** (good prime $(59, 14)$ on irreducible $11L^2+2L-1$): full target rank on the full-support hypersurface $v_2 = v_1^2$ (`D=61`, `7,187/7,187`) and full boundary $v_1 = 0$ (`D=60, 63`, `3,479/3,479` and `4,240/4,240`), yielding characteristic-zero projective finiteness and a nonzero ratio eliminant of degree $\le 86{,}244$.
+   - At **$q = 9$** (good prime $(71, 17)$ on irreducible $37L^2+6L-3$): full target rank across all three layers—six-variable slice $v_1 = v_2 = 0$ (`D=64..72`, ranks `1,364..2,201`), full boundary $v_1 = 0$ (`D=77, 80, 84`, ranks `23,794 / 28,857 / 36,800`), and full-support hypersurface $v_2 = v_1^2$ (`D=77, 78, 79`, ranks `46,189 / 49,250 / 52,471`), proving weighted projective finiteness (possibly empty, not asserted empty) on both conjugate branches with ratio eliminant degree $\le 600{,}457$.
+   - **Prime-Dependent Special-Fiber Guardrail**: At $(101, 47)$, all triangular pivots remain units yet $R_{24}/v_8^3 \equiv 0 \pmod{101}$ causes exact corank 1 on the $v_1=0$ wall at $D=80$ (`28,856/28,857`) and $D=88$ (`46,481/46,482`), demonstrating why only full target rank lifts to characteristic zero.
+
+```sh
+PYTHONUTF8=0 python -B -S    verify_jc2_all_axis_q8_q9.py
+PYTHONUTF8=0 python -B -S -O verify_jc2_all_axis_q8_q9.py
+PYTHONUTF8=0 python -B -S    verify_jc2_all_axis_q8_q9.py --mutate
+PYTHONUTF8=0 python -B -S -O verify_jc2_all_axis_q8_q9.py --mutate
+```
