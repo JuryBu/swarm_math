@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (385 Entries)
+## Complete Catalog (386 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -423,6 +423,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 383 | [383_anshelevich_huang_2612_40890_goe_eulerian_positivity_and_q_hook_disproof](results/383_anshelevich_huang_2612_40890_goe_eulerian_positivity_and_q_hook_disproof/README.md) | GOE-Eulerian Positive Integrality and Doubled-Diagram $q$-Hook Disproof (`arXiv:2612.40890v1`) | Zero-Float Python Verifier |
 | 384 | [384_bodega_2612_38867_conj422_normal_surface_arc_disjointness](results/384_bodega_2612_38867_conj422_normal_surface_arc_disjointness/README.md) | Separating Transverse Arcs on the Minimal Resolution of a Complex Normal Surface (`arXiv:2612.38867v1`, Conjecture 4.22 — Normal Surface Case) | Zero-Float Python Verifier |
 | 385 | [385_zheng_2612_40561_binary_lcd_distance_gaps_and_symplectic_rigidity](results/385_zheng_2612_40561_binary_lcd_distance_gaps_and_symplectic_rigidity/README.md) | Sharp Distance Gaps for Binary Linear Complementary Pairs and LCD Codes at Indices 16 and 32 (`arXiv:2612.40561v1`) | Zero-Float Python Verifier |
+| 386 | [386_leonetti_2612_39853_metric_asymptotic_density_degrees](results/386_leonetti_2612_39853_metric_asymptotic_density_degrees/README.md) | Complete ZFC Characterization of Joint Upper and Lower Asymptotic Density Degrees in All Metric Spaces (Leonetti, arXiv:2612.39853v1, §1.4) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
