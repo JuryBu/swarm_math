@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (381 Entries)
+## Complete Catalog (382 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -419,6 +419,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 379 | [379_liu_ma_zhang_2612_40367_elliptope_sdp_quadratic_witnesses](results/379_liu_ma_zhang_2612_40367_elliptope_sdp_quadratic_witnesses/README.md) | Quadratic-Size Rational PSD Witnesses for Rank Loss in the Real Elliptope (`arXiv:2612.40367v1`, Section 5) | Zero-Float Python Verifier |
 | 380 | [380_kurz_rogers_veraart_sequential_triage_linear_scaling_theta_n](results/380_kurz_rogers_veraart_sequential_triage_linear_scaling_theta_n/README.md) | Linear Scaling $\Theta(n)$ of Sequential vs. Joint Liquidity Commitments in Fire-Sale Interbank Networks (`hexagon:2612.08550v1`) | Zero-Float Python Verifier |
 | 381 | [381_nguyen_2612_40351_pointwise_optimality_random_order_permanent](results/381_nguyen_2612_40351_pointwise_optimality_random_order_permanent/README.md) | Dir 381: Pointwise Optimality Classification for Random-Order Permanent Row Factors (arXiv:2612.40351v1, Section 11) | Zero-Float Python Verifier |
+| 382 | [382_gjko_conj41_parts2_3_hikami_akl_positivity](results/382_gjko_conj41_parts2_3_hikami_akl_positivity/README.md) | Dir 382: All-Parameter Strict Positivity for Hikami's Andrews-Gordon and Ahlgren-Kim-Lovejoy Partial Theta Series (GJKO Conjecture 4.1(2)-(3)) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
