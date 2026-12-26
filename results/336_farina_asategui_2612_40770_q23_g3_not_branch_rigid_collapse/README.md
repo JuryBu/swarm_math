@@ -91,3 +91,31 @@ $$h\bigl(G / \operatorname{Rist}_G(n)\bigr) = 3 + \sum_{k=1}^n 4 \cdot 3^{k-1} =
 2. Certified unimodular Smith normal form ($U A V = D$, $|\det U| = |\det V| = 1$) giving $\mathrm{SNF}(P) = [1,1,1,1,1,1,2]$, Bareiss gcd $= 2$ across all $36$ maximal $7 \times 7$ minors, exact annihilator parity witness, full integer slot kernels $c_1, c_2, c_3$, $\mathrm{SNF}(C) = [1, 2, 2]$, saturation minor $+1$, and $\mathrm{rank}(G'/L_2) = 4$;
 3. Independent finite-level leaf permutation evaluator on depths $1..6$ ($3^6 = 729$ leaves) cross-checking $g_0$ pointwise (moving $0, 3, 15, 48, 147, 447$ leaves), the domain witness $[a, b] \in G' \setminus \operatorname{St}_G(2)$, the $9$-pair depth-$2$ collapse determinant $|\det| = 4$, and Hirsch recurrence $2 \cdot 3^n + 1$ for $n = 1..24$;
 4. **10 true-source physical mutations** killed identically in both `-B -S` and `-B -S -O` modes.
+
+
+---
+
+## Upgrade (December 2026): Complete Literal Resolution of Question 7 (Bi-orderability vs. Branching and Weak Branching)
+
+Following independent zero-code blind refereeing (**`MINOR_REVISION`, `0 P0 / 0 math P1 / 1 attribution P1 / 2 P2`**, with all attribution and scope clarifications incorporated in place), this directory now also resolves **Question 7** (Section 1) of the same paper (`arXiv:2612.40770v1`):
+
+> *"Does there exist a biorderable branch or weakly branch group?"*
+
+- **Companion Monograph**: [`proof_q7_biorderability_and_branching.md`](proof_q7_biorderability_and_branching.md)
+- **Companion Standalone Verifier**: [`verify_q7_biorderability_and_branching.py`](verify_q7_biorderability_and_branching.py) (100% Python 3.9+ stdlib, pure ASCII/LF, zero floats, zero `ast.Div`, zero bare `assert`, `22` physical mutants rejected in both `-B -S` and `-B -S -O`, `44/44` total).
+
+### Summary of Question 7 Results (`proof_q7_biorderability_and_branching.md`)
+
+1. **Theorem A (Universal Impossibility for All Branch Groups and Their Finite-Index Subgroups)**: **No branch group is virtually bi-orderable.** Every finite-index subgroup $H \le G$ contains a nonidentity generalized torsion element (a finite product of conjugates equal to $1$). Using the internal product of intersected rigid factors $S_L = \prod_{w \in L} (H \cap R_w)$ (finite index in $H$ with every factor infinite) and a return power $g^q \in S_L$ for $g \in H$ moving $v$, choosing $x$ to be the embedded rigid component $(g^q)_v$ (if nontrivial) or any $1 \neq x \in S_v$ gives $x^{g^q} = x$ with $x^g \neq x$, yielding $\prod_{j=0}^{q-1} [x,g]^{g^j} = 1$ inside $H$ via Naylor–Rolfsen's power-commutator principle.
+2. **Theorem B (Explicit Countable Bi-orderable Weakly Branch Group)**: **Yes for weakly branch groups (under the paper's literal §2.2 definitions without finite-generation restriction).** Representing the binary-tree boundary as $X = \prod_{i \ge 1} \mathbb{Z}_2$ via diagonal bit interleaving $(i+k, i)$, we construct a countable ascending semidirect union $W = \bigcup_j W_j$ ($W_j = M_j \rtimes W_{j-1}$) of prefix-preserving shears with radial kernels $F_{j,a}(z) = 2^{l(z,a)}$ ($j \le l(z,a) < \infty$) centered at integral vectors $a \in \mathbb{Z}^{j-1}$. The generators form a free abelian basis permuted order-preservingly by conjugation, giving an explicit bi-invariant positive cone $P$, level transitivity, and nontrivial rigid elements inside every cylinder.
+3. **Explicit Negative Certificates for $G_3$ and Growing GGS Subgroups $H_n$**:
+   - In $G_3$: building on [1, Lemma 22]'s $t, u$, localizing $x = (u,1,1)$ at $11$ with $g = a^{-1}b$ gives $y = [x,g] \neq 1$ (`1121 -> 1122`) and the exact infinite-tree identity $y\,y^g\,y^{g^2} = 1$ (certified by an exact closed state automaton, not truncation).
+   - In every Theorem 25 subgroup $H_n = \langle a_n b_n, G_n' \rangle$ under the paper's asymmetric vector hypothesis: explicit internal $g, x \in H_n$ satisfying $\prod_{m=0}^{D_{n+1}-1} [x,g]^{g^m} = 1$.
+4. **Honest Scope Boundaries**: Theorem B does **not** decide the finitely generated variant of bi-orderable weakly branch groups, nor does it establish self-similarity, finite-automaton presentation, finitely generated RFRS bi-orderability, or weak regular branching. Independent blind referee verifier reproduced the $G_3$ 3-state 9-edge exact automaton, `10` $H_n$ double-placement certificates, `4,094` signed prefix tests, `63` cylinders, and killed `21/21` physical mutations in both modes (`42/42` total).
+
+```sh
+PYTHONUTF8=0 python -B -S    verify_q7_biorderability_and_branching.py
+PYTHONUTF8=0 python -B -S -O verify_q7_biorderability_and_branching.py
+PYTHONUTF8=0 python -B -S    verify_q7_biorderability_and_branching.py --mutate
+PYTHONUTF8=0 python -B -S -O verify_q7_biorderability_and_branching.py --mutate
+```
