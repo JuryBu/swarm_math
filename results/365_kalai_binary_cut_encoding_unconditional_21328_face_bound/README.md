@@ -44,8 +44,30 @@
 
 | File | Description |
 |---|---|
-| [`proof.md`](proof.md) | Complete self-contained research paper (Abstract, Sections 1–6, explicit attribution & volume-input boundary, proofs of Lemma 1, Theorem 1, Proposition 1A, Lemma 2, Theorem 2, Corollary 3(1)–(3), Propositions 4–5, extremal benchmark table, and bibliography) |
+| [`proof.md`](proof.md) | Complete self-contained research paper (Abstract, Sections 1–6 including §6.4 pure-`Init` Lean 4 formal core scope, explicit attribution & volume-input boundary, proofs of Lemma 1, Theorem 1, Proposition 1A, Lemma 2, Theorem 2, Corollary 3(1)–(3), Propositions 4–5, extremal benchmark table, and bibliography) |
 | [`verify_kalai_binary_cut_21328.py`](verify_kalai_binary_cut_21328.py) | Standalone offline Python 3.9+ stdlib-only exact integer & `Fraction` verifier (pure 7-bit ASCII, pure LF, $\le 97$ cols, no shebang, zero floats, zero `ast.Div`, zero bare `assert`, zero `Path.write_text`) with `--mutate` executing `47` physical single-site semantic source mutations in isolated temporary files and subprocesses |
+| [`KalaiBinaryCut21328Core_Lean4.tar.gz`](KalaiBinaryCut21328Core_Lean4.tar.gz) | Pure-`Init` Lean 4.34.1 formal core archive (`23,800` bytes, SHA-256 `bc17bd3ae5fb24bb5deed05678814dee0654c9756deaaad65c53d70d9d9141e2`): **18 production modules**, **166 public theorems**, **621 environment owners**, zero Mathlib, zero `sorry`, zero custom `axiom`, zero `Classical.choice`, zero `._unsafe_rec` (339 axiom-free + 69 `propext` + 213 `{propext, Quot.sound}`), and `30` physical Lean source mutations |
+| [`verify_kalai_21328_lean4.py`](verify_kalai_21328_lean4.py) | Standalone offline Python 3.9+ stdlib-only cold dual-mode (`-B -S` and `-B -S -O`) Lean 4.34.1 build, `leanchecker -v` replay, owner/axiom/raw-`.olean` auditor, and `30/30` physical `.lean` source mutation harness (`11,959` bytes, pure 7-bit ASCII, pure LF, $\le 92$ cols, zero floats, zero `ast.Div`, zero bare `assert`) |
+
+## Pure-`Init` Lean 4.34.1 Formal Core (`KalaiBinaryCut21328Core_Lean4.tar.gz`)
+
+- **Machine-checked theorems (18 modules, 166 public theorems, 621 owners, 0 `Classical.choice`)**:
+  - `Kalai.Lift` & `Kalai.Codec`: modularity-free interval-atomistic complement lifting (`escape`, `lifting`, `select_good`, `rank_exact`) and arbitrary-depth binary cut-chain compression with deterministic left-inverse, rank vector, common vertex, and injectivity (`codec`, `strict_codec`, `injective`).
+  - `Kalai.Mobius`, `Product`, `ProductOrder`, `ProductGrade`, `Euler`, `Examples`: join-filtered Möbius inversion vs. unfiltered alternating sum (`mobius_of_atoms`, `unfiltered`), full graded lattice and Eulerian row closure of $\mathcal{L}_1 \boxtimes \mathcal{L}_2$ including $1 - (-1)(-1) = 0$ on bottom intervals (`product_graded`, `bottom_interval`, `prod_rows`), the 7-element globally atomistic counterexample (`obstruction`, `interval_fails`), the rank-5 Boolean surplus `15 > 5` (`surplus_counts`), and the finite surplus skeleton (`terminal_bound`, `surplus_skeleton`).
+  - `Kalai.Positive`, `Roots`, `Algebra`, `Machin`, `Constants`, `Certificates`, `Ceiling`, `Cuts`, `Stationary`: homogeneous rational substitutions (`numerator`, `shifted`), exact quartic root bisection (`isolates`, `unique_cell`, `unique_root_address`), arbitrary-precision alternating Machin brackets (`atan_encloses`, `angle_identity`, `nested_pi`), family-wide ceiling $C_p \le 2^p$ (`power_cap`), exact $10^8$-scale Dedekind rational lower-cut floors `floor3..floor8` and `sixth_decimal` ($213284283/10^8 \le B_6 < 213284284/10^8$ with explicit strict upper separators), universal family uniqueness `Cuts.unique_max` quantifying over **all** $p \ge 3, p \neq 6$, strict $p = 4$ separation `witness_between`, and stationary first-order balance (`balance`, `tangent`).
+- **Honest formalization boundary**: This pure-`Init` Lean 4 core does **not** formalize the identification of the Machin `piCut` series with geometric $\pi$, Stirling/tensor asymptotics, global variational concavity over all cut profiles, or the Kuperberg–Winter volume bridge to $N(P) \ge B_6^d$, which remain proved analytically in `proof.md`.
+- **Cross-platform cold dual-mode verification (Linux x86-64 & Native Windows x86-64, Lean 4.34.1 commit `5045d0056413266e57c625dcd7c365b10e377c52`)**:
+  - Run `PYTHONUTF8=0 python -B -S verify_kalai_21328_lean4.py` (internally executes two clean isolated cold builds under `-B -S` and `-B -S -O`, replays all 18 modules via `leanchecker -v`, audits all 621 owners and 166 `#print axioms`, scans every `.olean` binary for `_unsafe_rec`, and verifies `30/30` single-site semantic mutations directly in `.lean` proof bodies).
+  - Across both Linux x86-64 (CPython 3.9/3.12) and native Windows x86-64 (CPython 3.9.13, `PYTHONUTF8=0`), `-B -S` and `-B -S -O` are byte-identical (`10/10` evidence files, `CR = 0`, `stderr = 0`), and all **8 core mathematical and compiled binary digests** match **100% byte-for-byte between Linux and native Windows**:
+    - `counts.txt` (`46 B`): `9421928f65c0a1c9373cccc28c06faae53ec580f3cfe7ad2eeec221a6cddca2c`
+    - `source.sha256` (`1,862 B`): `71ed61a9e68e7dd737396ee763b68f06c7033588e01849a6df4aa874de36cdd8`
+    - `objects.sha256` (`1,552 B`, all 18 `.olean` binaries): `4dad599a294629b0276c13d4c3b4eeb13c0d537c90df327b13611fadbddc7282`
+    - `replay.txt` (`436 B`, `18/18` `leanchecker -v`): `6ee6469618dc6c8d9226f7893234fe2c7799ccf1124b980e98a7fe9719478506`
+    - `owners.txt` (`36,113 B`, `621` owners, `0 Classical.choice`): `092ebe20ba377fdd58b9f17e1a1056b9b98cffd88b6edc05e198a19bde177b1c`
+    - `public-axioms.txt` (`10,219 B`, `166` public theorems): `b5e2b6d7010102bcfda36f12c7d3ca38352c17db7aa0a9ba62e436c152686273`
+    - `mutations.txt` (`6,037 B`, `30/30` Lean mutations rejected): `714e02fe68d0cde245e978b6f7fc0d2786d28467f21ad8c3533d9cf13e276a9d`
+    - `mutation-diagnostics.txt` (`13,039 B`): `6dd45e2baafbee321b7dc90d8ce3ac6843d2ea8fcbc41cb4f692c5751ff894c8`
+    - Native Windows `stdout` (`950 B`, `version.txt` `caa53883...`): `8c5b7cb880b13ee90560260585f1d187bc83962b183e86b7770a9c06df90a7b6` (Linux `stdout` `950 B`, `version.txt` `355a9a02...`: `c6c53e847b6c4b3ebce29468690b1ce9a8d28741a44bf3f74d4873c6b4a40ade`).
 
 ### Verification Commands
 
