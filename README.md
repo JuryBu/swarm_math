@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (372 Entries)
+## Complete Catalog (373 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -410,6 +410,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 370 | [370_hu_2612_40253_csf_extinction_point_quarter_depth](results/370_hu_2612_40253_csf_extinction_point_quarter_depth/README.md) | Complete Resolution of Hu (`arXiv:2612.40253v1`) Conjecture 1.5: Sharp Quarter-Depth Bound for Curve Shortening Flow Extinction Points | Zero-Float Python Verifier |
 | 371 | [371_boyer_enigma2_5x5_associative_bimagic_deg64_and_real_witness](results/371_boyer_enigma2_5x5_associative_bimagic_deg64_and_real_witness/README.md) | Order-Five Bimagic Squares (Boyer Main Enigma #2): Characteristic-Zero Degree-64 Associative Decomposition, Real Algebraic Witness, Unconditional Nonassociative Rational Rank-2 Exclusion, Minimal-Shell Lines, and Certified Span Bound | 2 Independent Zero-Float Verifiers |
 | 372 | [372_tan_to_2612_40499_toric_polya_arbitrary_rank_signed_denominators](results/372_tan_to_2612_40499_toric_polya_arbitrary_rank_signed_denominators/README.md) | Signed Uniform Denominators on Sparse Lattice Configurations of Arbitrary Rank (Tan–To `arXiv:2612.40499v1`, Remark 4.3) | Zero-Float Python Verifier |
+| 373 | [373_terai_c5mod8_bhv_free_2m_closure_and_unbounded_sum_branch](results/373_terai_c5mod8_bhv_free_2m_closure_and_unbounded_sum_branch/README.md) | Terai's Variable-Square Equation $x^2 + b^y = c^z$ at $c \equiv 5 \pmod 8$: BHV-Free Complete Closure up to $c \le 2{,}000{,}000$, Elementary Exponent Bound $3^r < 2rc$, and Unbounded-Support Sum-Branch Family $c = 5 \cdot 17^n$ | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
