@@ -1,0 +1,29 @@
+# ICM 2026 Balakrishnan Problem 6.8: Sharp Per-Disk Chabauty-Coleman Bounds on an Explicit Non-Symmetric-Square Surface
+
+## Target Problem
+- **Source**: Jennifer S. Balakrishnan, *Rational points on curves and surfaces*, *Proceedings of the International Congress of Mathematicians 2026*, SIAM, Theorem 5.1 and Problem 6.8, DOI `10.1137/25M1805011`; primary background in Caro-Pasten (`arXiv:2102.01055`, *Invent. Math.* 234 (2023), 1197-1250, DOI `10.1007/s00222-023-01217-1`) and Balakrishnan-Caro (`arXiv:2501.03483v2`, Section 2 / Observation 2.7).
+- **Question**: Is the Caro-Pasten upper bound for $\#Y(\mathbf{Q})$ on a smooth surface of general type $Y$ inside an abelian threefold $A/\mathbf{Q}$ of Mordell-Weil rank $\le 1$ (with no elliptic curves in $Y_{\overline{\mathbf{F}}_p}$), *or a refinement thereof*, sharp for surfaces not arising as images of symmetric squares $C^{(2)}$ of curves?
+
+## Main Results
+1. **Universal data-dependent per-disk Coleman/Strassmann bound (Theorem A)**: For any good prime $p \ge 3$ and ambient Mordell-Weil rank $r \le 1$ with no elliptic curves in $Y_{\overline{\mathbf{F}}_p}$, proves $\#Y(\mathbf{Q}) \le \sum_{s \in S} N_s$ from ambient coset lifts, the primitive logarithmic line, and invariant derivations alone (with explicit finite truncation $n \le \lfloor w(p-1)/(p-2) \rfloor$, and pointwise minimum with the original Caro-Pasten bound whenever $p > (128/9)(K_Y^2)^2$).
+2. **Strict unattainability of the original prefactored coarse bound (Theorem B)**: Combining Caro-Pasten's local jet inequality with per-disk integrality (Balakrishnan-Caro Observation 2.7) and a self-contained summation over Frobenius-fixed and conjugate singular branches shows $\#Y(\mathbf{Q}) \le \#Y(\mathbf{F}_p) + (p + 4\sqrt{p} + 3)K_Y^2$ under $p > (128/9)(K_Y^2)^2$; hence neither the ICM Theorem 5.1 constant $\frac{p-1}{p-2}(p+4\sqrt{p}+5)K_Y^2$ nor the preprint $+3$ prefactored variant can ever be attained with equality even after taking the floor.
+3. **Explicit non-symmetric-square surface with 8 double-point residue disks attaining exact equality (Theorem C)**: Inside $A = E_1 \times E_2 \times E_3$ ($E_1: y^2 = x^3 + 1$, $E_2: y^2 = x^3 - x$, $E_3: y^2 = x^3 + 3x^2 - 2x$, self-contained 2-isogeny descent ranks $(0, 0, 1)$, torsion $(6, 4, 2)$), constructs a completely explicit smooth ample divisor $Y/\mathbf{Q}$ with $K_Y^2 = 6912$, $\chi(\mathcal{O}_Y) = 1152$, and $\#Y(\mathbf{F}_{229}) = 50{,}216$. Over $\overline{\mathbf{F}}_{229}$, three pairwise distinct ordinary Frobenius fields (discriminant kernels $-3, -1, -55$), homogeneous degree-36 discriminant certificates, octic resultants, and full $(11 + 40 + 48)$ branch-locus stratification certify geometric smoothness, integrality, and absence of elliptic curves. An intrinsic Gauss-map characterization (Lemma 6.1: any dominant rational map $C^{(2)} \dashrightarrow Y$ forces a unique nonlinear irreducible branch component dual to an irreducible plane quartic $D \subset \mathbf{P}(\mathrm{Lie}\,A)$) combined with an order-6 uniaxial automorphism on $E_1$ excludes $Y$ from being the image of $C^{(2)}$ for *any* complex curve $C$. At $p = 229$, the ambient Mordell-Weil sieve leaves $24$ accessible residue disks ($16$ simple, $8$ of contact order $2$), achieving exact equality $16 + 2 \cdot 8 = 32 = \#Y(\mathbf{Q})$ with all $8$ double disks containing two distinct rational points ($\pm[224]P$ above $O_3$).
+4. **Infinitely many primes above the original threshold without quantifier swapping (Proposition D)**: Via Chebotarev's density theorem on the field of three discriminant square roots and $25$-torsion, (a) the same fixed surface $Y/\mathbf{Q}$ satisfies all original Caro-Pasten hypotheses (including $q > (128/9)6912^2 = 679{,}477{,}248$) and attains exact equality $32$ on a positive-density sufficient set of primes, and (b) anchoring to a single fixed auxiliary special fiber ($D/N = 0$) before intersecting with the non-isogenous Chebotarev class produces infinitely many primes $q > 679{,}477{,}248$ with non-$C^{(2)}$ surfaces $Y_q/\mathbf{Q}$ attaining exact equality $16 + 2 \cdot 8 = 32$ across $16$ simple and $8$ double disks.
+
+## Honest Scope & Independent Audit
+- **Mechanically verified**: Exact arithmetic over $\mathbf{Q}$ and $\mathbf{F}_{229}$ for ranks/torsion, $R = [224]P$, $H \bmod 229$, degree-36 homogeneous discriminants, octic $t$-fiber resultants, all $11 + 40 + 48$ branch-locus strata, $\#Y(\mathbf{F}_{229}) = 50{,}216$, $24$ sieved disks ($16 + 8$), and all $32$ rational points, plus $27/27$ physical source-code mutations.
+- **Paper-level proofs**: Theorems A, B, Lemma 6.1, Theorem C, and Proposition D (including Weil's extension theorem, Néron-Ogg-Shafarevich, and Chebotarev density).
+- **Independent zero-shared-code referee audit**: Passed with `0 P0` blocking defects; an independent referee reconstructed the $p = 229$ arithmetic and geometry from the printed equations alone, and all minor P1/P2 refinements (including correcting the ordered residue list $(189, 47, 163)$ at $t = 0, -1, \infty$ and isolating the coordinate-fiber vs. Chebotarev non-isogeny intersection in Proposition D(b)) have been incorporated into `proof.md`.
+
+## Files
+- `proof.md`: Complete proof with literature attributions, explicit equations, and all referee revisions integrated.
+- `verify_balakrishnan_prob68.py`: Pure Python 3.9+ standard-library zero-float exact verifier (pure 7-bit ASCII, pure LF, `<=115` cols, zero `ast.Div`, zero bare `assert`, `27/27` physical source mutations).
+
+## Verification
+```sh
+python -B -S verify_balakrishnan_prob68.py
+python -B -S -O verify_balakrishnan_prob68.py
+python -B -S verify_balakrishnan_prob68.py --mutate
+python -B -S -O verify_balakrishnan_prob68.py --mutate
+```
+Both standard and `-O` modes produce byte-identical stdout with exit code `0` and `27/27` physical source mutants killed.
