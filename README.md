@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (399 Entries)
+## Complete Catalog (400 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -437,6 +437,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 397 | [397_dambrosio_mitidieri_2612_36858_polyharmonic_liouville](results/397_dambrosio_mitidieri_2612_36858_polyharmonic_liouville/README.md) | Mellin Phase Criterion, Complete All-Order Dimension Classification ($m \ge 3$), and Weighted Supercritical Breakthroughs for Coercive Polyharmonic Liouville Equations (`arXiv:2612.36858v1`, Conjecture 1.3) | Zero-Float Python Verifier |
 | 398 | [398_correia_2612_31073_orbit_equivalence_sparse_tails](results/398_correia_2612_31073_orbit_equivalence_sparse_tails/README.md) | Sparse Tails of Orbit-Equivalence Cocycles Between Integer Lattices (`arXiv:2612.31073v1`, Question 1.8) | Zero-Float Python Verifier |
 | 399 | [399_kalmoun_2612_32369_vi_gap_exact_factor](results/399_kalmoun_2612_32369_vi_gap_exact_factor/README.md) | Sharp Local Exactness Factor for Variational-Inequality Gap Penalization (`arXiv:2612.32369v2`, Section 5 Open Problem) | Zero-Float Python Verifier |
+| 400 | [400_guo_xiao_qi_2612_32204_van_hamme_j2_all_odd_moduli](results/400_guo_xiao_qi_2612_32204_van_hamme_j2_all_odd_moduli/README.md) | Unconditional Proof of the Parametric Van Hamme `(J.2)` $q$-Supercongruence at All Odd Moduli (`arXiv:2612.32204v1`, Conjecture 1.3) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
