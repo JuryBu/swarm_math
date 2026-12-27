@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (411 Entries)
+## Complete Catalog (412 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -449,6 +449,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 409 | [409_elias_hazi_2612_14064_exotic_billiards](results/409_elias_hazi_2612_14064_exotic_billiards/README.md) | Complete Interior Proof for Affine Type $A_2$, Rank-One Correction, and Graded Wall Certificates for Elias-Hazi's Exotic Anti-Spherical Conjectures (`arXiv:2612.14064v1`) | Zero-Float Python Verifier |
 | 410 | [410_fujioka_tashiro_2602_05740_busemann_mcp](results/410_fujioka_tashiro_2602_05740_busemann_mcp/README.md) | Existence of a Manifold Point in Collapsed Locally Busemann $\mathrm{MCP}(K,N)$ Spaces (`arXiv:2602.05740v3`) | Zero-Float Python Verifier |
 | 411 | [411_arroyo_2611_39375_bpd_min_droop](results/411_arroyo_2611_39375_bpd_min_droop/README.md) | Arroyo-Gregory-Poudel (arXiv:2611.39375v1) Problems 4.1 and 4.2: Unit Rank Potential, Bipartiteness, and Pattern-Subgraph Obstructions for Reduced Bumpless Pipe Dreams | Zero-Float Python Verifier |
+| 412 | [412_sticlaru_2611_25767_sextic_mdr](results/412_sticlaru_2611_25767_sextic_mdr/README.md) | Sticlaru (arXiv:2611.25767v4) Conjecture 5.5: Cubic Jacobian Relations on Six-Cuspidal Plane Sextics | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
