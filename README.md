@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (453 Entries)
+## Complete Catalog (454 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -491,6 +491,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 451 | [451_habibi_hafsi_2609_26933_truncated_m_norm_unitization_s_eq_l](results/451_habibi_hafsi_2609_26933_truncated_m_norm_unitization_s_eq_l/README.md) | The Positive Unit Ball Detects Uniqueness of a Truncation Unitization Norm (Habibi–Hafsi `arXiv:2609.26933v1`, Problem 3.11) | Zero-Float Python Verifier |
 | 452 | [452_kahn_park_2607_27552_puncture_forgetting_rays_and_horospheres](results/452_kahn_park_2607_27552_puncture_forgetting_rays_and_horospheres/README.md) | An Exceptional Cusp for Puncture Forgetting: Almost-Minimizing Rays and Projected Horospheres (Kahn–Park `arXiv:2607.27552v2`, Question 1) | Zero-Float Python Verifier |
 | 453 | [453_fagerstrom_2609_21060_p3_points_tor_algebra_total_betti](results/453_fagerstrom_2609_21060_p3_points_tor_algebra_total_betti/README.md) | When Do Total Betti Numbers Determine the Tor Algebra of a Set of Points in $\mathbb{P}^3$? (Fagerstrom `arXiv:2609.21060v1`, Question 5.3) | Zero-Float Python Verifier |
+| 454 | [454_ghosh_2609_31231_q48_tridiagonal_numerical_range_sign_reversal](results/454_ghosh_2609_31231_q48_tridiagonal_numerical_range_sign_reversal/README.md) | Sign Reversal and Exact Classification for the Degree-19 Criterion of a 5x5 Tridiagonal Numerical Range (Ghosh-Birbonshi-Ojha-Paul arXiv:2609.31231v1, Question 4.8) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
