@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (396 Entries)
+## Complete Catalog (397 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -434,6 +434,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 394 | [394_eichfelder_2612_38536_convex_sublattice_and_extended_local_bounds](results/394_eichfelder_2612_38536_convex_sublattice_and_extended_local_bounds/README.md) | Convex Sublattice Characterization and Extended Local Bound Sets (Eichfelder–Hoff 2612.38536v1, Open Questions 1 & 2) | Zero-Float Python Verifier |
 | 395 | [395_kpt_2507_03889_q510_cycle_and_pair_cut_local_vnumbers](results/395_kpt_2507_03889_q510_cycle_and_pair_cut_local_vnumbers/README.md) | Local Separator Degrees of Cycle Binomial Edge Ideals and Two-Component Cuts (KPT 2507.03889v2, Question 5.10) | Zero-Float Python Verifier |
 | 396 | [396_browkin_brzezinski_1994_n_conjecture_n11_disproof](results/396_browkin_brzezinski_1994_n_conjecture_n11_disproof/README.md) | Unconditional Eleven-Term Counterexample to the Browkin–Brzeziński (1994) $n$-Conjecture Exponent ($\liminf Q \ge 18 > 17$) | Zero-Float Python Verifier |
+| 397 | [397_dambrosio_mitidieri_2612_36858_polyharmonic_liouville](results/397_dambrosio_mitidieri_2612_36858_polyharmonic_liouville/README.md) | Mellin Phase Criterion, Complete All-Order Dimension Classification ($m \ge 3$), and Weighted Supercritical Breakthroughs for Coercive Polyharmonic Liouville Equations (`arXiv:2612.36858v1`, Conjecture 1.3) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
