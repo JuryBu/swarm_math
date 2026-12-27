@@ -18,6 +18,14 @@ In *Some positive Schur coefficients of claw-free graphs* ([arXiv:2612.27462v1](
 - `proof_bayer_2612_27462_repair_and_bijection.md`: Complete self-contained English proof incorporating all three minor-revision clarifications and full literature attributions (Bayer–Castellano–Celano, Gasharov, Chow, Kaliszewski, Allen–Celano–Mason, Garsia–Milne).
 - `verify_bayer_2612_27462_repair_and_bijection.py`: Zero-float, pure Python 3.9+ standard-library verification script exhaustively auditing all labeled $(3+1)$-free posets through $n=6$ (51,423 labelings / 163,425,600 states), all labeled claw-free graphs through $n=5$ (769 graphs at $n=5$), non-poset claw-free graphs ($C_5$, net, $C_7$), and an explicit deterministic $n=7$ sample (18 classes / 880 labelings / 17,570,190 states), with 37 physical source mutations killed in both `-B -S` and `-B -S -O` modes.
 
+## Priority & Attribution Note
+
+Independent prior public work discovered in post-publication audit (including GitHub version-suffixed search `arXiv:2612.27462v1`):
+- `Combin-Kai/clawfree-problem-71` (GitHub repository, committed 2026-12-25, ~48 hours prior to our 2026-12-27 commit): independently established the $n=6$, $\lambda=(2,2,1,1)$ counterexamples ($20$ vs $21$ on $K_1\sqcup P_2\sqcup P_3$ and $25$ vs $26$ on $2P_3$), validity under natural labelings, a full-sink repair replacing the contiguous prefix via a Jacobi–Trudi involution $J_L$, and a bijection via an auxiliary linear extension.
+- `the-omega-institute/trureturing#46254` (open GitHub issue, 2026-12-21, unmerged): noted a single non-natural-labeling $n=6$ count mismatch ($20 \ne 21$).
+
+Our work remains methodologically distinct in three specific contributions: (i) the minimal-order $n=5$, $\lambda=(1^5)$ local involution failure of Theorem 6.18 (Proposition 1); (ii) the in-place source-set toggle repair $B^\star$ operating directly on BCC's original three-level tunnel-hook carrier $\mathcal R$ without altering the first two cancellations $\alpha,\beta$ or priority rule (Theorem 6); and (iii) the single-carrier Garsia–Milne bijection operating directly under arbitrary fixed labelings without routing through an auxiliary linear extension (Theorem 9).
+
 ## Independent Verification
 
 Run with Python 3.9+ (standard library only):

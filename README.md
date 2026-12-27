@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (407 Entries)
+## Complete Catalog (409 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -445,6 +445,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 405 | [405_cao_2612_18009_tropical_griffiths_hall](results/405_cao_2612_18009_tropical_griffiths_hall/README.md) | Prescribed Coordinate Tangents and the Sharp Affine Tropical Defect Sum | Zero-Float Python Verifier |
 | 406 | [406_ali_murru_2612_12797_function_field_minkowski_spectrum](results/406_ali_murru_2612_12797_function_field_minkowski_spectrum/README.md) | No Gaps in the Positive Minkowski Spectrum Over a Function Field | Zero-Float Python Verifier |
 | 407 | [407_bhattacharjee_somberg_2612_04165_qdet_verma](results/407_bhattacharjee_somberg_2612_04165_qdet_verma/README.md) | Two Alternants and a Differential-Order Obstruction on the Quantum Matrix Cell | Zero-Float Python Verifier |
+| 408 | [408_ivkovic_2606_29525_compact_devaney_chaos](results/408_ivkovic_2606_29525_compact_devaney_chaos/README.md) | Negative Resolution of Ivkovic's Final Question on Compact Left-Right Multipliers (`arXiv:2606.29525v4`) | Zero-Float Python Verifier |
+| 409 | [409_elias_hazi_2612_14064_exotic_billiards](results/409_elias_hazi_2612_14064_exotic_billiards/README.md) | Complete Interior Proof for Affine Type $A_2$, Rank-One Correction, and Graded Wall Certificates for Elias-Hazi's Exotic Anti-Spherical Conjectures (`arXiv:2612.14064v1`) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
