@@ -1,4 +1,4 @@
-"""Exact integer verification for Sun-Zhang-Das arXiv:2612.39064v1 Problem 7.2."""
+"""Exact integer verification for Sun-Zhang-Das arXiv:2612.39064v1 Section 5 Problem 2."""
 import subprocess
 import sys
 import tempfile
