@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (425 Entries)
+## Complete Catalog (426 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -463,6 +463,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 423 | [423_kamalov_2611_26470_interpolative_metric_suite](results/423_kamalov_2611_26470_interpolative_metric_suite/README.md) | Kamalov (arXiv:2611.26470v1) Section 6 Suite: Sharp Interpolative Snowflaking, Weighted Orbit Metrics, Matkowski $b$-Metric Remetrization, Suprametric Dichotomy, and Perturbed Support Classification | Zero-Float Python Verifier |
 | 424 | [424_wang_2611_03711_wreath_schur_julia_lithom](results/424_wang_2611_03711_wreath_schur_julia_lithom/README.md) | Wang–Wang–Yang (arXiv:2611.03711v2) Section 5: Schur Indeterminacy off the Wreath-Product Spectrum and Fuglede–Kadison Determinant Positivity in Cyclic Extensions | Zero-Float Python Verifier |
 | 425 | [425_huang_2611_11750_becker_even_rational_composition](results/425_huang_2611_11750_becker_even_rational_composition/README.md) | Huang–Liu–Lu–Tang (arXiv:2611.11750v1) Question 5.1: Unrestricted Binary Even-Degree Rational Compositions and Real-Residue Denominator Obstructions | Zero-Float Python Verifier |
+| 426 | [426_zeng_2609_28059_abelian_maximal_pattern_complexity](results/426_zeng_2609_28059_abelian_maximal_pattern_complexity/README.md) | Zeng–Xue–Zeng (arXiv:2609.28059v5) Questions 7.20 & 7.21: Alphabet Seeds, Phase Separation, and Exact Packing Formulas in Abelian Maximal Pattern Complexity | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
