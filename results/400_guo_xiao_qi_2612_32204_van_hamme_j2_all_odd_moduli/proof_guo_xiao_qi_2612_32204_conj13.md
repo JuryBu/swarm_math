@@ -119,4 +119,4 @@ Consequently each supported block sum is $U_{j_0}(\zeta)$ times a finite zero su
 2. W.-W. Qi, *Proofs of Two Conjectural $q$-Generalizations of Van Hamme's Supercongruence (J.2)*, [arXiv:2612.32204v1](https://arxiv.org/abs/2612.32204v1), 2026.
 3. V. J. W. Guo, *$q$-Supercongruences modulo the fourth power of a cyclotomic polynomial via creative microscoping*, Adv. Appl. Math. **120** (2020), 102078.
 4. M. Rahman, *Some quadratic and cubic summation formulas for basic hypergeometric series*, Canadian J. Math. **45** (1993), 394-411, Eq. (4.6).
-5. J.-C. Liu and Z. Tao, *Parametric $q$-supercongruences via period-block cancellation*, [arXiv:2606.12037](https://arxiv.org/abs/2606.12037), 2026, Section 3.
+5. J.-C. Liu and Q.-Y. Tao, *Proofs of two $q$-congruence conjectures of Guo*, [arXiv:2606.12037](https://arxiv.org/abs/2606.12037), 2026 (Bull. Malays. Math. Sci. Soc. **49**(5), 202 (2026)), Section 3.

@@ -17,7 +17,7 @@ Guo and Xiao proved the congruence modulo $\Phi_n(q)^4$ for all admissible $(n,s
 
 ## Attribution
 
-- $s = 0$ case: V. J. W. Guo (*Adv. Appl. Math.* **120**, 2020); full-range modulo $\Phi_n(q)^4$: Guo–Xiao (*RACSAM* **120**:133, 2026, Thm. 1.1); unnormalized valuations, small-residue $6s < p_{\min}(n)$ regime, and first finite zero sum: W.-W. Qi ([arXiv:2612.32204v1](https://arxiv.org/abs/2612.32204v1), Eqs. (2.9)–(2.11), Lemmas 2.3 & 2.5, Thm. 1.5); quadratic summation: M. Rahman (*Canad. J. Math.* **45**, 1993, Eq. (4.6)); related wrap-around block cancellation for Van Hamme `(A.2)`: J.-C. Liu and Z. Tao ([arXiv:2606.12037](https://arxiv.org/abs/2606.12037), §3).
+- $s = 0$ case: V. J. W. Guo (*Adv. Appl. Math.* **120**, 2020); full-range modulo $\Phi_n(q)^4$: Guo–Xiao (*RACSAM* **120**:133, 2026, Thm. 1.1); unnormalized valuations, small-residue $6s < p_{\min}(n)$ regime, and first finite zero sum: W.-W. Qi ([arXiv:2612.32204v1](https://arxiv.org/abs/2612.32204v1), Eqs. (2.9)–(2.11), Lemmas 2.3 & 2.5, Thm. 1.5); quadratic summation: M. Rahman (*Canad. J. Math.* **45**, 1993, Eq. (4.6)); related wrap-around block cancellation for Van Hamme `(A.2)`: J.-C. Liu and Q.-Y. Tao ([arXiv:2606.12037](https://arxiv.org/abs/2606.12037), §3).
 
 ## Files & Independent Exact Verification
 

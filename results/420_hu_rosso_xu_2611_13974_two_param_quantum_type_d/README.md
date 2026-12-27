@@ -2,7 +2,7 @@
 
 ## Source Problem
 
-N. Hu, M. Rosso, and X. Xu, *Two-parameter versus one-parameter quantum groups: structural differences arising from the type $D$ phenomenon*, [arXiv:2611.13974v1](https://arxiv.org/abs/2611.13974v1) (11 November 2026), §§2, 4, 6, **Conjecture 6.5**:
+N. Hu, M. Rosso, and X. Xu, *Two-parameter versus one-parameter quantum groups: structural differences arising from the type $D$ phenomenon*, [arXiv:2611.13974v1](https://arxiv.org/abs/2611.13974v1) (10 November 2026), §§2, 4, 6, **Conjecture 6.5**:
 
 - For type $D_n$ ($n \ge 4$) over $\mathbb{C}$ with algebraically independent parameters $r, s$ (and matching or arbitrary infinite-order $q$), the authors established Hopf-algebraic and representation-theoretic differences between the unrestricted two-parameter quantum double $U_{r,s}(\mathfrak{so}_{2n})$ and its one-parameter counterpart $U_{q,q^{-1}}(\mathfrak{so}_{2n})$ (both having torus rank $2n$ without imposing $L_i = K_i^{-1}$).
 - **Conjecture 6.5**: Are $U_{r,s}(\mathfrak{so}_{2n})$ and $U_{q,q^{-1}}(\mathfrak{so}_{2n})$ non-isomorphic as abstract **associative $\mathbb{C}$-algebras** (forgetting coalgebra, Hopf, and grading structures)?

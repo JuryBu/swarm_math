@@ -2,7 +2,7 @@
 
 ## Problem Resolved
 
-In *Exact penalization of bilevel variational inequality problems via the Auslender gap function* ([arXiv:2612.32369v2](https://arxiv.org/abs/2612.32369v2), Theorem 8, Example 10, and the open problem at the end of Section 5, p. 12), E. M. Kalmoun proved that for a uniformly $\nu$-strongly monotone, $L$-Lipschitz lower-level variational inequality on a bounded polyhedron $Y$ satisfying the global Auslender-gap error bound $G(x,y) \ge \eta \|y - s(x)\|$ ($\kappa = L/\nu$), the local and global minimizers of $f + \mu G$ coincide with those of the bilevel program whenever $\mu\eta \ge C\beta$ with $C = \kappa + \sqrt{\kappa^2 - 1}$ in general and $C = \kappa$ for symmetric Jacobians (where $\kappa$ is sharp). The exact optimal uniform factor $C_*(\kappa)$ without Jacobian symmetry was left open.
+In *On local minimizers of the gap penalty for generalized bilevel programs* ([arXiv:2612.32369v2](https://arxiv.org/abs/2612.32369v2), Theorem 8, Example 10, and the open problem at the end of Section 5, p. 12), E. M. Kalmoun proved that for a uniformly $\nu$-strongly monotone, $L$-Lipschitz lower-level variational inequality on a bounded polyhedron $Y$ satisfying the global Auslender-gap error bound $G(x,y) \ge \eta \|y - s(x)\|$ ($\kappa = L/\nu$), the local and global minimizers of $f + \mu G$ coincide with those of the bilevel program whenever $\mu\eta \ge C\beta$ with $C = \kappa + \sqrt{\kappa^2 - 1}$ in general and $C = \kappa$ for symmetric Jacobians (where $\kappa$ is sharp). The exact optimal uniform factor $C_*(\kappa)$ without Jacobian symmetry was left open.
 
 ## Main Theorem
 
@@ -14,7 +14,7 @@ In *Exact penalization of bilevel variational inequality problems via the Auslen
 
 - **Quantitative Exposed-Face Geometry (Lemma 1)**: While qualitative nondegeneracy $0 \in \operatorname{relint} T$ follows from Ferris–Pang (*SIAM J. Control Optim.* **34**, 1996) via root linearization, the global error bound forces two explicit quantitative margins at the root $s(x)=0$: a tangential relative ball $B_D(0, \eta/L) \subset T = A(0)$ and a normal margin $\langle p, z \rangle \ge \eta \|z_N\|$ for all $z \in Y$.
 - **Active-Face VI Feasible Descent (Lemma 2)**: Solving an auxiliary strongly monotone VI on the active face $A(y)$ yields a feasible direction $d$ controlling all tied active vertices simultaneously, producing the strict uniform slope $-G'(y; d)/\|d\| > \eta/\kappa$ at every infeasible point $y \ne 0$ (via a clean three-branch split on $a = \|y\|$ and $q_D$).
-- Full attribution to Auslender (1976), Marcotte–Dussault (1987, 1989), Marcotte–Zhu (1996), Ferris–Pang (1996), Ye–Zhu–Zhu (1997), Luo–Pang–Ralph–Wu (1996), Scholtes–Stöhr (1999), Dolgopolik (2018), and Kalmoun (`2612.32369v2`) is documented in the manuscript.
+- Full attribution to Auslender (1976), Marcotte–Dussault (1987, 1989), Marcotte–Zhu (1996), Ferris–Pang (1996), Ye–Zhu–Zhu (1997), Luo–Pang–Ralph–Wu (1996), Scholtes–Stöhr (1999), Dolgopolik (2016; arXiv:1802.00404), and Kalmoun (`2612.32369v2`) is documented in the manuscript.
 
 ## Files & Independent Exact Verification
 
