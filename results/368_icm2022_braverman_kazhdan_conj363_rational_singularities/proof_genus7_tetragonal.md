@@ -142,7 +142,7 @@ One may shrink at the generic points in this calculation; the fixed-subline esti
 
 1. A. Braverman and D. Kazhdan, [Automorphic functions on moduli spaces of bundles on curves over local fields: a survey](https://arxiv.org/html/2112.08139v2), Conjecture 3.6.
 2. D. Kazhdan and A. Polishchuk, [Schwartz kappa-densities on the moduli stack of rank 2 bundles near stable bundles](https://arxiv.org/html/2408.10551v3), Conjecture B, Lemmas 4.7, 4.17–4.18, and Theorems 4.20, 4.34.
-3. O. Debarre, *On a conjecture of Kazhdan and Polishchuk*, Bull. Soc. Math. France 153 (2025), 553–566, [arXiv:2411.02069v1](https://arxiv.org/html/2411.02069v1), Theorem 2, Propositions 3 and 4, Lemma 7.
+3. O. Debarre, *On a conjecture of Kazhdan and Polishchuk*, Bull. Soc. Math. France 154 (2026), no. 3, 655–667, DOI 10.24033/bsmf.2928, [arXiv:2411.02069v1](https://arxiv.org/html/2411.02069v1), Theorem 2, Propositions 3 and 4, Lemma 7.
 4. O. Fujino, [Log canonical inversion of adjunction](https://arxiv.org/abs/2308.03498), Theorem 1.1.
 5. L. Ein and M. Mustaţă, [Jet schemes and singularities](https://arxiv.org/html/math/0612862v2), Theorem 8.1.
 6. R. Elkik, [Rationalité des singularités canoniques](https://doi.org/10.1007/BF01393930), Invent. Math. 64 (1981), 1–6.

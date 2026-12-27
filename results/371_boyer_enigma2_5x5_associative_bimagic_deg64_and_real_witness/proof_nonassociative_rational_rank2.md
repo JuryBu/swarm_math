@@ -113,4 +113,4 @@ The rational rank-two route is closed, including unequal singular values and arb
 
 ## Reference
 
-[1] *Win money with magic squares*, Plus Magazine, 4 May 2010, section on the smallest bimagic squares, Main Enigma 2. [Problem statement](https://plus.maths.org/comment/8496).
+[1] C. Boyer, *What are the smallest possible magic squares? Twelve enigmas for the 21st century* (`multimagie.com`, 6 April 2010, Main Enigma #2), [PDF](http://www.multimagie.com/English/MagicSquaresEnigmasE.pdf) and [Smallest bimagic square using distinct integers](http://www.multimagie.com/English/Smallestbi3_7.htm); see also *Win money with magic squares*, Plus Magazine, 4 May 2010, [article](https://plus.maths.org/content/win-money-magic-squares).

@@ -124,7 +124,7 @@ This accounts for movement of the embedded subline separately from the local sec
 
 1. A. Braverman and D. Kazhdan, *Automorphic functions on moduli spaces of bundles on curves over local fields: a survey*, Conjecture 3.6(3), [arXiv:2112.08139v2](https://arxiv.org/pdf/2112.08139v2).
 2. D. Kazhdan and A. Polishchuk, *Schwartz \(\kappa\)-densities on the moduli stack of rank 2 bundles near stable bundles*, Conjecture B and Lemmas 4.7, 4.17–4.18, [arXiv:2408.10551v3](https://arxiv.org/html/2408.10551v3).
-3. O. Debarre, *On a conjecture of Kazhdan and Polishchuk*, Bull. Soc. Math. France 153 (2025), 553–566, Conjecture 1, Theorem 2 and Lemma 7, [arXiv:2411.02069v1](https://arxiv.org/html/2411.02069v1).
+3. O. Debarre, *On a conjecture of Kazhdan and Polishchuk*, Bull. Soc. Math. France 154 (2026), no. 3, 655–667, DOI 10.24033/bsmf.2928, Conjecture 1, Theorem 2 and Lemma 7, [arXiv:2411.02069v1](https://arxiv.org/html/2411.02069v1).
 4. L. Ein and M. Mustaţă, *Jet schemes and singularities*, Theorem 8.1, [arXiv:math/0612862v2](https://arxiv.org/pdf/math/0612862).
 5. O. Fujino, *Log canonical inversion of adjunction*, Theorem 1.1 (including the complex analytic form), [arXiv:2308.03498](https://arxiv.org/html/2308.03498v1).
 6. W. Fulton and R. Lazarsfeld, *On the connectedness of degeneracy loci and special divisors*, Acta Math. 146 (1981), 271–283, introduction (existence theorem of Kempf and Kleiman–Laksov), [authors' copy](https://www.math.stonybrook.edu/~roblaz/Reprints/Fulton.Laz.Conn.Degen.Loci.Spec.Divisors.pdf).

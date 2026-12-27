@@ -1,7 +1,7 @@
 # ICM 2026 Balakrishnan Problem 6.8: Sharp Per-Disk Chabauty-Coleman Bounds on an Explicit Non-Symmetric-Square Surface
 
 ## Target Problem
-- **Source**: Jennifer S. Balakrishnan, *Rational points on curves and surfaces*, *Proceedings of the International Congress of Mathematicians 2026*, SIAM, Theorem 5.1 and Problem 6.8, DOI `10.1137/25M1805011`; primary background in Caro-Pasten (`arXiv:2102.01055`, *Invent. Math.* 234 (2023), 1197-1250, DOI `10.1007/s00222-023-01217-1`) and Balakrishnan-Caro (`arXiv:2501.03483v2`, Section 2 / Observation 2.7).
+- **Source**: Jennifer S. Balakrishnan, *Chabauty and Beyond: Explicit $p$-adic Methods for Rational Points*, *Proceedings of the International Congress of Mathematicians 2026*, SIAM, pp. 321–341, Theorem 5.1 and Problem 6.8, DOI `10.1137/25M1805011`; primary background in Caro-Pasten (`arXiv:2102.01055`, *Invent. Math.* 234 (2023), 1197-1250, DOI `10.1007/s00222-023-01217-1`) and Balakrishnan-Caro (`arXiv:2501.03483v2`, Section 2 / Observation 2.7).
 - **Question**: Is the Caro-Pasten upper bound for $\#Y(\mathbf{Q})$ on a smooth surface of general type $Y$ inside an abelian threefold $A/\mathbf{Q}$ of Mordell-Weil rank $\le 1$ (with no elliptic curves in $Y_{\overline{\mathbf{F}}_p}$), *or a refinement thereof*, sharp for surfaces not arising as images of symmetric squares $C^{(2)}$ of curves?
 
 ## Main Results

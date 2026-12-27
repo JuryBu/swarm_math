@@ -131,7 +131,7 @@ Identity (1) relies on the unweighted Euclidean turning angle $\Theta$ on the ca
 
 ## References
 
-1. N. Fechtor-Pradines, *Bisection envelopes*, Involve **8** (2015), 307–325, especially Proposition 2.5 and Theorem 1. [DOI](https://doi.org/10.2140/involve.2015.8.307).
+1. N. Fechtor-Pradines, *Bisection envelopes*, Involve **8** (2015), 307–328, especially Proposition 2.5 and Theorem 1. [DOI](https://doi.org/10.2140/involve.2015.8.307).
 2. M. Gage and R. S. Hamilton, *The heat equation shrinking convex plane curves*, J. Differential Geom. **23** (1986), 69–96. [DOI](https://doi.org/10.4310/jdg/1214439902).
-3. B. Hu, *Half-Plane Depth of Extinction Points in Convex Planar Curve Flows*, [arXiv:2612.40253v1](https://arxiv.org/html/2612.40253v1) (2026), Theorem 1.2, Conjecture 1.5, and Corollary 7.2.
+3. B. Hu, *Half-Plane Depth of Extinction Points in Convex Planar Curve Flows*, [arXiv:2612.40253v1](https://arxiv.org/abs/2612.40253v1) (2026), Theorem 1.2, Conjecture 1.5, and Corollary 7.2.
 4. N. Chevallier, A. Fruchard, and C. Vîlcu, *Envelopes of $\alpha$-sections*, [arXiv:1509.02084](https://arxiv.org/abs/1509.02084) (2015).

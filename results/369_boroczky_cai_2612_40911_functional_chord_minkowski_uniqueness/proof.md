@@ -272,7 +272,7 @@ A different obstruction concerns **levelwise** Firey addition, not every constru
 1. Károly J. Böröczky and Xiaxing Cai, *Functional Chord Measures and Their Minkowski Problems*, [arXiv:2612.40911v1](https://arxiv.org/abs/2612.40911v1).
 2. Yude Liu, Xinbao Lu and Qiang Sun, *Brunn--Minkowski inequalities for chord integrals and fractional perimeters*, [arXiv:2611.36482v1](https://arxiv.org/abs/2611.36482v1).
 3. L. Rotem, *The anisotropic total variation and surface area measures*, Corollary 3.3. [arXiv:2206.13146](https://arxiv.org/abs/2206.13146).
-4. T. Falah and L. Rotem, *On the functional Minkowski problem*, Calc. Var. Partial Differential Equations (2026), DOI [10.1007/s00526-026-03253-0](https://doi.org/10.1007/s00526-026-03253-0), Theorem 1.5. [arXiv:2502.16929](https://arxiv.org/abs/2502.16929).
+4. T. Falah and L. Rotem, *On the functional Minkowski problem*, Calc. Var. Partial Differential Equations **65** (2026), DOI [10.1007/s00526-026-03253-0](https://doi.org/10.1007/s00526-026-03253-0), Theorem 1.5. [arXiv:2502.16929](https://arxiv.org/abs/2502.16929).
 5. S. G. Bobkov, A. Colesanti and I. Fragalà, *Quermassintegrals of quasi-concave functions and generalized Prékopa--Leindler inequalities*, Manuscripta Math. **143** (2014), 131--169, Theorem 4.2 and Remark 4.3. [arXiv:1210.6364](https://arxiv.org/abs/1210.6364).
 6. N. Fang, D. Ye and Z. Zhang, *The first variation of the nonlocal energy of log-concave functions and its Minkowski problem*, Proposition 5.3, Corollary 5.4 (5.5), and Theorem 1.2. [arXiv:2612.30776v1](https://arxiv.org/abs/2612.30776v1).
 7. Haizhong Li, Yao Wan and Yijia Zhang, *Brunn--Minkowski inequalities for chord integrals*, Theorem 1.6 and Section 5.2. [arXiv:2611.34385v2](https://arxiv.org/abs/2611.34385v2).
