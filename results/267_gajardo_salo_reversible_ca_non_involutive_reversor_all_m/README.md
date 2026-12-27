@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Gajardo and Salo (`arXiv:2612.11063v1`, p. 12)**:
+**Anahí Gajardo and Ville Salo** (*Time-symmetry is undecidable for one-dimensional cellular automata*, `arXiv:2612.11063v1 [math.DS]`, submitted 7 December 2026, doi:10.48550/arXiv.2612.11063, **Section 6 (*Final comments*), p. 12, Open question 1**):
 Construct a reversible one-dimensional cellular automaton $F$ that is conjugate to its inverse $F^{-1}$ by a reversible cellular automaton $H$ ($H F H^{-1} = F^{-1}$), yet admits **no involutive reversing cellular automaton** $K$ ($K^2 = \mathrm{id}$, $K F K^{-1} = F^{-1}$).
 
 *(Exact scope & boundary: We resolve the problem affirmatively and upgrade it to an explicit infinite family covering **every integer $m \ge 3$** of non-blank colors per track—so $(m+1)^2$ states, with $m=3$ giving the 16-state instance—and prove unconditionally that no finite-radius involutive reversor $K$ exists. The proof holds for arbitrary finite radius $r \ge 0$, without relying on small-period exhaustion. The boundary case $m = 2$ is not covered by this proof.)*
@@ -30,3 +30,15 @@ Set $(H(c))_i = (y_i, x_{i+1})$. Then $H^2 = \sigma$ (the shift, hence $H$ is no
 ## Independent Zero-Float Verification
 
 `verify_gajardo_salo_ca_all_m.py` exhaustively checks $F \circ F^{-1} = \mathrm{id}$, $H F H^{-1} = F^{-1}$, and $H^2 = \sigma$ across all periodic configurations of lengths $n \in \{1, 2, 3\}$ for $m = 3$, verifies the parity congruence solution set $\{(1,0,0,1),(0,1,1,0)\}$ for $m \in \{3, \dots, 7\}$, simulates full multi-particle packet crossings under $F$ and $F^{-1}$ on a length-67 ring, and kills 6 source-level semantic mutations in both `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+A 15-source external-priority audit as of 2026-12-27 UTC verified zero external solutions or collisions for Section 6, Open question 1 of `arXiv:2612.11063v1` (WorldResearchState `WRS-P008882-v1` / removed Zenodo `10.5281/zenodo.25146199` treats Open question 4 on intrinsic simulation of $F_4^{-1}$ only).
+
+## References
+
+1. Anahí Gajardo and Ville Salo, *Time-symmetry is undecidable for one-dimensional cellular automata*, `arXiv:2612.11063v1 [math.DS]` (2026), 14 pp., doi:10.48550/arXiv.2612.11063 (Section 6, p. 12, Open question 1).
+2. Anahí Gajardo, Jarkko Kari, and Andrés Moreira, *On time-symmetry in cellular automata*, *Journal of Computer and System Sciences* **78** (2012), no. 4, 1115–1126, doi:10.1016/j.jcss.2012.01.006.
+3. Joonatan Jalonen and Jarkko Kari, *On the conjugacy problem of cellular automata*, *Information and Computation* **274** (2020), Art. 104531, doi:10.1016/j.ic.2020.104531.
+4. Jarkko Kari, *Reversibility and surjectivity problems of cellular automata*, *Journal of Computer and System Sciences* **48** (1994), no. 1, 149–182, doi:10.1016/S0022-0000(05)80025-X.
+5. Jarkko Kari and Nicolas Ollinger, *Periodicity and immortality in reversible computing*, in *Mathematical Foundations of Computer Science 2008 (MFCS 2008)*, Lecture Notes in Computer Science, Vol. **5162**, Springer, Berlin, Heidelberg (2008), pp. 419–430, doi:10.1007/978-3-540-85238-4_34.

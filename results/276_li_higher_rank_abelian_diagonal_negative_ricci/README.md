@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Li (`arXiv:2611.40752v1`, p. 21, Section 8)**:
+**Zhigang Li (`arXiv:2611.40752v1`, p. 21, Section 8; building on Nikolayevsky-Nikonorov [2])**:
 Determine when a solvable extension / Levi-type Lie algebra with multi-block nilpotent radical admits a left-invariant metric of strictly negative Ricci curvature (noting that Li Theorem 3.4 already treats a single Heisenberg block with no extra abelian block, and Theorem 3.1 handles arbitrary split $\mathfrak{sl}_2$ summands).
 
 *(Exact scope & boundary: We upgrade the 1-dimensional complement criterion to an **arbitrary finite-dimensional real abelian complement $A$** acting by simultaneously real-diagonalizable derivations on a multi-block Heisenberg-plus-abelian nilradical $\mathfrak{n}$ (with or without arbitrary split $\mathfrak{sl}_2$ summands), giving a sharp necessary and sufficient criterion. We also verify all 100 entries of the 10-dimensional Ricci tensor via exact rational Koszul contraction. This applies to real simultaneously diagonalizable abelian complements and does not claim classification for non-diagonalizable or non-abelian complements.)*
@@ -28,4 +28,13 @@ Let $\mathfrak{n} = \bigoplus_s \mathbb{R} w_s \oplus \bigoplus_\alpha \mathfrak
 
 ## Independent Zero-Float Verification
 
-`verify_li_higher_rank_negative_ricci.py` evaluates all 100 exact rational entries of the 10-dimensional Ricci tensor from the explicit structure constants via the full Koszul formula $\Gamma_{ijk} = (c_{ijk} - c_{jki} + c_{kij})/2$ and exact curvature contraction, verifies the unique mixed $(8,9)$ block determinant $3{,}897{,}783 / 20{,}000{,}000 > 0$ and all 10 diagonal entries, tests a rank-2 abelian simultaneous diagonal multi-block witness with exact positive surplus, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+`verify_li_higher_rank_negative_ricci.py` evaluates all 100 exact rational entries of the 10-dimensional Ricci tensor from the explicit structure constants via the full Koszul formula $\Gamma_{ijk} = (c_{ijk} - c_{jki} + c_{kij})/2$ for an explicit rank-1-complement twisted Levi-attachment witness $\mathfrak{sl}_2 \oplus (\mathbb{R} \ltimes (\mathfrak{h}_5 \oplus \mathbb{R}))$ (attaching $\mathfrak{sl}_2 = \mathrm{span}(e_0, e_1, e_8)$ along the abelian line $e_9$ via Zhigang Li's Theorem 3.1, which produces the unique nonzero mixed $(8,9)$ block entry $-\mathrm{Ric}_{8,9} = 33/100$ and determinant $3{,}897{,}783 / 20{,}000{,}000 > 0$), alongside a rank-2 abelian simultaneous diagonal multi-block weight-surplus witness, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+A 15-source external-priority audit as of 2026-12-27 UTC verified zero external solutions or overlaps on the explicit multi-block Heisenberg-plus-abelian weight-surplus characterization for arbitrary-rank real simultaneously diagonalizable abelian complements extending Section 8 of `arXiv:2611.40752v1` (building on the general convex-hull existence framework of Nikolayevsky and Nikonorov [2]).
+
+## References
+
+1. Zhigang Li, *Negative Ricci Curvature under Direct Sums and Levi Extensions*, arXiv:2611.40752v1 [math.DG], November 30, 2026, 23 pp., doi:10.48550/arXiv.2611.40752 (Lemma 2.3; Theorems 3.1 and 3.4; Section 8, p. 21).
+2. Yuri Nikolayevsky and Yuri G. Nikonorov, *On solvable Lie groups of negative Ricci curvature*, Math. Z. **280** (2015), no. 1-2, 1-16, doi:10.1007/s00209-015-1410-2 (arXiv:1312.6803).

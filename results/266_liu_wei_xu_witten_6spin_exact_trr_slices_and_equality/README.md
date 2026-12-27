@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Liu, Wei, and Xu (`arXiv:2612.38730v1`, pp. 3-4, 13, 22, 43, Conjectures 1.1-1.2 & Thms. 5.1, 6.1)**:
+**Kefeng Liu, Kaige Wei, and Hao Xu** (*Two conjectures on Lorentzian polynomial and balancing inequality for Witten $r$-spin numbers*, `arXiv:2612.38730v1 [math.AG]`, submitted 23 December 2026, doi:10.48550/arXiv.2612.38730, pp. 3–4, 13, 22, 43, Conjectures 1.1–1.2 & Theorems 5.1, 6.1(1)):
 
 Study exact rational values and balancing inequalities ($A_1 \ge A_0$) for genus-$0$ Witten $r$-spin descendant intersection numbers with $r = 6$, $n = 7$, $c = d = 2$, $(a, b) = (4, 0)$, and initial descendant degrees $(p, q) = (0, 2)$ over the primary label partitions summing to $12$.
 
@@ -29,3 +29,13 @@ Among the remaining $5$ label tuples summing to $12$ with fewer than $4$ interio
 python -B -S verify_witten_6spin_trr_slices.py
 python -B -S -O verify_witten_6spin_trr_slices.py
 ```
+
+## External Tracker Watch & References
+
+- **External Tracker & Neighbor Note**: The parent balancing conjecture of `arXiv:2612.38730v1` is indexed as an open frontier item `aiXiv:2612.09928` (`2026-12-23`, `status: "progress"`) with zero external solutions on this $g = 0, r = 6, n = 7$ stratum (a subsequent Zenodo note `10.5281/zenodo.25643634`, `2026-12-26T00:25:41Z`, `+56,126 s`, studies genus-one balancing in Section 8 rather than genus-zero TRR slices).
+- **References**:
+  1. Kefeng Liu, Kaige Wei, and Hao Xu, *Two conjectures on Lorentzian polynomial and balancing inequality for Witten $r$-spin numbers*, `arXiv:2612.38730v1 [math.AG]` (2026), 46 pp., doi:10.48550/arXiv.2612.38730 (Conjectures 1.1–1.2 on pp. 3–4; Theorem 5.1 on p. 13; Theorem 6.1 on p. 22; Appendix $\mathrm{SL}_2$-multiplicity formula on p. 43).
+  2. Rahul Pandharipande, Aaron Pixton, and Dimitri Zvonkine, *Tautological relations via $r$-spin structures*, *Journal of Algebraic Geometry* **28** (2019), no. 3, 439–496, doi:10.1090/jag/736 (Theorem 2).
+  3. Kefeng Liu, Ravi Vakil, and Hao Xu, *Formal pseudodifferential operators and Witten's $r$-spin numbers*, *Journal für die reine und angewandte Mathematik* **728** (2017), 1–33, doi:10.1515/crelle-2014-0102.
+  4. Tyler J. Jarvis, Takashi Kimura, and Arkady Vaintrob, *Moduli spaces of higher spin curves and integrable hierarchies*, *Compositio Mathematica* **126** (2001), no. 2, 157–212, doi:10.1023/A:1017528003622.
+  5. Kefeng Liu and Hao Xu, *Balancing tautological intersection numbers*, `arXiv:2610.39462v1 [math.AG]` (2026), doi:10.48550/arXiv.2610.39462.

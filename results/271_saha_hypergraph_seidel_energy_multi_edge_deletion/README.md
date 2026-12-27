@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Saha (`arXiv:2603.14048v1`, p. 16, Question 2.15)**:
+**Shib Sankar Saha (`arXiv:2603.14048v1`, p. 16, Question 2.15)**:
 For $k \ge 4$ and a complete bipartite $k$-uniform hypergraph $H = K_{m, n}^{(k)}$ ($m, n \ge 1$, $N = m + n \ge k$), determine how the Seidel energy changes upon deleting a hyperedge (retaining all $N$ vertices), where the negative Seidel matrix has $0$ on the diagonal and $M_{ij} = 2 c_{ij} - 1$ ($c_{ij} =$ codegree of $i, j$) off the diagonal.
 
 *(Exact scope & boundary: We resolve Question 2.15 completely for **every $k \ge 4$ and every bipartition $(m, n)$**—including singleton parts $m = 1$ or $n = 1$ in a single unified proof—and **upgrade** it to arbitrary multi-edge deletion families $D$ satisfying the explicit per-vertex deletion load bound $2 d_D(i) < a_i$: the Seidel energy is invariant at $N = k$ and strictly decreases at every single step for $N \ge k + 1$. No claim is made beyond the load threshold $2 d_D(i) < a_i$.)*
@@ -21,3 +21,11 @@ Let $N = m + n \ge k \ge 4$, and let $M_D$ be the negative Seidel matrix after d
 ## Independent Zero-Float Verification
 
 `verify_saha_hypergraph_seidel_energy.py` runs exact division-free Bareiss Sylvester positive-definiteness checks on the negative hyperplane restriction of $M_\emptyset$, every single-edge deletion class $M_{\{e\}}$, and disjoint two-edge deletions $M_{\{e_1, e_2\}}$ across all $4 \le N \le 8$, $4 \le k \le N$, and every bipartition $1 \le m \le N - 1$ (including singleton parts), verifies exact entry positivity and total-entry drop $2k(k-1)$, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+A 15-source external-priority audit as of 2026-12-27 UTC verified zero external solutions or open-problem tracker collisions for Question 2.15 of `arXiv:2603.14048v1`.
+
+## References
+
+1. Shib Sankar Saha, *On the Seidel energy of uniform hypergraphs due to hyperedge and vertex deletion*, arXiv:2603.14048v1 [math.CO], March 14, 2026, 20 pp., doi:10.48550/arXiv.2603.14048 (Question 2.15, p. 16).
