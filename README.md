@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (459 Entries)
+## Complete Catalog (460 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -497,6 +497,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 457 | [457_zhou_2610_10602_nonlinear_rfm_arbitrary_amplitude_goe_equivalence](results/457_zhou_2610_10602_nonlinear_rfm_arbitrary_amplitude_goe_equivalence/README.md) | A Global Jacobi Criterion for Periodically Driven Nonlinear Exclusion Chains (`arXiv:2610.10602v1`) | 2 Independent Zero-Float Verifiers |
 | 458 | [458_chen_yang_2510_11865_general_hypersurface_low_degree_planarity](results/458_chen_yang_2510_11865_general_hypersurface_low_degree_planarity/README.md) | Plane Projections and Low-Degree Curves on General Complex Hypersurfaces (`arXiv:2510.11865v2`) | 2 Independent Zero-Float Verifiers |
 | 459 | [459_caldera_gonzalez_2610_32432_l_tauberian_equi_integrable_ultrapower_bidual](results/459_caldera_gonzalez_2610_32432_l_tauberian_equi_integrable_ultrapower_bidual/README.md) | Equi-Integrability in Ultrapowers and Under the Second Adjoint (`arXiv:2610.32432v1`) | 2 Independent Zero-Float Verifiers |
+| 460 | [460_dudek_tralle_2607_17210_compact_homogeneous_weyl_null_pencil](results/460_dudek_tralle_2607_17210_compact_homogeneous_weyl_null_pencil/README.md) | A Null Pencil for Compact Homogeneous Weyl Geometry and Resolution of the Globally Homogeneous Existence Question (`arXiv:2607.17210v2`) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
