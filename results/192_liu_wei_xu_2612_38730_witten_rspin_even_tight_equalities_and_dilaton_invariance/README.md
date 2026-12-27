@@ -17,3 +17,11 @@ In **Kefeng Liu, Kaige Wei, and Hao Xu**, *Two conjectures on Lorentzian polynom
 ## Verification
 
 Run `python -B -S verify_witten_rspin_tight_equalities.py` and `python -B -S -O verify_witten_rspin_tight_equalities.py` (standard library only, exact rational $\mathfrak{sl}_2$ multiplicity and direct subset-TRR cross-checks including dilaton insertion, 11 physical source-level mutations verified and rejected in both modes).
+
+## Subsequent Related Work & References
+
+- Subsequent to this commit (`2026-12-25T04:09:13Z`), **Henry Chan Jung** (`2026-12-26T00:25:41Z`, https://doi.org/10.5281/zenodo.25643634) studied the genus-one primary-background balancing inequality up to spin-label gap $a - b \le 4$, and **Zackary Loevseth** (`2026-12-27T18:09:37Z`, `hexagon:2612.09514`) gave a computer-assisted certificate proof of genus-zero balancing at fixed order $r = 6$ together with an odd-$d$ all-ones equality family $P = \tau_{0,1}^{6d}$ at $r = 6$.
+
+1. Kefeng Liu, Kaige Wei, and Hao Xu, *Two conjectures on Lorentzian polynomial and balancing inequality for Witten $r$-spin numbers*, `arXiv:2612.38730v1`, December 23, 2026. https://arxiv.org/abs/2612.38730v1
+2. Henry Chan Jung, *How far does the genus-one balancing inequality for Witten $r$-spin numbers reach?*, Zenodo preprint, December 26, 2026. https://doi.org/10.5281/zenodo.25643634
+3. Zackary Loevseth, *Balancing genus-zero Witten 6-spin descendant numbers*, HexagonMath `hexagon:2612.09514`, December 27, 2026. https://hexagonmath.org/abs/2612.09514

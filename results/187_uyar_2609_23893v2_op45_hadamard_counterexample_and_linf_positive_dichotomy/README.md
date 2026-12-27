@@ -19,3 +19,9 @@ We resolve Open Problem 4.5 in the **negative** in general (even when $\mathcal{
 ## Verification
 
 Run `python -B -S verify_uyar_2609_23893v2_op45.py` and `python -B -S -O verify_uyar_2609_23893v2_op45.py` (standard library only, exact rational arithmetic, 8 physical source-level mutations verified and rejected in both modes).
+
+## Verification Scope & References
+
+- **Verification Scope**: `verify_uyar_2609_23893v2_op45.py` verifies the finite-block rational arithmetic of the Sylvester--Hadamard counterexample (orthogonality, Riesz--Kantorovich row envelope, squared-norm divergence, and non-preservation of finite joins by $\|\cdot\|_2$); the infinite-dimensional order-boundedness step and the positive sequential dichotomy into $\ell^\infty(I)$ are proved analytically above. (In `arXiv:2609.23893v2`, $\operatorname{IS}(X)$, $\operatorname{IS}_o(Y)$, and $\mathcal{I}_Y$ are defined in Section 1, Definition 1.2, p. 3, and $\mathcal{FG}\sigma$-order continuity in Section 2, Definition 2.1, p. 5.)
+
+1. Ayse Uyar, *A General Framework for Operator Continuity between Riesz Spaces*, `arXiv:2609.23893v2`, December 23, 2026 (v1 September 20, 2026). https://arxiv.org/abs/2609.23893v2

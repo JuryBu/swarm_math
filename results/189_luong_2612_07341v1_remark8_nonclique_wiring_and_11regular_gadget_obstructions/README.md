@@ -19,3 +19,15 @@ We establish three exact structural results (explicitly leaving the global exist
 ## Verification
 
 Run `python -B -S verify_luong_2612_07341v1_remark8.py` and `python -B -S -O verify_luong_2612_07341v1_remark8.py` (standard library only, exact bitmask and integer verification, 15 physical source-level mutations verified and rejected in both modes).
+
+## Priority & Attribution Note
+
+- **Identifier Disambiguation (HexagonMath vs. arXiv)**: The source preprint for this note is **HexagonMath `hexagon:2612.07341v1`** (published December 24, 2026; updated to `hexagon:2612.07341v2` on December 26, 2026 solely to add a contact email) and **Palomar `PALOMAR-2026-12-24-000107`**, **not** `arXiv:2612.07341v1` (which is an unrelated fluid-dynamics paper on drop friction).
+- **Companion Lean 4 Formalization Scope**: In the companion repository (`luong-anh/linial-counterexamples`, `LinialCounterexamples/Structural/Wiring.lean`), the block-wiring formalization generalizes Lemma 2 (p. 2) from $p \in \{2, 3\}$ to $p \ge 1$ portals while retaining the `portal_clique` hypothesis on $B[P]$; Claim 1 above removes the clique hypothesis on $B[P]$ entirely.
+- **Subsequent Resolution of Global 11-Regular Existence**: After this result was committed (`2026-12-25T03:33:54Z`), leaving global $11$-regular counterexample existence open while excluding all $t = 4$, $w \le 16$ rooted gadgets and local edge deletions on the $20$-vertex Section 5.2 gadget, **Hanyong Wang** (`2026-12-25T09:07:51Z`, https://doi.org/10.5281/zenodo.25625535) constructed connected simple $11$-regular counterexamples on $182h + 38$ vertices with maximum leaf number $135h + 30$ (limiting leaf ratio $135/182 < 3/4$) by bridge-joining complete graphs to a $19$-vertex rooted gadget ($w = 19 > 16$, consistent with Claim 2 and Claim 3 above). Independently, **YuWen Li** (`2026-12-26T14:23:32Z`, `hexagon:2612.08427v1`) constructed $\delta = 8$ counterexamples.
+
+## References
+
+1. Anh Luong (sponsor; `no-human-author-claimed`), *Explicit Counterexamples to Linial's Conjecture for All $\delta \ge 9$*, HexagonMath `hexagon:2612.07341v1` (December 24, 2026; `v2` December 26, 2026), https://hexagonmath.org/abs/2612.07341v2; Palomar Registry `PALOMAR-2026-12-24-000107`, https://palomar-registry.org/entry?id=PALOMAR-2026-12-24-000107&version=1; companion repository: https://github.com/luong-anh/linial-counterexamples
+2. Hanyong Wang, *Few leaves in spanning trees of 11-regular graphs*, Zenodo preprint, December 25, 2026 (`2026-12-25T09:07:51Z`). https://doi.org/10.5281/zenodo.25625535
+3. YuWen Li, *Counterexamples to Linial's Conjecture for Minimum Degree 8*, HexagonMath `hexagon:2612.08427v1`, December 26, 2026. https://hexagonmath.org/abs/2612.08427v1

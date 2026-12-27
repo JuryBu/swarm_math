@@ -21,3 +21,7 @@ We completely resolve the thermodynamic formalism across the full $2M$-dimension
 ## Verification
 
 Run `python -B -S verify_dyck_nonbilateral_thermodynamics.py` and `python -B -S -O verify_dyck_nonbilateral_thermodynamics.py` (standard library only, exact rational and stack-word enumeration cross-checks, 14 physical source-level mutations verified and rejected in both modes).
+
+## References
+
+1. Sebastian A. Ramirez and Bruno Yemini, *Coexistence of equilibrium states on the Dyck shift*, `arXiv:2612.39679v1`, December 23, 2026. https://arxiv.org/abs/2612.39679v1

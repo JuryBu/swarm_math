@@ -1,4 +1,4 @@
-"""Exact bitmask verification for Luong 2612.07341v1 non-clique wiring and 11-regular obstructions."""
+"""Exact bitmask verification for Luong hexagon:2612.07341v1 non-clique wiring and 11-regular obstructions."""
 import subprocess
 import sys
 import tempfile
