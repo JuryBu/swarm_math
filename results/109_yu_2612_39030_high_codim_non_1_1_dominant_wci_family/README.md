@@ -4,9 +4,7 @@
 
 **Puyang Yu (`arXiv:2612.39030v1`, Dec 2026)** (*Effective non-vanishing for quasi-smooth weighted complete intersections*, Section 1 and Section 3):
 
-For a numerical pair $(d; a)$ of codimension $c \ge 1$ with weights $a = (a_0, \dots, a_n)$ ($a_i > 1$, $n \ge c$) and degrees $d = (d_1, \dots, d_c)$ ($d_j > 1$, $d_j \neq a_i$ for all $i, j$), $(d; a)$ is called **$h$-regular** ($h \in \mathbb{Z}_{>0}$) if for every integer $q > 1$ with $q \nmid h$,
-$$\#\{j : q \mid d_j\} \ge \#\{i : q \mid a_i\}.$$
-The condition `(1.1)` in Yu's paper requires a base-semigroup divisibility property satisfied when $2 \in \langle a \rangle$ (more generally, compatibility of the merged degree-weight semigroup $\langle a, d \rangle$ with $\langle a \rangle$). Letting $F(S)$ denote the Frobenius number of a numerical semigroup $S$ with $\gcd(S) = 1$, Yu establishes effective non-vanishing bounds governed by the merged semigroup Frobenius number $F(a, d) := F(\langle a_0, \dots, a_n, d_1, \dots, d_c \rangle)$ versus the pure weight semigroup Frobenius number $F(a) := F(\langle a_0, \dots, a_n \rangle)$ and amplitude $\delta(d; a) = \sum_j d_j - \sum_i a_i$.
+For positive integer tuples $a = (a_0, \dots, a_n)$ and $d = (d_1, \dots, d_c)$ ($c \ge 1$), `Definition 2.2` (p. 4) of Yu `[1]` calls $(d; a)$ **$h$-regular** ($h \ge 1$) if $\#\{j : q \mid d_j\} \ge \#\{i : q \mid a_i\}$ for every integer $q > 1$ with $q \nmid h$. Assuming $n \ge c$, $a_i \nmid h$, and condition `(1.1)` ($d_j \in \langle a_0, \dots, a_n \rangle$ for all $1 \le j \le c$, p. 3), `Theorem 1.3` proves $\delta(d; a) := \sum_j d_j - \sum_i a_i \ge F^h(a)$, while `Proposition 3.2` (p. 5) gives $\delta(d; a) \ge F(a, d) := F(\langle a_0, \dots, a_n, d_1, \dots, d_c \rangle)$ for $1$-regular pairs with $a_i, d_j > 1$ without assuming `(1.1)`. Here $d_j \neq a_i$ is additionally imposed for well-formedness.
 
 ---
 
@@ -30,7 +28,7 @@ Through independent zero-shared cold auditing, we establish an explicit, collisi
         $$\langle a \rangle = \langle 6, 7, 10, 15 \rangle \implies F(a) = 11.$$
       - Because $d_1 = 2$ and $a_3 = 7$ generate $\langle 2, 7 \rangle$ (whose Frobenius number is $2 \cdot 7 - 2 - 7 = 5$, gaps $\{1, 3, 5\}$) and every other generator in $a \cup d$ is either even or $\ge 7$, adjoining all other weights and degrees leaves the merged semigroup unchanged:
         $$\langle a, d \rangle = \langle 2, 7 \rangle \implies F(a, d) = 5.$$
-   4. **Honest Scope Clarification**: The amplitude is $\delta(d; a) = 474 + \sum_{t=1}^{c-3} a_{3+t} \gg 11 = F(a)$. Thus this family is an unconditional $1$-regular non-`(1.1)` semigroup-separation family dominating Yu's merged lower bound $F(a, d) = 5$ against $F(a) = 11$, and is **not** a counterexample to the Passantino–Sano–Tasaka (PST) bound $\delta(d; a) \ge F(a)$.
+   4. **Honest Scope Clarification**: The amplitude is $\delta(d; a) = 474 + \sum_{t=1}^{c-3} a_{3+t} \gg 11 = F(a)$. Thus this family is an unconditional $1$-regular non-`(1.1)` semigroup-separation family dominating Yu's merged lower bound $F(a, d) = 5$ against $F(a) = 11$, and is **not** a counterexample to the Pizzato-Sano-Tasin `[2, Conjecture 4.8]` / Passantino `[6, Conjecture 3.6]` bound $\delta(d; a) \ge F(a)$ (see companion directories `Dir 151` and `Dir 161` for single-defect and coprime-tree positive cases without `(1.1)`).
 
 2. **Theorem 2 (Exact Diagnosis of the Six Unguarded Small-Index Collisions)**:
    In the unguarded arithmetic progression $a_j = 6k + 2i + 3$, $d_j = 2a_j$ ($k, i \ge 0$), six small indices break either $d_j \neq a_i$, distinctness, or Frobenius invariance:
@@ -57,3 +55,12 @@ python -B -S -O verify_yu_2612_39030_wci_dominant_family.py
 Verified on native Windows Python 3.9 (`PYTHONUTF8=0`, `-B -S` and `-B -S -O` byte-identical stdout):
 - Exhaustive verification across codimensions $c = 4, 5, \dots, 20$ ($17$ codimensions) of weight/degree distinctness, $d_j \neq a_i$, exact $1$-regularity for every $2 \le q \le \max(d)$, $2 \notin \langle a \rangle$, exact Frobenius numbers $F(a) = 11$ and $F(a, d) = 5$ via exact DP reachability, and exact amplitude $\delta(d; a) = 474 + \sum a_{3+t}$.
 - Explicit negative-control verification of all $6$ unguarded collisions $a_j \in \{3, 5, 7, 11, 15, 45\}$ and the $h \in \{90, 420\}$ failure.
+
+## References
+
+1. Puyang Yu, *Effective non-vanishing for quasi-smooth weighted complete intersections*, `arXiv:2612.39030v1` [math.AG], 23 December 2026, 12 pp. (`Theorem 1.3` & Eq. `(1.1)`, p. 3; `Definition 2.2`, p. 4; `Proposition 3.2`, p. 5).
+2. Marco Pizzato, Taro Sano, and Luca Tasin, *Effective nonvanishing for Fano weighted complete intersections*, Algebra & Number Theory **11** (2017), no. 10, 2369-2395, DOI: `10.2140/ant.2017.11.2369`.
+3. Chen Jiang and Puyang Yu, *Effective nonvanishing for weighted complete intersections of codimension two*, Kyoto Journal of Mathematics **66** (2026), no. 4, 887-901, DOI: `10.1215/21562261-2024-0071`.
+4. F. Ambro, *Ladders on Fano varieties*, Journal of Mathematical Sciences **94** (1999), no. 1, 1126-1135, DOI: `10.1007/BF02367253`.
+5. Yujiro Kawamata, *On effective non-vanishing and base-point-freeness*, Asian Journal of Mathematics **4** (2000), no. 1, 173-182, DOI: `10.4310/AJM.2000.v4.n1.a11`.
+6. Andrea Passantino, *Effective non-vanishing for weighted complete intersections of low codimension*, `arXiv:2501.13267` [math.AG], 2025.

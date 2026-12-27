@@ -1,10 +1,10 @@
 # Exact Dihedral Burnside Enumeration and Sharp $\Theta(n^{-1} 2^n)$ Exponential Refinement for True-Twin Blowups of $C_{4s}(1, s, 2s)$ (`arXiv:2612.39649v1`, Remark 5.5)
 
+> **PRIORITY & EXTERNAL PREEMPTION NOTICE (`PREEMPTED`, `-35,400 s` / `-9h 50m`)**: Prior to this directory's initial commit (`f6579a9cd37e`, `2026-12-24T20:59:17Z`), `Remark 5.5` of `arXiv:2612.39649v1` was independently resolved and strictly generalized by **Lluis Eriksson**, *Exponential Separation of Shellable and Vertex Decomposable Independence Complexes via True-Twin Quotient Rigidity*, AIRR Working Paper `ARR-2026-73B178H9JM9ADS2B` v1 (deposit recorded `2026-12-24T11:09:17Z`, 12 pp., `https://airr.science/papers/ARR-2026-73B178H9JM9ADS2B/`), proving true-twin quotient rigidity, $\operatorname{Aut}(G_s) = D_{4s}$ for all $s \ge 3$, the all-parity bracelet formula $O(s, n)$ (including the exact $n = 32$ count `13,096,577`), and the explicit two-term asymptotic $M(n) = 2^{n-3}/n + (1 + O(1/n)) 2^{\lfloor n/2 \rfloor - 2}$. Full priority belongs to Eriksson; this note is retained for archival reproducibility.
+
 ## Target Problem & Exact Scope
 
-**Lim, Potts-Rubin, and Van Tuyl (`arXiv:2612.39649v1`, Dec 2026)** (Section 5 `Remark 5.5`):
-
-For $s \ge 4$, let $G_s = C_{4s}(1, s, 2s)$ be the circulant graph on $\mathbb{Z}_{4s}$ with connection set $\{\pm 1, \pm s, 2s\}$, and for any positive integer vector $\mathbf{t} \in \mathbb{Z}_{\ge 1}^{4s}$ with $\sum_v t_v = n$, let $G_s^{\mathbf{t}}$ denote the clique blowup replacing each vertex $v$ by a clique $K_{t_v}$. Remark 5.5 seeks an unconditional exponential lower bound on the number of pairwise non-isomorphic $n$-vertex connected blowups $G_s^{\mathbf{t}}$ (improving previous sub-exponential $\exp(\Theta(\sqrt{n}))$ bounds to $\Omega(n^{-3/2} 2^n)$).
+**Jounglag Lim, Henry Potts-Rubin, and Adam Van Tuyl**, *An infinite family of shellable independence complexes that are not vertex decomposable* (`arXiv:2612.39649v1`, 23 December 2026, Section 5, `Theorem 5.4` & `Remark 5.5`, pp. 19-20): `Theorem 5.4` establishes $\mathrm{sh}(n) - \mathrm{vd}(n) \ge p(4\lfloor n/8 \rfloor) = \exp(\Theta(\sqrt{n}))$ for $n \ge 32$, and `Remark 5.5` asks how to certify non-isomorphism across clique expansions $G_s^{\mathbf{t}}$ of distinct circulants $G_s = C_{4s}(1, s, 2s)$ ($s \ge 4$) to sharpen this lower bound to $\Omega(n^{-3/2} 2^n)$.
 
 ---
 
@@ -19,7 +19,7 @@ For $s \ge 4$, let $G_s = C_{4s}(1, s, 2s)$ be the circulant graph on $\mathbb{Z
 2. **Theorem 2 (Exact Dihedral Burnside Closed Form & Sharp $\Theta(n^{-1} 2^n)$ Exponential Refinement)**:
    - For every even order $n = 2q$ and every $4 \le s \le \lfloor q / 2 \rfloor$, summing fixed-composition counts over all $4s$ rotations and $4s$ reflections of $D_{4s}$ yields the exact, approximation-free non-isomorphic blowup count:
      $$N(2q, 4s) = \frac{1}{8s}\left(\sum_{k \mid \gcd(4s, 2q)} \varphi(k)\binom{2q/k - 1}{4s/k - 1} + 4s\binom{q}{2s}\right).$$
-     (At $n = 32$, $q = 16$, $s \in \{4, 5, 6, 7, 8\}$, the exact orbit counts are $[9{,}398{,}520,\; 3{,}532{,}144,\; 165{,}288,\; 624,\; 1]$, summing to **`13,096,577`**, strictly exceeding the identity-only ceiling bound `13,084,808` by `11,769` distinct graphs.)
+     (At $n = 32$, $q = 16$, $s \in \{4, 5, 6, 7, 8\}$, the exact orbit counts are $[9{,}398{,}520,\; 3{,}532{,}144,\; 165{,}288,\; 624,\; 1]$, summing to **`13,096,577`**, strictly exceeding the rounded-up identity-only lower bound $\sum_{s=4}^8 \lceil \binom{31}{4s-1}/(8s) \rceil = $ `13,084,808` by `11,769` distinct graphs.)
    - Fixing a single $s = \lfloor n / 8 \rfloor$ unconditionally recovers the paper's $\Omega(n^{-3/2} 2^n)$ bound; furthermore, because different $s$ never collide under the true-twin quotient functor, summing over all admissible $4 \le s \le \lfloor n / 4 \rfloor$ uses $\sum_{s \ge 4} \binom{n - 1}{4s - 1} = 2^{n - 3} + O(2^{n / 2})$ to sharpen the exponential lower bound by a full $\sqrt{n}$ factor to
      $$\sum_{s = 4}^{\lfloor n / 4 \rfloor} N(n, 4s) = \Theta\!\left(\frac{2^n}{n}\right).$$
 
@@ -38,3 +38,11 @@ Verified on native Windows Python 3.9 (`PYTHONUTF8=0`, `-B -S` and `-B -S -O` by
 - Exhaustive graph-level verification for $4 \le s \le 12$: zero true twins, exact edge-triangle dichotomy (outer edges `0` triangles, chord edges `2` triangles), and exact brute-force automorphism group order $|\operatorname{Aut}(G_s)| = 8s$ for $s = 4, 5, 6$ (`32, 40, 48`).
 - Direct orbit-enumeration cross-check of the closed-form Burnside formula $N(2q, 4s)$ against exact enumeration of all $\binom{n - 1}{4s - 1}$ positive compositions up to $D_{4s}$ equivalence at $(n, s) = (16, 4), (18, 4), (20, 4), (20, 5)$.
 - Exact integer check of the $n = 32$ non-isomorphic total `13,096,577 > 13,084,808` and the $\Theta(n^{-1} 2^n)$ quarter-sum identity $\sum_{s \ge 4} \binom{n - 1}{4s - 1}$ across $n \in [20, 80]$.
+
+## References
+
+1. Jounglag Lim, Henry Potts-Rubin, and Adam Van Tuyl, *An infinite family of shellable independence complexes that are not vertex decomposable*, `arXiv:2612.39649v1` [math.CO], 23 December 2026, 30 pp. (`Lemma 5.3`, `Theorem 5.4`, and `Remark 5.5`, pp. 19-20).
+2. Lluis Eriksson, *Exponential Separation of Shellable and Vertex Decomposable Independence Complexes via True-Twin Quotient Rigidity*, AIRR Working Paper `ARR-2026-73B178H9JM9ADS2B` v1, deposit recorded 24 December 2026 (11:09:17 UTC), 12 pp., `https://airr.science/papers/ARR-2026-73B178H9JM9ADS2B/` [Prior independent resolution].
+3. Somayeh Moradi and Fahimeh Khosh-Ahang, *Expansion of a simplicial complex*, Journal of Algebra and Its Applications **15** (2016), no. 1, 1650004, DOI: `10.1142/S0219498816500043`.
+4. Kevin N. Vander Meulen and Adam Van Tuyl, *Shellability, vertex decomposability, and lexicographical products of graphs*, Contributions to Discrete Mathematics **12** (2017), no. 2, 63-68, DOI: `10.55016/ojs/cdm.v12i2.62777`.
+5. Kevin N. Vander Meulen, Adam Van Tuyl, and Catriona Watt, *Cohen-Macaulay circulant graphs*, Communications in Algebra **42** (2014), no. 5, 1896-1910, DOI: `10.1080/00927872.2012.749886`.
