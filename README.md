@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (428 Entries)
+## Complete Catalog (429 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -466,6 +466,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 426 | [426_zeng_2609_28059_abelian_maximal_pattern_complexity](results/426_zeng_2609_28059_abelian_maximal_pattern_complexity/README.md) | Zeng–Xue–Zeng (arXiv:2609.28059v5) Questions 7.20 & 7.21: Alphabet Seeds, Phase Separation, and Exact Packing Formulas in Abelian Maximal Pattern Complexity | Zero-Float Python Verifier |
 | 427 | [427_majdoub_2611_05330_dnls_linear_frequency_local_smoothing](results/427_majdoub_2611_05330_dnls_linear_frequency_local_smoothing/README.md) | A Broad-Window Current Estimate for the Derivative Nonlinear Schrödinger Flow (`arXiv:2611.05330v1`, Conjecture 5.3) | Zero-Float Python Verifier |
 | 428 | [428_wu_yang_2501_01955_h_shuhan_determinants_and_3shuhan_classification](results/428_wu_yang_2501_01955_h_shuhan_determinants_and_3shuhan_classification/README.md) | Integer Determinants at Fixed Diagonal and a Construction of the Positive Definite 3-Shuhan Graphs (`arXiv:2501.01955v2`) | Zero-Float Python Verifier |
+| 429 | [429_huh_jeong_2610_35127_cusp_blowup_log_endomorphism_direct_images](results/429_huh_jeong_2610_35127_cusp_blowup_log_endomorphism_direct_images/README.md) | The Two Direct Images of the Traceless Logarithmic Endomorphism Bundle of a Cuspidal Blow-Up (`arXiv:2610.35127v1`, Problem 7.12) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
