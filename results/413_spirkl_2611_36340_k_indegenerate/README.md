@@ -1,5 +1,11 @@
 # Rundström-Spirkl-Vitorino-Xing (arXiv:2611.36340v1) Question on Minimal Excluded Subtournaments for k-In-Degenerate Tournaments
 
+## Prior-Art Acknowledgement and Scoped Contribution
+
+Post-commit external literature auditing (`2026-12-27`) identified an independent prior public resolution of `arXiv:2611.36340v1` Question 2.4 on ColdHarvest: **CH-182704** ([https://coldharvest.io/catalog/182704](https://coldharvest.io/catalog/182704), Run `#271`, dated `2026-12-26`, referencing `isitsolved-posed:4794`), published approximately `11.6` hours prior to the initial commit of this directory (`aa8dced6`, `2026-12-27T07:24:31Z`). That prior entry independently established the terminal strong component characterization (Theorem 1), the layered degree-quota generative construction, the order-10 single-deletion counterexample family ($|C_r|=3$, regular-7 $T-C_r$), and the exact $k=2$ isomorphism census `13,707 = 3 + 198 + 3,174 + 10,332` (`k=1` control `6`).
+
+Accordingly, **no priority is claimed here for Question 2.4, Theorem 1, or the $k=2$ `13,707` census**. This directory is retained strictly as an independent verification of those results together with its uncollided structural and asymptotic extensions: **Theorem 2** (complete maximum-order $M = \binom{k+3}{2}$ classification, including all-$k$ non-strong critical sets) and **Theorem 3** (gapless order spectrum $[2k+3, \binom{k+3}{2}]$ for every $k \ge 1$ and $\log |\mathcal{F}_k| = \Theta(k^3 \log k)$ asymptotics).
+
 ## Source Problem
 
 M. Rundström, S. Spirkl, D. Vitorino, and Y. Xing, *Excluded Subtournaments for Matching Tournaments*, [arXiv:2611.36340v1](https://arxiv.org/abs/2611.36340v1) (26 November 2026), §2 (`main.tex:349–352`):
