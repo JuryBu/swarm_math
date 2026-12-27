@@ -16,7 +16,7 @@ MODE = {"normal": 0, "optimized": 1}
 ALLOW = {"propext", "Quot.sound", "Classical.choice"}
 BAD = {"sorry", "admit", "axiom", "unsafe", "native_decide", "implemented_by", "extern"}
 ROOT = "SchachtP34_S6S7S8_Lean4_E2E"
-DIGEST = "86fad8257c5dda7a545cbddceb7b0d293300ade57eb9cdc184e4786d516c1106"
+DIGEST = "c49783ad40fa19c1cc2b0720bb35a996cb3cc74511cd12840138f57a1f2c60b4"
 
 
 def need(ok, why):

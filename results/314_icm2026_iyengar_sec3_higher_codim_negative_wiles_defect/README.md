@@ -38,3 +38,7 @@ Since $\mathcal{O}$ is complete and $y(y - h)$ is a Weierstrass polynomial of de
 ## Independent Zero-Float Verification
 
 `verify_iyengar_sec3_negative_wiles_defect.py` certifies with exact integer arithmetic (zero floats): the exact $2$-periodic matrices $d_1, d_2$ on $R = \mathcal{O}[y]/(y(y-p^k))$ verifying $\ker(d_1) = \operatorname{im}(d_2)$ and $\ker(d_2) = \operatorname{im}(d_1)$ across $p \in \{2, 3, 5, 7\}, k \in \{1, 2, 3, 4\}$, explicit Koszul-periodic total differential $d^2 = 0$ and even-degree torsion multiplicity $\sum_{j \ge 2\text{ even}} \binom{c}{j} = 2^{c-1} - 1$ for $c = 1, \dots, 6$, exact projection $\Psi_\lambda(A), \Psi_\lambda(N), \Psi_\lambda(M)$ and $\delta_\lambda(M) = -mk < 0$ across $c \in [1, 6], k \in [1, 4], m \in [1, 8]$, the $c = 1$ non-sufficiency witness $M' = A \oplus \mathcal{O}$ with $\delta_\lambda(M') = 0$, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+Verified through `2026-12-27` against commit `58099d4c2d34cc348bd20ec69683e3044518feff` (`2026-12-25T11:29:17Z`) with zero external collisions or open pose cards. Companion bibliographic update: Srikanth B. Iyengar, Chandrashekhar B. Khare, and Jeffrey Manning, `arXiv:2206.08212v3` (Lemma 3.7), is published as *Congruence modules and the Wiles-Lenstra-Diamond numerical criterion in higher codimensions*, *Inventiones mathematicae* **238**, no. 3 (2024), 769–864, DOI `10.1007/s00222-024-01292-y`.

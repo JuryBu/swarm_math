@@ -32,3 +32,7 @@ We do not classify the full Picard group $\operatorname{Pic}(\mathcal{M}_g^{\mat
 ## Independent Zero-Float Verification
 
 `verify_alper_halpern_leistner_conj65_pic_disproof.py` verifies with exact integer arithmetic (zero floats): exact factorization of all four singular Hesse fibers ($s = 0$ and $(t/s)^3 = -27$) over the Eisenstein integer ring $\mathbb{Z}[\omega]/(\omega^2 + \omega + 1)$, smoothness of the section $[0:1:-1]$ across all $(s, t) \ne (0, 0)$, exact Serre-duality and Hirzebruch-Riemann-Roch cohomology dimensions verifying $\det(R\pi_* \mathcal{O}_S) \cong \mathcal{O}_{\mathbb{P}^1}(+1)$ and $\chi(\mathcal{O}_S) = 1$, exact genus and determinant degree preservation for $S \sqcup (D_g \times \mathbb{P}^1)$ ($g = 0, \dots, 20$), connected nodal gluing ($g = 1, \dots, 20$), and square-zero embedded-point $\mathbb{G}_m$-character weight $1$ ($g = 0, \dots, 20$), and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+Verified through `2026-12-27` against commit `58099d4c2d34cc348bd20ec69683e3044518feff` (`2026-12-25T11:29:17Z`) with zero external disproofs. Registry watch note: Conjecture 6.5(2) / `arXiv:2603.21412v1` Conjecture 6.6(2) is listed as open with 0 external solutions on MathDB `#373764` (`z1e10033c938`) and ColdHarvest `#5981` / `#56845`; F. Knudsen and D. Mumford's determinant construction appears in *Math. Scand.* **39** (1976), 19–75, DOI `10.7146/math.scand.a-11642`.

@@ -40,12 +40,12 @@ def check_core(base_dir):
     vpy = base_dir.joinpath("verify_schacht_s6_s7_s8_lean4_e2e.py")
     tgz_bytes = tgz.read_bytes()
     vpy_bytes = vpy.read_bytes()
-    require(len(tgz_bytes) == 182613, "tgz_len")
+    require(len(tgz_bytes) == 163431, "tgz_len")
     require(hashlib.sha256(tgz_bytes).hexdigest() ==
-            "bd229c551780aad20e938acf231d5cd9de2cc77a15f7b2bf3436591606e7bc15", "tgz_sha")
+            "013c2945ab3749a0edf5bca70f175abd5fd83d991c7f663df20b7ed4a0906bc1", "tgz_sha")
     require(len(vpy_bytes) == 12291, "vpy_len")
     require(hashlib.sha256(vpy_bytes).hexdigest() ==
-            "b0e015c895f4739f9d13f4558f1a50baa352bb9a258736fdf354da6926851846", "vpy_sha")
+            "21e960435c05bbde418062307a70b0a48e06907f88b89f430bff4601fcd86698", "vpy_sha")
 
     lean_cnt = 0
     tree_specs = {
@@ -94,7 +94,7 @@ def check_core(base_dir):
 
 
 MUTANTS = [
-    ("require(len(tgz_bytes) == 182613", "require(len(tgz_bytes) == 182612"),
+    ("require(len(tgz_bytes) == 163431", "require(len(tgz_bytes) == 163430"),
     ("require(total_leaves == 2124", "require(total_leaves == 2125"),
     ("and lean_cnt == 101", "and lean_cnt == 100"),
     ("if ch == 46:", "if ch == 47:"),
