@@ -379,6 +379,8 @@ def mutations(original):
 
 
 def main():
+    sys.stdout.reconfigure(encoding='utf-8', newline='\n')
+    sys.stderr.reconfigure(encoding='utf-8', newline='\n')
     raw = pathlib.Path(__file__).read_bytes()
     ck(raw.isascii() and b'\r' not in raw and raw.endswith(b'\n') and not raw.startswith(b'#!'), 'encoding')
     ck(max(map(len, raw.splitlines())) <= 115, 'line limit')
