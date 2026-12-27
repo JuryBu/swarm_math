@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (448 Entries)
+## Complete Catalog (449 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -486,6 +486,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 446 | [446_liu_xin_2610_00937_gorenstein_projective_tau_tilting_infinite_end](results/446_liu_xin_2610_00937_gorenstein_projective_tau_tilting_infinite_end/README.md) | Negative Resolution of Liu–Xin Problem 5.4: Representation-Infinite Ordinary Endomorphism Algebras of Basic Gorenstein-Projective $\tau$-Tilting Modules over Representation-Finite String Algebras (`arXiv:2610.00937v1`) | Zero-Float Python Verifier |
 | 447 | [447_rutard_shinohara_2609_28354_ar_root_zeta_all_order_trivial_zeros](results/447_rutard_shinohara_2609_28354_ar_root_zeta_all_order_trivial_zeros/README.md) | Simultaneous Vanishing of Ordered Values of the Type $A_r$ Root-System Zeta Function (Rutard–Shinohara `arXiv:2609.28354v1`, Conjecture 2) | Zero-Float Python Verifier |
 | 448 | [448_mpw_2509_08430_elastic_particles_reversible_quantum_factorial](results/448_mpw_2509_08430_elastic_particles_reversible_quantum_factorial/README.md) | Reversibility of the Gaps in a Finite Elastic Particle Cloud (Menshikov–Popov–Wade `arXiv:2509.08430v2`, Problem 5.2) | Zero-Float Python Verifier |
+| 449 | [449_romaniello_2609_21682_k6_star_tree_non_ph_universal_product](results/449_romaniello_2609_21682_k6_star_tree_non_ph_universal_product/README.md) | A Non-Pairing-Hamiltonian Graph Whose Product with Every Hamiltonian Graph of Order at Least Four Is Pairing-Hamiltonian (Romaniello `arXiv:2609.21682v1`, Question 4.1) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 

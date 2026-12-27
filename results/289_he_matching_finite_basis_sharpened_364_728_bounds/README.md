@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**He (`arXiv:2612.41226v1`, pp. 3, 7, 10-12, Lemmas 2.4 & 3.2, Theorems 1.4 & 1.3)**:
+**Xiaoling He (*Two conjectures on perfect matchings in vertex-deleted subgraphs*, `arXiv:2612.41226v1` [`math.CO`], pp. 2–3, 7, 10–12, Theorems 1.3 & 1.4, Lemma 2.4, Lemma 3.2 & Claim 3.2)**:
 Tighten the explicit quantitative bounds in He's finite-basis theorems for graphs without alternating cycles of three colors (matching finite basis): original Lemma 2.4, Lemma 3.2, and the $r = 2$ coefficients $896\binom{t}{3}$ (high-degree term in Theorem 1.4) and $1792\binom{t}{3}$ (base-graph order term in Theorem 1.3).
 
 *(Exact scope & boundary: We achieve a **59.38% quantitative reduction** at $r = 2$, tightening Lemma 2.4 to $|V| \le ps(p + s - 2) + 2$ (with exact linear collapse $2s$ at $p = 1$, and exhaustive dual-word certification of exact small extrema $V_{\max}(2,2) = 10$ and $V_{\max}(2,3) = 16$ plus an order-20 witness for $(3,3)$), tightening Lemma 3.2 to $P(m) = \frac{111}{8}(m+2)^3 - (m+2) - 103$ ($q = 4$: $714 \to 362$), and cutting Theorem 1.4 ($r = 2$) from $896\binom{t}{3}$ down to **$364\binom{t}{3}$** and Theorem 1.3 ($r = 2$) from $1792\binom{t}{3}$ down to **$728\binom{t}{3}$** (and general $r$ coefficients to $111 r^3$ / $222 r^3$). This is a quantitative sharpening of He's finite-basis constants, not a claim of optimality or first proof of finiteness.)*
@@ -16,6 +16,14 @@ Tighten the explicit quantitative bounds in He's finite-basis theorems for graph
 3. **All-$m$ Newton forward-difference certificate**:
    With $P(m) = \frac{111}{8}(m+2)^3 - (m+2) - 103$ and $h = \lceil 4m/15 \rceil$ ($2h \le m$), the induction gap at $m = 3$ is $635/4 > 0$, and substituting $m = (15h - b)/4$ across all 15 residue classes $0 \le b \le 14$ produces cubics whose four Newton forward differences at $h = 2$ are strictly positive for every class, establishing the bound for all integers $h \ge 2$ and yielding $111 r^3$ / $222 r^3$ via superadditivity. $\square$
 
+## Priority & Attribution Note
+
+- **Retrospective audit (15-source screen, commit `126cd3d669a6`, `2026-12-25T09:26:18Z`)**: No prior external sharpening of He's finite-basis constants ($896 \to 364$ and $1792 \to 728$) was found across the 15 audited sources (`CLEAN`). Both `Lemma 3.2` (p. 10) and `Claim 3.2` (p. 11) exist simultaneously in `arXiv:2612.41226v1` due to independent `claim` numbering.
+
 ## Independent Zero-Float Verification
 
 `verify_he_matching_basis_364_728.py` exhaustively certifies $V_{\max}(2,2) = 10$ ($5$ contracted vertices) and $V_{\max}(2,3) = 16$ ($8$ contracted vertices, searching through limit 10) via canonical dual-path topological word search with full three-color acyclicity tests, validates the 20-vertex $(3,3)$ witness, verifies the terminal child budget $\max\{82A + 6B : 3A + 2B \le 6\} = 164 \implies 362 + 2 = 364$, certifies all $15 \times 4 = 60$ strictly positive Newton forward differences for $h \ge 2$, and kills 6 physical source-level mutations in `-B -S` and `-B -S -O` modes.
+
+## References
+
+1. X. He, *Two conjectures on perfect matchings in vertex-deleted subgraphs*, `arXiv:2612.41226v1` [`math.CO`] (24 Dec 2026), pp. 2–3, 7, 10–12, Theorems 1.3–1.4, Lemma 2.4, Lemma 3.2, and Claim 3.2.
