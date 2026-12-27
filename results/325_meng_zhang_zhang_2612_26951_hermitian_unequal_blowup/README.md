@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Meng, Zhang, and Zhang (`arXiv:2612.26951v1`, 2026-12, Section 7, pp. 13–14)**:
+**Xianhao Meng, Jiaqi Zhang, and Zhiyuan Zhang**, *Sharp Four-Sided Hermitian Extremal Cases on Directed 4-Cycles and Unequal Blow-Ups*, `arXiv:2612.26951v1 [math.CO]` (submitted 16 December 2026; DOI `10.48550/arXiv.2612.26951`), **Section 7 (*Concluding remarks*, pp. 13–14)**:
 In studying spectral radii of Hermitian adjacency matrices of mixed graphs under chord-reorientation operations on blown-up directed $4$-cycles with cell orders $(a, b, c, d)$ (both for the mixed graph and its complement, across unit-modulus phases $z$ with $t = z + z^{-1} \in [-1, 1]$), Section 7 (p. 14) asks which unequal cell-order tuples $(a, b, c, d)$ preserve spectral monotonicity across the reorientation family.
 
 *(Exact scope & boundaries: We prove four unconditional exact algebraic and analytic results over all positive integer cell orders $(a, b, c, d)$ and all phases $|t| \le 1$:*
@@ -52,3 +52,9 @@ Let $M = \max(b, d)$, $m = \min(b, d)$, $h = 2m - M > 0$, and $s = a + c \ge 12 
 ## Independent Zero-Float Verification
 
 `verify_meng_zhang_zhang_2612_26951_hermitian.py` certifies with exact integer Laurent polynomials and exact integer rational arithmetic (zero floats): all 32 unmerged symbolic difference identities in $\mathbb{Z}[a, b, c, d, X, z, z^{-1}]$, exact homogeneous symbolic verification of the critical identity $h^4 D p(\lambda^*) = bd[\dots]$, exact rational shifted-root brackets separating $(1, 3, 26, 2)$ (strict decrease) and $(13, 3, 14, 2)$ (strict increase), exact verification of the repaired scalar counterexample $1 + t(2 - t^2) = -11/125$ at $t = -4/5$, plus kills 6 source-level physical mutations in `-B -S` and `-B -S -O` modes.
+
+## Attribution Note & References
+
+- **Clarification on the scalar lower-bound repair**: The false intermediate inequality $1 + t(2 - t^2) \ge 0$ (refuted at $t = -4/5$ with value $-11/125$ and replaced by the sharp bound $1 + t(2 - t^2) \ge -1$ on $[-1, 1]$) arose solely in an internal working draft of our own complement-side ($\varepsilon = 1$) proof and **does not appear anywhere in Meng, Zhang, and Zhang (`arXiv:2612.26951v1`)**.
+- **References**:
+  1. Xianhao Meng, Jiaqi Zhang, and Zhiyuan Zhang, *Sharp Four-Sided Hermitian Extremal Cases on Directed 4-Cycles and Unequal Blow-Ups*, `arXiv:2612.26951v1 [math.CO]` (2026), 19 pp., DOI `10.48550/arXiv.2612.26951` (note: the source paper includes an author generative-AI disclosure on p. 19 regarding GPT-6 verification/editing assistance).

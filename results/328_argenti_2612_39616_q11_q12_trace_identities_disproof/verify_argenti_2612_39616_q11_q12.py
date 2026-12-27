@@ -1,4 +1,5 @@
-"""Independent exact verifier for Argenti et al. 2612.39616v1 Q11-Q12 trace identity disproof (k >= 14)."""
+"""Independent exact verifier for Argenti-Ioppolo-Marchesi-Pascucci
+2612.39616v1 Q11-Q12 trace identity disproof (k >= 14)."""
 from fractions import Fraction
 from itertools import combinations_with_replacement, product
 import os

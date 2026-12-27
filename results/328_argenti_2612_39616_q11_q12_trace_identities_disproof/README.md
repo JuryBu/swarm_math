@@ -46,3 +46,12 @@ By **Casnati–Jelisiejew–Notari (*Algebra & Number Theory* 9 (2015), 1525–1
 ## Independent Zero-Float Verification
 
 `verify_argenti_2612_39616_q11_q12.py` certifies with exact rational and modular arithmetic (zero floats): exact Euler identity-weight check ($I \cdot T = 3 T$), exact $\mathrm{GL}_{18}$ orbit rank $279$ and full Jacobian rank $335 > 324$ over $\mathbb{Q}$, $\mathbb{F}_{1000000007}$, and $\mathbb{F}_{1000000009}$, full catalecticant rank $6$ for $n = 6$ over $\mathbb{Q}$ and both primes, exhaustive associativity and Frobenius Gram determinant sign $(-1)^{n+1}$ on all $d^3$ basis triples for $n \in \{6, 8\}$, exact rational verification of the Contraction–Rescaling transport identities $L_1 g_1 = L_2, L_3 g_3 = L_2$ and exact unit law $\mu_\varepsilon(1, b) = b$ under singular pole weights, plus kills 6 source-level physical mutations in `-B -S` and `-B -S -O` modes.
+
+## External Tracker Watch & References
+
+- **External Open-Problem Tracker Status**: Questions 11 and 12 of `arXiv:2612.39616v1` are indexed as open desk tasks `posed-7148` and `posed-7149` on `isitsolved.com` (announced 24 December 2026 with `status: "open"`, `holders: 0`, `reports: 0` at the time of commit `f165f7429626101fd182594d18c0875fb570daf7` on `2026-12-25T12:38:53Z` and verified unchanged as of `2026-12-27T15:40:00Z`).
+- **References**:
+  1. Sebastiano Argenti, Antonio Ioppolo, Simone Marchesi, and Elena Pascucci, *Absolute trace identities and secant varieties*, `arXiv:2612.39616v1 [math.RA]` (submitted 23 December 2026), 36 pp., DOI `10.48550/arXiv.2612.39616` (Questions 11–12 on pp. 12–13; Proposition 24, Theorem 25, Theorems 28–29, and Theorem 31 on pp. 21–24).
+  2. Allan Berele and Stefan Catoiu, *Specialized symmetric functions and trace identities*, *Israel Journal of Mathematics* **259** (2024), no. 2, 503–526, DOI `10.1007/s11856-023-2522-8` (Question 5).
+  3. Gianfranco Casnati, Joachim Jelisiejew, and Roberto Notari, *Irreducibility of the Gorenstein loci of Hilbert schemes via ray families*, *Algebra & Number Theory* **9** (2015), no. 7, 1525–1570, DOI `10.2140/ant.2015.9.1525` (`arXiv:1405.7678v4`, Theorems A & B).
+  4. Markus Bläser and Vladimir Lysikov, *On Degeneration of Tensors and Algebras*, in *41st International Symposium on Mathematical Foundations of Computer Science (MFCS 2016)*, LIPIcs Vol. **58**, Schloss Dagstuhl — Leibniz-Zentrum für Informatik (2016), Art. 19, pp. 19:1–19:11, DOI `10.4230/LIPIcs.MFCS.2016.19` (`arXiv:1606.04253`).

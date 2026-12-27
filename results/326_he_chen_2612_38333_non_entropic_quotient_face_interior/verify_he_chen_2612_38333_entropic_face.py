@@ -229,7 +229,7 @@ def build_f49_blocks(gam):
     form = rref_f49([a + b for a, b in zip(src, dst)])
     require(sorted(form) == list(range(7)), "glue_7")
 
-    # Verify corrected projection coordinates (3.5): g(s) has (2s, -4s, 1, s^2) mod 7
+    # Verify corrected left-projection coordinates: g(s) has (2s, -4s, 1, s^2) mod 7
     chg = rref_f49([row + unit_vec(7, i) for i, row in enumerate(src)])
 
     def proj4(row):
