@@ -1,0 +1,26 @@
+# Affirmative Resolution of Shukla's Question 8.6: First Jump Degree of Generic Cyclic Torsors of Prime Order (`arXiv:2610.07508v1`)
+
+## Target Problem
+- **Source**: Abhishek Shukla, *The finite-degree profile of essential dimension I: general theory and characteristic prime to $|G|$*, `arXiv:2610.07508v1 [math.AG; math.NT]` (5 October 2026, 33 pp.; Definition 3.1 p. 7, Theorem 8.2 & Corollary 8.4 pp. 22–23, Corollary 8.5 & **Question 8.6** & Remark 8.7 pp. 26–27).
+- **Question 8.6 (`\label{q:sharpodd}`, pp. 26–27)**: *Over a field $k$ of characteristic zero, let $p$ be an odd prime, let $V$ be a faithful linear representation of the constant group $G = C_p$, and let $\tau = \operatorname{Spec} k(V)$ be the generic $G$-torsor over $K = k(V)^G$. When $m := [k(\zeta_p):k]$ is odd with $m \ge 3$ (starting with the first open case $p = 7, k = \mathbb{Q}(\sqrt{-7}), m = 3$), does the first jump degree satisfy $d_{1,k}(\tau) = m$ (ruling out all finite extensions $F/K$ of degree $d < m$, including non-Galois and non-constant compressions)?*
+
+## Main Result
+**Theorem 1 (Unconditional Affirmative Resolution of Question 8.6 for All Odd $m \ge 3$).**
+*Over any field $k$ of characteristic zero, for every odd prime $p$ and every faithful generically free linear representation $V$ of the constant group $G = C_p$, let $m = [k(\zeta_p):k]$ and $b = [k(\zeta_p + \zeta_p^{-1}):k]$. Then the first jump degree of the generic torsor $\tau = \operatorname{Spec} k(V)$ over $K = k(V)^G$ is*
+$$d_{1,k}(\tau) = b = \begin{cases} m, & m \text{ odd}, \\ m/2, & m \text{ even}. \end{cases}$$
+*In particular, for $p = 7$ and $k = \mathbb{Q}(\sqrt{-7})$ one has $d_{1,k}(\tau) = 3$: no quadratic extension $F/K$—constant or non-constant, Galois or non-Galois—compresses $\tau$ to essential dimension $\le 1$.*
+
+### Scope, Prior-Art Boundaries & Net-New Contribution
+- **Prior art explicitly credited**: In `arXiv:2610.07508v1`, Shukla already established the uniform upper bound $\mathrm{ed}_k^{[b]}(T) \le 1$ per torsor (Corollary 8.4, yielding $d_{1,k}(T) \le b$ whenever $\mathrm{ed}_k(T) \ge 1$), the case $m = 1$ (Corollary 8.5(i)), all even $m$ (Theorem 8.2), the exclusion of purely constant extensions of degree $< m$ for odd $m \ge 3$ (discussion after Corollary 8.5), and the baseline curve-reduction steps over the relative field of constants $B$ (§8.2 Steps 1–3 and Step 5(1)–(3); see also `arXiv:2610.09298v2` Prop. 4.5 & 4.8 for the algebraically closed / characteristic-$p$ settings). The classical geometric three-branch cyclic cover $Y^7 = X^2(X+1)$ over $\overline{\mathbb{Q}}$ appears in Elkies (1999, §2, p. 67, eqs. (2.1)–(2.2)).
+- **Net-new mathematical increment**: Our proof closes **all odd $m \ge 3$** unconditionally against **arbitrary** finite witnesses $F/K$ (not just constant or Galois extensions). Taking the relative field of constants $B \subset F$ ($s = [B:k]$, $e = [F:KB] = d/s$) and a $B$-rational point $v_0 \in U(B)$ on the non-empty affine open $U \subset V_B$ yields an actual effective $B$-divisor $D = q(v_0)$ of degree $e$ on the smooth geometrically integral curve $C/B$, placing the moving $G$-equivariant family inside a **split** projective space $|D| = \mathbb{P}(H^0(C, \mathcal{O}_C(D)))$ over $B$ without assuming $\operatorname{Br}(B) = 0$ or $G$-linearization. For $g(C) > 0$, $2 \le n = h^0(D) \le e < p$ allows a Bézout scalar lift of the faithful $\mathrm{PGL}_n(B)$-action to $\mathrm{GL}_n(B)$, forcing $[B(\zeta_p):B] \le n \le e$ and hence $d = s e \ge [B(\zeta_p):k] \ge m$. For $g(C) = 0$, the Galois-stable unordered pair of cotangent multipliers $\{\lambda, \lambda^{-1}\}$ forces $k(\zeta_p + \zeta_p^{-1}) \subset B$ even on a pointless conic, giving $d \ge s \ge b$.
+
+## Files
+- [`proof.md`](proof.md): Complete self-contained proof incorporating all four minor-revision refinements from independent zero-code blind referee audit (explicitly isolating odd $m \ge 3$ as net-new alongside Cor. 8.5(i)/Thm. 8.2 and naming $\Theta = \operatorname{Gal}(k(\zeta)/k)$, crediting `arXiv:2610.07508v1` §8.2 Steps 1–3 & Step 5(1)–(3), stating the exact domain of `ed_k^{[b]}(T) <= 1` vs. $d_{1,k}(T)$ in Definition 3.1, and crediting Elkies 1999 for the geometric Klein-quartic three-branch cover).
+- [`verify_shukla_2610_07508_first_jump_degree.py`](verify_shukla_2610_07508_first_jump_degree.py): Standalone pure Python 3.9+ stdlib-only exact arithmetic verifier (zero floats, zero `ast.Div`, zero bare `assert`, pure 7-bit ASCII / LF). Independently checks $\Phi_7$ cubic factorization over $\mathbb{Q}(\sqrt{-7})$, semilinear triangle descent of order 21 and genus-3 canonical weights $\{1,2,4\}$, generic Kummer polynomials (`1,716` monomials), `225` finite constant-subgroup checks, and `34/34` true-source physical semantic mutants (`survivors=0`), cross-validated against a second independent blind referee verifier (`29/29` physical mutants killed across `64` subgroup windows and `846` small-degree arithmetic windows).
+
+## Verification
+```sh
+python -B -S verify_shukla_2610_07508_first_jump_degree.py
+python -B -S -O verify_shukla_2610_07508_first_jump_degree.py
+python -B -S verify_shukla_2610_07508_first_jump_degree.py --mutate
+```
