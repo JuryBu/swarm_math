@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Dor Minzer (ICM 2026 survey, `arXiv:2602.22183v1`, Definitions 2.3 & 2.5 and §3.1, pp. 4-6)**:
+**Dor Minzer (ICM 2026 survey, `arXiv:2602.22183v1`, DOI `10.1137/25m1799647`, Definitions 2.3 & 2.5 and §3.1, pp. 4–6)**:
 
 Section 3.1 considers a connected 4-ary distribution $\mu$ with no nontrivial Abelian embeddings and its conditional squaring $\mu'$ obtained by sampling a second triple conditioned on the fourth coordinate $w' = w$ and outputting three ordered pairs. Minzer explicitly notes on p. 6 (*"Alas, this turns out to be false."*) that absence of Abelian embeddings for $\mu$ does not imply absence for $\mu'$.
 
@@ -19,6 +19,10 @@ Section 3.1 considers a connected 4-ary distribution $\mu$ with no nontrivial Ab
 2. **41-Atom Common Four-Symbol Alphabet Model** ($\Sigma = \{0, 1, 2, 3\}$ on all four coordinates, matching §3.1 literal $\Sigma^4$):
    Independently splitting every symbol `0` in the first three coordinates of $\mu$ uniformly into `{0, 3}` (leaving `1, 2` and $w$ unchanged) yields a connected non-uniform distribution on **41 atoms** (minimum mass $1/128$) whose squaring has **420 support points** with full 16-symbol marginals on every coordinate pair. Twin-cloning preserves connectivity and forces clones to agree under any zero-sum embedding; exact integer Smith normal form gives `[1]*12` and `[1]*44 + [2]`, confirming $U(\mu_{\mathrm{clone}}) = 0$ and $U(\mu'_{\mathrm{clone}}) \cong \mathbb{Z}/2\mathbb{Z}$.
 
+## Priority & Attribution Note
+
+- **Official ICM 2026 publication & retrospective audit**: `arXiv:2602.22183v1` is published in *Proceedings of the International Congress of Mathematicians 2026 – Volume 6: Invited Lectures (Sections 12–14)*, SIAM, 2026, pp. 368–387, DOI `10.1137/25m1799647` [1] (see also [2] for the unimodular linear-algebraic framework of Abelian embeddings). Retrospective 15-source audit (anchor commit `36d625e5`, `2026-12-25T07:18:12Z`) found `0/15` external collisions (`CLEAN`; ColdHarvest `CH-19847` is an unattempted open card on the main analytic inverse problem of [1], not §3.1).
+
 ## Independent Zero-Float Verification
 
 `verify_minzer_2602_22183v1_2torsion.py` implements an exact integer Smith normal form engine with full divisibility check (including `diag(4, 6) -> [2, 12]` control), verifies both 16-atom (61 squared points) and 41-atom (420 squared points) models, all pairwise bipartite connectivities, raw and normalized Smith factors, and 8 physical source-level mutations in `-B -S` and `-B -S -O` modes.
@@ -27,3 +31,8 @@ Section 3.1 considers a connected 4-ary distribution $\mu$ with no nontrivial Ab
 python -B -S verify_minzer_2602_22183v1_2torsion.py
 python -B -S -O verify_minzer_2602_22183v1_2torsion.py
 ```
+
+## References
+
+1. Dor Minzer, *The Lens of Abelian Embeddings*, in *Proceedings of the International Congress of Mathematicians 2026 – Volume 6: Invited Lectures (Sections 12–14)*, SIAM, Philadelphia, 2026, pp. 368–387, DOI: `10.1137/25m1799647` (`arXiv:2602.22183v1`).
+2. Amey Bhangale, Subhash Khot, Yang P. Liu, and Dor Minzer, *On approximability of satisfiable $k$-CSPs: VII*, `arXiv:2411.15136v1` (2024).
