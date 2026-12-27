@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Violeta Leoreanu-Fotea & collaborators (`arXiv:2612.40528v1`, 2026-12-24, p. 3 Definition 1.1; p. 7 Theorem 4.6; p. 23, Problem 9.2)**:
+**Violeta Leoreanu-Fotea and Erisa Cumpăratu (*Image Multiplication Modules over Commutative Rings*, `arXiv:2612.40528v1`, 2026-12-24, p. 3 Definition 1.1; pp. 7-8 Theorem 4.6; p. 23, Problem 9.2)**:
 A module $M$ over a commutative unital ring $R$ is an *image multiplication module* (IMM, Definition 1.1, p. 3) if for every $f \in \operatorname{End}_R(M)$ there exists an ideal $I \subseteq R$ such that $\operatorname{im}(f) = I M$. Theorem 4.6 proves that localization preserves IMM for *finitely presented* modules. **Problem 9.2 (p. 23)** asks:
 > *"Determine whether the IMM-property is preserved by localization for finitely generated modules without assuming finite presentation."*
 
@@ -37,3 +37,11 @@ $$K := \bigoplus_{n=1}^\infty (0; e_n H_n) \subset R^d, \qquad M := R^d / K.$$
 ## Independent Zero-Float Verification
 
 `verify_leoreanu_2612_40528_prob92_imm.py` certifies with exact finite-field and truncated polynomial arithmetic (zero floats): exhaustive search over ALL matrices and ALL collections of $\le d$ hyperplanes for $(|k|, d) \in \{(2,2), (2,3), (3,2), (5,2)\}$ confirming Lemma 1 scalar rigidity and sharp threshold $d+1$, exhaustive verification of the Family I finite-support slice over $\mathbb{F}_2$ (256 representatives, 32 quotient classes, 16 distinct scalar endomorphisms excluding coordinate projection), exhaustive verification of all 256 matrices over $\mathbb{F}_2[t]/(t^2)$ and all 4,096 degree-$<3$ polynomial tail matrices in Family II confirming exact scalar endomorphism forcing and annihilation by $t^n$ ($n=1..9$), plus kills 6 source-level physical mutations in `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+- **External Audit Window & Registry Status**: Verified through `2026-12-27` against commit `eec832d7577a010f9825cf9fa5189791de2832dd` (`2026-12-25T12:20:32Z`, `+28h 26m 35s` after `arXiv:2612.40528v1` submission `2026-12-24T07:53:57Z`) across all 14 academic and AI-math registries. Problem 9.2 is listed as an open problem on IsItSolved (`posed-7247`, status `open`, announced `2026-12-25`, `0` holders, `0` claims, `0` reports); `the-omega-institute/trureturing` Issue `#45794` (`2026-12-19`) concerns the distinct sister paper on kernel multiplication modules (`arXiv:2612.19297v1` by Violeta Leoreanu-Fotea and Amor Hasić).
+- **Full Primary References**:
+  1. Violeta Leoreanu-Fotea and Erisa Cumpăratu, *Image Multiplication Modules over Commutative Rings*, `arXiv:2612.40528v1` (`2026-12-24`, p. 3 Definition 1.1, pp. 7-8 Theorem 4.6, p. 23 Problem 9.2).
+  2. Violeta Leoreanu-Fotea and Amor Hasić, *Kernel Multiplication Modules*, `arXiv:2612.19297v1` (`2026-12-11`).
+  3. Zeinab Abd El-Bast and Patrick F. Smith, *Multiplication modules*, Comm. Algebra 16(4) (1988), pp. 755-779, `doi:10.1080/00927878808823601`.

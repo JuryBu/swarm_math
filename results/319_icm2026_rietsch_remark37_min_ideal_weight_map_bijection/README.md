@@ -41,3 +41,13 @@ Let $R$ be a finite reduced crystallographic root system of rank $r \ge 1$ with 
 ## Independent Zero-Float Verification
 
 `verify_rietsch_icm2026_remark37_min_ideal.py` generates all classical and exceptional root systems from scratch solely via Cartan matrices and simple reflections ($A_1..A_6, B_2..B_6, C_2..C_6, D_4..D_6, G_2, F_4, E_6, E_7, E_8$, total 22 simple types including $E_8$'s 120 positive roots), certifies all root-sum support unions and descent steps, verifies exact round-trip peeling inversion (including negative weights, rational denominators dividing $\det A_\sigma$, tie-order invariance, and $B_2$'s determinant jump $3 \ne 4$ across the wall), verifies the $I_2(5)$ non-crystallographic and $\mathrm{GL}_2$ central-weight boundary controls, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+- **External Audit Window**: Verified through `2026-12-27` against commit `a6164eb84405fd32aead535feeca36a3e2d60a2e` (`2026-12-25T11:52:10Z`) across arXiv, OpenAlex, Semantic Scholar/Crossref, DataCite/Zenodo, ORCID/Transoperability, Figshare/HAL, OpenAIRE, GitHub, Palomar/AFTD/AIRR, aiXiv, IsItSolved, HexagonMath/MathDB, ClosedMath, and ColdHarvest/MathOverflow with zero external priority collisions or open-benchmark solution runs.
+- **Full Primary References**:
+  1. Konstanze Rietsch, *Totally Positive Toeplitz Matrices: Classical and Modern*, Proc. ICM 2026, Vol. 3, SIAM, pp. 229-249 (2026), `doi:10.1137/25M1806727`, `arXiv:2509.25163v3` (p. 241 / pp. 13-14, Remarks 3.5 & 3.7).
+  2. Konstanze Rietsch, *Tropical Toeplitz matrices and parametrisations*, `arXiv:2509.06944v2` (2025, §1.2 eq. (1.7), Conjecture A & Theorem B).
+  3. Jamie Judd, *Tropical critical points of the superpotential of a flag variety*, J. Algebra 497 (2018), pp. 102-142, `doi:10.1016/j.jalgebra.2017.11.019`, `arXiv:1609.08884`.
+  4. Božidar Radunović and Jean-Yves Le Boudec, *A Unified Framework for Max-Min and Min-Max Fairness With Applications*, IEEE/ACM Trans. Networking 15(5) (2007), pp. 1073-1083, `doi:10.1109/TNET.2007.896231`.
+  5. Michael W. Davis, *The Geometry and Topology of Coxeter Groups*, LMS Monographs Vol. 32, Princeton University Press (2008), `doi:10.1515/9781400845941`.
