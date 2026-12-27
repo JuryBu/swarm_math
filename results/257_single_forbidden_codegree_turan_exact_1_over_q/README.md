@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Gao, Pikhurko, Rong, and Sun (`arXiv:2601.00758v1`, p. 2, Conjecture 1.2)** and **Xiao and Yang (`arXiv:2612.20082v1`, pp. 35-40, §B.1-B.3)**:
+**Jun Gao, Oleg Pikhurko, Mingyuan Rong, and Shumin Sun (`arXiv:2601.00758v1`, *Bull. London Math. Soc.* Dec. 2026, doi:10.1112/blms.70577, p. 2, Conjecture 1.2)** and **Yang Xiao and Haotian Yang (`arXiv:2612.20082v1`, pp. 35-40, §B.1-B.3)**:
 
 Conjecture 1.2 asks whether every rational $\alpha \in [0, 1)$ is realized as the minimum $(k - 1)$-codegree Turán density $\pi_{\mathrm{co}}(F)$ of a **single** finite $k$-uniform hypergraph $F$.
 
@@ -27,3 +27,11 @@ Conjecture 1.2 asks whether every rational $\alpha \in [0, 1)$ is realized as th
 python -B -S verify_single_forbidden_codegree_1_over_q.py
 python -B -S -O verify_single_forbidden_codegree_1_over_q.py
 ```
+
+## External Tracker Watch & References
+
+- **Tracker & Post-Baseline Note**: Prior to this commit (`11d90623`, `2026-12-25T08:45:53Z`), only the open tracker card `isitsolved.com` `posed-840` (`status: open`) existed. Subsequent independent GitHub preprints (>34 hours post-baseline) by Zirun Nie appeared at `GhoulRabbit/single-codegree-densities-four` (`2026-12-26T19:09:34Z`) and `GhoulRabbit/rational-single-codegree-turan` (`2026-12-26T19:56:57Z`, v2.1 `2026-12-27T12:28:50Z`).
+- **References**:
+  - Jun Gao, Oleg Pikhurko, Mingyuan Rong, and Shumin Sun, *Rational codegree Turán density of hypergraphs*, *Bulletin of the London Mathematical Society* (Dec. 2026), doi:10.1112/blms.70577; `arXiv:2601.00758v1` (`2026-01-02`, `math.CO`), Conjecture 1.2 (p. 2).
+  - Yang Xiao and Haotian Yang, *Denseness of single degree Turán spectra*, `arXiv:2612.20082v1` (`2026-12-12`, `math.CO`), Appendix B, §§B.1–B.3 (pp. 35–40; single-hypergraph extraction principle in §B.2, pp. 37–38).
+  - *IsItSolved* open problem record `posed-840` (`arXiv:2601.00758`, Conjecture 1.2, `status: open`).

@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Geneson, Lu, and Worley (`arXiv:2612.35538v1`, pp. 8, 17, 30, Question 8.6)**:
+**Jesse Geneson, Haojun Lu, and Kyle Worley (`arXiv:2612.35538v1`, pp. 8, 16, 17, 30, Theorem 4.14, Question 8.5 & Question 8.6)**:
 
 Study the random stopping time $M(G)$ (number of uniform random vertex draws needed to obtain a resolving set of a connected graph $G$).
 
@@ -20,9 +20,20 @@ Study the random stopping time $M(G)$ (number of uniform random vertex draws nee
 
 ## Independent Zero-Float Verification
 
-`verify_geneson_prob_metric_dim.py` builds exact all-pairs graph distances and checks both the second-moment formula and the nonnegative nested variance decomposition across all subsets of $P_n, C_n$ ($n = 5, 6, 7$), cross-checks the integral-free finite rational tree sum against exact full-subset enumeration on both the balanced spider ($35/12$) and an asymmetric two-major-vertex tree (order $8$, branch clusters $(1, 2)$ and $(1, 1)$), verifies exact star/clique variance equality at $n = 6$, and kills 6 physical source-level mutations in `-B -S` and `-B -S -O` modes.
+`verify_geneson_prob_metric_dim.py` builds exact all-pairs graph distances and checks both the second-moment formula and the nonnegative nested variance decomposition across all subsets of $P_n, C_n$ ($n = 5, 6, 7$), cross-checks the integral-free finite rational tree sum against exact full-subset enumeration on both the balanced spider ($35/12$) and an asymmetric two-major-vertex tree (order $8$, branch clusters $(1, 2)$ and $(1, 2)$—correcting an earlier prose typo `(1, 1)`, which forms a 7-vertex tree with $\mathbb{E}[M] = 133/30$), verifies exact star/clique variance equality at $n = 6$, and kills 6 physical source-level mutations in `-B -S` and `-B -S -O` modes.
 
 ```sh
 python -B -S verify_geneson_prob_metric_dim.py
 python -B -S -O verify_geneson_prob_metric_dim.py
 ```
+
+## Priority & Attribution Note
+
+Theorem 1 directly addresses the closed-form and sharp-bound aspects of Question 8.5 (p. 30) alongside Theorem 4.14 (p. 16), while Theorems 2–3 address Question 8.6 (p. 30) using the classical Chartrand–Eroh–Johnson–Oellermann classification of graphs with $\dim(G) = n - 2$. Prior to this commit (`bb75fca8`, `2026-12-25T08:36:11Z`), only open tracker cards `isitsolved.com` `posed-7000`–`posed-7004` (`status: open`) existed. Post-baseline related items (`2026-12-27`, >39 hours later) include Zixuan He (`WRS-P012932`, pooled-branch-length bounds on Q8.5) and `nahatav/nontheorems` (`problems/arxiv-2612.35538-pdim.md`, computational check of Q8.6 for $n \le 10$).
+
+## References
+
+- Jesse Geneson, Haojun Lu, and Kyle Worley, *Probabilistic metric dimension of graphs*, `arXiv:2612.35538v1` (`2026-12-20`, `math.CO`), Corollary 3.6 (p. 8), Theorem 4.14 (p. 16), Corollary 4.17 (p. 17), Question 8.5 (p. 30), and Question 8.6 (p. 30).
+- Gary Chartrand, Linda Eroh, Mark A. Johnson, and Ortrud R. Oellermann, *Resolvability in graphs and the metric dimension of a graph*, *Discrete Applied Mathematics* **105** (2000), no. 1–3, 99–113, doi:10.1016/S0166-218X(00)00198-0.
+- *IsItSolved* open problem records `posed-7000`–`posed-7004` for `arXiv:2612.35538v1` (`status: open`).
+- Post-baseline related work (`2026-12-27`): Zixuan He, *Sharp resolving times for trees with pooled branch lengths*, World Research State `WRS-P012932`; `nahatav/nontheorems`, `problems/arxiv-2612.35538-pdim.md` (commit `84af260b`).

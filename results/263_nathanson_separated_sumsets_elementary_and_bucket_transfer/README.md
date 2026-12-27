@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Melvyn B. Nathanson (`arXiv:2608.07416v5`, pp. 5-9, §5.1)**:
+**Melvyn B. Nathanson (`arXiv:2608.07416v5`, pp. 7, 9, Theorem 3 & §5.1)**:
 
 For integers $g, \Delta \ge 1$, let $F_{2, \Delta}[g](n)$ be the maximum cardinality of a subset $A \subseteq [1, n] \cap \mathbb{Z}$ whose pairwise unordered sums each have at most $g$ representations and whose distinct pairwise sums are separated by at least $\Delta$. Study upper bounds on the normalized upper limit $L := \limsup_{n \to \infty} F_{2, \Delta}[g](n)^2 \Delta / n$.
 
@@ -19,9 +19,15 @@ For integers $g, \Delta \ge 1$, let $F_{2, \Delta}[g](n)$ be the maximum cardina
 
 ## Independent Zero-Float Verification
 
-`verify_nathanson_separated_sumsets.py` verifies exact asymptotic rational constants for both $M/J = 1/3$ ($13/12, 24/13$) and $M/J = 3/10$ ($5680/5239, 5239/2840 < 24/13$), verifies the exact finite-window quadratic inequality and energy identity $E = k^2 + 2 \sum D_j^2 \le 2 g k^2 - k$ across structured and random-free separated $B_2[g]$ sets including large-interval sets ($n = 31, 61, 91$) beyond the small-$k$ branch, verifies exact rational inequality $24 \kappa_0 > 13$ with $\kappa_0 = 574636066 / 10^9$, and kills 6 physical source-level mutations in `-B -S` and `-B -S -O` modes.
+`verify_nathanson_separated_sumsets.py` verifies exact asymptotic rational constants for both $M/J = 1/3$ ($13/12, 24/13$) and $M/J = 3/10$ ($5680/5239, 5239/2840 < 24/13$), verifies the exact finite-window quadratic inequality and energy identity $E = k^2 + 2 \sum D_j^2 \le 2 g k^2 - k$ across structured and random-free separated $B_2[g]$ sets including large-interval sets ($n = 31, 61, 91$) beyond the small-$k$ branch (noting that the witness `{1, 4, 13, 28, 49, 76}`, named `sidon` in code, realizes $g = 2$ since $1 + 76 = 28 + 49 = 77$, i.e., a $\Delta = 3$-separated $B_{2,3}[2]$ set), verifies exact rational inequality $24 \kappa_0 > 13$ with $\kappa_0 = 574636066 / 10^9$, and kills 6 physical source-level mutations in `-B -S` and `-B -S -O` modes.
 
 ```sh
 python -B -S verify_nathanson_separated_sumsets.py
 python -B -S -O verify_nathanson_separated_sumsets.py
 ```
+
+## References
+
+1. Melvyn B. Nathanson, *Sidon sets with $\Delta$-separated sumsets in additive number theory*, arXiv:2608.07416v5 [math.NT], 18 December 2026, 11 pp. (Theorem 3 on p. 7; Section 5.1 open problems on p. 9). https://arxiv.org/abs/2608.07416
+2. Ethan Patrick White, *An optimal autoconvolution inequality*, Canadian Mathematical Bulletin **67** (2024), no. 1, 108-121 (published online 5 July 2023). https://doi.org/10.4153/S0008439523000565
+3. Simone Costa, *Improved Bounds for Generalized Sidon Sets*, Figshare preprint, 10 September 2026. https://doi.org/10.6084/m9.figshare.33549037.v1

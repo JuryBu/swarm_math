@@ -1,8 +1,11 @@
 # Five Certified Families of Intrinsic Boundary Distance Upper Bounds (Including Strict Edge-Midpoint Eccentricity $< 2H$ and Rigorous Two-Ridge Unfolding Legality) on Regular Cross-Polytopes $\beta_d$ ($d \ge 4$) (Suárez-Serrato `arXiv:2612.09205v1`, Remark 6)
 
+> **External Priority Concession (`PREEMPTED`) & Author-Name Correction**:
+> Prior to this directory's commit (`bb75fca8`, `2026-12-25T08:36:11Z`), **Zixuan He** (University of Glasgow) published *Intrinsic boundary diameters of regular cross-polytopes and simplices*, World Research State [`WRS-P006991`](https://worldresearchstate.com/research/papers/WRS-P006991/) (**`2026-12-10`**, `-1,326,971 s` / 15 days earlier, 7 pp.), proving the complete global theorem $\operatorname{diam}_{\mathrm{intr}}(\partial\beta_d) = 2\sqrt{d/(d-1)}$ for **all** $d \ge 3$ (with equality attained exclusively at antipodal vertices), thereby fully resolving Remark 6 of `arXiv:2612.09205v1` and strictly subsuming all five special-pair upper-bound families recorded here. Full priority for resolving Remark 6 belongs to Zixuan He (`WRS-P006991`); the present note is retained solely as an independent explicit rational two-ridge unfolding verification on those five subfamilies. In addition, an earlier version misnamed the sole author of `arXiv:2612.09205v1` as "José Suárez-Serrato"; the correct author is **P. Suárez-Serrato (Pablo Suárez-Serrato, ORCID `0000-0002-1138-0921`)**.
+
 ## Target Problem & Exact Scope
 
-**José Suárez-Serrato (`arXiv:2612.09205v1`, pp. 33-34, 37, Thm. 12(2) & Remark 6)**:
+**P. Suárez-Serrato (Pablo Suárez-Serrato, `arXiv:2612.09205v1`, pp. 33-34, 37, Thm. 12(2) & Remark 6)**:
 
 For the $d$-dimensional regular cross-polytope $\beta_d = \operatorname{conv}\{\pm e_1, \dots, \pm e_d\}$ with $H = \sqrt{d / (d - 1)}$, Theorem 12(2) shows that the vertex-to-vertex intrinsic boundary diameter equals $2H$ and the full boundary diameter lies in $[2H, 2\sqrt{2}]$; Remark 6 leaves the exact full boundary diameter open for all $d \ge 4$.
 
@@ -28,3 +31,8 @@ For the $d$-dimensional regular cross-polytope $\beta_d = \operatorname{conv}\{\
 python -B -S verify_suarez_serrato_cross_polytope.py
 python -B -S -O verify_suarez_serrato_cross_polytope.py
 ```
+
+## References
+
+- P. Suárez-Serrato (Pablo Suárez-Serrato), *Canonical midsphere realizations, packing distortion, and spectral geometry of polyhedral graphs*, `arXiv:2612.09205v1` (`2026-12-05`, `math.CO`, `math.DG`, `math.MG`), Theorem 12(2) (pp. 33–37) and Remark 6 (p. 37).
+- Zixuan He, *Intrinsic boundary diameters of regular cross-polytopes and simplices*, World Research State `WRS-P006991` (`2026-12-10`, v1, 7 pp.) — pre-baseline complete resolution of Remark 6 for $\partial\beta_d$ ($d \ge 3$) and regular simplices.

@@ -1,10 +1,10 @@
-# Strict Inequality Repair of Equation (3.36) and Complete Classification of Minimal Branching-Number Gaps (Kemp `arXiv:2612.30858v1`)
+# Strict Inequality Repair of Equation (3.36) and Complete Classification of Minimal Branching-Number Gaps (Kemp `arXiv:2612.39288v1`)
 
 ## Target Problem & Exact Scope
 
-**Garreth Kemp (`arXiv:2612.30858v1`, p. 12, Equations (3.35)-(3.36))**:
+**Garreth Kemp (`arXiv:2612.39288v1`, p. 20, Equations (3.35)-(3.36), and p. 61, Appendix D.2.4)**:
 
-For a cycle-type partition $\tau = (\tau_1 \ge \dots \ge \tau_t \ge 2)$ with $|\tau| > p$, let $L = \min\{j : \sum_{i \le j} \tau_i \ge p\}$ and define the branching number $B(\tau) = |\tau| - t$. Equation (3.36) wrote an erroneous equality equating $B(\tau)$ with $p - L$ (confusing occupied points with full cycle lengths) while proving the strict bound (3.35).
+For a non-trivial cycle-type partition $\tau = (\tau_1 \ge \dots \ge \tau_t \ge 2)$ with $|\tau| > p$, let $L = \min\{j : \sum_{i \le j} \tau_i \ge p\}$ and define the branching number $B(\tau) = |\tau| - t$. In proving the strict bound (3.35) ($m_{\max} = p - L < B(\tau)$), Equation (3.36) wrote $B(\tau) = p - L + \sum_{i=L+1}^t (\tau_i - 1) > p - L$ by invoking the erroneous prefix equality $\sum_{i=1}^L \tau_i = p$ (confusing the $p$ occupied points with full cycle lengths), which collapses to $B(\tau) = p - L$ whenever $L = t$ (e.g., $p = 7, \tau = (5, 3)$ in Appendix D.2.4, p. 61, where $\sum_{i=1}^2 \tau_i = 8 \ne 7$, $B(\tau) = 6$, and $p - L = 5$).
 
 *(Exact scope & boundary: We confirm that Equation (3.36) fails as an equality (e.g. $p = 7, \tau = (5, 3)$, already listed as an input in Appendix D.2.4, has $B(\tau) = 6$, $p - L = 5$), prove the exact decomposition $B(\tau) - (p - L) = (\sum_{i \le L} \tau_i - p) + \sum_{i > L}(\tau_i - 1) \ge 1$ which rescues Equation (3.35) unconditionally, and completely classify all partitions achieving the minimal strict gap $B(\tau) - (p - L) = 1$. This repairs the proof step without invalidating Kemp's main theorem.)*
 
@@ -28,3 +28,11 @@ Write $B(\tau) - (p - L) = (\sum_{i=1}^t \tau_i - t) - (p - L) = (\sum_{i=1}^L \
 python -B -S verify_kemp_branching_gap_classification.py
 python -B -S -O verify_kemp_branching_gap_classification.py
 ```
+
+## Attribution & Source Note
+
+The target preprint `arXiv:2612.39288v1` includes an author acknowledgment (Section 5 / Acknowledgments) noting the use of OpenAI's ChatGPT during manuscript and code preparation. All gap decompositions and finite partition checks here are proved and verified independently in exact integer arithmetic.
+
+## References
+
+1. Garreth Kemp, *Branching number, cycle types, and the large $n$ limit of conjugacy class sum products*, arXiv:2612.39288v1 [hep-th], 23 December 2026, 65 pp. (Equations (3.35)-(3.36) on p. 20; Appendix D.2.4 on p. 61). https://arxiv.org/abs/2612.39288

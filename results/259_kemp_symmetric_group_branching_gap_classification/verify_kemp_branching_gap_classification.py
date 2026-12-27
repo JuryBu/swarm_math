@@ -1,4 +1,4 @@
-"""Independent exact verifier for Kemp 2612.30858v1 Eq. (3.36) branching-number gap classification."""
+"""Independent exact verifier for Kemp 2612.39288v1 Eq. (3.36) branching-number gap classification."""
 import os
 import pathlib
 import subprocess

@@ -1,8 +1,8 @@
-# Complete Invariance of the Four-Tuple Six-Distance Histogram and Vertex Gromov Hyperbolicity Under Quantum Graph Isomorphism for All Finite Simple Graphs (Freslon et al. `arXiv:2504.13808v1`)
+# Complete Invariance of the Four-Tuple Six-Distance Histogram and Vertex Gromov Hyperbolicity Under Quantum Graph Isomorphism for All Finite Simple Graphs (Freslon, Meunier, and Pournajafi `arXiv:2504.13808v1`)
 
 ## Target Problem & Exact Scope
 
-**Freslon et al. (`arXiv:2504.13808v1`, pp. 1-4, Introduction Open Question & Def. 2.7)**:
+**Amaury Freslon, Paul Meunier, and Pegah Pournajafi (`arXiv:2504.13808v1`, pp. 1-3, Introduction Open Question & §2.1 inline hyperbolicity definition on p. 3)**:
 
 Theorem A of `arXiv:2504.13808v1` established invariance (and classical isomorphism) at $\delta = 0$ (trees/chordal-like degenerate cases), and the Introduction asks whether quantum isomorphic finite simple graphs $G \cong_q H$ necessarily share the same four-point vertex Gromov hyperbolicity constant $\delta(G) = \delta(H)$ (with $\delta$ defined as half the maximum of the difference between the largest and second-largest of the three opposite-pair distance sums $d(x,y)+d(z,w)$, $d(x,z)+d(y,w)$, $d(x,w)+d(y,z)$).
 
@@ -28,9 +28,15 @@ By Mančinska-Roberson (`arXiv:1910.06958v2`, Thms. 2.22 & 7.16), $G \cong_q H$ 
 
 ## Independent Zero-Float Verification
 
-`verify_quantum_iso_gromov_hyperbolicity.py` constructs the classic non-isomorphic quantum isomorphic $24$-vertex Mermin-Peres magic-square graph pair $(G_{24}, H_{24})$ together with their explicit $4 \times 4$ signed-permutation integer magic unitary intertwining $A_{G_{24}} U = U A_{H_{24}}$, verifies exact entrywise polynomial distance indicators $Z_t(x, y)$ via shared walk-count interpolation on non-trivial graphs, exhaustively computes all $24^4 = 331,776$ ordered $4$-tuples on both $G_{24}$ and $H_{24}$ certifying identical full six-distance histograms and exact hyperbolicity $\delta = 1$ (while verifying $G_{24} \not\cong H_{24}$ classically via clique/independent structure), and kills 6 physical source-level mutations in `-B -S` and `-B -S -O` modes.
+`verify_quantum_iso_gromov_hyperbolicity.py` constructs the classic non-isomorphic quantum isomorphic $24$-vertex Mermin-Peres magic-square graph pair $(G_{24}, H_{24})$ together with their explicit $4 \times 4$ signed-permutation integer magic unitary intertwining $A_{G_{24}} U = U A_{H_{24}}$, verifies exact entrywise polynomial distance indicators $Z_t(x, y)$ via shared walk-count interpolation on non-trivial graphs, exhaustively computes all $24^4 = 331,776$ ordered $4$-tuples on both $G_{24}$ and $H_{24}$ certifying identical full six-distance histograms and exact hyperbolicity $\delta = 1$, and kills 6 physical source-level mutations in `-B -S` and `-B -S -O` modes.
 
 ```sh
 python -B -S verify_quantum_iso_gromov_hyperbolicity.py
 python -B -S -O verify_quantum_iso_gromov_hyperbolicity.py
 ```
+
+## References
+
+1. Amaury Freslon, Paul Meunier, and Pegah Pournajafi, *Noncommutative properties of 0-hyperbolic graphs*, arXiv:2504.13808v1 [math.CO], 18 April 2025, 21 pp. (Theorem A on pp. 1-2; Introduction open question on p. 2; four-point vertex hyperbolicity definition in Section 2.1 on p. 3). https://arxiv.org/abs/2504.13808
+2. Laura Mančinska and David E. Roberson, *Quantum isomorphism is equivalent to equality of homomorphism counts from planar graphs*, arXiv:1910.06958v2 [quant-ph], 19 October 2019 (Theorems 2.22 and 7.16); published in *2020 IEEE 61st Annual Symposium on Foundations of Computer Science (FOCS)*, IEEE, 2020, 661-672. https://doi.org/10.1109/FOCS46700.2020.00067
+3. Albert Atserias, Laura Mančinska, David E. Roberson, Robert Šámal, Simone Severini, and Antonios Varvitsiotis, *Quantum and non-signalling graph isomorphisms*, Journal of Combinatorial Theory, Series B **136** (2019), 289-328. https://doi.org/10.1016/j.jctb.2018.11.002
