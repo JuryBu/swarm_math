@@ -1,5 +1,10 @@
 # Complete Classification of Connected Tricyclic Graphs with Exactly Three Distinct Distance Eigenvalues (Resolution of Problem 5.1 in Hayat and Murad ul Islam Khan, arXiv:2612.32925v1)
 
+> **Priority & Independent Prior Resolutions Notice**: Following independent post-commit audit, we acknowledge two earlier independent public resolutions of Hayat–Khan Problem 5.1 (`arXiv:2612.32925v1`) predating this directory's initial commit (`747140a`, `2026-12-25T16:59:48Z`):
+> 1. **Pranav Bijwe**, *Hayat–Khan Problem 5.1: Tricyclic Graphs with Three Distance Eigenvalues*, `https://github.com/pranavbijwe/hayat-khan-tricyclic-distance-eigenvalues` (commit `011cd942a2b1590a7bb2c76069779c558c0385d2`, `2026-12-24T14:29:31Z`, 26h 30m earlier; $D \le 8, n \le 35$, `4,037,797`-graph C++17 census + 38 Lean 4.37.1 algebraic theorems);
+> 2. **Henry Chan Jung**, *Connected Tricyclic Graphs with Exactly Three Distinct Distance Eigenvalues*, Zenodo v1.0.0 `10.5281/zenodo.25622521` (`2026-12-25T06:46:35Z`, 10h 13m earlier; v1.0.1 `10.5281/zenodo.25652039` on `2026-12-26T08:51:05Z`; degree-2 path second-difference bound $n \le 48$ + `153,703`-graph C/Python census + 12 Lean 4.35 lemmas).
+> This directory is retained strictly as an independent alternative verification route (5-point fourth-difference clean-index obstruction, explicit analytic cut-cycle elimination, and `2,464,546`-graph unfiltered `nauty geng` $n \le 14$ + 10-family marked-core census) without any claim of priority.
+
 ## 1. Target Problem, Primary-Source Conventions, and Prior-Art Boundaries
 
 - **Source Preprint**: Sakander Hayat and Murad ul Islam Khan, *Graphs with three distinct distance eigenvalues: two classifications and an infinite family*, `arXiv:2612.32925v1`, submitted 20 December 2026 (Section 5, Problem 5.1, printed p. 14).
@@ -8,7 +13,7 @@
 - **Conventions (pp. 1-2)**: Graphs are finite, simple, and connected. The cyclomatic number is $e - n + 1$; thus a connected tricyclic graph satisfies $e = n + 2$. A connected graph has two distinct distance eigenvalues if and only if it is complete of order $n \ge 2$; among tricyclic graphs, $n(n-1)/2 = n + 2$ yields uniquely $K_4$.
 - **Prior-Art Boundaries**:
   - Known results from `arXiv:2612.32925v1`: Theorem 1.1 classifies connected unicyclic graphs with exactly three distinct distance eigenvalues ($C_4, C_5$); Theorem 1.2 classifies connected bicyclic graphs ($K_{2,3}$); Lemmas 2.1, 2.2, 3.2, Cor. 3.3, and Lemmas 3.4, 3.5, 3.6 establish the rank-one quadratic identity $Q = D^2 - \sigma D + p I = \alpha \alpha^T$ ($\alpha > 0$, $\sigma = \mu + \nu$, $p = \mu\nu$), the minimum-eigenvalue bound $\nu \le -2$ for non-complete graphs, the at-most-one-pendant-leaf bound, the degree-$\ge 3$ support constraint for a unique leaf, the cycle distance spectrum, and the exclusion of a unicyclic end-block lacking the unique leaf on its non-cut vertices. None of these background tools are claimed as novel here.
-  - The distance spectrum of $K_{2,4}$ itself—namely $\{-2^{(4)}, 4 - 2\sqrt{3}, 4 + 2\sqrt{3}\}$—is classical (Stevanović and Indulal, *Appl. Math. Lett.* **22** (2009), Cor. 3, DOI `10.1016/j.aml.2008.11.007`; Hayat, Khan, and Alenazi 2024). What is proved here is the **complete classification** excluding every other connected simple tricyclic graph.
+  - The distance spectrum of $K_{2,4}$ itself—namely $\{-2^{(4)}, 4 - 2\sqrt{3}, 4 + 2\sqrt{3}\}$—is classical (Stevanović and Indulal, *Appl. Math. Lett.* **22** (2009), Cor. 3, DOI `10.1016/j.aml.2008.11.007`; S. Hayat, Asad Khan, and M. J. F. Alenazi, *Axioms* **13**(8) (2024), 494, doi:10.3390/axioms13080494). What is proved here is the **complete classification** excluding every other connected simple tricyclic graph.
 
 **Main Theorem.** *A connected simple tricyclic graph $G$ has exactly three distinct distance eigenvalues if and only if $G \cong K_{2,4}$. Equivalently, a connected simple tricyclic graph has at most three distinct distance eigenvalues if and only if $G \in \{K_4, K_{2,4}\}$.*
 
@@ -160,3 +165,16 @@ All ten rows below and the unfiltered $n \le 14$ enumeration are reproducibly ge
    - $\mathrm{Dbl}$ distinguished single edge: `701,316` 5-edge orbits $\to$ `137,732` base cores (`495,600` positions) $\to$ all `137,732` eliminated by exact rank-5 filter (`0` survivors).
 
 Combining Section 4 (topological reduction and $n \le 133$), Section 5 (complete elimination of all cut-cycle tricyclic graphs), and Section 6 (exact finite closure of all 2-connected tricyclic cores with $0$ or $1$ leaf), **$K_{2,4}$ is the unique connected simple tricyclic graph with exactly three distinct distance eigenvalues**. $\square$
+
+---
+
+## References
+
+1. P. Bijwe, *Hayat–Khan Problem 5.1: Tricyclic Graphs with Three Distance Eigenvalues*, GitHub repository `https://github.com/pranavbijwe/hayat-khan-tricyclic-distance-eigenvalues` (commit `011cd942a2b1590a7bb2c76069779c558c0385d2`, 24 December 2026).
+2. S. Hayat, Asad Khan, and M. J. F. Alenazi, *On Some Distance Spectral Characteristics of Trees*, Axioms **13**(8) (2024), 494, doi:10.3390/axioms13080494.
+3. S. Hayat and Murad ul Islam Khan, *Graphs with three distinct distance eigenvalues: two classifications and an infinite family*, preprint (20 December 2026), `arXiv:2612.32925v1 [math.CO]`.
+4. H. C. Jung, *Connected Tricyclic Graphs with Exactly Three Distinct Distance Eigenvalues*, Zenodo v1.0.0 (25 December 2026), doi:10.5281/zenodo.25622521; v1.0.1 (26 December 2026), doi:10.5281/zenodo.25652039.
+5. J. H. Koolen, S. Hayat, and Q. Iqbal, *Hypercubes are determined by their distance spectra*, Linear Algebra Appl. **505** (2016), 97–108; Corrigendum, Linear Algebra Appl. **506** (2016), 628–629.
+6. B. D. McKay and A. Piperno, *Practical graph isomorphism, II*, J. Symbolic Comput. **60** (2014), 94–112 (`nauty geng` 2.9.3).
+7. D. Stevanović and G. Indulal, *The distance spectrum and energy of the compositions of regular graphs*, Appl. Math. Lett. **22**(7) (2009), 1136–1140, doi:10.1016/j.aml.2008.11.007.
+8. Y. Zhang and H. Lin, *Graphs with few distinct distance eigenvalues*, Appl. Math. Comput. **445** (2023), 127848, `arXiv:2112.10375`.

@@ -1,5 +1,10 @@
 # Complete Classification of Connected Tricyclic Graphs with Exactly Three Distinct Distance Eigenvalues (Problem 5.1 in Hayat and Murad ul Islam Khan, arXiv:2612.32925v1)
 
+> **Priority & Independent Prior Resolutions Notice**: Following independent post-commit audit, we acknowledge two earlier independent public resolutions of Hayat–Khan Problem 5.1 (`arXiv:2612.32925v1`) predating this directory's initial commit (`747140a`, `2026-12-25T16:59:48Z`):
+> 1. **Pranav Bijwe**, *Hayat–Khan Problem 5.1: Tricyclic Graphs with Three Distance Eigenvalues*, `https://github.com/pranavbijwe/hayat-khan-tricyclic-distance-eigenvalues` (commit `011cd942a2b1590a7bb2c76069779c558c0385d2`, `2026-12-24T14:29:31Z`, 26h 30m earlier; $D \le 8, n \le 35$, `4,037,797`-graph C++17 census + 38 Lean 4.37.1 algebraic theorems);
+> 2. **Henry Chan Jung**, *Connected Tricyclic Graphs with Exactly Three Distinct Distance Eigenvalues*, Zenodo v1.0.0 `10.5281/zenodo.25622521` (`2026-12-25T06:46:35Z`, 10h 13m earlier; v1.0.1 `10.5281/zenodo.25652039` on `2026-12-26T08:51:05Z`; degree-2 path second-difference bound $n \le 48$ + `153,703`-graph C/Python census + 12 Lean 4.35 lemmas).
+> This directory is retained strictly as an independent alternative verification route (5-point fourth-difference clean-index obstruction, explicit analytic cut-cycle elimination, and `2,464,546`-graph unfiltered `nauty geng` $n \le 14$ + 10-family marked-core census) without any claim of priority.
+
 ## Target Problem
 - **Source**: Sakander Hayat and Murad ul Islam Khan, *Graphs with three distinct distance eigenvalues: two classifications and an infinite family*, `arXiv:2612.32925v1` (submitted 20 December 2026, Section 5, Problem 5.1, printed p. 14).
 - **Problem 5.1**: *Determine the connected tricyclic graphs with exactly three distinct distance eigenvalues.*

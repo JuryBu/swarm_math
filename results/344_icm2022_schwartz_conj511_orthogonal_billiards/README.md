@@ -2,9 +2,9 @@
 
 ## Target Problem, Exact Citation & Three-Tier Scope Boundaries
 
-**Richard Evan Schwartz**, *Billiards in triangles*, **Proceedings of the International Congress of Mathematicians 2022 (ICM 2022)**, Vol. 4, pp. 2394–2416, EMS Press, 2023, Section 5.4, **Conjecture 5.11 on printed p. 2409** (EMS volume PDF p. 52; cross-checked against author preprint §5.1 Fig. 3 and §5.4, p. 18):
+**Richard Evan Schwartz**, *Survey lecture on billiards*, **Proceedings of the International Congress of Mathematicians 2022 (ICM 2022)**, Vol. 4, pp. 2392–2429, EMS Press, 2023, DOI `10.4171/ICM2022/66`, Section 5.4, **Conjecture 5.11 on printed p. 2409** (chapter PDF p. 18; cross-checked against author preprint §5.1 Fig. 3 and §5.4, p. 18):
 
-> **Conjecture 5.11.** *For every $N > 0$, there exists a neighborhood of the equilateral triangle in the space of triangles that contains no orthogonal periodic billiard path of length less than $N$.*
+> **Conjecture 5.11.** *For any $N$ there is some $\varepsilon > 0$ so that no triangle within $\varepsilon$ of the equilateral triangle has an orthogonal periodic billiard path of length less than $N$.*
 
 Here an orthogonal periodic billiard path is a periodic trajectory in a triangle that meets the boundary orthogonally (reversing along itself between two orthogonal impact feet). Both natural interpretations of "length"—**bounce count** (take $N = 33$) and **scale-normalized Euclidean length** with base $AB = 1$ (take $N = 15$)—are simultaneously refuted by an explicit one-parameter family of acute scalene triangles approaching the equilateral triangle:
 
@@ -20,7 +20,7 @@ Here an orthogonal periodic billiard path is a periodic trajectory in a triangle
 2. **Tier 2 — Quantitative All-Integer Tail ($M \ge 200$) & Exact Velocity-Impulse Length $< 15$**: Sections 1.3–1.4 clear positive denominators $(M^2 + 1)^{24}$ and certify all 48 signed vertex inequalities at both rational brackets $17/10 < \sqrt{3} < 7/4$ (96 falling-factorial Newton certificates, also formalized in pure-`Init` Lean 4.34.1), together with an unfolding-free **velocity-impulse fixed-endpoint telescoping identity** proving total length $< 15$ and foot ordering $x_0 < x_{16}$ for every integer $M \ge 200$.
 3. **Tier 3 — Unfolding Proof, Arbitrary-Length Rank-3 Exclusion, and Six Sharp Class Minima**: Section 2 gives an independent unfolding-corridor proof of the same half-word (307 exact $\mathbb{Q}(\sqrt{3})$ Newton inequalities), proves via slab column-coloring that **no fixed orthogonal half-word of any length** can persist along $\mathbb{Q}$-rank-3 triangles approaching the equilateral point (and reduces bounded normalized Euclidean length to bounded bounce count), and classifies necessary words up to half-length $16$ to obtain the **six sharp minimal bounce counts** `4, 16, 12, 24, 16, 32` across angle-symmetry regime $\times$ same/distinct-side endpoints.
 
-*(Scope disclaimer: Both proofs of `F6` share the mirror reflection law, the half-word `21012101210120102`, and the launch offset; they are independent verifications of the geometric orbit, not independent discoveries of distinct words. Arbitrary-length rank-3 exclusion and the six class minima rely on the unfolding/column-coloring argument rather than the folded proof alone. Prior isosceles 4-bounce families appear in Vorobets–Gal'perin–Stepin and Hooper–Schwartz; no claim of global publication priority or external peer sign-off is made.)*
+*(Scope disclaimer: Both proofs of `F6` share the mirror reflection law, the half-word `21012101210120102`, and the launch offset; they are independent verifications of the geometric orbit, not independent discoveries of distinct words. Arbitrary-length rank-3 exclusion and the six class minima rely on the unfolding/column-coloring argument rather than the folded proof alone. Classical isosceles 4-bounce distinct-side families (Class 1 below, covering the literal non-scalene reading at $N = 5$) appear in Vorobets–Gal'perin–Stepin (1992, §4A p. 14) and Hooper–Schwartz (2009, Fig. 1.1); our net-new contributions are the all-irrational scalene same-side 32-bounce family `F6`, the remaining five sharp class minima `(16, 12, 24, 16, 32)`, the arbitrary-length $\mathbb{Q}$-rank-3 exclusion theorem, the unfolding-free support-line folding proof, and the 54-module pure-`Init` Lean 4.34.1 formalization; no claim of global publication priority or external peer sign-off is made.)*
 
 ---
 
@@ -127,7 +127,7 @@ Bucketing these 98 necessary words by the angle-perturbation direction $(u, v, -
 
 | Symmetry Regime & Endpoints | Half-Word | $(u, v)$ | Minimal Bounces | Integer Tail $M_0$ | Unfolded Ineqs |
 |---|---|---:|---:|---:|---:|
-| Isosceles, distinct sides | `210` | $(-1, 2)$ | **4** | 10 | 13 |
+| Isosceles, distinct sides *(prior art: VGS 1992; Hooper–Schwartz 2009)* | `210` | $(-1, 2)$ | **4** | 10 | 13 |
 | Isosceles, same side | `210120102` | $(1, 1)$ | **16** | 25 | 91 |
 | One-rational scalene, distinct sides | `2102120` | $(-1, 0)$ | **12** | 200 | 57 |
 | One-rational scalene, same side | `2101210120102` | $(0, 1)$ | **24** | 200 | 183 |
@@ -160,3 +160,15 @@ The bundled archive [`SchwartzConj511_Lean4.tar.gz`](SchwartzConj511_Lean4.tar.g
 3. **Unfolded 6-family corridor & all-integer Newton tails (`unfolded`)**: all six sharp witnesses (`13, 91, 57, 183, 91, 307` inequalities), exact Laurent equivalence between unfolded terminal height and physical velocity-impulse length, and `F6` corridor derivative extrema $(-102, -48)/\sqrt{3}$;
 4. **Lattice slab column-coloring & necessary-word enumeration (`buckets`)**: weak counts `2,4,6,10,14,22,30,46` (134), pruned counts `2,2,4,6,12,14,28,30` (98), and six sharp class minima `4, 16, 12, 24, 16, 32`;
 5. **21 true-source physical mutations**: each mutant modifies a single mathematical line in an isolated temporary copy and is rejected with its named `CHECK:<tag>` failure identically in both `-B -S` and `-B -S -O` modes.
+
+---
+
+## References
+
+1. R. E. Schwartz, *Survey lecture on billiards*, Proceedings of the International Congress of Mathematicians 2022 (ICM 2022), Vol. 4, pp. 2392–2429, EMS Press, 2023, doi:10.4171/ICM2022/66.
+2. Ya. B. Vorobets, G. A. Gal'perin, and A. M. Stepin, *Periodic billiard trajectories in polygons: generating mechanisms*, Russian Math. Surveys **47**(3) (1992), 5–80 (§4A, p. 14), doi:10.1070/RM1992v047n03ABEH000893.
+3. W. P. Hooper and R. E. Schwartz, *Billiards in nearly isosceles triangles*, J. Mod. Dyn. **3**(2) (2009), 159–231 (Fig. 1.1, word `2131`), doi:10.3934/jmd.2009.3.159, `arXiv:0807.3498`.
+4. L. Halbeisen and N. Hungerbühler, *On periodic billiard trajectories in obtuse triangles*, SIAM Rev. **42**(4) (2000), 657–670.
+5. W. P. Hooper, *Periodic billiard paths in right triangles are unstable*, Geom. Dedicata **125** (2007), 39–46.
+6. A. M. Baxter and R. Umble, *Periodic orbits for billiards on an equilateral triangle*, Amer. Math. Monthly **115**(6) (2008), 479–491.
+7. P. Becker, *Periodic billiard orbits in triangles*, preprint (2013), `arXiv:1306.6702`.
