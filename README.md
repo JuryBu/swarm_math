@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (421 Entries)
+## Complete Catalog (422 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -459,6 +459,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 419 | [419_piedade_2611_15415_shephard_faithfulness](results/419_piedade_2611_15415_shephard_faithfulness/README.md) | Piedade–Scrimshaw–Tranchida (arXiv:2611.15415v1) Conjecture 6.6: Faithfulness of Mixed Rank-Two Shephard Representations | Zero-Float Python Verifier |
 | 420 | [420_hu_rosso_xu_2611_13974_two_param_quantum_type_d](results/420_hu_rosso_xu_2611_13974_two_param_quantum_type_d/README.md) | Hu–Rosso–Xu (arXiv:2611.13974v1) Conjecture 6.5: Non-Isomorphism of Unrestricted Type D Two-Parameter and One-Parameter Quantum Doubles | Zero-Float Python Verifier |
 | 421 | [421_conze_2611_13996_frege_election_period](results/421_conze_2611_13996_frege_election_period/README.md) | Conze–Janson–Öberg (arXiv:2611.13996v1) Problem 6.3: Exact Eventual Period of the Rational Frege Map | Zero-Float Python Verifier |
+| 422 | [422_pauly_pham_2611_15312_charp_nah_dominance](results/422_pauly_pham_2611_15312_charp_nah_dominance/README.md) | Pauly–Pham (arXiv:2611.15312v1) Conjecture 7.4, Conjecture 7.1, and Question 7.3: Odd-Characteristic Rank-Two Nilpotent Multiplicities and Dominance | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
