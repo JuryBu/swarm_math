@@ -23,3 +23,14 @@ Recall that Proposition 9.13 gives the scalar $L_1$-moduli $\delta_{\mathbb{R}}(
 ## Verification
 
 Run `python -B -S verify_peralta_saavedra_2612_39683_trace_class_udsp.py` and `python -B -S -O verify_peralta_saavedra_2612_39683_trace_class_udsp.py` (standard library only, exact rational arithmetic, 10 physical source-level mutations verified and rejected in both normal and `-O` modes).
+
+## Priority & Attribution Note
+
+- **Primary source verification**: Verified against **Antonio M. Peralta and Pedro Saavedra**, *Double spheres, measures of eccentricity, partial isometries and tripotents*, `arXiv:2612.39683v1` (`2026-12-23T18:29:01Z`, 65 pp.): Definition 9.1 (p. 56), Lemma 9.12 and Proposition 9.13 (p. 58, `\label{prop:ell1-udsp}`), and Problem 10.11 (p. 62, `\label{prob:C1-udsp}`; p. 62 discloses Anthropic Claude assistance in proofreading and checking arguments).
+- **External registry & priority status**: Timestamped in commit `dc2e21ac862ea3e125c8d30f75ad58e92244630d` (`2026-12-25T03:28:38Z`). Problem 10.11 was listed as an open problem on IsItSolved (`#p7180` / `posed-7180`, `2026-12-24T11:12:20.374Z`, `status="open"`, zero holders or reports), with zero external solution collisions.
+
+## References
+
+1. Antonio M. Peralta and Pedro Saavedra, *Double spheres, measures of eccentricity, partial isometries and tripotents*, `arXiv:2612.39683v1` [math.FA], submitted 23 Dec 2026 (65 pp.), DOI: [`10.48550/arXiv.2612.39683`](https://doi.org/10.48550/arxiv.2612.39683) (Definition 9.1, p. 56; Lemma 9.12 & Proposition 9.13, p. 58; Problem 10.11, p. 62; IsItSolved `#p7180`).
+2. Charles Akemann and Bernard Russo, *Geometry of the unit sphere of a $C^*$-algebra and its dual*, Pacific Journal of Mathematics **32** (1970), no. 3, 575--585, DOI: [`10.2140/pjm.1970.32.575`](https://doi.org/10.2140/pjm.1970.32.575).
+3. Michiya Mori, *Tingley's problem through the facial structure of operator algebras*, Journal of Mathematical Analysis and Applications **466** (2018), no. 2, 1281--1298, DOI: [`10.1016/j.jmaa.2018.06.050`](https://doi.org/10.1016/j.jmaa.2018.06.050).

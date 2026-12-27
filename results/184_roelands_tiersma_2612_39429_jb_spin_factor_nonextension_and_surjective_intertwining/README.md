@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-In **Mark Roelands and Robin Tiersma**, *Antilattice properties of JB-algebras and their automorphism groups* (`arXiv:2612.39429v1`, submitted 23 Dec 2026), Section 4 establishes intertwining along JB-homomorphisms $\kappa : A \to B$ for the summable inner-product subgroup $G(A)$ (Lemma 4.7) and explicitly asks whether the analogous intertwining extends to the operator-norm closure $C(A) = \overline{\langle \exp(\mathrm{int}\,A) \rangle}^{\|\cdot\|}$ and to the identity path component $\mathrm{Aut}^0(A)$ in the norm topology.
+In **Mark Roelands and Samuel Tiersma**, *A generalization of Kadison's anti-lattice theorem* (`arXiv:2612.39429v1`, 41 pp., submitted `2026-12-23T16:12:04Z`), Section 4.1 (Lemma 4.7, pp. 20--21) establishes intertwining along JB-homomorphisms $\kappa : A \to B$ for the summable inner-product subgroup $G(A)$ and explicitly asks (p. 21) whether the analogous intertwining extends to the operator-norm closure $C(A) = \overline{\langle \exp(\mathrm{int}\,A) \rangle}^{\|\cdot\|}$ and to the identity path component $\mathrm{Aut}^0(A)$ in the norm topology.
 
 We resolve both questions completely, separating surjective homomorphisms from general embeddings:
 
@@ -18,3 +18,20 @@ We resolve both questions completely, separating surjective homomorphisms from g
 ## Verification
 
 Run `python -B -S verify_roelands_tiersma_2612_39429_jb_spin_factor.py` and `python -B -S -O verify_roelands_tiersma_2612_39429_jb_spin_factor.py` (standard library only, exact integer arithmetic, 14 physical source-level mutations verified and rejected in both normal and `-O` modes).
+
+## Priority & Attribution Note
+
+- **Author & title erratum**: An earlier revision of this file misprinted the second author as "Robin Tiersma" and paraphrased the title. Verified against `arXiv:2612.39429v1` (`Antilattice.tex`, 41 pp., `2026-12-23T16:12:04Z`): the authors are **Mark Roelands and Samuel Tiersma**, and the exact title is *A generalization of Kadison's anti-lattice theorem* (Lemma 4.7, pp. 20--21; open question, p. 21; p. 39 discloses Claude Opus 5.5/5.6 High assistance on two auxiliary lemmas).
+- **Classical prior-art attribution**: The non-implementability of the CAR Fock-space automorphism $g_R$ with $\sin\theta_k = (2k)^{-1/2} \notin \ell^2$ (while $\theta_k \to 0$ places $g_R$ in the norm closure $C(A)$) is an explicit self-contained Wigner/Wallis realization of the classical **Shale--Stinespring Hilbert--Schmidt implementability criterion** for Bogoliubov rotations on Clifford/CAR Fock spaces (Shale and Stinespring, 1964, 1965), combined with JB-algebra ideal and bidual central-projection structure theory (Alfsen--Shultz--Stormer, 1978; Hanche-Olsen--Stormer, 1984).
+- **External priority status**: Timestamped in commit `b447c4cc2422d1e1032825b930e786297c2b199f` (`2026-12-25T03:06:56Z`) with zero external collisions on the Roelands--Tiersma open question.
+
+## References
+
+1. Mark Roelands and Samuel Tiersma, *A generalization of Kadison's anti-lattice theorem*, `arXiv:2612.39429v1` [math.OA], submitted 23 Dec 2026 (41 pp.), DOI: [`10.48550/arXiv.2612.39429`](https://doi.org/10.48550/arxiv.2612.39429) (Lemma 4.7, pp. 20--21; open question, p. 21).
+2. David Shale and W. Forrest Stinespring, *States of the Clifford Algebra*, The Annals of Mathematics **80** (1964), no. 2, 365--381, DOI: [`10.2307/1970397`](https://doi.org/10.2307/1970397).
+3. David Shale and W. Stinespring, *Spinor Representations of Infinite Orthogonal Groups*, Indiana University Mathematics Journal (Journal of Mathematics and Mechanics) **14** (1965), no. 2, 315--322, DOI: [`10.1512/iumj.1965.14.14022`](https://doi.org/10.1512/iumj.1965.14.14022).
+4. Harald Hanche-Olsen and Erling Stormer, *Jordan Operator Algebras*, Monographs and Studies in Mathematics **21**, Pitman, Boston, MA, 1984, ISBN `978-0-273-08619-2`.
+5. Erik M. Alfsen, Frederic W. Shultz, and Erling Stormer, *A Gelfand-Neumark theorem for Jordan algebras*, Advances in Mathematics **28** (1978), no. 1, 11--56, DOI: [`10.1016/0001-8708(78)90044-0`](https://doi.org/10.1016/0001-8708(78)90044-0).
+6. Erik M. Alfsen, Harald Hanche-Olsen, and Frederic W. Shultz, *State spaces of $C^*$-algebras*, Acta Mathematica **144** (1980), 267--305, DOI: [`10.1007/bf02392126`](https://doi.org/10.1007/bf02392126).
+7. Richard V. Kadison, *Order properties of bounded self-adjoint operators*, Proceedings of the American Mathematical Society **2** (1951), no. 3, 505--510, DOI: [`10.1090/s0002-9939-1951-0042064-2`](https://doi.org/10.1090/s0002-9939-1951-0042064-2).
+8. P. Jordan, J. v. Neumann, and E. Wigner, *On an Algebraic Generalization of the Quantum Mechanical Formalism*, The Annals of Mathematics **35** (1934), no. 1, 29--64, DOI: [`10.2307/1968117`](https://doi.org/10.2307/1968117).
