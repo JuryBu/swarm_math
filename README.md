@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (392 Entries)
+## Complete Catalog (393 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -430,6 +430,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 390 | [390_kalir_2612_39843_q539_strictly_koszul_char0_counterexample](results/390_kalir_2612_39843_q539_strictly_koszul_char0_counterexample/README.md) | Order-Ideal Obstruction to Strictly Koszul Presentations in Characteristic Zero (Kalir–Pollicove–Watson, Question 5.3.9) | Zero-Float Python Verifier |
 | 391 | [391_hong_ricard_2612_38713_rem214_distinct_trace_sharp_constant_one](results/391_hong_ricard_2612_38713_rem214_distinct_trace_sharp_constant_one/README.md) | Sharp Constant One for the Distinct-Index Trace Inequality in Every Integer Degree (Hong–Ricard, Remark 2.14) | Zero-Float Python Verifier |
 | 392 | [392_cevik_2612_38010_prob71_preriesz_matkowski_classification](results/392_cevik_2612_38010_prob71_preriesz_matkowski_classification/README.md) | Order Bounds for Nonlinear Picard Orbits in Pre-Riesz-Valued Metrics (Çevik, Problem 7.1) | Zero-Float Python Verifier |
+| 393 | [393_mop_universal_linear_law_4gamma_and_7k4_closure](results/393_mop_universal_linear_law_4gamma_and_7k4_closure/README.md) | Universal Order–Packing–Domination Linear Law and All-Order Minimum Order 7k − 4 for Maximal Outerplanar Graphs | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
