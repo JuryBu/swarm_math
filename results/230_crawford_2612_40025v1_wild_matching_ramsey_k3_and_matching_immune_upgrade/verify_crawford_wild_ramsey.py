@@ -1,4 +1,4 @@
-"""Independent exact verifier for Crawford 2612.40025v1 wild-matching Ramsey stability."""
+"""Independent exact verifier for Crawford-Dawkins-Heath-Henderschedt-Schwieder 2612.40025v1 Conj 2.2."""
 import itertools
 import os
 import pathlib

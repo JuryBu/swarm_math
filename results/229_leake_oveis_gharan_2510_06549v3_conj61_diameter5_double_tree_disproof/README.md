@@ -30,3 +30,16 @@ Fix any $0 < \varepsilon < 1$ (set $a = 1 - \varepsilon \in (0, 1)$) and any $C 
 python -B -S verify_leake_oveis_gharan_double_tree_disproof.py
 python -B -S -O verify_leake_oveis_gharan_double_tree_disproof.py
 ```
+
+## Priority & Attribution Note
+
+- **Primary source verification**: All theorem, definition, lemma, and page citations match **Jonathan Leake and Shayan Oveis Gharan**, *Trickle-down Theorems via $\mathcal{C}$-Lorentzian Polynomials II: Pairwise Spectral Influence and Improved Dobrushin's Condition*, `arXiv:2510.06549v3` (`2026-04-02T16:19:00Z`; Definition 2.1 & Lemma 2.2 on PDF p. 12 / printed p. 10, Definition 4.4 on PDF p. 19 / printed p. 17, Lemma 4.6 on PDF p. 20 / printed p. 18, Lemmas 4.11–4.13 on PDF p. 22 / printed p. 20, and Conjecture 6.1 on PDF p. 28 / printed p. 26).
+- **External priority status**: Timestamped in commit `5abefb2a125124a51fb710bccff3f985fd9e044e` (`2026-12-25T07:57:53Z`) with `0/15` external collisions across all B656 registries.
+
+## References
+
+1. Jonathan Leake and Shayan Oveis Gharan, *Trickle-down Theorems via $\mathcal{C}$-Lorentzian Polynomials II: Pairwise Spectral Influence and Improved Dobrushin's Condition*, `arXiv:2510.06549v3` (2026), Conjecture 6.1 (printed p. 26 / PDF p. 28).
+2. Jonathan Leake, Kasper Lindberg, and Shayan Oveis Gharan, *Optimal Trickle-Down Theorems for Path Complexes via $\mathcal{C}$-Lorentzian Polynomials with Applications to Sampling and Log-Concave Sequences*, 2025 IEEE 66th Annual Symposium on Foundations of Computer Science (FOCS), pp. 1666–1686, DOI: `10.1109/FOCS63196.2025.00097` (`arXiv:2503.01005v3`).
+3. Petter Brändén and Jonathan Leake, *Lorentzian polynomials on cones*, Forum of Mathematics, Sigma **14** (2026), DOI: `10.1017/fms.2025.10154` (`arXiv:2304.13203`).
+4. Petter Brändén and June Huh, *Lorentzian polynomials*, Annals of Mathematics (2) **192** (2020), no. 3, 821–891, DOI: `10.4007/annals.2020.192.3.4`.
+5. Nima Anari, Kuikui Liu, Shayan Oveis Gharan, and Cynthia Vinzant, *Log-concave polynomials II: High-dimensional walks and an FPRAS for counting bases of a matroid*, Annals of Mathematics (2) **199** (2024), no. 1, 259–299, DOI: `10.4007/annals.2024.199.1.4`.

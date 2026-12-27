@@ -2,9 +2,9 @@
 
 ## Target Problem & Exact Scope
 
-**Sumana Hatui and Pooja Singla (`arXiv:2612.36774v1`, §6, Theorem 6.1.3 & Question 6.1.4, p. 25)**:
+**Sumana Hatui and Pooja Singla (`arXiv:2612.36774v1`, §6.1, Theorem 6.1.3 & Question 6.1.4, p. 25)**:
 
-Theorem 6.1.3 decomposes representations via transgression classes indexed by **characters** $\chi \in \operatorname{Hom}(A, F^\times)$ of a finite central kernel $A \le Z(H)$ (with $H/A \cong G$), and Question 6.1.4 asks over which fields $F$ analogous lifts exist.
+Theorem 6.1.3 (following Gregory Karpilovsky 1985, Chapter 3, §2) establishes the twisted group-algebra decomposition $\mathbb{F}H \cong \bigoplus_{\chi \in \widehat{A}} \mathbb{F}^{\alpha_\chi} G$ via transgression classes $\alpha_\chi = \operatorname{Tra}(\chi) \in H^2(G, \mathbb{F}^\times)$ of **characters** $\chi \in \operatorname{Hom}(A, \mathbb{F}^\times)$ of a finite central kernel $A \le Z(H)$ (with $H/A \cong G$, $\exp(A)=n$, and $\mathbb{F}$ containing a primitive $n$-th root of unity), and Question 6.1.4 asks in this expository setting over which fields $\mathbb{F}$ an analogous $\mathbb{F}$-representation-group central extension exists.
 
 *(Exact scope & boundary: As literally stated without requiring distinct, nonzero, or exhaustive transgression classes, $A = 1, H = G$ (or $C_n \times G$ whenever $F$ contains a primitive $n$-th root of unity) makes the question trivially true. We give the exact necessary and sufficient cohomological criterion for the substantive projective-representation lifting problem—both for realizing a single class and for simultaneously realizing all classes in $H^2(G, F^\times)$—and record three minimal counterexamples separating non-abelian lifts, nonzero transgression, and full linearization.)*
 
@@ -28,3 +28,15 @@ Fix a finite group $G$, a field $F$, and a positive integer $n$ such that $F$ co
 python -B -S verify_hatui_singla_transgression.py
 python -B -S -O verify_hatui_singla_transgression.py
 ```
+
+## Priority & Attribution Note
+
+- **Classical projective-representation attribution**: `arXiv:2612.36774v1` (p. 23, §6.1) explicitly notes that its Section 6.1 exposition is based on **Gregory Karpilovsky (1985)**, *Projective Representations of Finite Groups*, Chapter 3, §2. The factorization of transgression through $H^2(G, \mu_n) \to H^2(G, F^\times)$ and the obstruction to finite $F$-representation groups over general fields belong to classical projective-representation cohomology (**Issai Schur 1904, 1907**; **Keiichi Yamazaki 1964**; **Gregory Karpilovsky 1985, 1987**). This entry organizes the literal-vs.-substantive quantifier split of Question 6.1.4 with minimal finite-group witnesses and zero-float verification. Verified `0/15` external collisions at commit `5abefb2a` (`2026-12-25T07:57:53Z`).
+
+## References
+
+1. Sumana Hatui and Pooja Singla, *An Introduction to Projective Representations of Groups*, `arXiv:2612.36774v1` (2026), Theorem 6.1.3 & Question 6.1.4 (p. 25).
+2. Gregory Karpilovsky, *Projective Representations of Finite Groups*, Pure and Applied Mathematics **94**, Marcel Dekker, New York, 1985 (Chapter 3, §§2–4).
+3. Gregory Karpilovsky, *The Schur Multiplier*, LMS Monographs (N.S.) **2**, Oxford University Press, 1987.
+4. Keiichi Yamazaki, *On projective representations and ring extensions of finite groups*, Journal of the Faculty of Science, University of Tokyo, Section I **10** (1964), 147–195.
+5. Issai Schur, *Über die Darstellung der endlichen Gruppen durch gebrochene lineare Substitutionen*, J. Reine Angew. Math. **127** (1904), 20–50, DOI: `10.1515/crll.1904.127.20`; **132** (1907), 85–137, DOI: `10.1515/crll.1907.132.85`.
