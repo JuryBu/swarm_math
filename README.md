@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (441 Entries)
+## Complete Catalog (442 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -479,6 +479,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 439 | [439_adly_2610_02604_adjacent_quadratic_lnd_births_and_level6_obstruction](results/439_adly_2610_02604_adjacent_quadratic_lnd_births_and_level6_obstruction/README.md) | Adjacent-Quadratic Triangular Derivations (`arXiv:2610.02604v2`): Shifted Birth Spectrum, Exact Level-Five Normal Basis, Pole-Resonance Dependence, and Level-Six Quadratic Obstruction | Zero-Float Python Verifier |
 | 440 | [440_dos_santos_santos_2607_16552_bach_flat_a2_subunit_exponent_and_warped_threshold](results/440_dos_santos_santos_2607_16552_bach_flat_a2_subunit_exponent_and_warped_threshold/README.md) | Subunit Exponents, Cylinder-Cover Rigidity, and Exact Periodic Warped Threshold for the Bach-Flat Schouten Inequality (`arXiv:2607.16552v2`, Remark 4.1) | Zero-Float Python Verifier |
 | 441 | [441_dere_vandeputte_2610_03074_nilpotent_conjugacy_separability_cubic_lower_bound](results/441_dere_vandeputte_2610_03074_nilpotent_conjugacy_separability_cubic_lower_bound/README.md) | Negative Resolution of Deré–Vandeputte Question 1: Cubic Conjugacy Separability Growth Lower Bounds in Truncated Witt Lattices (`arXiv:2610.03074v1`) | Zero-Float Python Verifier |
+| 442 | [442_hofmann_loh_2610_02987_exponential_lifting_volume_and_product_isometry_failure](results/442_hofmann_loh_2610_02987_exponential_lifting_volume_and_product_isometry_failure/README.md) | Negative Resolution of Hofmann–Löh Questions 5.16 and 9.20: Exponential Cohomological Lifting Volume in Finite Covers and Failure of Product Isometry for the Simplicial Seminorm (`arXiv:2610.02987v1`) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
