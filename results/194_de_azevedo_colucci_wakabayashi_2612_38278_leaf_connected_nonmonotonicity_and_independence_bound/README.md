@@ -16,3 +16,10 @@ Using a general universal-leaf exchange operation, we establish three sharp infi
 ## Verification
 
 Run `python -B -S verify_leaf_connected_nonmonotonicity_indep.py` and `python -B -S -O verify_leaf_connected_nonmonotonicity_indep.py` (standard library only, exact spanning-tree leaf-mask DP and exhaustive check over all $1,024$ labeled graphs on $5$ vertices, 10 physical source-level mutations verified and rejected in both modes).
+
+## References
+
+1. Gabriel de Azevedo, Lucas Colucci, and Yoshiko Wakabayashi, *On the non-downward monotonicity of $k$-leaf-connectedness and related results*, `arXiv:2612.38278v1` (`math.CO`, cross-listed `cs.DM`), submitted 23 December 2026, 16 pp. (Lemma 2.1, p. 4; Theorem 4.3, p. 7; Theorem 5.1, p. 8; Propositions 5.2--5.3, p. 9). https://arxiv.org/abs/2612.38278
+2. M. A. Gurgel and Y. Wakabayashi, *On $k$-leaf-connected graphs*, Journal of Combinatorial Theory, Series B **41**(1) (1986), 1--16. https://doi.org/10.1016/0095-8956(86)90023-7
+3. Frank Harary, *The maximum connectivity of a graph*, Proceedings of the National Academy of Sciences of the USA **48**(7) (1962), 1142--1146. https://doi.org/10.1073/pnas.48.7.1142
+4. J. W. Moon, *On a problem of Ore*, The Mathematical Gazette **49**(367) (1965), 40--41. https://doi.org/10.2307/3614234

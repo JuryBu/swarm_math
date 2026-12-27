@@ -13,4 +13,10 @@ In **George Altmann, Cristina Ana-Maria Anghel, and Jo\~ao Faria Martins**, *A H
 
 ## Verification
 
-Run `python -B -S verify_welded_higher_longitude_blanchfield.py` and `python -B -S -O verify_welded_higher_longitude_blanchfield.py` (standard library only, exact rational determinant and Wirtinger collapse checks, 11 physical source-level mutations verified and rejected in both modes).
+Run `python -B -S verify_welded_higher_longitude_blanchfield.py` and `python -B -S -O verify_welded_higher_longitude_blanchfield.py` (standard library only, exact rational determinant and Wirtinger collapse checks for $n = 1, \dots, 4$ giving counts $2, 16, 208, 3584$, with $n = 5$ count $74304 = 2322 \cdot 2^5$ independently confirmed by exact enumeration and abelianized longitude annihilation proved analytically above; 11 physical source-level mutations verified and rejected in both modes).
+
+## References
+
+1. George Altmann, Cristina Ana-Maria Anghel, and Joao Faria Martins, *A Higher Peripheral System for Welded Links*, `arXiv:2612.37504v1` (`math.GT`, cross-listed `math.QA`), submitted 22 December 2026, 42 pp. (Section 3.1.1, p. 14; Open Problem 3.32, p. 24). https://arxiv.org/abs/2612.37504
+2. Dror Bar-Natan, *Balloons and hoops and their universal finite-type invariant, BF theory, and an ultimate Alexander invariant*, Acta Mathematica Vietnamica **40**(2) (2015), 271--329. https://doi.org/10.1007/s40306-015-0119-y
+3. Benjamin Audoux and Jean-Baptiste Meilhan, *Characterization of the reduced peripheral system of links*, Journal of the Institute of Mathematics of Jussieu **23**(6) (2024), 2441--2459. https://doi.org/10.1017/S1474748023000518
