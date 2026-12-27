@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (461 Entries)
+## Complete Catalog (464 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -499,6 +499,9 @@ A public, timestamped repository recording independently verified mathematical t
 | 459 | [459_caldera_gonzalez_2610_32432_l_tauberian_equi_integrable_ultrapower_bidual](results/459_caldera_gonzalez_2610_32432_l_tauberian_equi_integrable_ultrapower_bidual/README.md) | Equi-Integrability in Ultrapowers and Under the Second Adjoint (`arXiv:2610.32432v1`) | 2 Independent Zero-Float Verifiers |
 | 460 | [460_dudek_tralle_2607_17210_compact_homogeneous_weyl_null_pencil](results/460_dudek_tralle_2607_17210_compact_homogeneous_weyl_null_pencil/README.md) | A Null Pencil for Compact Homogeneous Weyl Geometry and Resolution of the Globally Homogeneous Existence Question (`arXiv:2607.17210v2`) | 2 Independent Zero-Float Verifiers |
 | 461 | [461_bravo_2606_21574_alphaconvex_schwarzian_split_atom_disproof](results/461_bravo_2606_21574_alphaconvex_schwarzian_split_atom_disproof/README.md) | A Split-Atom Obstruction Disproving the Proposed Sharp Schwarzian Norm Bound for Mocanu Alpha-Convex Functions (`arXiv:2606.21574v2`) | 2 Independent Zero-Float Verifiers |
+| 462 | [462_seroux_2610_26085_global_nilpotent_cone_plethystic_identity](results/462_seroux_2610_26085_global_nilpotent_cone_plethystic_identity/README.md) | Jordan Columns and a Multivariate Plethystic Identity for the Semistable Global Nilpotent Cone (`arXiv:2610.26085v1`) | 2 Independent Zero-Float Verifiers |
+| 463 | [463_xiong_luo_2609_37388_weierstrass_assouad_spectrum_separation](results/463_xiong_luo_2609_37388_weierstrass_assouad_spectrum_separation/README.md) | Unconditional Extreme Assouad/Lower Dimensions and Waveform-Dependent Subcritical Assouad Spectrum for Superlacunary Weierstrass-Type Graphs (`arXiv:2609.37388v2`) | 2 Independent Zero-Float Verifiers |
+| 464 | [464_lamkin_2610_23171_balanced_tcy_positive_dim_truncation_fibers](results/464_lamkin_2610_23171_balanced_tcy_positive_dim_truncation_fibers/README.md) | Positive-Dimensional Strong Truncation Fibers Disproving Conjecture 5.13 for Balanced Quadratic Twisted Calabi-Yau Quivers (`arXiv:2610.23171v1`) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
