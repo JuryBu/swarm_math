@@ -326,26 +326,27 @@ Conversely, all infinite-dimensional categorical and algebraic-geometric inputs 
 
 ## Primary Bibliography
 
-- **[BM09]** A. Bayer and E. Macrì, `arXiv:0912.0043` (Lemma 3.1; local $\mathbb{P}^2$ negative-normal scheme-theoretic support reduction).
-- **[BM22]** A. Bayer and E. Macrì, *Proc. ICM 2022*, Vol. 3, EMS Press, pp. 2172–2195, `doi:10.4171/ICM2022/80`, `arXiv:2201.03654v1` (§§4.1–4.2, eq. (4.1)–(4.6), Definition 4.5, Theorem 4.6, Conjecture 4.7, Remark 4.8).
+- **[BM09]** A. Bayer and E. Macrì, *The space of stability conditions on the local projective plane*, *Duke Math. J.* **160** (2011), no. 2, 263–322, `arXiv:0912.0043` (Lemma 3.1).
+- **[BM22]** A. Bayer and E. Macrì, *The unreasonable effectiveness of wall-crossing in algebraic geometry*, *Proc. ICM 2022*, Vol. 3, EMS Press, pp. 2172–2195, `doi:10.4171/ICM2022/139`, `arXiv:2201.03654v1` (§§4.1–4.2, eq. (4.1)–(4.6), Definition 4.5, Theorem 4.6, Conjecture 4.7, Remark 4.8).
 - **[BMS16]** A. Bayer, E. Macrì, and P. Stellari, `arXiv:1410.1585` (Theorem 3.5, Corollary 3.10, §4, Appendix B).
-- **[BMT14]** A. Bayer, E. Macrì, and Y. Toda, *J. Algebraic Geom.*, `doi:10.1090/S1056-3911-2013-00617-7`, `arXiv:1103.5010` (Conjecture 1.3.1, §7, Theorem 7.3.1, Corollary 7.3.2, Proposition 7.4.1).
+- **[BMT14]** A. Bayer, E. Macrì, and Y. Toda, *Bridgeland stability conditions on threefolds I: Bogomolov–Gieseker type inequalities*, *J. Algebraic Geom.* **23** (2014), 117–163, `doi:10.1090/S1056-3911-2013-00617-7`, `arXiv:1103.5010` (Conjecture 1.3.1, §7, Theorem 7.3.1, Corollary 7.3.2, Proposition 7.4.1).
 - **[Bou19]** P. Bousseau, `arXiv:1909.02985` (Introduction; local $\mathbb{P}^2$ stability conditions and reduced support).
 - **[CF26]** Cheng and Feyzbakhsh, `arXiv:2607.04788` (Theorem 1.2, Corollary 1.3; 3D double-tilting identification and weak BMT inequality with inverse normal Todd class).
 - **[FKLR25]** Feyzbakhsh, Koseki, Liu, and Rekuski, `arXiv:2509.24990v3` (Theorems 1.1 = 3.4, 1.3, 1.4).
-- **[FT21]** Feyzbakhsh and Thomas, `arXiv:2108.02828` (higher-rank DT invariants from rank $1$ via BG-type hypotheses).
+- **[FT21]** S. Feyzbakhsh and R. P. Thomas, *Rank $r$ DT theory from rank $1$*, *J. Amer. Math. Soc.* **36** (2023), 795–826, `arXiv:2108.02828`.
 - **[Kos20]** N. Koseki, `arXiv:2008.09799v2` (Theorem 2.2, §3, Definition 3.2, Lemmas 3.1 & 3.3, Corollary 4.4, §5).
 - **[Li19a]** C. Li, `arXiv:1510.04089` (Picard-rank-$1$ Fano threefolds).
-- **[Li19b]** C. Li, `arXiv:1810.03434` (Theorem 1.2 = 2.8; smooth quintic threefold).
+- **[Li19b]** C. Li, *On stability conditions for the quintic threefold*, *Invent. Math.* **218** (2019), 301–340, `doi:10.1007/s00222-019-00888-z`, `arXiv:1810.03434` (Theorem 1.2 = 2.8).
 - **[Li26a]** C. Li, `arXiv:2601.22994` (Theorem 1.1; existence of Bridgeland stability conditions on smooth complex projective varieties).
-- **[Li26b]** C. Li, `arXiv:2607.28411v1` (relative stability conditions and proper moduli spaces).
+- **[Li26b]** Chunyi Li, Zhiyu Liu, Ziqi Liu, Emanuele Macrì, Alexander Perry, Paolo Stellari, and Xiaolei Zhao, *Stability conditions and moduli spaces on projective families*, `arXiv:2607.28411v1` (2026) (label retained for cross-reference continuity).
 - **[LLPZ26]** Li, Liu, Perry, and Zhao, `arXiv:2610.18595v1` (Theorem 1.1, Corollary 1.2, Theorem 1.3, §2.2 Proposition 2.7(a,b), Lemma 2.8).
 - **[LM26]** Liu and Mao, `arXiv:2605.13808v1` (§7.1, Theorems 9.8–9.9, Lemma 9.12).
-- **[MS17]** E. Macrì and B. Schmidt, `arXiv:1607.01262` (§3, Theorems 6.10 & 6.13, §9).
-- **[MS19]** C. Martinez and B. Schmidt (with an appendix by O. Das), *Math. Z.*, `doi:10.1007/s00209-018-2149-3`, `arXiv:1708.08567` (Theorem 1.1, Lemmas 2.3 & 3.1, §3.1, §4).
-- **[MS20]** E. Macrì and B. Schmidt, `arXiv:2002.01242` (survey on stability and applications).
+- **[MS17]** E. Macrì and B. Schmidt, *Lectures on Bridgeland stability*, *Lect. Notes Unione Mat. Ital.* **21** (2017), 139–211, `arXiv:1607.01262` (§3, Theorems 6.10 & 6.13, §9).
+- **[MS19]** C. Martinez and B. Schmidt (with an appendix by O. Das), *On stability conditions on threefolds*, *Math. Z.* **292** (2019), 1495–1510, `doi:10.1007/s00209-018-2149-3`, `arXiv:1708.08567` (Theorem 1.1, Lemmas 2.3 & 3.1, §3.1, §4).
+- **[MS20]** E. Macrì and B. Schmidt, *Derived categories and the genus of space curves*, *Pure Appl. Math. Q.* **17** (2021), 671–702, `arXiv:2002.01242`.
 - **[MY26]** Mizuno and Yoshida, `arXiv:2612.36353v1` (Theorem A = 3.3; projectivity of good moduli spaces).
 - **[NTT26]** Nuer, Tajakka, and Tirabassi, `arXiv:2612.35369v1` (Introduction, Theorem 3.1; twisted projectivity criteria).
 - **[Piy17]** D. Piyaratne, `arXiv:1705.04011` (Theorems 1.3 & 1.4 = 8.2, §8; modified BG on $\mathrm{Bl}_p\mathbb{P}^3$ with $H = -K_X/2$).
-- **[Sch16]** B. Schmidt, `arXiv:1602.05055` (Theorem 3.1; threefold blowup counterexample with $H = 2h - E$).
-- **[Xu25]** Xu, `arXiv:2511.21288v2` (Theorems 1.2–1.4; stronger second-order bounds on the quintic threefold).
+- **[Sch16]** B. Schmidt, *Counterexample to the generalized Bogomolov–Gieseker inequality for threefolds*, *Int. Math. Res. Not. IMRN* **2017**, no. 8, 2562–2566, `arXiv:1602.05055` (Theorem 3.1).
+- **[Rek26]** Nick Rekuski, *An asymptotic $\Gamma$-BMT inequality*, `arXiv:2610.31399v1` (22 Oct 2026) (asymptotic $\Gamma$-BMT advances on smooth polarized threefolds following [CF26]; distinct from the exact exceptional-support BG envelope and staggered $B$-field lifting on multi-point blowups $\mathrm{Bl}_{p_1,\dots,p_k}\mathbb{P}^n$ ($n \ge 3$) proved here).
+- **[Xu25]** Chunkai Xu, *Stronger Bogomolov–Gieseker type inequalities for the quintic threefold*, `arXiv:2511.21288v2` (Theorems 1.2–1.4).

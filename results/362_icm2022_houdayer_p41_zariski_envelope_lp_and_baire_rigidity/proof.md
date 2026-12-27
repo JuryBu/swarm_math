@@ -475,20 +475,20 @@ Running `verify_houdayer_p41_rigidity.py --mutate` additionally applies **44** d
 
 ## References
 
-- **[Alp25]** A. Alpeev, *Genericity of the powers averaging property*, `arXiv:2504.13017v1` (2025), Section 5, Lemma 10, Corollaries 4–6.
-- **[BBH23]** U. Bader, R. Boutonnet, and C. Houdayer, *Charming lattices of higher rank groups*, `arXiv:2112.01337v3` (2023), Theorems A and C.
+- **[Alp25]** A. Alpeev, *A characterization of $C^*$-simplicity of countable groups via Poisson boundaries*, `arXiv:2504.13017v1` (2025), Section 5, Lemma 10, Corollaries 4–6.
+- **[BBH23]** U. Bader, R. Boutonnet, and C. Houdayer, *Charmenability of higher rank arithmetic groups*, *Ann. H. Lebesgue* **6** (2023), 297–330, `doi:10.5802/ahl.166`, `arXiv:2112.01337v3`, Theorems A and C.
 - **[BBHP22]** U. Bader, R. Boutonnet, C. Houdayer, and J. Peterson, *Charmenability of arithmetic groups of product type*, *Invent. Math.* **229** (2022), 929–985, `arXiv:2009.09952`, Theorem A.
 - **[BS06]** U. Bader and Y. Shalom, *Factor and normal subgroup theorems for lattices in products of groups*, *Invent. Math.* **163** (2006), 415–454.
-- **[BV22]** U. Bader and I. Vigdorovich, *Characters of solvable groups*, `arXiv:2208.07347` (2022), Theorems C and D, Section 4.
-- **[Ben26]** G. Ben Ayun, *Stationary states on von Neumann algebras and Type III factors*, `arXiv:2609.12133v2` (2026), Section 2, Lemma 4.2, Theorems 4.4 and 5.4, Corollary 5.5.
+- **[BV22]** U. Bader and I. Vigdorovich, *Charmenability and Stiffness of Arithmetic Groups*, `arXiv:2208.07347v1` (2022), Theorems C and D, Section 4.
+- **[Ben26]** G. Ben Ayun, *Stationary states on a $C^*$-algebra for an inner action*, `arXiv:2609.12133v2` (2026), Section 2, Lemma 4.2, Theorems 4.4 and 5.4, Corollary 5.5.
 - **[BQ16]** Y. Benoist and J.-F. Quint, *Random Walks on Reductive Groups*, Ergebnisse der Mathematik und ihrer Grenzgebiete, Vol. 62, Springer (2016), Lemmas 3.5, 3.6, 5.23, Proposition 3.7, Theorem 5.36.
 - **[BH21]** R. Boutonnet and C. Houdayer, *Stationary characters on lattices of semisimple Lie groups*, *Publ. Math. IHÉS* **133** (2021), 1–46, `arXiv:1908.07812`, Theorem A.
-- **[BH22]** R. Boutonnet and C. Houdayer, *Noncommutative factor theorems for lattices in product groups*, `arXiv:2207.13548` (2022), Theorem A.
+- **[BH22]** R. Boutonnet and C. Houdayer, *The noncommutative factor theorem for lattices in product groups*, *J. Éc. polytech. Math.* **10** (2023), 513–524, `doi:10.5802/jep.223`, `arXiv:2207.13548`, Theorem A.
 - **[BG13]** N. P. Brown and E. P. Guentner, *New $C^*$-completions of discrete groups and related spaces*, *Bull. Lond. Math. Soc.* **45** (2013), 1181–1193, `arXiv:1205.4649`, Definition 2.1.
-- **[Cre20]** D. Creutz, *Stabilizers of actions of lattices in products of groups*, `arXiv:2010.13987` (2020).
-- **[CP17]** D. Creutz and J. Peterson, *Character rigidity for lattices and commensurators*, *Amer. J. Math.* **139** (2017), 467–509, `arXiv:1311.4513`.
-- **[DGGHL25]** I. Dogon, Y. Glasner, N. Gorfine, L. Hanany, and A. Levit, *Character rigidity for non-uniform higher-rank lattices*, `arXiv:2507.21862` (2025).
-- **[FK]** B. Forghani and V. A. Kaimanovich, *Singularity of harmonic measures for composite random walks on modular groups*, *Groups Geom. Dyn.*, Section 1.
+- **[Cre20]** D. Creutz, *Stabilizers of Stationary Actions of Lattices in Semisimple Groups*, *Groups Geom. Dyn.*, `doi:10.4171/ggd/771`, `arXiv:2010.13987v5`.
+- **[CP17]** D. Creutz and J. Peterson, *Character rigidity for lattices and commensurators*, *Amer. J. Math.* **146** (2024), no. 3, 687–711, `doi:10.1353/ajm.2024.a928322`, `arXiv:1311.4513` (label retained for cross-reference continuity).
+- **[DGGHL25]** A. Dogon, M. Glasner, Y. Gorfine, L. Hanany, and A. Levit, *Non-uniform higher-rank lattices are character rigid*, `arXiv:2507.21862v1` (2025).
+- **[FK]** B. Forghani and V. Kaimanovich, *Singularity of compound stationary measures*, `arXiv:2503.09770v1` (2025), Section 1.
 - **[Fur63]** H. Furstenberg, *A Poisson formula for semi-simple Lie groups*, *Ann. of Math.* **77** (1963), 335–386.
 - **[Fur67]** H. Furstenberg, *Poisson boundaries and envelopes of discrete groups*, *Bull. Amer. Math. Soc.* **73** (1967), 350–356 (lattice discretization cross-checked via [Hou22, Theorem 2.5]).
 - **[GM05]** A. Gorodnik and F. Maucourant, *Proximality and equidistribution on the Furstenberg boundary*, *Geom. Dedicata* **113** (2005), 197–213, `arXiv:math/0406219`, Theorems 1 and 2.
@@ -496,10 +496,10 @@ Running `verify_houdayer_p41_rigidity.py --mutate` additionally applies **44** d
 - **[Hou22]** C. Houdayer, *Noncommutative ergodic theory of higher rank lattices*, in *Proc. International Congress of Mathematicians 2022*, Vol. 4, EMS Press (2023), pp. 3202–3223, `doi:10.4171/ICM2022/39`, `arXiv:2110.07708v1`, Sections 1, 2.5, 3.2–3.3, Section 4 (p. 3218, Problem 4.1).
 - **[Kai00]** V. A. Kaimanovich, *The Poisson formula for groups with hyperbolic properties*, *Ann. of Math.* **152** (2000), 659–692, Section 10, Theorem 10.3.
 - **[KLP11]** V. A. Kaimanovich and V. Le Prince, *Matrix random products with singular harmonic measure*, *Geom. Dedicata* **150** (2011), 257–279, `arXiv:0807.1015`, Section 9.
-- **[KS22]** M. Kalantar and E. Scarparo, *Boundary maps, germs and quasi-regular representations*, *Adv. Math.* **409** (2022), `arXiv:2010.02536`, Theorems 4.4 and 4.8.
-- **[LTvL]** M. Lee, G. Tiozzo, and W. van Limbeek, *Singularity of stationary measures for higher-rank discrete subgroups with property (T)* (infinite-covolume Zariski-dense setting).
+- **[KS22]** M. Kalantar and E. Scarparo, *Boundary maps, germs and quasi-regular representations*, *Adv. Math.* **394** (2022), Paper No. 108130, `doi:10.1016/j.aim.2021.108130`, `arXiv:2010.02536`, Theorems 4.4 and 4.8.
+- **[LTvL]** H. Lee, W. Van LimBeek, and G. Tiozzo, *Singularity of Furstenberg measure for infinite covolume discrete subroups [sic] in higher rank*, `arXiv:2508.06329v1` (2025).
 - **[Mar91]** G. A. Margulis, *Discrete Subgroups of Semisimple Lie Groups*, Ergebnisse der Mathematik und ihrer Grenzgebiete, Vol. 17, Springer (1991), Chapter IV, Theorem 4.9.
 - **[Nev98]** A. Nevo, *Spectral transfer and pointwise ergodic theorems for semi-simple Kazhdan groups*, *Math. Res. Lett.* **5** (1998), 305–325, Theorem 1.
 - **[NZ02]** A. Nevo and R. J. Zimmer, *A structure theorem for actions of semisimple Lie groups*, *Ann. of Math.* **156** (2002), 565–594.
 - **[PT16]** J. Peterson and A. Thom, *Character rigidity for special linear groups*, *J. Reine Angew. Math.* **716** (2016), 207–228, `arXiv:1303.4007`.
-- **[Zho26]** S. Zhou, *Non-superrigidity for ICC property (T) groups*, `arXiv:2608.02327v2` (2026).
+- **[Zho26]** S. Zhou, *ICC property (T) groups without W$^*$-superrigidity*, `arXiv:2608.02327v2` (2026).

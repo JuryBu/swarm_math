@@ -456,26 +456,26 @@ Each of the $41$ physical single-edit semantic mutations writes an isolated temp
 ## References
 
 - **[BK24]** R. Bamler and B. Kleiner, *Multiplicity one for mean curvature flow of surfaces*, `arXiv:2312.02106v3` (2024).
-- **[BW17]** J. Bernstein and L. Wang, *Duke Math. J.* preprint, `arXiv:1504.01996` (Corollary 1.2: low-entropy classification/gap).
+- **[BW17]** J. Bernstein and L. Wang, *A topological property of asymptotically conical self-shrinkers of small entropy*, *Duke Math. J.* **166** (2017), no. 3, 403–435, `arXiv:1504.01996` (Corollary 1.2).
 - **[Bre16]** S. Brendle, *Embedded self-similar shrinkers of genus 0*, `arXiv:1411.4640` (vanishing intersection form classification).
 - **[CE16]** M. P. Cavalcante and J. M. Espinar, *Bull. London Math. Soc.* **48** (2016), 242–250 (`doi:10.1112/blms/bdv099`, Theorems 1.2 & 1.3).
-- **[CCMS25]** O. Chodosh, K. Choi, C. Mantoulidis, and F. Schulze, *J. Reine Angew. Math. (Crelle)* (2025), `doi:10.1515/crelle-2025-0064`.
+- **[CCMS25]** O. Chodosh, K. Choi, C. Mantoulidis, and F. Schulze, *Mean curvature flow with generic initial data II*, *J. Reine Angew. Math.* **835** (2026), 219–232, `doi:10.1515/crelle-2025-0064`.
 - **[CCS23]** O. Chodosh, K. Choi, and F. Schulze, *Mean curvature flow with generic initial data*, `arXiv:2302.08409` (Lemma 3.6).
 - **[CHH22]** K. Choi, R. Haslhofer, and O. Hershkovits, *Ancient low-entropy flows*, `arXiv:1810.08467`.
-- **[CHHW22]** K. Choi, R. Haslhofer, O. Hershkovits, and B. White, *Invent. Math.* (2022), `doi:10.1007/s00222-022-01103-2`.
+- **[CHHW22]** K. Choi, R. Haslhofer, O. Hershkovits, and B. White, *Ancient asymptotically cylindrical flows and applications*, *Invent. Math.* **229** (2022), no. 1, 139–241, `doi:10.1007/s00222-022-01103-2`.
 - **[CIM15]** T. H. Colding, T. Ilmanen, and W. P. Minicozzi II, *Rigidity of generic singularities of mean curvature flow*, `arXiv:1304.6356`.
-- **[CM12]** T. H. Colding and W. P. Minicozzi II, *Generic mean curvature flow I: generic singularities*, *Ann. of Math.* **175** (2012), `doi:10.4007/annals.2012.175.2.7`.
-- **[CM15]** T. H. Colding and W. P. Minicozzi II, *Uniqueness of blowups and Łojasiewicz inequalities*, *Ann. of Math.* **182** (2015), `doi:10.4007/annals.2015.182.1.5`.
+- **[CM12]** T. H. Colding and W. P. Minicozzi II, *Generic mean curvature flow I: generic singularities*, *Ann. of Math.* **175** (2012), 755–833, `doi:10.4007/annals.2012.175.2.7`.
+- **[CM15]** T. H. Colding and W. P. Minicozzi II, *Uniqueness of blowups and Łojasiewicz inequalities*, *Ann. of Math.* **182** (2015), 221–285, `doi:10.4007/annals.2015.182.1.5`.
 - **[CM25]** T. H. Colding and W. P. Minicozzi II, *Strong Frankel theorem for self-shrinkers*, *Compositio Math.* **161** (2025), 947–958 (`doi:10.1112/S0010437X24007747`; `arXiv:2306.08078`, Cor. 0.5, Thms. 0.7 & 2.29).
 - **[DLMF]** NIST Digital Library of Mathematical Functions, *Parabolic Cylinder Functions*, §12.5, Equation 12.5.1 (`https://dlmf.nist.gov/12.5.E1`).
-- **[DZ25]** W. Du and J. J. Zhu, *Adv. Math.* (2025), `doi:10.1016/j.aim.2025.110422`.
-- **[Goe26]** A. Goel, *Backward-time tangent-flow uniqueness*, `https://hexagonmath.org/2612.03106v2` (preprint addressing Conjecture 5.2 without assuming Problem 5.1; not independently audited here).
-- **[GZ17]** Q. Guang and J. J. Zhu, *Rigidity of mean-convex self-shrinkers in large balls*, `arXiv:1603.09435`.
-- **[Has26]** R. Haslhofer, *Proceedings of the International Congress of Mathematicians 2026*, SIAM, **Volume 4: Invited Lectures (Sections 5–8)**, pp. 160–178 (`doi:10.1137/25M1803383`; `arXiv:2510.01355`, p. 15, §5.1, Problem 5.1).
+- **[DZ25]** Wenkui Du and Jingze Zhu, *Spectral quantization for ancient asymptotically cylindrical flows*, *Adv. Math.* **479** (2025), Paper No. 110422, `doi:10.1016/j.aim.2025.110422`.
+- **[Goe26]** Dave Goel, *Tangent Flows Are Unique at All Singular Times in Surface Mean Curvature Flow*, HexagonMath `2612.03106v2` (2026), `doi:10.5281/zenodo.25308404` (preprint addressing Conjecture 5.2 without assuming Problem 5.1; not independently audited here).
+- **[GZ17]** Q. Guang and J. J. Zhu, *Rigidity and curvature estimates for graphical self-shrinkers*, *Int. Math. Res. Not. IMRN* **2018**, no. 20, 6406–6425, `arXiv:1603.09435`.
+- **[Has26]** R. Haslhofer, *Mean Curvature Flow through Singularities*, in *Proceedings of the International Congress of Mathematicians 2026*, SIAM, **Volume 4: Invited Lectures (Sections 5–8)**, pp. 160–178 (`doi:10.1137/25M1803383`; `arXiv:2510.01355`, p. 15, §5.1, Problem 5.1).
 - **[HD20]** D. T. Hieu and N. T. Duyen, *Higher-codimension cylindrical halfspace-type rigidity*, `arXiv:2012.04509`, §3.3.
 - **[Ilm98]** T. Ilmanen, *Lectures on Mean Curvature Flow and Related Equations*, printed p. 37 (PDF p. 39), `https://math.jhu.edu/~js/Math745/ilmanen.mcflow.pdf#page=39`.
 - **[IPR18]** D. Impera, S. Pigola, and M. Rimoldi, *Two-sided cylindrical rigidity and local radius identities*, `arXiv:1803.02332`, §2, Theorem A and Equations (4)–(7).
-- **[Liu26]** J. Liu, *Uniqueness of cylindrical-cone blow-downs*, `arXiv:2611.02303`.
+- **[Liu26]** Yile Liu, *Uniqueness of self-shrinking ends asymptotic to a cylindrical cone*, `arXiv:2611.02303v1` (2026).
 - **[SN26]** G. Silva Neto, *Bi-rotational self-shrinkers and invariant cylinders*, `arXiv:2610.25831`.
 - **[SW20]** A. Sun and Z. Wang, *Compactness of self-shrinkers with fixed genus and bounded entropy*, `arXiv:1811.05387`.
 - **[Wan14]** L. Wang, *Uniqueness of self-similar shrinkers with asymptotically conical ends*, *J. Amer. Math. Soc.* **27** (2014), 613–638 (`arXiv:1110.0450`).

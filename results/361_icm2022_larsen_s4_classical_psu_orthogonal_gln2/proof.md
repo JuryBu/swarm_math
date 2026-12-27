@@ -670,17 +670,17 @@ The standalone verification script [`verify_larsen_s4_classical_groups.py`](veri
 
 ### 8.2 Primary Bibliography
 
-1. M. Larsen, *Character estimates for finite simple groups and applications*, Proc. ICM 2022, Vol. 3, EMS Press, §4 (*Products of conjugacy classes*), pp. 1629–1630, `https://ems.press/books/standalone/275/5442`.
+1. M. Larsen, *Character estimates for finite simple groups and applications*, Proc. ICM 2022, Vol. 3, EMS Press, pp. 1622–1635 (§4, *Products of conjugacy classes*, pp. 1629–1630), `doi:10.4171/ICM2022/14`, `https://ems.press/books/standalone/275/5442`.
 2. A. Shalev, *Some results and problems in the theory of word maps*, Erdős Centennial / ECM Question 1.5, `https://ems.press/books/standalone/262/5207`.
 3. M. Larsen, A. Shalev, and P. H. Tiep, *Products of normal subsets*, Trans. Amer. Math. Soc. **377** (2024), 863–885, `doi:10.1090/tran/8960` (`https://par.nsf.gov/servlets/purl/10527973`).
-4. M. Larsen, A. Shalev, and P. H. Tiep, *Products of derangements in simple permutation groups*, Forum Math. Sigma, `https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/products-of-derangements-in-simple-permutation-groups/04856B5DB1DCA1EE4CF62A15BC54946D`.
+4. M. Larsen, A. Shalev, and P. H. Tiep, *Products of derangements in simple permutation groups*, Forum Math. Sigma **10** (2022), Paper No. e83, `doi:10.1017/fms.2022.69`.
 5. R. M. Guralnick, M. Larsen, and P. H. Tiep, *Character levels and character bounds for finite classical groups*, Invent. Math. **235** (2024), 151–210, `doi:10.1007/s00222-023-01221-5`.
 6. M. Larsen and P. H. Tiep, *Uniform character bounds for finite classical groups*, Ann. of Math. **200** (2024), 1–70, `https://annals.math.princeton.edu/2024/200-1/p01` (`arXiv:2403.09046`, Thm. 5.5, Cor. 5.6, Ex. 5.7).
 7. M. Larsen and P. H. Tiep, *Character estimates for finite classical groups and the asymptotic Thompson Conjecture*, `arXiv:2403.09047v2` (v1 titled *Thompson's Conjecture for Large Unitary Groups*).
-8. O. Sheinfeld, `arXiv:2609.22004v1` (2026-09-18), `https://arxiv.org/html/2609.22004v1` (Thms. 1.2, 1.3, 1.6, §§2.5, 5–8, Lem. 6.1, Thm. 6.2, Thm. 8.2, Rem. 8.3).
-9. K. Nielsen, `arXiv:2606.17885v2` (2026-08-11), `https://arxiv.org/abs/2606.17885v2` (Thm. 1.4, §4.2: products of $(m, n - m)$-cyclic linear classes).
-10. K. Nielsen, `arXiv:2509.26237v2` (2026-05-20), `https://arxiv.org/abs/2509.26237v2` (Thm. 1.1(1), Ex. 1.2, Lem. 1.6(2): products of cyclic symplectic classes).
-11. F. Bünger and K. Nielsen, *Products of two cyclic matrices*, Linear Algebra Appl. **297** (1999), 157–178, `https://www.sciencedirect.com/science/article/pii/S002437959900138X` (Thm. 4.2).
+8. O. Sheinfeld, *On Shalev's Quantitative Version of Thompson's Conjecture*, `arXiv:2609.22004v1` (2026-09-18), `https://arxiv.org/abs/2609.22004v1` (Thms. 1.2, 1.3, 1.6, §§2.5, 5–8, Lem. 6.1, Thm. 6.2, Thm. 8.2, Rem. 8.3).
+9. K. Nielsen, *Products of nonprimary cyclic conjugacy classes in the general linear group*, `arXiv:2606.17885v2` (2026-08-11), `https://arxiv.org/abs/2606.17885v2` (Thm. 1.4, §4.2).
+10. K. Nielsen, *Products of strictly hyperbolic conjugacy classes in symplectic groups*, `arXiv:2509.26237v2` (2026-05-20), `https://arxiv.org/abs/2509.26237v2` (Thm. 1.1(1), Ex. 1.2, Lem. 1.6(2)).
+11. F. Bünger and K. Nielsen, *A matrix-decomposition theorem for $GL_n(K)$*, Linear Algebra Appl. **298** (1999), 39–50, `doi:10.1016/S0024-3795(99)00138-X` (Thm. 4.2).
 12. G. E. Wall, *On the conjugacy classes in the unitary, symplectic and orthogonal groups*, J. Austral. Math. Soc. **3** (1963), 1–62, `doi:10.1017/S1446788700027622`.
 13. M. J. Wonenburger, *Transformations which are products of two involutions*, J. Math. Mech. **16** (1966), 327–338 (Thm. 2); see also C. R. Vinroot, *A factorization in $\mathrm{GSp}(V)$*, `https://www.math.wm.edu/~vinroot/gspfactor.pdf`.
 14. P. H. Tiep and A. E. Zalesski, *Real conjugacy classes in algebraic groups and finite groups of Lie type*, J. Group Theory **8** (2005), 291–315, `doi:10.1515/jgth.2005.8.3.291`.
@@ -689,14 +689,14 @@ The standalone verification script [`verify_larsen_s4_classical_groups.py`](veri
 17. J. Fulman, *Cycle indices for the finite classical groups*, J. Group Theory **2** (1999), 251–289, `doi:10.1515/jgth.1999.017` (`arXiv:math/9712239`, Thms. 10, 12, 18).
 18. J. Fulman, *A probabilistic approach to conjugacy classes in the finite symplectic and orthogonal groups*, J. Algebra **234** (2000), 207–224, `arXiv:math/0003010`.
 19. J. Fulman, P. M. Neumann, and C. E. Praeger, *A generating function approach to the enumeration of matrices in classical groups over finite fields*, Mem. Amer. Math. Soc. **176** (2005), no. 830, `doi:10.1090/memo/0830`.
-20. J. R. Britnell, *Cyclic, separable and semisimple matrices in the special unitary groups over a finite field*, J. Group Theory **9** (2006), 547–569, `doi:10.1515/JGT.2006.037`.
-21. J. Fulman, D. Garzoni, and R. M. Guralnick, `arXiv:2403.17291`, `https://arxiv.org/pdf/2403.17291` (Thms. 2.4, 2.6, §5, Appendix).
+20. J. R. Britnell, *Cyclic, separable and semisimple transformations in the special unitary groups over a finite field*, J. Group Theory **9** (2006), 547–569, `doi:10.1515/JGT.2006.037`.
+21. J. Fulman, D. Garzoni, and R. M. Guralnick, *Shifted partial derangements in finite classical groups*, `arXiv:2403.17291`, `https://arxiv.org/abs/2403.17291` (Thms. 2.4, 2.6, §5, Appendix).
 22. J. Fulman and R. M. Guralnick, preprint `subspace04_13_2015v2.pdf`, `https://dornsife.usc.edu/jason-fulman/wp-content/uploads/sites/224/2023/06/subspace04_13_2015v2.pdf` (Thm. 9.24(1)).
 23. P. M. Neumann and C. E. Praeger, *Derangements and eigenvalue-free elements in finite classical groups*, J. London Math. Soc. **58** (1998), 564–586, `doi:10.1112/S0024610798006772`.
-24. T. C. Burness and M. Fusari, `arXiv:2409.01043`, `https://arxiv.org/abs/2409.01043` (Thm. E, Rem. 1.8, Rem. 3.17, Lem. 3.18).
-25. M. Larsen, J. Taylor, and P. H. Tiep, *Products of regular semisimple conjugacy classes*, Math. Z. (2023), `arXiv:2204.09262`.
-26. S. V. Skresanov, `arXiv:2406.12506`, `https://arxiv.org/abs/2406.12506` (bounded-rank covering and growth).
-27. D. Dona, A. Maróti, and L. Pyber, `arXiv:2401.12128` (product growth under size conditions).
+24. T. C. Burness and M. Fusari, *On derangements in simple permutation groups*, `arXiv:2409.01043v2`, `https://arxiv.org/abs/2409.01043v2` (Thm. E, Rem. 1.8, Rem. 3.17, Lem. 3.18).
+25. M. Larsen, J. Taylor, and P. H. Tiep, *Character bounds for regular semisimple elements and asymptotic results on Thompson's conjecture*, Math. Z. **303** (2023), no. 2, Paper No. 47, `doi:10.1007/s00209-022-03193-3`, `arXiv:2204.09262`.
+26. S. V. Skresanov, *Expanders and growth of normal subsets in finite simple groups of Lie type*, Bull. Lond. Math. Soc., `doi:10.1112/blms.70161`, `arXiv:2406.12506`.
+27. D. Dona, A. Maróti, and L. Pyber, *Growth of normal subsets in finite simple groups*, Bull. Lond. Math. Soc. **56** (2024), no. 8, 2704–2710, `doi:10.1112/blms.13093`, `arXiv:2401.12128`.
 28. M. Larsen and P. H. Tiep, `arXiv:2305.04806` (conjugacy-class squares and normal subsets in alternating groups).
 29. R. M. Guralnick, G. Malle, and P. H. Tiep, `arXiv:1202.2627` (Arad–Herzog single-class product questions); R. M. Guralnick and G. Malle, `arXiv:1005.3756`; R. M. Guralnick and P. H. Tiep, `arXiv:1302.0333`.
 30. M. W. Liebeck and A. Shalev, *Diameters of finite simple groups: sharp bounds and applications*, Ann. of Math. **154** (2001), 383–406.

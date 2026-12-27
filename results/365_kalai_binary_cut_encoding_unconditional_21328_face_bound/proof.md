@@ -422,8 +422,9 @@ To elevate the core algebraic, lattice-theoretic, Eulerian-product, and rational
 ## References
 
 1. **[BP26]** A. Bondarenko and D. Poliakova, *Flags, faces and Kalai's $3^d$ conjecture*, `arXiv:2612.40105v1` (Dec. 24, 2026).
-2. **[CP26]** G. Chambers and N. Portnoy, *Kalai's $3^d$ conjecture for reflection-invariant polytopes*, Electron. J. Combin. **33**(3) (2026), Paper #P3.24.
-3. **[DL26]** J. A. De Loera, Y. Fang, Z. Guo, J. Lu, A. H. Morales, Y. Yao, and J. Zheng, *Kalai's $3^d$ conjecture in dimension five*, `arXiv:2612.32282v1` (Dec. 19, 2026).
+2. **[CP26]** G. Chambers and E. Portnoy, *A Note on Kalai's $3^d$ Conjecture*, Electron. J. Combin. **33** (2026), no. 3, Paper #P3.24, `doi:10.37236/13956`.
+3. **[DL26]** J. A. De Loera, E. Fang, S. Guo, J. Lu, S. Morales, Y. Yao, and H. Zheng, *A Short Certified Proof of Kalai's $3^d$ Conjecture in Dimension Five*, `arXiv:2612.32282v1` (Dec. 19, 2026).
 4. **[Kal89]** G. Kalai, *The number of faces of centrally-symmetric polytopes*, Graphs Combin. **5** (1989), 389–391; see also Jerusalem Combinatorics 2020, Problem #5.
 5. **[Kup08]** G. Kuperberg, *From the Mahler conjecture to Gauss linking integrals*, Geom. Funct. Anal. **18** (2008), 870–892 (`arXiv:math/0610904`, Cor. 1.6).
 6. **[Win26]** M. Winter, *A relation between Mahler volume and flag number for convex polytopes*, `arXiv:2610.09990v1` (2026), Thm. 1 and Cor. 2.
+7. **[WP26]** Peiwei Wu and Qian Peng, *An exponential lower bound for the number of faces of centrally symmetric polytopes*, Zenodo (15 Dec 2026), `doi:10.5281/zenodo.25230617` (concept `doi:10.5281/zenodo.25229470`; independent Gaussian nearest-point projection entropy bound $N(P) > (107/50)^d = 2.14^d$ for centrally symmetric polytopes, superseding Corollary 3(2)'s CS numerical constant while disjoint from the general-polytope flag–face inequalities and Lean 4.34.1 core proved here).
