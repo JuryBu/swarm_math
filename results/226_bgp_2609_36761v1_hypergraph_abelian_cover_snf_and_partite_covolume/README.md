@@ -1,8 +1,8 @@
-# Exact Lattice-Index Budget, Strict Full-Rank Hadamard Threshold Reduction, and $r$-Partite Covolume Refinement for Uniform Hypergraph Abelian Covers (Brakensiek-Guruswami-Putterman `arXiv:2609.36761v1`, SODA 2027)
+# Exact Lattice-Index Budget, Strict Full-Rank Hadamard Threshold Reduction, and $r$-Partite Covolume Refinement for Uniform Hypergraph Abelian Covers (Brakensiek-Guruswami-Putterman `arXiv:2609.36761v1`, to appear in SODA 2027)
 
 ## Target Problem & Exact Scope
 
-**Joshua Brakensiek, Venkatesan Guruswami, and Aaron Putterman (`arXiv:2609.36761v1`, SODA 2027, Theorem 1.1 & §3)**:
+**Joshua Brakensiek, Venkatesan Guruswami, and Aaron Putterman (`arXiv:2609.36761v1`, full version of SODA 2027 paper [to appear], Theorem 1.1 [p. 4] & §2 [Lemma 2.1, p. 14; Fact 2.2, p. 15])**:
 
 An $r$-uniform hypergraph $H = (V, E)$ admits an **abelian cover** if the indicator vector of some edge $e \in E$ is an integer linear combination of the remaining edge indicator vectors. Theorem 1.1 of `arXiv:2609.36761v1` proves that $|E| \ge |V|(1 + \frac{1}{2}\log_2 r)$ forces an abelian cover, using a lattice-index chain and Hadamard's inequality.
 
@@ -29,3 +29,12 @@ Let $H = (V, E)$ be a simple $r$-uniform hypergraph ($r \ge 2$, $|V| = n$) whose
 python -B -S verify_bgp_hypergraph_abelian_cover.py
 python -B -S -O verify_bgp_hypergraph_abelian_cover.py
 ```
+
+## Priority & Attribution Note
+
+This result was committed on `2026-12-25T07:18:12Z` (`36d625e5a719016f4c55c8dcd6edf19df2d6e3d6`). The hypergraph Abelian cover problem and base threshold $|E| \ge |V|(1 + \frac{1}{2}\log_2 r)$ originate in Joshua Brakensiek, Venkatesan Guruswami, and Aaron Putterman (`arXiv:2609.36761v1`, full version of a SODA 2027 paper, to appear; Theorem 1.1, p. 4, and **§2** *On Abelian Covers*, Lemma 2.1, p. 14 & Fact 2.2, p. 15 — *erratum*: an earlier header cited `§3`, which on p. 16 instead treats Catalan covers). Lemma 2.1 of `arXiv:2609.36761v1` bounds the greatest common divisor of $d \times d$ minors via the Euclidean column-norm product $(\sqrt{r})^n$ (citing Pinner–Smythe 2022 and Goldberger–Strichman 2022, Lemma 3.3). No external work preempts the reachable-subgroup $\sum x_i \equiv 0 \pmod r$ factor-$r$ reduction, prime-factor multiplicity budget $\Omega([W:\Lambda])$, strict full-rank non-orthogonality reduction $|E| \ge n + (\frac{n}{2}-1)\log_2 r$, $r$-partite primitive kernel covolume $\sqrt{\sum_s \prod_{t \ne s} n_t}$, or Fano plane SNF `[1,1,1,1,2,2,6]` as of `2026-12-28 UTC`. Two works citing `arXiv:2609.36761v1` (`arXiv:2610.07455`, October 5, 2026, on CSP streaming; and Henry Chan Jung, `10.5281/zenodo.25625423`, `2026-12-25T09:01:20Z`, `+6,188 s` after our commit, on GroupBCK polynomial separation over $\mathbb{F}_p^r$) address unrelated problems.
+
+## References
+
+- Joshua Brakensiek, Venkatesan Guruswami, and Aaron Putterman, *The Reach of Abelian Covers in Hypergraphs*, [arXiv:2609.36761v1](https://arxiv.org/abs/2609.36761) [cs.DM, cs.DS, math.CO], September 29, 2026, 45 pp. (full version of SODA 2027 paper, to appear; Theorem 1.1, p. 4; §2, pp. 14–15; DOI: `10.48550/arXiv.2609.36761`).
+- Christopher Pinner and Corey Smythe, *Lattices with many spanning sublattices of small index*, *Rocky Mountain Journal of Mathematics* 52(2) (2022), 659–672.

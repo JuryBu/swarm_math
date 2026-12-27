@@ -1,8 +1,8 @@
-# Quasi-Complete Non-Complete Separable $(LF)$-Spaces of Arbitrary Positive Countable Completion Codimension $\kappa \in \mathbb{N} \cup \{\aleph_0\}$ (Albanese et al. `arXiv:2612.38577v1`)
+# Quasi-Complete Non-Complete Separable $(LF)$-Spaces of Arbitrary Positive Countable Completion Codimension $\kappa \in \mathbb{N} \cup \{\aleph_0\}$ (Albanese, Bonet, Frerick, Peris, Wegner, and Wengenroth `arXiv:2612.38577v1`)
 
 ## Target Problem & Exact Scope
 
-**Angela A. Albanese, José Bonet, and Werner J. Ricker (`arXiv:2612.38577v1`)**:
+**Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth (`arXiv:2612.38577v1`, equation (10) on p. 7)**:
 
 `arXiv:2612.38577v1` constructs a quasi-complete, non-complete separable $(LF)$-space $E = \operatorname{ind}_n E_n$ whose completion $\widehat{E} = E \oplus \mathbb{K}\xi$ has codimension $1$ and whose bornologification satisfies $(\widehat{E})_{\mathrm{born}} \cong E \times \mathbb{K}$. Here we extend this construction to **every positive countable algebraic codimension $\kappa \in \mathbb{N}_{\ge 1} \cup \{\aleph_0\}$**, carefully distinguishing boundedness-preserving maps from continuous maps and proving completion-direct-sum commutation for **arbitrary (not necessarily bounded) Cauchy nets**.
 
@@ -33,3 +33,14 @@ To avoid the invalid shortcut of assuming a general Cauchy net in $\bigoplus \wi
 python -B -S verify_albanese_2612_38577v1_cutoff_witness.py
 python -B -S -O verify_albanese_2612_38577v1_cutoff_witness.py
 ```
+
+## Priority & Attribution Note
+
+This result was committed on `2026-12-25T07:18:12Z` (`36d625e5a719016f4c55c8dcd6edf19df2d6e3d6`). **Author Attribution Erratum**: The base paper `arXiv:2612.38577v1` (*A quasi-complete (LF)-space that is not complete*, submitted `2026-12-23T08:31:41Z`, equation (10) on p. 7) is authored by the **six** mathematicians **Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth** (*erratum*: an earlier version of this README erroneously listed Werner J. Ricker and omitted Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth). Their official Lean 4.19.0 / Mathlib v4.19.0 formalization (`doi:10.5281/zenodo.25555503`, deposited `2026-12-23T07:18:31Z`) verifies the codimension-$1$ construction (`LF9.manuscript_real` and `LF9.manuscript_complex`), following their predecessor $(LB)$-space work (`arXiv:2612.35460v2`). No external preprint, repository, or registry record preempts the extension to arbitrary positive countable completion codimension $\kappa \in \mathbb{N}_{\ge 1} \cup \{\aleph_0\}$ ($F_m = E^m$, $F_{\aleph_0} = \bigoplus_{j=1}^{\infty} E$, and $(\widehat{F_\kappa})_{\mathrm{born}} \cong F_\kappa \times \mathbb{K}^{(\kappa)}$) as of `2026-12-28 UTC`.
+
+## References
+
+- Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth, *A quasi-complete (LF)-space that is not complete*, [arXiv:2612.38577v1](https://arxiv.org/abs/2612.38577) [math.FA], December 23, 2026 (`2026-12-23T08:31:41Z`), 9 pp., equation (10) (p. 7) (DOI: `10.48550/arXiv.2612.38577`).
+- Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth, *A quasi-complete (LF)-space that is not complete — Lean 4 formalization*, Zenodo software artifact, December 23, 2026 (`2026-12-23T07:18:31Z`) (DOI: [`10.5281/zenodo.25555503`](https://zenodo.org/records/25555503)).
+- Angela A. Albanese, José Bonet, Leonhard Frerick, Alfred Peris, Sven-Ake Wegner, and Jochen Wengenroth, *A regular (LB)-space that is not complete*, [arXiv:2612.35460v2](https://arxiv.org/abs/2612.35460) [math.FA], December 2026.
+- Pedro Pérez Carreras and José Bonet, *Barrelled Locally Convex Spaces*, North-Holland Mathematics Studies 131, North-Holland, Amsterdam, 1987.

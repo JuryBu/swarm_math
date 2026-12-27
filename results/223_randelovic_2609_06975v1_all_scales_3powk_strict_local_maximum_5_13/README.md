@@ -1,10 +1,10 @@
-# Strict Local Maximality of the $(9, 2, 2)/(13m)$ Distribution at Every Scale $q = 3^k$ (Randelovic-Shao-Xu-Zhang-Zhou `arXiv:2609.06975v1`)
+# Strict Local Maximality of the $(9, 2, 2)/(13m)$ Distribution at Every Scale $q = 3^k$ (Žarko Ranđelović, Xuancheng Shao, Max Wenqiang Xu, Shengtong Zhang, and Yuan Zhou `arXiv:2609.06975v1`)
 
 ## Target Problem & Exact Scope
 
-**Randelovic, Shao, Xu, Zhang, and Zhou (`arXiv:2609.06975v1`, Theorem 1.1, Conjecture 1.2, and Theorem 1.7)**:
+**Žarko Ranđelović, Xuancheng Shao, Max Wenqiang Xu, Shengtong Zhang, and Yuan Zhou (`arXiv:2609.06975v1`, Theorem 1.1 [p. 2], Conjecture 1.2 [p. 2], Theorem 1.4 [p. 2], Theorem 1.7 [p. 3], and §9.1 [pp. 22–23])**:
 
-For the 3-term linear equation $x_1 + x_2 - 3x_3 = 0$, Theorem 1.1 establishes $5/13 \le \gamma_{1, 1, -3} \le 1/2 - \delta$ ($\delta > 0$), Theorem 1.7 proves the exact optimum $5/13$ at scale $q = 3$, and Conjecture 1.2 conjectures $\gamma_{1, 1, -3} = 5/13$ globally across all scales.
+For the 3-term linear equation $x_1 + x_2 - 3x_3 = 0$, Theorem 1.1 (p. 2) establishes $5/13 \le \gamma_{1, 1, -3} \le 1/2 - \delta$ ($\delta > 0$), Theorem 1.4 (p. 2) gives the cyclic variational reduction $\gamma_{1, 1, -3} = \sup_q \gamma_{1, 1, -3}(q)$ restricting $q$ to powers of $3$ ($q = 3^k$), Theorem 1.7 (p. 3) proves the exact optimum $5/13$ at scale $q = 3$ (with the $q = 3$ maximizing mass $u = 9/13$ implicit in §9.1, p. 23), and Conjecture 1.2 (p. 2) conjectures $\gamma_{1, 1, -3} = 5/13$ globally across all scales.
 
 *(Exact scope & boundary: Here we establish **strict local maximality** of the lifted $(9, 2, 2)/(13m)$ distribution on the probability simplex at **every fixed scale $q = 3^k$** ($k \ge 1$, $m = q/3$) with value $5/13$, without claiming any uniform basin across $k$ or resolving the global Conjecture 1.2. We also record explicit $q = 9$ counterexamples to two tempting but false shortcuts: simultaneous shift-by-3 invariance and the naive block bound $\le 2u^2$.)*
 
@@ -32,3 +32,12 @@ For every integer $k \ge 1$, let $q = 3^k$, $m = q/3$, and partition $\mathbb{Z}
 python -B -S verify_randelovic_2609_06975v1_local_max.py
 python -B -S -O verify_randelovic_2609_06975v1_local_max.py
 ```
+
+## Priority & Attribution Note
+
+This result was committed on `2026-12-25T07:18:12Z` (`36d625e5a719016f4c55c8dcd6edf19df2d6e3d6`). The cyclic variational formulation $\gamma_{1,1,-3} = \sup_{q} \gamma_{1,1,-3}(q)$ restricting $q$ to powers of $3$ is due to Žarko Ranđelović, Xuancheng Shao, Max Wenqiang Xu, Shengtong Zhang, and Yuan Zhou (`arXiv:2609.06975v1`, Theorem 1.4, p. 2), who establish $5/13 \le \gamma_{1,1,-3} \le 1/2 - \delta$ (Theorem 1.1, p. 2), conjecture $\gamma_{1,1,-3} = 5/13$ globally (Conjecture 1.2, p. 2), and prove the exact $q = 3$ value $\gamma_{1,1,\pm 3}(3) = 5/13$ (Theorem 1.7, p. 3) via the scalar upper bound maximized at $u = 9/13$ in §9.1 (p. 23). No external preprint or repository preempts the all-scale $q = 3^k$ ($k \ge 1$) tangent-space strict negative-definiteness proof or the explicit $q = 9$ shortcut counterexamples as of `2026-12-28 UTC` (four December 2026 Zenodo preprints citing Theorem 1.4 of `arXiv:2609.06975v1`, `10.5281/zenodo.25085529` through `10.5281/zenodo.25290527`, treat affine copies of $\{0,1,3\}$ in Green's Problem #24 and do not overlap with $x_1 + x_2 - 3x_3 = 0$).
+
+## References
+
+- Žarko Ranđelović, Xuancheng Shao, Max Wenqiang Xu, Shengtong Zhang, and Yuan Zhou, *Maximising the number of solutions to linear equations*, [arXiv:2609.06975v1](https://arxiv.org/abs/2609.06975) [math.NT, math.CO], September 7, 2026, 31 pp. (DOI: `10.48550/arXiv.2609.06975`).
+- James Aaronson, *Maximising the number of solutions to a linear equation in a set of integers*, *Bulletin of the London Mathematical Society* 51(2) (2019), 311–326 (DOI: `10.1112/blms.12253`).
