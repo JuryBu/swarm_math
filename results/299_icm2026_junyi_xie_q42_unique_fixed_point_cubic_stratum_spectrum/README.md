@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Junyi Xie (ICM 2026 survey, `arXiv:2511.12111v1`, pp. 8-9, Definition 4.1 & Question 4.2)**:
+**Junyi Xie (*Rigidity in Complex Dynamics: Multiplier Spectrum and Dynamical André-Oort Conjecture*, ICM 2026 survey, `arXiv:2511.12111v1` [math.AG, math.DS, math.NT], pp. 8-9, Definition 4.1 & Question 4.2; *Proc. ICM 2026*, Vol. 3, pp. 674-689, DOI `10.1137/25m1805576`)**:
 For degree-$d$ rational maps $f : \mathbb{P}^1(\mathbb{C}) \to \mathbb{P}^1(\mathbb{C})$, let $S_n(f)$ denote the multiset of fixed-point multipliers of $f^{\circ n}$ counted with algebraic multiplicity ($d^n + 1$ entries). Question 4.2 asks for the exact minimum truncation length $m_d$ such that equality of $(S_1, \dots, S_{m_d})$ implies equality of all $S_n$ ($n \ge 1$).
 
 *(Exact scope & boundary: We give a **complete, unconditional spectral and conjugacy classification** on the entire 1-dimensional exceptional stratum $L \subset \mathcal{M}_3$ of cubic rational maps having a **unique geometric fixed point** ($S_1 = \{1, 1, 1, 1\}$ with multiplicity partition $[4]$): every conjugacy class has normal form $F_c(z) = z + 1/(z^2 + c)$, $F_c \sim F_b \iff c^3 = b^3$, and for **every** $c \in \mathbb{C}$ (including both bifurcation parameters $c^3 = 0$ and $c^3 = -27/64$), the exact 2-cycle multiplier characteristic polynomial is $P_2(\Lambda) = (\Lambda - 1)^4 D_{c^3}(\Lambda - 9)^2$ with exact trace $\sum_{\lambda \in S_2} \lambda = 82 + 128 c^3$. Thus within $L \times L$, the single trace of $S_2$ determines the full conjugacy class and exact internal truncation length is $2$. Cross-stratum intersections $L \times [2, 2]$ and the global value of $m_3$ remain open.)*
