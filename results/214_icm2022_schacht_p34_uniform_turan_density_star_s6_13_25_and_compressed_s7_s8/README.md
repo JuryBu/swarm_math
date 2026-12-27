@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Mathias Schacht (ICM 2022, DOI `10.4171/ICM2022/193`, p. 5, Problem 3.4)** & **Hao Lin & Wenling Zhou (`arXiv:2510.12576v2`, Conjecture 5.1)**:
+**Mathias Schacht (ICM 2022, *Proc. ICM 2022*, Vol. 6, pp. 4646–4658, DOI `10.4171/ICM2022/193`, Problem 3.4 on p. 4650 / chapter PDF p. 5)** & **Hao Lin & Wenling Zhou (`arXiv:2510.12576v2`, Conjecture 5.1)**:
 
 Let $S_k$ be the 3-uniform $k$-leaf star ($k+1$ vertices, $\binom{k}{2}$ hyperedges; the link of the center is $K_k$). For a 3-uniform hypergraph $F$, let $\pi_{\therefore}(F)$ denote its **vertex-triple uniform Turan density** (every triple of linear-size vertex sets $X, Y, Z$ spans at least $d|X||Y||Z| - o(|V|^3)$ ordered hyperedges). By Lamaison's palette theorem (`arXiv:2408.09643`, Theorem 1.1), $\pi_{\therefore}(F)$ equals the supremum of densities of finite $F$-bad palettes.
 
@@ -48,3 +48,16 @@ Three new mechanisms break the $s = 0$ barrier that blocked $k = 6$:
 python -B -S verify_schacht_p34_s6_s7_s8_compressed.py
 python -B -S -O verify_schacht_p34_s6_s7_s8_compressed.py
 ```
+
+## Bibliographic & Post-Baseline Concurrent Work Note
+
+- **Subsequent Lean 4 Formalization**: The exact rational tree certificates here ($S_6$: `2,038` leaves; $S_7$: `72` leaves; $S_8$: `14` leaves) are formalized end-to-end in pure `Init` Lean 4.34.1 in [`results/313_icm2022_schacht_s6_s7_s8_pure_lean4_e2e`](../313_icm2022_schacht_s6_s7_s8_pure_lean4_e2e/README.md) (`+17,025 s`).
+- **Post-Baseline Concurrent Work**: Independently, `46.71 h` (`+168,170 s`) **after** this directory's initial commit (`6c6132ba`, `2026-12-25T06:25:33Z`), HexagonMath published `hexagon:2612.09054v1` (`2026-12-27T05:08:23Z`, *Uniform Turan densities of stars*), claiming $\pi_{\therefore}(S_k) = \pi_{\dot{-}}(S_k) = (k^2 - 5k + 7)/(k - 1)^2$ for all $k \ge 3$.
+
+## References
+
+1. Mathias Schacht, *Restricted problems in extremal combinatorics*, in *Proceedings of the International Congress of Mathematicians 2022*, Vol. 6, EMS Press, Berlin, 2023, pp. 4646–4658, DOI: `10.4171/ICM2022/193` (Problem 3.4, p. 4650).
+2. Christian Reiher, Vojtěch Rödl, and Mathias Schacht, *On a Turán problem in weakly quasi-random $3$-uniform hypergraphs*, Journal of the European Mathematical Society **20** (2018), no. 5, 1139–1159, DOI: `10.4171/JEMS/784`.
+3. Ander Lamaison, *Palettes determine uniform Turán density*, `arXiv:2408.09643v1` (2024), Theorem 1.1.
+4. Ander Lamaison and Zhuo Wu, *The uniform Turán density of large stars*, `arXiv:2409.03699v1` (2024), Theorem 1.1.
+5. Hao Lin and Wenling Zhou, *Turán density of stars in uniformly dense hypergraphs*, `arXiv:2510.12576v2` (2026), Theorems 1.2 & 2.7 and Conjecture 5.1.

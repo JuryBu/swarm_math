@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Mathias Schacht (ICM 2022, DOI `10.4171/ICM2022/193`, p. 5, Problem 3.4)** & **Hao Lin and Wenling Zhou (`arXiv:2510.12576v2`, Conjecture 5.1)**:
+**Mathias Schacht (ICM 2022, *Proc. ICM 2022*, Vol. 6, pp. 4646–4658, DOI `10.4171/ICM2022/193`, Problem 3.4 on p. 4650 / chapter PDF p. 5)** & **Hao Lin and Wenling Zhou (`arXiv:2510.12576v2`, Conjecture 5.1)**:
 
 For the 3-uniform $k$-leaf star $S_k$, let $\pi_{\therefore}(S_k)$ denote its vertex-triple uniform Turan density. Prior published literature bounds for the two smallest cases $k = 4, 5$ (Balogh-Clemen-Lidicky `arXiv:2108.10406v3` Table 1; Lamaison-Wu `arXiv:2409.03699`; Lin-Zhou `arXiv:2510.12576v2`) stood at
 $$\frac{1}{3} \le \pi_{\therefore}(S_4) \le \frac{4}{9}, \qquad \frac{7}{16} \le \pi_{\therefore}(S_5) \le \frac{9}{16}.$$
@@ -35,3 +35,16 @@ Exact values of $\pi_{\therefore}(S_4)$ and $\pi_{\therefore}(S_5)$ remain open;
 python -B -S verify_schacht_p34_s4_s5_bounds.py
 python -B -S -O verify_schacht_p34_s4_s5_bounds.py
 ```
+
+## Bibliographic & Post-Baseline Concurrent Work Note
+
+- **Baseline Bounds Attribution**: In Balogh–Clemen–Lidický (`arXiv:2108.10406v3`, Table 1), the 3-uniform stars $S_4, S_5$ are denoted $J_4, J_5$, and the uniform Turán density intervals $[1/3, 4/9]$ and $[7/16, 9/16]$ originate from Reiher–Rödl–Schacht (*J. Eur. Math. Soc.* **20**(5), 2018, DOI `10.4171/JEMS/784`).
+- **Post-Baseline Concurrent Work**: Independently, `45.84 h` (`+165,011 s`) **after** commit `36d625e5` (`2026-12-25T07:18:12Z`), HexagonMath published `hexagon:2612.09054v1` (`2026-12-27T05:08:23Z`, *Uniform Turan densities of stars*), claiming $\pi_{\therefore}(S_k) = (k^2 - 5k + 7)/(k - 1)^2$ for all $k \ge 3$ (the certified degree-law relaxation stop-line barriers $\lambda_{\mathcal{R}^+}(S_4) \ge 43{,}279/120{,}000$ and $\lambda_{\mathcal{R}^+}(S_5) \ge 142{,}739/320{,}000$ remain standalone structural obstructions for $\mathcal{R}^+$).
+
+## References
+
+1. Mathias Schacht, *Restricted problems in extremal combinatorics*, in *Proceedings of the International Congress of Mathematicians 2022*, Vol. 6, EMS Press, Berlin, 2023, pp. 4646–4658, DOI: `10.4171/ICM2022/193` (Problem 3.4, p. 4650).
+2. Christian Reiher, Vojtěch Rödl, and Mathias Schacht, *On a Turán problem in weakly quasi-random $3$-uniform hypergraphs*, Journal of the European Mathematical Society **20** (2018), no. 5, 1139–1159, DOI: `10.4171/JEMS/784`.
+3. József Balogh, Felix Christian Clemen, and Bernard Lidický, *Hypergraph Turán Problems in $\ell_2$-Norm*, `arXiv:2108.10406v3` (2025), Table 1.
+4. Ander Lamaison and Zhuo Wu, *The uniform Turán density of large stars*, `arXiv:2409.03699v1` (2024).
+5. Hao Lin and Wenling Zhou, *Turán density of stars in uniformly dense hypergraphs*, `arXiv:2510.12576v2` (2026), Conjecture 5.1.

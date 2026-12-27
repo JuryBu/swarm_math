@@ -2,13 +2,13 @@
 
 ## Target Problem, Exact Scope & Prior-Art Boundary
 
-**Melanie Matchett Wood (ICM 2022, `arXiv:2301.09687v1`, p. 24, Open Problem 3.16)**:
+**Melanie Matchett Wood (ICM 2022, *Proc. ICM 2022*, Vol. 6, pp. 4476–4508, DOI `10.4171/icm2022/145`, Open Problem 3.16 on p. 4501; `arXiv:2301.09687v1`, p. 24)**:
 
 Open Problem 3.16 asks for the limiting cokernel distributions and non-Haar universality of random symmetric / $\sigma$-self-adjoint matrices over maximal orders $\mathcal{O}$ of semisimple $\mathbb{Q}_p$-algebras (stated in `v1` with a degree-2 automorphism and entrywise action; in the noncommutative division-algebra setting the natural self-adjoint model uses an anti-involution).
 
 Here we establish the **complete non-Haar total-variation universality theorem** for the unique ramified quaternion division algebra maximal order $\mathcal{O}_D = \mathcal{O}_L \oplus \mathcal{O}_L \Pi$ over $\mathbb{Q}_p$ ($\Pi^2 = p$, $\Pi a = \bar{a}\Pi$, $\mathfrak{m} = \Pi \mathcal{O}_D$, $q = p^2$) equipped with the **standard symplectic anti-involution** $\sigma(a + b\Pi) = \bar{a} - b\Pi$, valid for **all primes $p$, including $p = 2$**.
 
-*(Exact boundary & prior-art attribution: This resolves the standard symplectic anti-involution maximal-order ramified quaternion case rather than the full general semisimple Open Problem 3.16. For odd primes $p$, the Haar local self-density block factors $U_d, J_d$ and exponent $E(\lambda)$ match Y. Hironaka, `arXiv:2001.04636v1` Theorem 2.2; the contributions here are the all-prime including $p = 2$ non-Haar exponential moment comparison without dividing by $2$, Sawin–Wood truncated well-behavedness plus two-tail tightness giving total-variation universality, and the exact $\mathcal{O}_L$-subring separation.)*
+*(Exact boundary & prior-art attribution: This builds directly on earlier repository sibling [`results/206_icm2022_wood_op316_noncommutative_maximal_order_haar_moments`](../206_icm2022_wood_op316_noncommutative_maximal_order_haar_moments/README.md) (committed `2,234 s` earlier in `46aa046a`), which established the Haar-measure finite-$n$ and limiting surjection moments for the same ramified quaternion maximal order $\mathcal{O}_D$ under $\sigma(a + b\Pi) = \bar{a} - b\Pi$ and split $M_d(\mathbb{Z}_p)$. For odd primes $p$, the Haar local self-density block factors $U_d, J_d$ and exponent $E(\lambda)$ match Yumiko Hironaka, *Int. J. Number Theory* **18**(3) (2022), 575–612, DOI `10.1142/S1793042122500324` (`arXiv:2001.04636v3`, Theorem 2.2). The new contributions here are all-prime including $p = 2$ non-Haar exponential moment universality without dividing by $2$, Sawin–Wood truncated well-behavedness plus two-tail tightness giving total-variation convergence, and the $\mathcal{O}_L$-subring separation; the general semisimple Open Problem 3.16 remains open.)*
 
 ## Main Theorem (All Primes $p$, Including $p = 2$)
 
@@ -41,10 +41,15 @@ Writing $F : \mathcal{O}_D^n \twoheadrightarrow A$ as words over the joint alpha
 `verify_wood_op316_quaternion_nonhaar.py` verifies with pure Python standard library (`fractions.Fraction`, zero floats):
 - Exact noncommutative multiplication and standard symplectic anti-involution in $\mathcal{O}_D / p\mathcal{O}_D$ for $p = 2$ (mod $4$) and $p = 3$ (mod $9$), including exact surjectivity of $r + \sigma(r)$ onto $\mathbb{Z}/p\mathbb{Z}$ at $p = 2$ without dividing by $2$;
 - Exhaustive $p = 2, n = 2$ exact moment counts for target $\mathcal{O}_D / 2\mathcal{O}_D$: full quaternion Haar $15/2$ (`480/64`) vs commutative subring $\mathcal{O}_L$ model $75/4$ (`300/16`), plus exact asymptotic $p^4 + p^3$ vs $p^3$;
-- Exhaustive $\mathbb{F}_4$ matrix enumeration over all $64$ ($n=2$) and $32{,}768$ ($n=3$) pairs $(A, B)$ with $A$ Hermitian and $B$ strictly alternating (zero diagonal at $p=2$), matching the exact block-transition PMF $T_{\mathrm{even}}, T_{\mathrm{odd}}$;
-- Exact truncated PMF normalization and 726-target moment matching across $p \in \{2, 3, 5\}, 1 \le n, h \le 4$, exact Sawin–Wood extension exponent $-e$, and 8 physical source-level mutations in both `-B -S` and `-B -S -O` modes.
+- Exhaustive $\mathbb{F}_4$ matrix enumeration over all $64$ ($n=2$) pairs $(A, B)$ with $A$ Hermitian and $B$ strictly alternating (zero diagonal at $p=2$), matching the exact block-transition PMF $T_{\mathrm{even}}, T_{\mathrm{odd}}$, plus row-sum normalization of $T_{\mathrm{even}}, T_{\mathrm{odd}}$ across $p \in \{2, 3, 5\}$, $0 \le \ell \le 4$, exact Sawin–Wood extension exponent $-e$, and 8 physical source-level mutations in both `-B -S` and `-B -S -O` modes. *(Verifier scope note: an earlier description mentioned $n = 3$ (`32,768` pairs) and 726-target moment matching inside the shipped script; those are not executed inside `verify_wood_op316_quaternion_nonhaar.py`, though independent $n = 3$ enumeration confirms the exact histogram `(0,0): 17920, (1,1): 13440, (2,0): 1008, (2,2): 336, (3,1): 63, (3,3): 1` matching $T_{\mathrm{even}} T_{\mathrm{odd}}$.)*
 
 ```sh
 python -B -S verify_wood_op316_quaternion_nonhaar.py
 python -B -S -O verify_wood_op316_quaternion_nonhaar.py
 ```
+
+## References
+
+1. Melanie Matchett Wood, *Probability theory for random groups arising in number theory*, in *Proceedings of the International Congress of Mathematicians 2022*, Vol. 6, EMS Press, Berlin, 2023, pp. 4476–4508, DOI: `10.4171/icm2022/145` (`arXiv:2301.09687v1`, Open Problem 3.16, p. 4501).
+2. Yumiko Hironaka, *Spherical functions and local densities on the space of $p$-adic quaternion hermitian matrices*, International Journal of Number Theory **18** (2022), no. 3, 575–612, DOI: `10.1142/S1793042122500324` (`arXiv:2001.04636v3`, Theorem 2.2).
+3. Will Sawin and Melanie Matchett Wood, *The moment problem for random objects in a category*, `arXiv:2210.06279v2` (2024), Lemma 6.1 and Proposition 6.2.

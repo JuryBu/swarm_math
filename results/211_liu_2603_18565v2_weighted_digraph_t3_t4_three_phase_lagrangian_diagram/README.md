@@ -2,9 +2,11 @@
 
 ## Target Problem & Exact Scope
 
-**Hong Liu (`arXiv:2603.18565v2`, 2026)** (*Weighted Turan problems for digraphs*):
+**Jianxi Liu (`arXiv:2603.18565v2`, 2026-03-31, *The typical structure of oriented graphs and digraphs with forbidden blow-up of transitive tournaments*)** and companion four-author preprint **Meili Liang, Yue Guan, Ruiling Zheng, and Jianxi Liu (`arXiv:2605.18458v2`, 2026-05-23, same title)**:
 
-For a digraph $G$ on $n$ vertices without loops or parallel arcs in the same direction, let $f_1(G)$ and $f_2(G)$ denote the numbers of unordered vertex pairs spanning $1$ and $2$ arcs, respectively, and set $e_a(G) := f_1(G) + a f_2(G)$ for $a \in [1, 2]$. Let $T_{r+1}$ denote the transitive tournament on $r+1$ vertices and $\pi_a(T_{r+1}) := \lim_{n \to \infty} \mathrm{ex}_a(n, T_{r+1}) / \binom{n}{2}$. Liu settled $3/2 < a \le 2$ and asked to extend the parameter range to $a \le 3/2$.
+For a digraph $G$ on $n$ vertices without loops or parallel arcs in the same direction, let $f_1(G)$ and $f_2(G)$ denote the numbers of unordered vertex pairs spanning $1$ and $2$ arcs, respectively, and set $e_a(G) := f_1(G) + a f_2(G)$ for $a \in [1, 2]$. Let $T_{r+1}$ denote the transitive tournament on $r+1$ vertices and $\pi_a(T_{r+1}) := \lim_{n \to \infty} \mathrm{ex}_a(n, T_{r+1}) / \binom{n}{2}$. Both preprints settled $3/2 < a \le 2$ and asked to extend the parameter range to all $a \ge 1$.
+
+> **Attribution & Scope Errata**: An earlier version of this README misattributed `arXiv:2603.18565v2` to "Hong Liu" with title "*Weighted Turan problems for digraphs*"; the sole author is **Jianxi Liu** and the true title is *The typical structure of oriented graphs and digraphs with forbidden blow-up of transitive tournaments* (later expanded by Liang–Guan–Zheng–Liu in `arXiv:2605.18458v2`). Furthermore, `verify_liu_2603_18565v2_weighted_digraph.py` enumerates all 31 $T_4$-free semicomplete cores (`1, 2, 7, 11, 8, 1, 1`) and explicitly checks the active/critical cores ($Q_7$, center double-joined to $\vec{C}_3$, $P_3 \cup 2K_1$, bidirected $K_3$), while exact rational KKT interior maximization over all nonempty support subsets of all 31 cores independently confirms zero excess across $a \in [1, 2]$.
 
 ## Main Theorem
 
@@ -23,3 +25,8 @@ For a digraph $G$ on $n$ vertices without loops or parallel arcs in the same dir
 python -B -S verify_liu_2603_18565v2_weighted_digraph.py
 python -B -S -O verify_liu_2603_18565v2_weighted_digraph.py
 ```
+
+## References
+
+1. Jianxi Liu, *The typical structure of oriented graphs and digraphs with forbidden blow-up of transitive tournaments*, `arXiv:2603.18565v2` (2026-03-31).
+2. Meili Liang, Yue Guan, Ruiling Zheng, and Jianxi Liu, *The typical structure of oriented graphs and digraphs with forbidden blow-up of transitive tournaments*, `arXiv:2605.18458v2` (2026-05-23).
