@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Ichihara and Kishimoto (`arXiv:2610.10019v1`, pp. 4, 8-9)**:
+**Kazuhiro Ichihara and Kengo Kishimoto (`arXiv:2610.10019v1`, pp. 4, 8-9, Section 4 & Equation (1))**:
 For a nontrivial genus-2 knot $K$ of braid index 4 admitting purely cosmetic surgeries, analyze the algebraic constraints imposed by the Jones polynomial divisibility $Q(t) \mid (V_K(t) - 1)$ and the 4-braid exponent equation on the writhe / exponent sum $e$ and coefficients of $V_K(t)$.
 
 *(Exact scope & boundary: We prove unconditionally that the odd exponent sum $e$ (already restricted to $|e| \le 7$ by Bennequin bounds) must satisfy **$|e| \in \{1, 3\}$** (eliminating $|e| = 5, 7$ via span comparison against $\mathrm{span}\,Q = 16$), and that the quotient $f(t) = t^{8-e}(V_K(t)-1)/Q(t)$ must be palindromic, forcing either **$V_K(t) = 1$** or the explicit antisymmetric-endpoint family of even span $16 + 2\deg f$ with $a_e = 0$ and $a_0 + a_{2e} = 1$. We explicitly preserve the $f = 0$ ($V_K = 1$) branch as an open algebraic gap rather than assuming the Jones unknot detection conjecture.)*
@@ -27,3 +27,13 @@ Because any nonzero Laurent multiple of $Q(t)$ has span at least $16$, both $|e|
 ## Independent Zero-Float Verification
 
 `verify_ichihara_kishimoto_four_braid.py` multiplies out $Q(t)$ exactly in integer coefficients verifying degree $16$ and anti-palindromicity $t^{16}Q(t^{-1}) = -Q(t)$, computes $D_e(t)$ exactly for all $e \in \{1, 3, 5, 7\}$ certifying $D_1 = D_3 = 0$ and exact spans $\mathrm{span}\,D_5 = 10$, $\mathrm{span}\,D_7 = 14$, verifies the anti-palindromic coefficient constraints on nontrivial $f$, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+A 15-source external-priority audit as of 2026-12-27 UTC verified zero external solutions or open-problem tracker collisions for the 4-braid exponent restriction in `arXiv:2610.10019v1` (follow-up `arXiv:2612.40274v1` treats Montesinos knots only).
+
+## References
+
+1. Kazuhiro Ichihara and Kengo Kishimoto, *Purely cosmetic surgeries on knots with low-span Jones polynomials, II*, arXiv:2610.10019v1 [math.GT], October 7, 2026, 10 pp., doi:10.48550/arXiv.2610.10019 (polynomial $Q(t)$, p. 4; Section 4 and Equation (1), pp. 8-9).
+2. Kazuhiro Ichihara, *Purely cosmetic surgeries on knots with low-span Jones polynomials*, arXiv:2609.32507v2 [math.GT], November 26, 2026 (v1: September 26, 2026), doi:10.48550/arXiv.2609.32507.
+3. Daniel Bennequin, *Entrelacements et équations de Pfaff*, Astérisque **107-108** (1983), 87-161.

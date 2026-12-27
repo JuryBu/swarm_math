@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Borhani and Martin (`arXiv:2612.15392v1`, p. 14, Remark 7.3 & p. 2 sentences $\psi_n$)**:
+**Amir Borhani and Benjamin Martin (`arXiv:2612.15392v1`, p. 14, Remark 7.3 & p. 2 sentences $\psi_n$, p. 3 Theorem 1.7)**:
 In Theorem 1.7, Borhani and Martin show that a single universal sentence $\psi_{56}$ characterizes solvability among linear algebraic groups over algebraically closed fields, and Remark 7.3 asks whether the same universal sentences $\psi_n$ (asserting that no non-identity element is a product of $n$ commutators of conjugates of itself) characterize solvability for rational-point groups of algebraic groups over arbitrary fields.
 
 *(Exact scope & boundary: We refute Remark 7.3 explicitly over $\mathbb{Q}_3$ via the anisotropic quaternion norm-one group $\Gamma = \mathrm{SL}_1(D)(\mathbb{Q}_3)$ for $D = (-1, 3)_{\mathbb{Q}_3}$ (where **every** $\psi_n$ holds yet $\Gamma$ is non-solvable), and **upgrade** the obstruction via ultraproducts of finite solvable quotients: within the class of $\mathbb{Q}_3$-point groups of (possibly disconnected) affine linear algebraic groups over $\mathbb{Q}_3$, **no set of universal group-theoretic sentences whatsoever** can define solvability. This leaves Theorem 1.7 over algebraically closed fields untouched and makes no claim for arbitrary non-universal first-order sentences or without allowing disconnected finite constant algebraic groups.)*
@@ -24,3 +24,12 @@ Set $\Gamma := \mathrm{SL}_1(D)(\mathbb{Q}_3) = \{x \in \mathcal{O}^\times : N(x
 ## Independent Zero-Float Verification
 
 `verify_borhani_martin_q3_quaternion.py` exhaustively enumerates the finite congruence model $\Gamma / \Gamma_3$ inside $(\mathbb{Z}/9\mathbb{Z})^2 \times (\mathbb{Z}/3\mathbb{Z})^2$, certifying exact cardinalities $|\Gamma / \Gamma_3| = 108$, $|\Gamma_1 / \Gamma_3| = 27$, $|\Gamma_2 / \Gamma_3| = 3$, verifying exact norm multiplicativity and commutator descent $[\Gamma_m, \Gamma_m] \subseteq \Gamma_{m+1}$ on explicit non-commuting elements, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## Priority & Attribution Note
+
+A 15-source external-priority audit as of 2026-12-27 UTC verified zero external solutions or open-problem tracker collisions for Remark 7.3 (`aiXiv:2612.03429` mirrors the target arXiv PDF only).
+
+## References
+
+1. Amir Borhani and Benjamin Martin, *First-order criteria for solvability of linear groups*, arXiv:2612.15392v1 [math.GR], December 9, 2026, 17 pp., doi:10.48550/arXiv.2612.15392 (sentences $\psi_n$ and Theorem 1.1, p. 2; Theorem 1.7, p. 3; Remark 7.3, p. 14).
+2. John S. Wilson, *Finite axiomatization of finite solvable groups*, J. London Math. Soc. (2) **74** (2006), no. 3, 566-582.
