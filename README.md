@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (455 Entries)
+## Complete Catalog (458 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -493,6 +493,9 @@ A public, timestamped repository recording independently verified mathematical t
 | 453 | [453_fagerstrom_2609_21060_p3_points_tor_algebra_total_betti](results/453_fagerstrom_2609_21060_p3_points_tor_algebra_total_betti/README.md) | When Do Total Betti Numbers Determine the Tor Algebra of a Set of Points in $\mathbb{P}^3$? (Fagerstrom `arXiv:2609.21060v1`, Question 5.3) | Zero-Float Python Verifier |
 | 454 | [454_ghosh_2609_31231_q48_tridiagonal_numerical_range_sign_reversal](results/454_ghosh_2609_31231_q48_tridiagonal_numerical_range_sign_reversal/README.md) | Sign Reversal and Exact Classification for the Degree-19 Criterion of a 5x5 Tridiagonal Numerical Range (Ghosh-Birbonshi-Ojha-Paul arXiv:2609.31231v1, Question 4.8) | 2 Independent Zero-Float Verifiers |
 | 455 | [455_marchese_palmisano_2608_30965_cyclic_representatives_all_ordinary_rauzy_classes](results/455_marchese_palmisano_2608_30965_cyclic_representatives_all_ordinary_rauzy_classes/README.md) | Cyclic Representatives in Every Ordinary Rauzy Class (`arXiv:2608.30965v3`, Section 1.3.5, Question 1.6) | 2 Independent Zero-Float Verifiers |
+| 456 | [456_manisha_ekta_kumar_2609_02945_crosscap_gap_nilpotent_difference_graphs](results/456_manisha_ekta_kumar_2609_02945_crosscap_gap_nilpotent_difference_graphs/README.md) | A Crosscap Gap for Differences of Intersection Power Graphs of Finite Nilpotent Non-2-Groups (`arXiv:2609.02945v3`) | 2 Independent Zero-Float Verifiers |
+| 457 | [457_zhou_2610_10602_nonlinear_rfm_arbitrary_amplitude_goe_equivalence](results/457_zhou_2610_10602_nonlinear_rfm_arbitrary_amplitude_goe_equivalence/README.md) | A Global Jacobi Criterion for Periodically Driven Nonlinear Exclusion Chains (`arXiv:2610.10602v1`) | 2 Independent Zero-Float Verifiers |
+| 458 | [458_chen_yang_2510_11865_general_hypersurface_low_degree_planarity](results/458_chen_yang_2510_11865_general_hypersurface_low_degree_planarity/README.md) | Plane Projections and Low-Degree Curves on General Complex Hypersurfaces (`arXiv:2510.11865v2`) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
