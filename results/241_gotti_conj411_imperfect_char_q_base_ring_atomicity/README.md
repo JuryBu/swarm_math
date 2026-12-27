@@ -2,9 +2,9 @@
 
 ## Target Problem & Exact Scope
 
-**Felix Gotti (`arXiv:1801.06779v4`, p. 13, Conjecture 4.11)** and **Benelmekki-Boulayat-Tamoussit (`arXiv:2612.21246v1`, pp. 9-11, Thm. 3.8)**:
+**Felix Gotti (*Communications in Algebra* **50**(1) (2022), 3–18; `arXiv:1801.06779v4`, p. 13, Conjecture 4.11)** and **Mohamed Benelmekki, Brahim Boulayat, and Ali Tamoussit (`arXiv:2612.21246v1`, Section 3, pp. 9–11, Theorem 3.8 and Corollaries 3.9–3.10)**:
 
-For coprime integers $1 < p < q$ with $q$ prime, let $r = p/q$ and $M = \langle r^j : j \ge 0 \rangle \subset \mathbb{Q}_{\ge 0}$ be the exponential Puiseux monoid. Gotti's Conjecture 4.11 asks over an **arbitrary field** $K$ whether the monoid algebra $K[M]$ is atomic. Recently `arXiv:2612.21246v1` proved atomic factorizability of base-ring polynomials $K[X]$ and quasi-atomicity of $K[M]$ when $\operatorname{char}(K) = q$ under the assumption that $K$ is **perfect**.
+For coprime integers $1 < p < q$ with $q$ prime, let $r = p/q$ and $M = \langle r^j : j \ge 0 \rangle \subset \mathbb{Q}_{\ge 0}$ be the exponential Puiseux monoid (denoted $S_r$ with monoid algebra $F[S_r]$ in Gotti, and $M_r$ with $K[M_r]$ in Benelmekki–Boulayat–Tamoussit). Gotti's Conjecture 4.11 asks over an **arbitrary field** $K$ whether the monoid algebra $K[M]$ is atomic. Recently `arXiv:2612.21246v1` (Theorem 3.8 and Corollaries 3.9–3.10, pp. 10–11) proved atomic factorizability of base-ring polynomials $K[X]$ and quasi-atomicity of $K[M]$ when $\operatorname{char}(K) = q$ under the assumption that $K$ is **perfect**.
 
 *(Exact scope & boundary: We **remove the perfect-field hypothesis completely**, proving for **every field $K$ of characteristic $q$ (including arbitrary imperfect fields)** that (1) every nonzero polynomial $f \in K[X]$ factors into atoms in $K[M]$ with an explicit length bound $q^{w + \lfloor \log_p e_0 \rfloor}$, (2) $K[M]$ is quasi-atomic, and (3) every pure binomial $X^{q^k} - a$ ($a \in K^\times$) has a **unique** factorization into atoms in $K[M]$ up to associates and order (namely $(X^{q^{k - s}} - c)^{q^s}$ where $s \le k$ is maximal with $a = c^{q^s}$, $c \in K$). We do **not** claim that $K[M]$ is globally atomic or a UFD; full Conjecture 4.11 for non-polynomial elements of $K[M]$ remains open.)*
 
@@ -30,3 +30,8 @@ Let $1 < p < q$ with $\gcd(p, q) = 1$, $q$ prime, $M = \langle (p/q)^j : j \ge 0
 python -B -S verify_gotti_imperfect_char_q_atomicity.py
 python -B -S -O verify_gotti_imperfect_char_q_atomicity.py
 ```
+
+## References
+
+1. Felix Gotti, *On semigroup algebras with rational exponents*, Communications in Algebra **50** (2022), no. 1, 3–18, DOI: `10.1080/00927872.2021.1949018` (`arXiv:1801.06779v4`, Conjecture 4.11, p. 13).
+2. Mohamed Benelmekki, Brahim Boulayat, and Ali Tamoussit, *On the Atomicity of Exponential Puiseux Algebras*, `arXiv:2612.21246v1` (2026), Section 3, Theorem 3.8 (pp. 10–11) and Corollaries 3.9–3.10 (p. 11).

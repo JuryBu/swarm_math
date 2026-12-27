@@ -2,11 +2,11 @@
 
 ## Target Problem & Exact Scope
 
-**Tu (`arXiv:2610.26125v1`, Def. 1.2, §§7-8, Problem 8.5; and `arXiv:2610.26125v2`, Def. 1.2 & Lemma 2.4)**:
+**Binnan Tu (`arXiv:2610.26125v1`, Definition 1.2 p. 3, Example 7.3 p. 11, and Question 8.5 p. 13; revised as `arXiv:2610.26125v2`, Definitions 1.1–1.2 p. 2, Theorem A p. 3, Lemma 2.4 p. 5, and Conjecture 2.6 p. 7)**:
 
-The unimodular defect $\operatorname{ud}(S)$ of a smooth Fano polytope $P = \operatorname{conv}(S) \subset \mathbb{R}^d$ counts the minimum number of vertices whose deletion leaves all remaining $d \times d$ minors in $\{0, \pm 1\}$ (allowing rank drop); the independent unimodular defect $\operatorname{ud}_{\mathrm{ind}}(S)$ restricts deletions to independent sets in the 1-skeleton.
+The unimodular defect $\operatorname{ud}(S)$ of a smooth Fano polytope $P = \operatorname{conv}(S) \subset \mathbb{R}^d$ counts the minimum number of vertices whose deletion leaves all remaining $d \times d$ minors in $\{0, \pm 1\}$ (allowing rank drop; defined in `v1` Def. 1.2 and `v2` Def. 1.1); the independent unimodular defect $\operatorname{ud}_{\mathrm{ind}}(S)$ (`v1` Def. 1.2; omitted in `v2`, where Def. 1.2 defines semisimple Demazure roots) restricts deletions to independent sets in the 1-skeleton.
 
-*(Exact scope & attribution: We note explicitly that Tu's updated `arXiv:2610.26125v2` (2026-12-19, Lemma 2.4) already establishes the 2-vertex semisimple Demazure-root bound $\operatorname{ud} \le 2$, so the general 2-element cocircuit obstruction is attributed to prior work rather than claimed as novel. Our verified contribution is an explicit, self-contained **8-dimensional 15-vertex smooth Fano polytope** whose full $\binom{15}{8} = 6435$ eight-by-eight minor spectrum, exact 162 unimodular facets, 495 bases, 63 bad bases, exact 9 two-element hitting sets, cocircuit rank $c^* = 2$, $\operatorname{ud}(S) = 2$, and nonexistence of any independent hitting set ($\operatorname{ud}_{\mathrm{ind}}(S) = \infty$) are exhaustively certified with zero floating-point arithmetic. This does not resolve Problem 8.5 for defect $\ge 3$.)*
+*(Exact scope, prior-art note & erratum fix: In `arXiv:2610.26125v1` Example 7.3 (p. 11), Binnan Tu already exhibited a 5-dimensional 9-vertex smooth Fano polytope `F.5D.0052` from the Benjamin Lorenz and Andreas Paffenholz database satisfying $\operatorname{ud} = 2$ and $\operatorname{ud}_{\mathrm{ind}} = \infty$, so the separation phenomenon itself is attributed to `v1` Example 7.3 rather than claimed as new. Furthermore, correcting an earlier misstatement in this README, `arXiv:2610.26125v2` Lemma 2.4 (p. 5) gives only a rank criterion for two vertices to support a semisimple Demazure root (and Theorem A, p. 3 equates $\operatorname{ud}(Q^{\oplus 3}) \le 2$ with the existence of a semisimple Demazure root); whether every smooth Fano polytope satisfies $\operatorname{ud}(Q) \le 2$ remains open as **`v2` Conjecture 2.6 (p. 7)** (checked computationally up to dimension $n \le 9$). Our verified contribution is an explicit, database-free, self-contained **8-dimensional 15-vertex smooth Fano polytope** whose full $\binom{15}{8} = 6435$ eight-by-eight minor spectrum, exact 162 unimodular facets, 495 bases, 63 bad bases, exact 9 two-element hitting sets, cocircuit rank $c^* = 2$, $\operatorname{ud}(S) = 2$, and nonexistence of any independent hitting set ($\operatorname{ud}_{\mathrm{ind}}(S) = \infty$) are exhaustively certified with zero floating-point arithmetic. This does not resolve `v1` Question 8.5 / `v2` Conjecture 2.6 in general.)*
 
 ## Explicit 8D 15-Vertex Construction & Certified Invariants
 
@@ -24,3 +24,9 @@ Let $e_1, \dots, e_8$ be the standard basis of $\mathbb{Z}^8$. Take three triang
 python -B -S verify_tu_8d_smooth_fano_certificate.py
 python -B -S -O verify_tu_8d_smooth_fano_certificate.py
 ```
+
+## References
+
+1. Binnan Tu, *Unimodular defect and antipodal lattice points of smooth reflexive polytopes*, `arXiv:2610.26125v1` (2026-10-19), Definition 1.2 (p. 3), Example 7.3 (`F.5D.0052`, p. 11), and Question 8.5 (p. 13).
+2. Binnan Tu, *Unimodular defect and semisimple Demazure roots of smooth Fano polytopes*, `arXiv:2610.26125v2` (2026-12-19), Definitions 1.1–1.2 (p. 2), Theorem A (p. 3), Lemma 2.4 (p. 5), and Conjecture 2.6 (p. 7).
+3. Benjamin Lorenz and Andreas Paffenholz, *Smooth Reflexive Lattice Polytopes*, polymake / polyDB classification database of smooth Fano polytopes up to dimension 8.
