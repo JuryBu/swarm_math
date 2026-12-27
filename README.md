@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (415 Entries)
+## Complete Catalog (416 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -453,6 +453,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 413 | [413_spirkl_2611_36340_k_indegenerate](results/413_spirkl_2611_36340_k_indegenerate/README.md) | Rundström-Spirkl-Vitorino-Xing (arXiv:2611.36340v1) Question on Minimal Excluded Subtournaments for k-In-Degenerate Tournaments | Zero-Float Python Verifier |
 | 414 | [414_zilka_2510_05737_faber_1728](results/414_zilka_2510_05737_faber_1728/README.md) | Zilka (arXiv:2510.05737v3) Conjecture 2: Strict Taylor Positivity at 1728 for Miller-Basis Faber Polynomials | Zero-Float Python Verifier |
 | 415 | [415_iglesias_2507_21978_hopf_a2_qdim](results/415_iglesias_2507_21978_hopf_a2_qdim/README.md) | Garcia Iglesias-Rodriguez (arXiv:2507.21978v2) Question 7.6: Quantum Dimensions of Indecomposable Modules for Pointed Liftings of Type A2 | Zero-Float Python Verifier |
+| 416 | [416_greenfeld_zelmanov_2611_08973_complexity_jumps](results/416_greenfeld_zelmanov_2611_08973_complexity_jumps/README.md) | Greenfeld-Leemann-Moreira-Zelmanov (arXiv:2611.08973v2): Relative Factor-Complexity Jumps Below 3/2 and a Strictly Ergodic Binary Example | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
