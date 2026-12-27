@@ -47,3 +47,8 @@ python -B -S verify_buzzi_p73.py
 python -B -S -O verify_buzzi_p73.py
 ```
 Tested under Windows CPython 3.9.13 (`PYTHONUTF8=0`): both `-B -S` and `-B -S -O` exit `0` with `0` bytes on `stderr`, `24 of 24` physical source mutations killed across both modes (`48` child rejections), and identical `168`-byte `stdout` (SHA-256 `f590ee76f7d904df016ba1f073908f0bbad7af3bf390a9cae33b1c21a497bdb4`).
+
+## Priority & Attribution Note
+
+- **External Audit Window**: Verified through `2026-12-27` against commit `781d034c97af1e40922a75ef82f573a12b2acc17` (`2026-12-25T20:09:58Z`) across all 14 academic and open-problem sources; no prior or concurrent preprint resolves Buzzi's ICM 2026 Problem 7.3 (`doi:10.1137/25M1807071`, `arXiv:2606.30939v1`) or establishes the pure $C^1$ surface critical-entropy rigidity and circle-fiber atomic quota theorems proved here.
+- **Classical & 2026 Attribution**: Theorem A directly applies the $C^{1+}$ SPR finiteness theorem of Buzzi–Crovisier–Sarig (`arXiv:2501.07455v1`, Theorem 11.6(3)) and Buzzi (`arXiv:2606.30939v1`, Theorem 5.1). Theorem B builds on the extremal-norm dominated-splitting criterion of Bochi–Garibaldi (*J. Éc. polytech. Math.* **6** (2019), 947–1004, `doi:10.5802/jep.109`) and the $C^1$ source-exclusion theorem of Congcong Qu (*J. Appl. Anal. Comput.* **11** (2021), no. 3, 1600–1609, `doi:10.11948/20200327`). Higher-dimensional $C^\infty$ entropic continuity in Burguet–Liao–Y. Tong (`arXiv:2611.34165v1`) is orthogonal to the pure $C^1$ endpoint, which remains open in full generality.

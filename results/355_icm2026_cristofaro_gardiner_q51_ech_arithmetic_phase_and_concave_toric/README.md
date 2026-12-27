@@ -37,3 +37,9 @@ python -B -S verify_ech_subleading_q51.py
 python -B -S -O verify_ech_subleading_q51.py
 ```
 Tested under Windows CPython 3.9.13 (`PYTHONUTF8=0`): both `-B -S` and `-B -S -O` exit `0` with `0` bytes on `stderr`, `17/17` physical source mutations killed across both modes (`34` mutation subprocesses plus `2` self-checks), and identical `209`-byte `stdout` (SHA-256 `94de811f301472610afe47ea6afd5d19f358301a2add2834b13944155f8a6eea`).
+
+## Priority & Attribution Note
+
+- **External Audit Window**: Verified through `2026-12-27` against commit `781d034c97af1e40922a75ef82f573a12b2acc17` (`2026-12-25T20:09:58Z`) across arXiv, DataCite, Zenodo, OpenAlex, OpenAIRE, aiXiv, HexagonMath, Palomar, AIRR/AFTD, IsItSolved, MathDB, GitHub, ColdHarvest/Expositions, and ClosedMath/MathOverflow.
+- **Registry Status & Non-Overlap**: Question 5.1 of Cristofaro-Gardiner (*Symplectic Weyl Laws*, Proc. ICM 2026, Vol. 4, pp. 291–311, `doi:10.1137/25M1807277`, `arXiv:2512.05454v1`) is indexed as an open problem on ColdHarvest (`arxiv-open-problems:2512.05454#3#record#a`) and MathDB (`#386762`) with zero external solution runs. Concurrent December 2026 symplectic preprints (`hexagon:2612.00266v1` by J. A. Noel on rational toric infinite staircases; `10.5281/zenodo.25226804` by D. Goel on ellipsoid packing stability; `arXiv:2612.27157v1` on Birkhoff sections) address orthogonal problems.
+- **Delimited Precedents**: Theorem 2 explicitly takes $\liminf_{k \to \infty} e_k(X_\Omega) = -P/2$ from Cristofaro-Gardiner–Magill–McDuff (`arXiv:2506.23498v2`, Theorem 1.2.5) and the concave-into-convex subtraction inequalities from Choi–Cristofaro-Gardiner (`arXiv:1409.4378`, Theorem A.1) and `arXiv:2506.23498v2` (Lemma 3.3.1) as cited inputs.

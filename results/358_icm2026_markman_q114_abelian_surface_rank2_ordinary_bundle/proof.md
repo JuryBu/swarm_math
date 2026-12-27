@@ -348,22 +348,22 @@ Let $J = \bigl(\begin{smallmatrix} 0 & I_4 \\ -I_4 & 0 \end{smallmatrix}\bigr)$ 
 
 ## References
 
-1. E. Markman, *Weil classes on abelian varieties of Weil type* (ICM 2026), `arXiv:2509.23403v2`; published in *Proc. ICM 2026*, Vol. 3, `doi:10.1137/25M1803796` (§2, Thm. 2.1, §§11.1–11.4, Lemmas 11.2–11.3, Question 11.4, Prop. 11.5, §12).
-2. E. Markman, *The Hodge conjecture for abelian fourfolds of Weil type* (long paper, v2), `arXiv:2502.03415v2` (Eqs. (6.1.1)–(6.1.2), §§7–8, Eq. (8.3.4), Lemma 8.3.4, Rem. 8.3.5, Lemma 8.3.10, Prop. 9.1, Cor. 9.2).
+1. E. Markman, *Secant sheaves and Weil classes on abelian varieties*, Proc. ICM 2026, Vol. 3, SIAM, pp. 586–602, `doi:10.1137/25M1803796`, `arXiv:2509.23403v2` (§2, Thm. 2.1, §§11.1–11.4, Lemmas 11.2–11.3, Question 11.4, Prop. 11.5, §12).
+2. E. Markman, *Cycles on abelian 2n-folds of Weil type from secant sheaves on abelian n-folds*, `arXiv:2502.03415v2` (Eqs. (6.1.1)–(6.1.2), §§7–8, Eq. (8.3.4), Lemma 8.3.4, Rem. 8.3.5, Lemma 8.3.10, Prop. 9.1, Cor. 9.2).
 3. R.-O. Buchweitz and H. Flenner, *A semiregularity map for modules and applications to deformations*, Compos. Math. **137** (2003), `doi:10.1023/A:1023999012081` (`arXiv:math/9912245`, Intro, §§4–5, §7).
-4. R.-O. Buchweitz and H. Flenner, *The global decomposition theorem for Hochschild (co-)homology*, `arXiv:math/0606730` (Prop. 6.2.1, Cor. 6.3.2).
+4. R.-O. Buchweitz and H. Flenner, *The global decomposition theorem for Hochschild (co-)homology of singular spaces via the Atiyah-Chern character*, `arXiv:math/0606730v1` (Prop. 6.2.1, Cor. 6.3.2).
 5. S. Mukai, *Duality between $D(X)$ and $D(\hat{X})$ with its application to Picard sheaves*, Nagoya Math. J. **81** (1981), `doi:10.1017/S002776300001922X` (Thm. 2.2, §3).
 6. D. Huybrechts and R. P. Thomas, *Deformation-obstruction theory for complexes via Atiyah and Kodaira–Spencer classes*, `arXiv:0805.3527` (Cor. 3.4).
 7. Y. Toda, *Deformations and Fourier–Mukai transforms*, `arXiv:math/0502571`.
 8. J. P. Pridham, *Semiregularity as a consequence of Goodwillie's theorem*, `arXiv:1208.3111v4`.
-9. R. Bandiera, E. Lepri, and M. Manetti, *A note on the Buchweitz–Flenner semiregularity map*, Adv. Math. (2023), `arXiv:2111.12985`.
-10. R. Bandiera, E. Lepri, and M. Manetti, *Modules over Lie algebroids and semiregularity*, Pure Appl. Math. Q. (2024), `arXiv:2208.00694`.
+9. R. Bandiera, E. Lepri, and M. Manetti, *$L_\infty$ liftings of semiregularity maps via Chern-Simons classes*, `arXiv:2111.12985v3`.
+10. R. Bandiera, E. Lepri, and M. Manetti, *Semiregularity maps and deformations of modules over Lie algebroids*, `arXiv:2208.00694v2`.
 11. D. Iacono and M. Manetti, *Semiregularity and obstructions of complete intersections*, `arXiv:1112.0425`.
-12. B. Fantechi and M. Manetti, *Obstruction calculus for functors of Artin rings, I*, J. Algebra (1998), `https://www.sciencedirect.com/science/article/pii/S0021869397972392`.
+12. B. Fantechi and M. Manetti, *Obstruction calculus for functors of Artin rings, I*, J. Algebra **202** (1998), no. 2, 541–576, `doi:10.1006/jabr.1997.7239`.
 13. G. Elencwajg and O. Forster, *Vector bundles on manifolds without divisors and a theorem on deformations*, Ann. Inst. Fourier **32**(4) (1982), 25–51, `https://www.numdam.org/item/AIF_1982__32_4_25_0.pdf` (Intro, §§1.1–1.3, §3, Prop. 4.9).
 14. K. Yoshioka, *Moduli spaces of stable sheaves on abelian surfaces*, `arXiv:math/0009001`.
 15. K. G. O'Grady, *A new six dimensional irreducible symplectic variety*, `arXiv:math/0010187`.
-16. A. Perry, *Weak $G$-semiregularity* (preprint v2), `arXiv:2604.00511v2` (Thm. 1.1, Def. 2.6, Lemma 2.7).
-17. S. Bhattacharjee and P. Bhattacharya, *Preprint on local obstructions in dimension 8*, `https://www.preprints.org/manuscript/202611.0672/v1` (Thms. 29–30, Rem. 20; non-peer-reviewed preprint).
+16. A. Perry, *The semiregularity theorem for equivariant noncommutative varieties*, `arXiv:2604.00511v2` (Thm. 1.1, Def. 2.6, Lemma 2.7).
+17. D. Bhattacharjee and U. Bhattacharya, *Secant Objects for Weil Classes on Abelian Varieties*, Preprints.org (2026-11-06), `doi:10.20944/preprints202611.0672.v1` (Thms. 29–30, Rem. 20; non-peer-reviewed preprint).
 18. rStation Paper 51 (v3), `https://rstation.ai/problems/hodge_conjecture/papers/51` (Thms. A–B, §§4, 6–8; high-dimensional negative claim on $8$-dimensional abelian varieties and Brauer–Severi spaces, not independently verified here).
 19. C. Voisin, *Séminaire Bourbaki*, Exposé 1248, `https://www.bourbaki.fr/TEXTES/Exp1248-Voisin.pdf` (§5).

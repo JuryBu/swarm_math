@@ -706,12 +706,12 @@ The standalone verification script [`verify_hausel_conj319_stein_factorization.p
 5. M. González, *Very stable regular $G$-Higgs bundles*, `arXiv:2503.01289` (Thm. 5.9, Ex. 5.10–5.13, §§4–5).
 6. D. Bejleri, *The motivic Hilbert zeta function of a planar $n$-fold thickening of a smooth curve* (author draft, 2023-09-13), `https://math.umd.edu/~dbejleri/non_reduced_hilbert_zeta.pdf` (Prop. 1.3, §§2–3).
 7. Y. Huang, R. Jiang, and A. Oblomkov, *Sheaves on nodal singularities I*, `arXiv:2610.34676` (§4 around (4.5), Ex. 4.8, §§5, 7).
-8. N. T. S. Ngô, *Big algebra in type A for the coordinate ring of the matrix space*, SIGMA **22** (2026), 024, 56 pp., `doi:10.3842/SIGMA.2026.024`; and preprint notes *Big algebra in type A*, `https://ngo-ngocthaison.github.io/big_operators_type_a.pdf` (Thms. 8.9, 8.11, §8.5 Ex. 8.1–8.2).
+8. N. T. S. Ngô, *Big algebra in type A for the coordinate ring of the matrix space*, SIGMA **22** (2026), 024, 56 pp., `doi:10.3842/SIGMA.2026.024`, `arXiv:2501.04605v2`; and preprint notes *Big algebra in type A*, `https://ngo-ngocthaison.github.io/big_operators_type_a.pdf` (Thms. 8.9, 8.11, §8.5 Ex. 8.1–8.2).
 9. T. Hausel and K. Rychlewicz, *Spectrum of equivariant cohomology as a fixed point scheme*, Épijournal Géom. Algébrique (2025), `doi:10.46298/epiga.2025.12591`, `arXiv:2212.11836` (Ex. 3.20, Ex. 4.6, Fig. 4, §5).
-10. D. I. Panyushev, *Weight multiplicity free representations, $\mathfrak{g}$-endomorphism algebras, and Dynkin polynomials*, J. London Math. Soc. (2004), `arXiv:math/0112314` (pp. 17–18).
+10. D. I. Panyushev, *Weight multiplicity free representations, $\mathfrak{g}$-endomorphism algebras, and Dynkin polynomials*, J. London Math. Soc. (2) **69** (2004), no. 2, 273–290, `doi:10.1112/S0024610703004873`, `arXiv:math/0112314` (pp. 17–18).
 11. X. Zhu, *Affine Demazure modules and $T$-fixed point subschemes in the affine Grassmannian*, Adv. Math. **221** (2009), 570–600, `arXiv:0710.5247` (§1.3, Thms. 0.2.2, 1.2.2, 2.1.2, §§0.3, 2.3).
 12. A. Malkin, V. Ostrik, and M. Vybornov, *The minimal degeneration singularities in the affine Grassmannians*, Duke Math. J. **126** (2005), 233–249, `arXiv:math/0305095` (§§2.2.3, 2.3.3 Lemma, §3.1, Thm. 5.2(2), §§6.3.3, 7.6.4).
-13. P. Shlykov, *Hikita conjecture for the minimal nilpotent orbit*, Proc. Amer. Math. Soc., `doi:10.1090/proc/15281`, `arXiv:1903.12205` (Thm. 2.2, pp. 2–3).
+13. P. Shlykov, *Hikita conjecture for the minimal nilpotent orbit*, Proc. Amer. Math. Soc. **154** (2026), 1811–1814, `doi:10.1090/proc/15281`, `arXiv:1903.12205` (Thm. 2.2, pp. 2–3).
 14. A. Joseph, *The minimal orbit in a simple Lie algebra and its associated maximal ideal*, Ann. Sci. École Norm. Sup. (4) **9** (1976), 1–29, `https://www.numdam.org/item/ASENS_1976_4_9_1_1_0/`.
 15. D. Garfinkle, *A new construction of the Joseph ideal*, Ph.D. thesis, Massachusetts Institute of Technology (1982), `https://dspace.mit.edu/entities/publication/fc4209d4-1de2-464d-a6ab-8ac98df79d58`.
 16. W. Lichtenstein, *A system of quadrics describing the orbit of the highest weight vector*, Proc. Amer. Math. Soc. **84** (1982), 605–608, `doi:10.2307/2044044`.

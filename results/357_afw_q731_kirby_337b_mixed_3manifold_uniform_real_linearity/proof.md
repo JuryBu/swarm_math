@@ -462,33 +462,33 @@ The companion standalone script [`verify_mixed_3mfd_linearity.py`](verify_mixed_
 1. M. Aschenbrenner, S. Friedl, and H. Wilton, *3-Manifold Groups*, EMS Series of Lectures in Mathematics, European Mathematical Society, 2015, Question 7.3.1(1)–(2), pp. 120–121 (author draft v3, Question 9.14(2), p. 99).
 2. R. İ. Baykur, R. Kirby, and D. Ruberman (eds.), *K3 — A New Problem List in Low-Dimensional Topology*, Problem 3.37(a)–(b) & Remarks (2)–(4), p. 157.
 3. P. Przytycki and D. T. Wise, *Mixed 3-manifolds are virtually special*, J. Amer. Math. Soc. **31** (2018), 319–347, `doi:10.1090/jams/886` (`arXiv:1205.6742`, Thm. 1.1, Cor. 1.2).
-4. I. Agol, *The virtual Haken conjecture*, Doc. Math. **18** (2013), 1045–1087 (`arXiv:1204.2810`, Thms. 1.1, 9.1, 9.2).
+4. I. Agol, *The virtual Haken conjecture* (with an appendix by I. Agol, D. Groves, and J. Manning), Doc. Math. **18** (2013), 1045–1087 (`arXiv:1204.2810`, Thms. 1.1, 9.1, 9.2).
 5. D. T. Wise, *Linearity of graph manifold groups*, `arXiv:2610.13801v1` (Thm. 1, Lemma 3, §4 Eqs. (3)–(4), Lemma 4, Cor. 5–6).
-6. X. Wu and S. Ye, *Uniform linearity of finite covers of non-geometric graph manifolds*, `arXiv:2610.17608v1` (Thm. 0.1, Cor. 0.2, Rem. 0.3, Def. 1.3(iv)–(v), Thm. 1.4, Thm. 2.3, Prop. 3.8).
+6. X. Wu and S. Ye, *$3$-manifold groups are linear*, `arXiv:2610.17608v1` (Thm. 0.1, Cor. 0.2, Rem. 0.3, Def. 1.3(iv)–(v), Thm. 1.4, Thm. 2.3, Prop. 3.8).
 7. Q. Guo, *A uniform bound for the real linear dimension of Seifert manifold groups*, `arXiv:2612.33821v1` (Thms. 1–2 & §4).
-8. W. Liu, *Uniform real linearity of orientable irreducible graph manifolds*, `hexagon:2612.04159v1` (unrefereed preprint; cited for context only).
+8. W. Liu, *Uniform linearity of graph manifold groups*, `hexagon:2612.04159v1` (unrefereed preprint; cited for context only).
 9. A. G. Elashvili and G. Grélaud, *Classification des éléments nilpotents compacts des algèbres de Lie simples*, C. R. Acad. Sci. Paris Sér. I Math. **317** (1993), 445–447.
 10. W. M. Goldman, *Trace coordinates on Fricke spaces of some simple hyperbolic surfaces*, in *Handbook of Teichmüller Theory*, Vol. II, EMS, 2009 (`arXiv:0901.1404`).
 11. P. B. Shalen, *Linear representations of certain amalgamated products*, J. Pure Appl. Algebra **15** (1979), 187–197 (Prop. 1.3, §3 Thm. 2).
-12. J. O. Button, *A closed 3-manifold group which is not 4-dimensional linear*, Math. Proc. Cambridge Philos. Soc. **157** (2014), 525–534 (`arXiv:1210.3068`, Intro & §5 Cor. 5.2).
-13. J. O. Button, *Minimal faithful representation degrees of RAAGs and amalgamated products*, `arXiv:1610.03712` (§2.2 Prop. 2.5).
-14. S. Douba and K. Tsouvalas, *Linearity of amalgamated free products*, `arXiv:2603.23969` (Thm. 2.1(1)).
+12. J. O. Button, *A 3-manifold group which is not four dimensional linear*, J. Pure Appl. Algebra **218** (2014), no. 9, 1604–1619, `doi:10.1016/j.jpaa.2014.01.001` (`arXiv:1210.3068v1`, Intro & §5 Cor. 5.2).
+13. J. O. Button, *Minimal dimension faithful linear representations of common finitely presented groups*, `arXiv:1610.03712v1` (§2.2 Prop. 2.5).
+14. S. Douba and K. Tsouvalas, *Matrix entries, unipotents, and linearity of amalgams*, `arXiv:2603.23969v2` (updated 2026-07-31; Thm. 2.1(1)).
 15. W. D. Neumann and D. Zagier, *Volumes of hyperbolic three-manifolds*, Topology **24** (1985), 307–332, `doi:10.1016/0040-9383(85)90004-7` (Lemma 4.1).
 16. M. Boileau and J. Porti, *Geometrization of 3-orbifolds of cyclic type*, Astérisque **272** (2001), Appendix B, Thm. B.1.1 (Thurston's generalized hyperbolic Dehn surgery theorem).
 17. C. Petronio and J. Porti, *Negatively oriented ideal triangulations and a proof of Thurston's hyperbolic Dehn filling theorem*, Expo. Math. **18** (2000), 1–35 (`arXiv:math/9901045`).
 18. Y.-E. Choi, *Positively oriented ideal triangulations on hyperbolic three-manifolds*, Topology **43** (2004), 1345–1371 (Thm. 5.20, citing Thurston's generalized surgery theorem).
 19. C. D. Hodgson and S. P. Kerckhoff, *Universal bounds for hyperbolic Dehn surgery*, Ann. of Math. (2) **162** (2005), 367–421.
 20. M. Lackenby and R. Meyerhoff, *The maximal number of exceptional Dehn surgeries*, Invent. Math. **191** (2013), 341–382 (`arXiv:0808.1176`).
-21. M. Lackenby, *Every knot has characterising slopes*, Math. Ann. **371** (2018), 1007–1040, `doi:10.1007/s00208-018-1757-x` (Thm. 2.1).
+21. M. Lackenby, *Every knot has characterising slopes*, Math. Ann. **374** (2019), no. 1–2, 429–446, `doi:10.1007/s00208-018-1757-x` (Thm. 2.1).
 22. M. Culler, *Lifting representations to covering groups*, Adv. Math. **59** (1986), 64–70 (Thm. 3.1).
 23. D. Calegari, *Real places and torus bundles*, Geom. Dedicata **118** (2006), 209–227 (`arXiv:math/0510416`).
 24. P. Menal-Ferrer and J. Porti, *Twisted cohomology for hyperbolic three manifolds*, Osaka J. Math. **49** (2012), 741–769 (`arXiv:1001.2242`, Corollaries 3.10 & 3.11).
 25. P. Menal-Ferrer and J. Porti, *Local coordinates for $\mathrm{SL}(n, \mathbb{C})$ character varieties of finite-volume hyperbolic 3-manifolds*, Ann. Math. Blaise Pascal **19** (2012), 107–122, `doi:10.5802/ambp.306` (`arXiv:1111.4338`).
 26. S. Ballas, J. Danciger, and G.-S. Lee, *Convex projective structures on nonhyperbolic three-manifolds*, Geom. Topol. **22** (2018), 1593–1646 (`arXiv:1508.04794`, Thms. 1.1, 1.3–1.5).
 27. S. Ballas, D. Cooper, and A. Leitner, *Generalized cusps in real projective manifolds: a classification*, J. Topol. **13** (2020), 1455–1496 (`arXiv:1710.03132`, Thm. 0.1).
-28. S. Ballas, D. Cooper, and A. Leitner, *The moduli space of marked generalized cusps*, `arXiv:2008.09553` (Thm. 1.1, §2 Thm. 2.15 & Prop. 2.17).
-29. D. D. Long and A. W. Reid, *Free products with amalgamation and $p$-adic Lie groups*, Canad. Math. Bull. **41** (1998), 445–457 (Thm. 1.1, Cor. 5.5).
+28. S. Ballas, D. Cooper, and A. Leitner, *The Moduli Space of Marked Generalized Cusps in Real Projective Manifolds*, `arXiv:2008.09553v1` (Thm. 1.1, §2 Thm. 2.15 & Prop. 2.17).
+29. D. D. Long and A. W. Reid, *Free products with amalgamation and $p$-adic Lie groups*, Canad. Math. Bull. **41** (1998), no. 4, 423–433, `doi:10.4153/cmb-1998-056-x` (Thm. 1.1, Cor. 5.5).
 30. D. Cooper, D. D. Long, and M. B. Thistlethwaite, *Flexing closed hyperbolic manifolds*, Geom. Topol. **11** (2007), 2413–2440 (Thms. 1.1 & 2.2).
-31. T. Hsu and D. T. Wise, *On linear and residual properties of graph products*, Michigan Math. J. **46** (1999), 251–259; and *Cubulating graphs of free groups with cyclic edge groups*, Invent. Math. **199** (2015), 793–842.
-32. P. Derbez, Y. Liu, and S. Wang, *Chern–Simons theory, Chern–Simons invariants, and representation volumes of 3-manifolds*, `arXiv:1401.0073` (Thm. 1.11).
-33. P. Derbez, Y. Liu, H. Sun, and S. Wang, *Volume of representations and mapping degree*, Geom. Topol. **21** (2017), 3159–3190 (Thm. 5.1).
+31. T. Hsu and D. T. Wise, *On linear and residual properties of graph products*, Michigan Math. J. **46** (1999), 251–259; and *Cubulating graphs of free groups with cyclic edge groups*, Amer. J. Math. **132** (2010), no. 5, 1153–1188, `doi:10.1353/ajm.2010.0004`.
+32. P. Derbez, Y. Liu, and S. Wang, *Chern–Simons theory, surface separability, and volumes of 3-manifolds*, `arXiv:1401.0073v1` (Thm. 1.11).
+33. P. Derbez, Y. Liu, H. Sun, and S. Wang, *Volume of representations and mapping degree*, Adv. Math. **351** (2019), 570–613, `doi:10.1016/j.aim.2019.05.015` (Thm. 5.1).

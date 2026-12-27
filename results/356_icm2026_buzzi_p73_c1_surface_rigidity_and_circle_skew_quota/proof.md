@@ -393,21 +393,21 @@ The companion script `verify_buzzi_p73.py` (Python 3.9+ standard library only, e
 ## References
 
 1. J. Buzzi, Proceedings of the ICM 2026, Vol. 5, SIAM, pp. 59–78, `doi:10.1137/25M1807071`; `arXiv:2606.30939v1` (§1.1, §§2.2, 2.6, 3.2–3.3, 5.1, 6.2, 7.1).
-2. J. Buzzi, S. Crovisier, and O. Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Ann. of Math. **195** (2022), no. 2; `arXiv:1811.02240` (Main Theorem Revisited (1), §1.8(a),(c), Conjecture 1).
-3. J. Buzzi, S. Crovisier, and O. Sarig, `arXiv:2103.02400`.
+2. J. Buzzi, S. Crovisier, and O. Sarig, *Measures of maximal entropy for surface diffeomorphisms*, Ann. of Math. (2) **195** (2022), no. 2, 421–508, `doi:10.4007/annals.2022.195.2.2`; `arXiv:1811.02240` (Main Theorem Revisited (1), §1.8(a),(c), Conjecture 1).
+3. J. Buzzi, S. Crovisier, and O. Sarig, *Continuity properties of Lyapunov exponents for surface diffeomorphisms*, Invent. Math. **230** (2022), 767–849, `doi:10.1007/s00222-022-01132-x`, `arXiv:2103.02400v1`.
 4. J. Buzzi, S. Crovisier, and O. Sarig, `arXiv:2501.07455v1`, §11.2, Theorem 11.6.
 5. D. Burguet, Ann. Henri Poincaré **25** (2024), 1485–1510, `doi:10.1007/s00023-023-01308-y`; `arXiv:2202.07266`, Corollary 1, p. 3.
-6. D. Burguet, G. Liao, and X. Tong, `arXiv:2611.34165v1`, §§1.2–1.3, §7.2.
+6. D. Burguet, G. Liao, and Y. Tong, *Entropic continuity of Lyapunov exponents in arbitrary dimension*, `arXiv:2611.34165v1`, §§1.2–1.3, §7.2.
 7. J. Buzzi, `arXiv:1205.4096`, §1.4 and Appendix A, Theorem A.1.
 8. J. Bochi and E. Garibaldi, *Extremal norms for fiber-bunched cocycles*, J. Éc. polytech. Math. **6** (2019), `doi:10.5802/jep.109`, §6.1–6.4, Eq. (6.3), Theorem 6.5.
-9. Qu, J. Appl. Anal. Comput. **11** (2021), no. 3, starting p. 1600 (Theorems 1.1 and 1.2, pp. 1602–1605).
-10. A. da Luz, Discrete Contin. Dyn. Syst. (2017), `doi:10.3934/dcds.2017166`; `arXiv:1305.3567`, Theorem C (p. 3) and Theorem 6.10 (p. 18).
+9. C. Qu, *Some systems with $C^1$ regularity and only negative Lyapunov exponents*, J. Appl. Anal. Comput. **11** (2021), no. 3, 1600–1609, `doi:10.11948/20200327` (Theorems 1.1 and 1.2, pp. 1602–1605).
+10. A. da Luz, *Hyperbolic sets that are not contained in a locally maximal one*, Discrete Contin. Dyn. Syst. **37** (2017), no. 9, 4923–4941, `doi:10.3934/dcds.2017166`; `arXiv:1305.3567`, Theorem C (p. 3) and Theorem 6.10 (p. 18).
 11. R. Bowen, *Periodic points and measures for Axiom A diffeomorphisms*, Trans. Amer. Math. Soc. **154** (1971), 377–397, `doi:10.1090/S0002-9947-1971-0282372-0`.
 12. R. Bowen, *Equilibrium States and the Ergodic Theory of Anosov Diffeomorphisms*, Lecture Notes in Math. **470**, Springer, 1975, `doi:10.1007/BFb0081279`.
 13. R. Bowen, *A horseshoe with positive measure*, Invent. Math. **29** (1975), 203–204, `doi:10.1007/BF01389849`.
-14. V. Climenhaga, Y. Pesin, and A. Zelerowicz, §4, Theorem 4.7(2).
-15. D. Ruelle, *An inequality for the entropy of differentiable maps*, main theorem.
-16. D. Ruelle and A. Wilkinson, *Absolutely singular dynamical foliations*, Theorem II.
+14. V. Climenhaga, Y. Pesin, and A. Zelerowicz, *Equilibrium measures for some partially hyperbolic systems*, J. Mod. Dyn. **16** (2020), 155–205, `doi:10.3934/jmd.2020006`, `arXiv:1810.08663v6` (§4, Theorem 4.7(2); see also Bull. Amer. Math. Soc. (N.S.) **56** (2019), no. 4, 569–610, `doi:10.1090/bull/1659`).
+15. D. Ruelle, *An inequality for the entropy of differentiable maps*, Bol. Soc. Brasil. Mat. **9** (1978), no. 1, 83–87, `doi:10.1007/BF02584795` (main theorem).
+16. D. Ruelle and A. Wilkinson, *Absolutely singular dynamical foliations*, Comm. Math. Phys. **219** (2001), no. 3, 481–487, `doi:10.1007/s002200100420` (Theorem II).
 17. F. Ledrappier and P. Walters, J. London Math. Soc. (2) **16** (1977), no. 3, starting p. 568, `doi:10.1112/jlms/s2-16.3.568`.
 18. V. Kleptsyn and D. Volk, `arXiv:1110.2117`, §8, Prop. 8.6 / Cor. 8.7.
 19. D. Malicet, *Random walks on $\mathrm{Homeo}(S^1)$*, `arXiv:1412.8618`, Theorems A and B.

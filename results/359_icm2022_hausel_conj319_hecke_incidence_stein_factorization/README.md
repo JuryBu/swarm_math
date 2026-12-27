@@ -89,3 +89,8 @@ PYTHONUTF8=0 python -B -S verify_hausel_conj319_stein_factorization.py --basis 4
   - `stdout` SHA-256: `e55fd6a66984be150f58c4534e4d396fa791e9eb065a2751724c3c335266d894`.
 - Explicit rectangular Gröbner basis inspection (`--basis 4`, `-B -S` and `-B -S -O`): exit code `0`, `0` bytes on `stderr`, and byte-identical `486`-byte ASCII/LF `stdout`:
   - `stdout` SHA-256: `910dfe9cacac5786a3f4f558816ff8f118b047e4df9073879182863be755ad57`.
+
+## Priority & Attribution Note
+
+- **External Audit Window**: Audited through `2026-12-27` against commit `a0af076c5947c0429c62e8c9938f001a6e095898` (`2026-12-25T23:22:49Z`, upgrading initial commit `db15ae8fe3045b8432de4879cf15b2310cdd6254` of `2026-12-25T20:48:24Z`) across all 14 academic, preprint, and formalization sources.
+- **Non-Overlap & Scope Separation**: No external paper or repository establishes the scheme-theoretic versus reduced Hecke incidence Stein-rank dichotomy or the explicit Cartan fixed-subscheme presentations for rectangular $\mathrm{GL}_n$ and super-quasi-minuscule $F_4$ (`134` vs. `49` vs. `52`) and $G_2$ (`45` vs. `13` vs. `14`). Concurrent works by Hausel (`arXiv:2509.20159v2`), González (`arXiv:2503.01289v1`), N. T. S. Ngô (*SIGMA* **22** (2026), 024, `arXiv:2501.04605v2`), Besson–Liang (`arXiv:2608.24226v1`), Huang–Jiang–Oblomkov (`arXiv:2610.34676v1`), and Varagnolo–Vasserot (`arXiv:2611.27331v1`) treat distinct objects as cited in `proof.md`. The intrinsic scheme structure of the Białynicki–Birula saturated closure $\overline{\overline{W_E^+}}$ in Hausel's Conjecture 3.19(3) remains open.

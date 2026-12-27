@@ -431,10 +431,10 @@ To provide a completely discrete, independently checkable benchmark alongside th
 
 ## References
 
-1. D. A. Cristofaro-Gardiner, ICM 2026 Proceedings Vol. 4, SIAM, `doi:10.1137/25M1807277`, `arXiv:2512.05454v1` (§2 Theorem 2.5 Eq. (2.2), §5 Question 5.1).
+1. D. A. Cristofaro-Gardiner, *Symplectic Weyl Laws*, Proc. ICM 2026, Vol. 4, SIAM, pp. 291–311, `doi:10.1137/25M1807277`, `arXiv:2512.05454v1` (§2 Theorem 2.5 Eq. (2.2), §5 Question 5.1).
 2. M. Hutchings, *Quantitative embedded contact homology*, `arXiv:1005.2260` (Proposition 1.2, Corollary 1.3, Theorem 1.4, Proposition 1.5).
 3. M. Hutchings, *ECH capacities and the Ruelle invariant*, `arXiv:1910.08260v3` (Example 1.2, Conjecture 1.5, Example 1.6, Definition 1.9, Theorem 1.10, Proposition 1.11, Lemmas 3.6 and 3.8).
-4. M. Hutchings, *Elementary spectral invariants and quantitative closing lemmas*, `arXiv:2208.01767` (§1.3).
+4. M. Hutchings, *Elementary spectral invariants and quantitative closing lemmas for contact three-manifolds*, `arXiv:2208.01767v3` (§1.3).
 5. D. McDuff, `arXiv:1008.1885` (Lemma 2.4, Corollary 2.5).
 6. K. Choi, D. Cristofaro-Gardiner, D. Frenkel, M. Hutchings, and V. G. B. Ramos, `arXiv:1310.6647` (Theorem 1.4, Remarks 1.5–1.6, Theorem 1.21).
 7. D. Cristofaro-Gardiner (with Appendix A by K. Choi and D. Cristofaro-Gardiner), `arXiv:1409.4378` (Appendix A, Theorem A.1 Eq. (A.3), Theorem A.5).
@@ -443,8 +443,8 @@ To provide a completely discrete, independently checkable benchmark alongside th
 10. B. Wormleighton, `arXiv:2006.13296` (Proposition 5.10, Theorem 5.11, Proposition 5.14).
 11. B. Wormleighton, `arXiv:2101.06153` (Corollary 3.5, Theorem 3.15, §3.8).
 12. D. Cristofaro-Gardiner, M. Hutchings, and V. G. B. Ramos, `arXiv:1210.2167` (volume law for ECH capacities).
-13. D. Cristofaro-Gardiner and A. Kleinman, *Ehrhart functions and symplectic embeddings of ellipsoids*, `doi:10.1112/jlms.12299` (§1.6, Remark 5.3).
-14. D. Cristofaro-Gardiner and N. Savale, *Sub-leading asymptotics of ECH capacities*, `doi:10.1007/s00029-020-00594-2` (Corollary 17).
+13. D. Cristofaro-Gardiner and A. Kleinman, *Ehrhart functions and symplectic embeddings of ellipsoids*, J. London Math. Soc. (2) **101** (2020), no. 3, 1090–1111, `doi:10.1112/jlms.12299` (§1.6, Remark 5.3).
+14. D. Cristofaro-Gardiner and N. Savale, *Sub-leading asymptotics of ECH capacities*, Selecta Math. (N.S.) **26** (2020), no. 5, Paper No. 78, `doi:10.1007/s00029-020-00594-2` (Corollary 17).
 15. O. Edtmair, `arXiv:2509.15390v1` (Theorem D).
-16. L. Wang, *Adv. Math.* **464** (2025), Proposition 1.4 (`S0001870825000283`; preprint `arXiv:2305.01646`).
-17. M. Beiner, `arXiv:2608.19042v1` (§3.5, Conjecture 3.16, Proposition 3.17).
+16. L. Wang, *A connected sum formula for embedded contact homology*, Adv. Math. **464** (2025), Paper No. 110130, `doi:10.1016/j.aim.2025.110130`, `arXiv:2305.01646v2` (Proposition 1.4).
+17. G. Beiner, *The ECH and alternative ECH capacities of closed symplectic 4-manifolds*, `arXiv:2608.19042v2` (updated 2026-09-15; §3.5, Conjecture 3.16, Proposition 3.17).
