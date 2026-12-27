@@ -167,5 +167,5 @@ Neither the three-principal-curvature case in arbitrary dimension for \(p>2\) no
 6. Ș. Andronic, Y. Fu and C. Oniciuc, [On the biharmonic hypersurfaces with three distinct principal curvatures in space forms](https://arxiv.org/abs/2301.09354), arXiv:2301.09354.
 7. Y. Fu, M.-C. Hong and D. Yang, [Biharmonic hypersurfaces in space forms](https://arxiv.org/abs/2610.04165v2), arXiv:2610.04165v2 (2026).
 8. Z. Wang, [Minimality and Nonlinear Spectral Rigidity of Hypersurfaces in Real Space Forms](https://arxiv.org/html/2610.00214v1), arXiv:2610.00214v1 (2026), §§1–2.
-9. K. Mouffoki and A. Mohammed Cherif, [Bi-\(p\)-harmonic submanifolds in Einstein spaces](https://arxiv.org/pdf/2111.12003), arXiv:2111.12003 (2021), Theorem 1 and Corollary 2.
-10. K. Mouffoki and A. Mohammed Cherif, [Some results on \(p\)-biharmonic submanifolds in space forms](https://cm.episciences.org/10289/pdf), Communications in Mathematics **31** (2023), 115–128, Corollary 2.4(ii) and Example 2.5.
+9. A. Mohammed Cherif and K. Mouffoki, [\(p\)-Biharmonic hypersurfaces in Einstein space and conformally flat space](https://doi.org/10.4134/BKMS.b220347), Bull. Korean Math. Soc. **60** (2023), no. 3, 705–715 (arXiv:2111.12003), Theorem 1 and Corollary 2.
+10. K. Mouffoki and A. Mohammed Cherif, [On the \(p\)-biharmonic submanifolds and stress \(p\)-bienergy tensors](https://doi.org/10.46298/cm.10289), Communications in Mathematics **31** (2023), no. 1, 117–129, Corollary 2.4(ii) and Example 2.5.

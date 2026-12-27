@@ -22,3 +22,9 @@ This directory establishes three unconditional theorems over every infinite fiel
 python -B -S verify_rank5_monogenic_train.py
 python -B -S -O verify_rank5_monogenic_train.py --mutate
 ```
+
+## Priority & Attribution Note
+
+- **Audited commit**: `2f8c9785c31e1db9c6a12d87c8e40b217a3ddcab` (`2026-12-26T20:31:35Z`), addressing Question 5.13 of D. Piontkovski and F. Zitan, *Monogenic principal train algebras need not be genetic*, `arXiv:2612.40145v1` (`2026-12-24T01:22:05Z`).
+- **Tracker status & companion-paper isolation**: As of `2026-12-27` UTC, no external resolution of Question 5.13 appears across S1-S10; both public problem trackers listing the question—IsItSolved `posed-7239` (announced `2026-12-25`, `open`, `0` holders, `0` reports) and MathDB `#415355` (`ga035a10c41a`, `2026-12-25T04:25:35Z`, `open`, `0` solutions)—remain unsolved. Contemporaneous Zenodo preprints by H. C. Jung (`10.5281/zenodo.25639552` / `25680209`) address Questions 9.1-9.3 of Piontkovski and Zitan's distinct companion preprint `arXiv:2612.40168v1` (Engel weight-zero ideals and Lyubich train algebras), not `arXiv:2612.40145v1` Question 5.13.
+- **Classical context**: As noted in `[PZ, Remark 5.14(b)]`, M. Ouattara (1991) established dimension-five geneticity only under the additional *power-associative* hypothesis, whereas Theorem 1 here requires no power-associativity assumption.

@@ -36,3 +36,9 @@ python -B -S    verify_boyer4_4x4_cubes_h10000.py --mutate
 python -B -S -O verify_boyer4_4x4_cubes_h10000.py --mutate
 python -B -S    verify_boyer4_4x4_cubes_h10000.py --join 10000
 ```
+
+## Priority & Attribution Note
+
+- **Audited commit**: `153a90bb2aed9e251d759d59b72a392fb107f1da` (`2026-12-26T19:23:27Z`).
+- **Live re-certification of Christian Boyer's `multimagie.com` records (`2026-12-27` UTC)**: Direct HTTP retrieval of `http://www.multimagie.com/English/{Enigmas,News2612,SquaresOfCubes,Morgenstern23}.htm` confirms that **Main Enigma #4** ($4 \times 4$ magic square of distinct positive cubes, EUR 1,000) remains open as of the 14 December 2026 update (`News2612.htm`, which awarded Small Enigma #4b on $6 \times 6$ cubes to N. W. Fraga), confirms Michael Yee's October 2026 product-method search up to $S_3 = uv < 10^{21}$ on `SquaresOfCubes.htm`, and confirms that both `SquaresOfCubes.htm` and `Morgenstern23.htm` carry the $+10^6$ transcription typo `18,249,569,498,449` in place of the exact residual `18,249,568,498,449` verified here.
+- **Verification note**: No prior external derivation of the ten-identity rank-7 punctured completion, the unconditional 15-of-16 cube exclusion up to $H = 10{,}000$, or the fixed-two-row Kummer fiber genera ($3646$ and $13123$; cf. also A. Bremner's classical geometric studies of magic squares of powers) was found across S1-S10. Note also that the companion script `verify_boyer4_4x4_cubes_h10000.py --mutate` executes and kills **25/25** physical source mutations in both `-B -S` and `-B -S -O` modes (in addition to the `17/17` mutations in the independent referee's separate script above).

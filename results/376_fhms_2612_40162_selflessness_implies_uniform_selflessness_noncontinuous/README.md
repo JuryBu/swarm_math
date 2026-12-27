@@ -31,3 +31,8 @@ PYTHONUTF8=0 python -B -S -O verify_selflessness_noncontinuous.py
 PYTHONUTF8=0 python -B -S    verify_selflessness_noncontinuous.py --mutate
 PYTHONUTF8=0 python -B -S -O verify_selflessness_noncontinuous.py --mutate
 ```
+
+## Priority & Attribution Note
+
+- **Audited commit**: `3cfcb164b84f993fef00ceeac964642017361782` (`2026-12-26T19:58:20Z`), resolving the open problem stated after Theorem 1.1 of F. Flores, B. Hayes, A. Manzoor, and C. Schafhauser, *Selflessness with Respect to a Family of Traces*, `arXiv:2612.40162v1` (`2026-12-24T01:51:51Z`).
+- **Priority & foundational bibliography**: No prior or concurrent external resolution of this problem was found across S1-S10 as of `2026-12-27` UTC. In addition to L. Robert (`arXiv:2609.15776`), attribution should include the foundational article introducing selfless $C^*$-algebras, L. Robert, *Selfless $C^*$-algebras*, Adv. Math. **478** (2025), 110409 (`doi:10.1016/j.aim.2025.110409`, `arXiv:2309.14188`), as well as the published journal citations for P. Skoufranis, *J. Reine Angew. Math.* **700** (2015), 129-153 (`doi:10.1515/crelle-2013-0014`, `arXiv:1202.5455`) and G. Pisier, *Infin. Dimens. Anal. Quantum Probab. Relat. Top.* **19**(2) (2016), 1650008 (`doi:10.1142/S0219025716500089`, `arXiv:1203.3186`).

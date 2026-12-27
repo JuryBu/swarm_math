@@ -25,3 +25,11 @@ This directory proves Conjecture 2.1 unconditionally across three major regimes 
 python -B -S verify_bi_p_harmonic_m3.py
 python -B -S -O verify_bi_p_harmonic_m3.py --mutate
 ```
+
+## Priority & Attribution Note
+
+- **Audited commit**: `dabd212cd02e074ee2e3c93f628e02ca857f2214` (`2026-12-26T20:33:47Z`), addressing Conjecture 2.1 of K. Mouffoki and A. Mohammed Cherif, *Bi-$p$-Harmonic Submanifolds of Space Forms*, `arXiv:2612.40951v1` (`2026-12-24T13:11:28Z`).
+- **Priority & classical $p=2$ antecedents**: No prior external resolution of Conjecture 2.1 for nonlinear $p > 2$ in $\mathbb{R}^4$ ($m=3$), $\mathbb{R}^5$ ($m=4$, $\le 3$ distinct principal curvatures), or $\mathbb{R}^{m+1}$ ($\le 2$ distinct principal curvatures) was found across S1-S10 as of `2026-12-27` UTC. In addition to Dimitrić (1992), Hasanis-Vlachos (1995), Defever (1998), and Fu (2015), classical $p=2$ attributions should explicitly cite **B.-Y. Chen**, *Some open problems and conjectures on submanifolds of finite type*, Soochow J. Math. **17** (1991), 169-188 (the original Euclidean biharmonic conjecture), **G. Y. Jiang** (*Chinese Ann. Math. Ser. A* **7** (1986), 389-402), **R. Caddeo, S. Montaldo, and P. Piu** (*Contemp. Math.* **288** (2001), 286-290), and **A. Balmuş, S. Montaldo, and C. Oniciuc**, *Classification results for biharmonic submanifolds in spheres*, Israel J. Math. **168** (2008), 201-220 (`doi:10.1007/s11856-008-1064-4`) & *Math. Nachr.* **283** (2010), 1696-1705 (establishing $p=2$ CMC rigidity for hypersurfaces with at most two distinct principal curvatures in arbitrary space forms, generalized to all $p \ge 2$ in Corollary 4).
+- **Bibliographic corrections applied to `proof.md` References `[9]` and `[10]`**:
+  - Ref. `[9]` (`arXiv:2111.12003`) exact published citation: A. Mohammed Cherif and K. Mouffoki, *$p$-Biharmonic hypersurfaces in Einstein space and conformally flat space*, Bull. Korean Math. Soc. **60** (2023), no. 3, 705-715 (`doi:10.4134/BKMS.b220347`).
+  - Ref. `[10]` (`doi:10.46298/cm.10289`) exact title and pagination: K. Mouffoki and A. Mohammed Cherif, *On the $p$-biharmonic submanifolds and stress $p$-bienergy tensors*, Communications in Mathematics **31** (2023), no. 1, **117-129**.

@@ -32,3 +32,9 @@ python -B -S verify_terai_c5mod8_2m.py
 python -B -S verify_terai_c5mod8_2m.py --mutate
 python -B -S -O verify_terai_c5mod8_2m.py --mutate
 ```
+
+## Priority & Attribution Note
+
+- **Audited commit**: `24268ec21569e2216e8075a46b46a38857d7c491` (`2026-12-26T19:09:06Z`).
+- **Relation to W. Xie (25 Dec 2026)**: Our BHV-free elementary exponent bound $3^r < 2rc$, the symmetric two-prime-power deduction covering both conjugate orbits together with the proof that $\omega(b_+)$ is unbounded along $c = 5 \cdot 17^n$, the repeated-root Lucas rank clarification ($\alpha(7)=7$ at $(76,357,365)$), and the exhaustive closure of all $159{,}158$ primitive triples ($85{,}810$ hypotenuses, $15$ mod-$13$-eliminated candidates) up to $c \le 2{,}000{,}000$ build upon and strictly extend W. Xie, *Terai's Conjecture for Primitive Pythagorean Triples with $c \equiv 5 \pmod 8$*, `hexagon:2612.07743v1` (`2026-12-25T11:38:15Z`), `PALOMAR-2026-12-25-000208` (`2026-12-25T17:48:30Z`), Zenodo DOIs `10.5281/zenodo.25627047` (concept) / `10.5281/zenodo.25627048` (v1.0.0) / `10.5281/zenodo.25637528` (v1.0.1), and GitHub `xiewenhan228-create/terai-conjecture-lean4` through `HEAD` `778ed0ac` (`2026-12-25T17:57:04Z`).
+- **Subsequent non-overlapping preprint & tracker status**: MathDB `#345299` (`a727be32582e`) remains `open` (`0` solutions). A subsequent conditional preprint by J. Chen (`10.5281/zenodo.25684870`, `2026-12-27T11:14:55Z`, $+57{,}949\text{ s}$ after this commit) treats the fixed-base purely exponential equation $a^x + b^y = c^z$ ($x,y,z \ge 2$) conditionally on the strong Fermat-Catalan classification, which is distinct from Terai's variable-square equation $x^2 + b^y = c^z$.
