@@ -2,11 +2,13 @@
 
 ## Target Problem & Exact Scope
 
-**Julian Schnabel (`arXiv:2612.38562v1`, Dec 2026)** (*A graph-theoretic approach to Erdős covering systems*) introduces the prime $p$-GCD graph obstruction (`Definition 1.1` and `Main Theorem`) as a necessary condition for a finite multiset of moduli to be **harmonic** (realizable by pairwise disjoint residue classes), and exhibits the wheel graph $W_5$ with chromatic number $4$ in `Example 2.1` on the $6$-modulus core $M_0 = (9, 30, 231, 78, 105, 429)$ of density $D(M_0) = 601/3465$.
+**Ofir Schnabel (`arXiv:2612.38562v1`, 23 Dec 2026)** (*A Weighted GCD-Graph Obstruction to $\mathbb{Z}$-Harmonic Tuples*) introduces the prime $p$-GCD graph obstruction (`Definition 1.1` and `Main Theorem`) as a necessary condition for a finite multiset of moduli to be **$\mathbb{Z}$-harmonic** (realizable by pairwise disjoint residue classes), and exhibits the wheel graph $W_5$ with chromatic number $4$ in `Example 2.1` on the $6$-modulus core $M_0 = (9, 30, 231, 78, 105, 429)$ of density $D(M_0) = 601/3465$.
 
-Here we generalize the obstruction to arbitrary composite integers $d \ge 2$ and prove that **no single modulus $d \ge 2$**—prime or composite—can detect the non-harmonicity of explicit high-density families built by recursive divisor-fiber quotients.
+Here we generalize the obstruction to arbitrary composite integers $d \ge 2$ and prove that **no single modulus $d \ge 2$**--prime or composite--can detect the non-harmonicity of explicit high-density families built by recursive divisor-fiber quotients.
 
 *Honest Scope Note*: Neither the arbitrary composite $d$-GCD generalization, the exact density formula $601/3465$, nor the universal all-divisor blindness of the fiber-quotient families is stated as a theorem in `arXiv:2612.38562v1`. The $d$-GCD multicoloring condition is necessary but not sufficient because palettes for distinct $d$ need not arise from a single globally consistent system of Chinese Remainder Theorem representatives.
+
+> **Same-Repo Sibling Priority Note (`PARTIAL_OVERLAP` on Theorem 1)**: Within `JuryBu/swarm_math`, the composite-modulus $d$-GCD multicoloring generalization (**Theorem 1** below) and low-density examples of all-modulus non-sufficiency were established `7h 33m 53s` earlier (`-27,233 s`) in sibling directory `results/85_schnabel_2612_38562_gcd_graph_obstruction_hierarchy` (commit `c484bcc0f42f714917f54c0c83a69e78a823dfed`, `2026-12-24T15:08:15Z`). The distinct net-new contributions of the present directory are **Theorem 2** (the exact bidirectional divisor-fiber quotient lift $T_k(B)$ driving reciprocal density $D \to 1$, including the pairwise-distinct-modulus dyadic-prefix family $\widetilde{M}_s = T_2^{s-1}(M_0)$) and **Theorem 3** (universal all-divisor $d \ge 2$ blindness across these arbitrarily high-density $D \to 1$ families).
 
 ---
 
@@ -30,8 +32,8 @@ Independently constructed and cross-verified via two zero-shared derivations:
 
 3. **Theorem 3 (Universal Blindness of All $d$-GCD Obstructions for Every $d \ge 2$)**:
    For every $k \ge 2$ (including composite $k$, e.g. $k = 6$), every $s \ge 2$ (including $s = 2$), and **every integer $d \ge 2$**, both $G_d(M^{(k)})$ and $G_d(\widetilde{M}_s)$ admit valid $d$-color $w_d$-multicolorings:
-   - For $M^{(k)}$: when $d = k$, assign $k - 1$ colors to vertex $k$ and the remaining single color to all fine vertices (every edge between fine vertices has $\gcd \ge 3k > k$, so fine vertices form an independent set); when $d < k$ divides $k$, $G_d$ is edgeless and $\lceil d(k-1)/k \rceil \le d$; when $k \nmid d$, any edge forces $d \ge 3k \ge 6$ and at most $6$ weight-$1$ fine vertices receive distinct colors.
-   - For $\widetilde{M}_s$ ($h = 2^{s - 1}$, all weights $1$): when $d = 2^j$ ($1 \le j \le s - 1$), all edges are incident to the hub $d$, so $2$ colors suffice; when $d$ is not a prefix modulus, any edge connects fine vertices so $d \ge 3h \ge 6$ and $6$ distinct colors suffice.
+   - For $M^{(k)}$: when $d = k$, assign $k - 1$ colors to vertex $k$ and the remaining single color to all fine vertices (every pairwise $\gcd$ among fine vertices is $\ge 3k > k$, so fine vertices form an independent set); when $d < k$ divides $k$, $G_d$ is edgeless and $\lceil d(k-1)/k \rceil \le d$; when $k \nmid d$, $G_d$ is edgeless with all vertex weights $1 \le d$ (every vertex is divisible by $k$, so every pairwise $\gcd$ is a multiple of $k$); when $k \mid d$ and $d > k$, only fine vertices remain and any edge forces $d \ge 3k \ge 6$, so at most $6$ weight-$1$ vertices receive distinct colors.
+   - For $\widetilde{M}_s$ ($h = 2^{s - 1}$, all weights $1$): when $d = 2^j$ ($1 \le j \le s - 1$), all edges are incident to the hub $d$, so $2$ colors suffice; when $d$ is not a prefix modulus and $h \nmid d$, $G_d$ is edgeless; when $h \mid d$ and $d > h$, any edge connects fine vertices so $d \ge 3h \ge 6$ and $6$ distinct colors suffice.
 
 ---
 
@@ -43,3 +45,12 @@ Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arith
 python -B -S verify_schnabel_2612_38562_fiber_quotients.py
 python -B -S -O verify_schnabel_2612_38562_fiber_quotients.py
 ```
+
+## References
+
+1. Ofir Schnabel, *A Weighted GCD-Graph Obstruction to $\mathbb{Z}$-Harmonic Tuples*, `arXiv:2612.38562v1` [math.CO] (23 Dec 2026), Definition 1.1, Main Theorem, and Example 2.1.
+2. Shai Kadosh and Ofir Schnabel, *Prime Factorization and the Structure of Exact Covering Systems*, `arXiv:2611.39050v1` [math.NT] (28 Nov 2026).
+3. Leo Margolis and Ofir Schnabel, *The Herzog-Schonheim conjecture for small groups and harmonic subgroups*, Beitrage zur Algebra und Geometrie / Contributions to Algebra and Geometry **60** (2019), no. 3, 399-418, DOI: `10.1007/s13366-018-0419-1`.
+4. Magnus M. Halldorsson and Guy Kortsarz, *Multicoloring: Problems and Techniques*, in Mathematical Foundations of Computer Science 2004 (MFCS 2004), Lecture Notes in Computer Science **3153**, Springer (2004), 25-41, DOI: `10.1007/978-3-540-28629-5_2`.
+5. A. P. Huhn and L. Megyesi, *On disjoint residue classes* [indexed in Crossref as *On discount residue classes*], Discrete Mathematics **41** (1982), no. 3, 327-330, DOI: `10.1016/0012-365x(82)90030-9`.
+6. Bob Hough, *Solution of the minimum modulus problem for covering systems*, Annals of Mathematics **181** (2015), no. 1, 361-382, DOI: `10.4007/annals.2015.181.1.6`.

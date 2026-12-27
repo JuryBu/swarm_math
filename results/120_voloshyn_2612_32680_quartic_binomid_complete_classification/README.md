@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Oleksii Voloshyn (`arXiv:2612.32680v1`, Dec 2026)** (*Polynomial binomid sequences*) studies normalized degree-$p$ polynomials $T(x) = P(x) / P(1)$ with no positive-integer roots whose cumulative products $d_n = \prod_{k = 1}^n T(k)$ ($d_0 = 1$) yield integer-valued generalized binomial coefficients $D(i, j) = d_{i + j} / (d_i d_j) \in \mathbb{Z}$ for all $i, j \ge 0$ (signed integers permitted). After classifying degrees $p = 1, 2, 3$ (`Proposition 2.1`, `Theorem 2.2`, yielding $1, 4, 9$ sequences respectively; cf. Shapiro, *Integers* 23 (2023), Problem 27 for degree $3$), `arXiv:2612.32680v1` bounds root denominators for reflected quartics (`lines 392-405`) without completing the full degree-$4$ classification.
+**S. Voloshyn (`arXiv:2612.32680v1`, 20 Dec 2026)** (*Polynomial Binomid Sequences: Finiteness and Classification in Degree Three*) studies normalized degree-$p$ polynomials $T(x) = P(x) / P(1)$ with no positive-integer roots whose cumulative products $d_n = \prod_{k = 1}^n T(k)$ ($d_0 = 1$) yield integer-valued generalized binomial coefficients $D(i, j) = d_{i + j} / (d_i d_j) \in \mathbb{Z}$ for all $i, j \ge 0$ (signed integers permitted). After classifying degrees $p = 1, 2, 3$ (`Proposition 2.1`, `Theorem 2.2`, yielding $1, 4, 9$ sequences respectively; cf. Shapiro, *Integers* **23** (2023), A57, Open Problem 27 for degree $3$), `arXiv:2612.32680v1` notes root-denominator bounds $\le 2$ for reflected quartics (`Section 2`, paragraph *Indecomposability*, p. 5, citing `Theorem 1.1`) without completing the full degree-$4$ classification.
 
 Here we establish the **complete, uncapped classification of all normalized degree-$4$ polynomial binomid sequences** (without extra heuristic cutoffs, positivity assumptions, or slope-pattern pruning): out of the exact finite domain of **`1,134`** candidate factor multisets permitted by `Theorem 1.1`, **precisely `24`** are polynomial binomid sequences (comprising `16` everywhere-positive and `8` signed; `15` monoid products of lower-degree binomids and **`9` indecomposable atoms**, of which **`4`** carry a double zero $x^2$), **precisely `1`** is reflection-symmetric ($x^2 (x + 1)^2 / 4$), and all remaining **`1,110`** candidates are refuted with certified earliest non-integer pairs (all occurring within $i + j \le 22$).
 
@@ -37,3 +37,16 @@ Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arith
 python -B -S verify_voloshyn_2612_32680_quartic_binomids.py
 python -B -S -O verify_voloshyn_2612_32680_quartic_binomids.py
 ```
+
+## References
+
+- *Subsequent independent confirmation (`+122,026 s` after our commit `f3a34a43`, `2026-12-24T22:42:08Z`)*: Henry Chan Jung, *Normalized Binomid Polynomials of Degree 4 and Reflected Binomid Polynomials in Degrees 2-7*, Zenodo `v1.0.0` (`2026-12-26T08:35:54Z`, DataCite DOI `10.5281/zenodo.25651168`; `v1.0.2`, `2026-12-27T04:31:15Z`, DOI `10.5281/zenodo.25676038`), independently obtains the identical count of $1,134$ candidates and $24$ normalized degree-$4$ binomid polynomials ($16$ positive, $8$ signed, $15$ decomposable, $9$ indecomposable, $4$ with double zero at $0$, and $1$ reflected).
+
+1. S. Voloshyn, *Polynomial Binomid Sequences: Finiteness and Classification in Degree Three*, `arXiv:2612.32680v1` [math.CO] (20 Dec 2026), 6 pp. (Theorem 1.1, Proposition 2.1, Theorem 2.2, and Section 2).
+2. Daniel B. Shapiro, *Divisibility properties for integer sequences*, Integers **23** (2023), A57 (`arXiv:2302.02243v1`; Zenodo archive DataCite DOI `10.5281/zenodo.8214835`), Section 4.3, Theorem 26 and Open Problem 27.
+3. James Maynard and Zeev Rudnick, *A lower bound on the least common multiple of polynomial sequences*, Rivista di Matematica della Universita di Parma **12** (2021), no. 1, 143-150 (`arXiv:1910.13218v2`).
+4. Jonathan W. Bober, *Factorial ratios, hypergeometric series, and a family of step functions*, Journal of the London Mathematical Society **79** (2009), no. 2, 422-444, DOI: `10.1112/jlms/jdn078`.
+5. Donald E. Knuth and Herbert S. Wilf, *The power of a prime that divides a generalized binomial coefficient*, Journal fur die reine und angewandte Mathematik **396** (1989), 212-219, DOI: `10.1515/crll.1989.396.212`.
+6. Manjul Bhargava, *The Factorial Function and Generalizations*, The American Mathematical Monthly **107** (2000), no. 9, 783-799, DOI: `10.2307/2695734`.
+7. Javier Cilleruelo, *The least common multiple of a quadratic sequence*, Compositio Mathematica **147** (2011), no. 4, 1129-1150, DOI: `10.1112/S0010437X10005191`.
+8. Morgan Ward, *A Calculus of Sequences*, American Journal of Mathematics **58** (1936), no. 2, 255-266, DOI: `10.2307/2371035`.

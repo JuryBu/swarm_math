@@ -249,8 +249,15 @@ def mutation_suite():
             dest = Path(td).joinpath("physical" + str(i) + ".py")
             dest.write_bytes(m.encode("ascii"))
             ck(dest.read_bytes() != src, "missing physical mutation")
-            sub = subprocess.run([sys.executable] + opts + [str(dest), "probe", g], capture_output=True, timeout=35)
-            ck(sub.returncode == 1 and b"ValueError:" in sub.stderr and not sub.stdout, "surviving mutation " + str(i))
+            sub = subprocess.run(
+                [sys.executable] + opts + [str(dest), "probe", g],
+                capture_output=True,
+                timeout=35,
+            )
+            ck(
+                sub.returncode == 1 and b"ValueError:" in sub.stderr and not sub.stdout,
+                "surviving mutation " + str(i),
+            )
     return len(cases)
 
 def main():

@@ -2,7 +2,9 @@
 
 ## Target Problem & Exact Scope
 
-**Sebastiano Argenti, Antonio Ioppolo, Simone Marchesi, and Elena Pascucci (`arXiv:2612.39616v1`, Dec 2026)** (*Absolute trace identities and secant varieties*) study the absolute pure trace identities $\operatorname{Id}_{\mathrm{abs}}^{\mathrm{ptr}}(D_k)$ and absolute mixed trace identities $\operatorname{Id}_{\mathrm{abs}}^{\mathrm{tr}}(D_k)$ of the algebra $D_k$ of $k \times k$ diagonal matrices over an arbitrary field $F$ of characteristic zero. After settling $k = 1, 2$ in Section 7, the authors restate the **Berele-Catoiu problem** (*Israel J. Math.* 259 (2024), Question 5) as:
+> **Same-Repo Sibling Priority & Open-Registry Note (`PARTIAL_OVERLAP` on Theorem 1 headline)**: Within `JuryBu/swarm_math`, the negative resolution of `Question 11` and `Question 12` for all $k \ge 14$ over arbitrary characteristic-zero fields was established `4h 07m 02s` earlier (`-14,822 s`) in sibling directory `results/94_argenti_2612_39616_diagonal_trace_identities_k_ge_14` (commit `7d46d0224a2b86264cdde1091d8314334f144d37`, `2026-12-24T18:15:26Z`) via an explicit degree-$(11,11,11)$ integral separator and cactus-secant comparison (and subsequently given a third proof in `results/328_argenti_2612_39616_q11_q12_trace_identities_disproof`, commit `f165f7429626101fd182594d18c0875fb570daf7`, `2026-12-25T12:38:53Z`, `+51,385 s`). The distinct net-new contributions of the present directory are: (i) the explicit rational dual cubic $F_\star$ with certified Hilbert-scheme tangent dimension $\dim_{\mathbb{Q}}(I/I^2) = 76 < 84$ at $[A_{14}]$; (ii) **Theorem 2** establishing the $1 \le k \le 13$ scalar-model and commutative pure-trace radical dichotomy $\sqrt{I(\Delta_{k+1})} = \operatorname{Id}_{\mathrm{abs},\mathcal{C}}^{\mathrm{ptr}}(D_k)$ via DVR pole-canceling trace lifts; and (iii) **Theorem 3** repairing and sharpening the Section 8 filtered codimension bound when $\tau(1) = 0$. Externally, `Question 11` and `Question 12` remain listed as unsolved (`status: "open"`, `0` claims) on IsItSolved (`posed-7148` and `posed-7149`, created `2026-12-24T09:30:25Z`).
+
+**Sebastiano Argenti, Antonio Ioppolo, Simone Marchesi, and Elena Pascucci (`arXiv:2612.39616v1`, 23 Dec 2026)** (*Absolute trace identities and secant varieties*) study the absolute pure trace identities $\operatorname{Id}_{\mathrm{abs}}^{\mathrm{ptr}}(D_k)$ and absolute mixed trace identities $\operatorname{Id}_{\mathrm{abs}}^{\mathrm{tr}}(D_k)$ of the algebra $D_k$ of $k \times k$ diagonal matrices over an arbitrary field $F$ of characteristic zero. After settling $k = 1, 2$ in Section 7, the authors restate the **Berele-Catoiu problem** (*Israel J. Math.* 259 (2024), Question 5) as:
 
 - **`Question 11` (Pure Trace)**: Are all absolute pure trace identities of $D_k$ consequences (as a $T^{\mathrm{ptr}}$-ideal) of the commutator identity $\operatorname{Tr}([x_1, x_2]x_3)$ and the $(k + 1) \times (k + 1)$ determinant identity $\Delta_{k + 1}$?
 - **`Question 12` (Mixed Trace)**: Are all absolute mixed trace identities of $D_k$ consequences (as a $T^{\mathrm{tr}}$-ideal) of $[x_1, x_2]$ and the mixed alternating determinant identity $\Delta'_{k + 1}$?
@@ -42,3 +44,12 @@ Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arith
 python -B -S verify_argenti_2612_39616_berele_catoiu.py
 python -B -S -O verify_argenti_2612_39616_berele_catoiu.py
 ```
+
+## References
+
+1. Sebastiano Argenti, Antonio Ioppolo, Simone Marchesi, and Elena Pascucci, *Absolute trace identities and secant varieties*, `arXiv:2612.39616v1` [math.RA] (23 Dec 2026), Questions 11-12, Proposition 24, Theorem 25, Corollary 27, and Section 8.
+2. Allan Berele and Stefan Catoiu, *Specialized symmetric functions and trace identities*, Israel Journal of Mathematics **259** (2024), no. 2, 503-526, DOI: `10.1007/s11856-023-2522-8` (Question 5).
+3. Gianfranco Casnati, Joachim Jelisiejew, and Roberto Notari, *Irreducibility of the Gorenstein loci of Hilbert schemes via ray families*, Algebra & Number Theory **9** (2015), no. 7, 1525-1570, DOI: `10.2140/ant.2015.9.1525` (`arXiv:1405.7678v4`, Theorem A).
+4. Joachim Jelisiejew, J. M. Landsberg, and Arpan Pal, *Concise tensors of minimal border rank*, `arXiv:2205.05713v4` [math.AG] (2022; v4 updated 27 Aug 2024), Theorem 1.8, Proposition 9.1, and Theorem 9.2.
+5. Allan Berele, *Trace identities for diagonal and upper triangular matrices*, International Journal of Algebra and Computation **6** (1996), no. 6, 645-654, DOI: `10.1142/s0218196796000374`.
+6. C. Procesi, *The invariant theory of $n \times n$ matrices*, Advances in Mathematics **19** (1976), no. 3, 306-381, DOI: `10.1016/0001-8708(76)90027-X`.

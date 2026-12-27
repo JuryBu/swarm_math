@@ -4,7 +4,7 @@
 
 **Jionghua Chang, Yaokun Feng, and Yueyue Zhao (`arXiv:2612.38920v1`, Dec 2026)** (*A two-relation inequality and Sullivan's second neighbourhood conjecture*, Theorems 1.3 and 1.4, Section 6) prove that for any finite non-empty set $V$ and any reflexive binary relations $A, B \subseteq V \times V$ satisfying $A \cap B^\top = \Delta_V$, setting the exact two-step envelope $C := A \circ B \cup B \circ A$, there exists $i \in V$ with $|C(i)| + 1 \ge |A(i)| + |B(i)|$ (and for any non-negative vertex weight $w$, some $i \in V$ with $w(C(i)) + w(i) \ge w(A(i)) + w(B(i))$).
 
-In **Section 6**, the authors ask whether a suitable choice of relations $A, B$ (or an adaptation of their proof method) can deduce **Sullivan's second neighbourhood conjecture** (existence of a vertex $i$ with $d^{++}(i) + d^+(i) \ge 2 d^-(i)$ in every oriented simple digraph).
+After unconditionally proving **Sullivan's second neighbourhood conjecture** ($d^{++}(v) \ge d^-(v)$, `Conjecture 1.1` / `Theorem 1.2`; cf. Sullivan `arXiv:math/0605646`, Conjecture 6.6), the authors ask in **Section 6** (`Concluding remarks`) whether a suitable choice of compatible relations $A, B$ in `Theorem 1.3` (or an adaptation of their proof method) can deduce **Sullivan's second degree-sum conjecture** (`arXiv:math/0605646`, Conjecture 6.7): the existence of a vertex $i$ with $d^{++}(i) + d^+(i) \ge 2 d^-(i)$ in every oriented simple digraph.
 
 ---
 
@@ -38,3 +38,11 @@ Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arith
 python -B -S verify_chang_2612_38920_two_relation_barriers.py
 python -B -S -O verify_chang_2612_38920_two_relation_barriers.py
 ```
+
+## References
+
+1. Jionghua Chang, Yaokun Feng, and Yueyue Zhao, *A two-relation inequality and Sullivan's second neighbourhood conjecture*, `arXiv:2612.38920v1` [math.CO] (23 Dec 2026), 21 pp. (Conjecture 1.1, Theorems 1.2-1.4, Lemma 2.1(i), and Section 6).
+2. Blair D. Sullivan, *A summary of problems and results related to the Caccetta-Haggkvist conjecture*, `arXiv:math/0605646v1` [math.CO] (23 May 2006), Conjectures 6.6 and 6.7.
+3. Jiangdong Ai, Stefanie Gerke, Gregory Gutin, Shujing Wang, Anders Yeo, and Yacong Zhou, *On Seymour's and Sullivan's second neighbourhood conjectures*, Journal of Graph Theory **105** (2024), no. 3, 413-426, DOI: `10.1002/jgt.23050`.
+4. Ayman El Zein, *A Note on Sullivan's Second Neighborhood Conjecture*, Graphs and Combinatorics **41** (2025), no. 2, article 44, DOI: `10.1007/s00373-025-02908-7`.
+5. Ruijuan Li and Juanjuan Liang, *The second out-neighborhood for local tournaments*, Open Mathematics **18** (2020), no. 1, 270-283, DOI: `10.1515/math-2020-0026`.
