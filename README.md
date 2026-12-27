@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (401 Entries)
+## Complete Catalog (402 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -439,6 +439,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 399 | [399_kalmoun_2612_32369_vi_gap_exact_factor](results/399_kalmoun_2612_32369_vi_gap_exact_factor/README.md) | Sharp Local Exactness Factor for Variational-Inequality Gap Penalization (`arXiv:2612.32369v2`, Section 5 Open Problem) | Zero-Float Python Verifier |
 | 400 | [400_guo_xiao_qi_2612_32204_van_hamme_j2_all_odd_moduli](results/400_guo_xiao_qi_2612_32204_van_hamme_j2_all_odd_moduli/README.md) | Unconditional Proof of the Parametric Van Hamme `(J.2)` $q$-Supercongruence at All Odd Moduli (`arXiv:2612.32204v1`, Conjecture 1.3) | Zero-Float Python Verifier |
 | 401 | [401_al_raisi_shahryari_2606_08007_varieties_malnormal_burnside](results/401_al_raisi_shahryari_2606_08007_varieties_malnormal_burnside/README.md) | Disproof of Problem 6.1 and Sharp Relative Transitivity for Power-Central Varieties (`arXiv:2606.08007v3`, Problems 6.1 and 6.2) | Zero-Float Python Verifier |
+| 402 | [402_huang_2612_23981_banach_bcp_extreme_pi_base](results/402_huang_2612_23981_banach_bcp_extreme_pi_base/README.md) | Exact Characterization of Countable Weak-Star $\pi$-Bases on the Dual Extreme Boundary and a Non-Dual Counterexample to Question 2 (`arXiv:2612.23981v1`) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
