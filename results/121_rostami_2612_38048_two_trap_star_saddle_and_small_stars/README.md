@@ -2,14 +2,14 @@
 
 ## Target Problem & Exact Scope
 
-**Kaveh Rostami (`arXiv:2612.38048v1`, Dec 2026)** (*The Booby Trap Game*) investigates the zero-sum continuous hide-and-seek game on a finite metric graph of total length $1$: the hider places $k = 2$ distinct trap points, while the seeker chooses a path-connected subset $S$ earning its total length if $S$ avoids both traps and $0$ otherwise. In Section 6 (`lines 1917-1967`), Rostami proves on the equal $6$-arm star $S_6 = K_{1,6}$ that the single-partition value is $V_{\mathrm{part}, 2}(S_6) = 1/9$ while the unrestricted value satisfies the **lower bound** $V_2(S_6) \ge 10/87$, and asks for the worst possible loss $V_{\mathrm{part}, 2}(T) / V_2(T)$ across all metric trees $T$.
+**Salim Rostami (`arXiv:2612.38048v1`, Dec 2026)** (*The Booby Trap Game on Trees and Beyond*) investigates the zero-sum continuous hide-and-seek game on a finite metric graph of total length $1$: the hider places $k = 2$ distinct trap points, while the seeker chooses a path-connected subset $S$ earning its total length if $S$ avoids both traps and $0$ otherwise. In Section 6.2, Proposition 7 (`prop:six-arms`, pp. 34-35, lines 1917-1955), Rostami proves on the equal $6$-arm star $S_6 = K_{1,6}$ that the single-partition value is $V_{\mathrm{part}, 2}(S_6) = 1/9$ while the unrestricted value satisfies the **lower bound** $V_2(S_6) \ge 10/87$; in Section 7 (*Conclusion*, p. 35, lines 1958-1967), Rostami poses the open problem of determining the worst possible loss between $V_{\mathrm{part}, 2}(T)$ and $V_2(T)$ across all metric trees $T$.
 
 Here we prove:
 1. The universal single-partition upper bound $V_{\mathrm{part}, 2}(G) \le 1/8$ (sharp on $K_{1,4}$) and exact star partition benchmarks $1/8, 3/25, 1/9$ for $m = 4, 5, 6$;
-2. **Exact continuous saddle-point solution of the unrestricted two-trap game on every equal star $K_{1,m}$ ($m \ge 6$)**—matching Rostami's lower bound $10/87$ on $S_6$ with an explicit continuous truncated-radial upper defense, proving $V_2(S_6) = 10/87$ and $V_{\mathrm{part}, 2}(S_6) / V_2(S_6) = 29/30$ across **all** connected subsets (including simultaneous fractional stubs on all arms);
+2. **Exact continuous saddle-point solution of the unrestricted two-trap game on every equal star $K_{1,m}$ ($m \ge 6$)** -- matching Rostami's lower bound $10/87$ on $S_6$ with an explicit continuous truncated-radial upper defense, proving $V_2(S_6) = 10/87$ and $V_{\mathrm{part}, 2}(S_6) / V_2(S_6) = 29/30$ across **all** connected subsets (including simultaneous fractional stubs on all arms);
 3. For the small stars $m = 4, 5$, both a rigorous local contradiction proof showing $V_2(K_{1,m}) > V_{\mathrm{part}, 2}(K_{1,m})$ (with exact conditional local payoffs $57/448$ and $121/1000$) **and** explicit finite mixed strategies guaranteeing unconditional payoffs $449/3584 > 1/8$ ($m = 4$) and $961/8000 > 3/25$ ($m = 5$) against all unrestricted trap pairs without compactness or attainment assumptions.
 
-*Honest Scope Note*: The global optimization question in Section 6 of `arXiv:2612.38048v1`—determining the exact infimum of $V_{\mathrm{part}, 2}(T) / V_2(T)$ over **all** trees $T$—remains **open**; the star family yields exact values and upper bounds on the worst ratio. For $m = 4, 5$, the fractions $57/448$ and $121/1000$ are conditional payoffs against a hypothetical defense capped at $V_{\mathrm{part}, 2}$ (not guaranteed values against arbitrary defenses), whereas $449/3584$ and $961/8000$ are unconditional finite mixed lower bounds; exact unrestricted values for $m = 4, 5$ remain open.
+*Honest Scope & Independent Subsequent Literature Note*: The global tree extremum question in Section 7 (p. 35) of `arXiv:2612.38048v1` -- determining the exact infimum of $V_{\mathrm{part}, 2}(T) / V_2(T)$ over **all** metric trees $T$ -- remains **open**; the equal-star family yields exact values on $K_{1,m}$ ($m \ge 6$) and upper bounds on the worst tree ratio. For $m = 4, 5$, the fractions $57/448$ and $121/1000$ are conditional payoffs against a hypothetical defense capped at $V_{\mathrm{part}, 2}$ (not guaranteed values against arbitrary defenses), whereas $449/3584$ and $961/8000$ are unconditional finite mixed lower bounds; exact unrestricted values for $m = 4, 5$ remain open. Subsequent to our repository commit (`2026-12-24T22:42:08Z`), independent works by H. C. Jung (`2026-12-25`, DOI `10.5281/zenodo.25618939` and later revisions studying glued double-star trees) and Z. He (`2026-12-27`, WorldResearchState `WRS-P012832` v1 studying global tree ratio bounds) independently recovered $V_2(S_6) = 10/87$ and explored multi-hub trees.
 
 ---
 
@@ -36,7 +36,7 @@ Independently derived and cross-verified via two zero-shared derivations:
 3. **Theorem 3 (Small Stars $m = 4, 5$: Local Contradiction & Unconditional Finite Mixed Improvements)**:
    For $m \in \{4, 5\}$ with normalized benchmark $b = (m - 2)/m^2$:
    - *Conditional Local Contradiction*: Against any hypothetical defense capping every connected set at $b$, symmetrizing gives $F(y) = \mathbb{P}(R < y) \le (m - 2)y / (2(1 - y))$ from closed distal intervals $[y, 1]$; the connected set consisting of one full closed arm plus the open proximal arc $(0, y)$ on a second arm then earns at least $b(1 + y)\bigl[1 - (m - 2)y / ((m - 1)(1 - y))\bigr]$, yielding $57/448 > 1/8$ at $(m, y) = (4, 1/8)$ and $121/1000 > 3/25$ at $(m, y) = (5, 1/10)$.
-   - *Unconditional Finite Mixed Guarantee*: Mixing three rotation-symmetric families—single center-free full arm ($A$), closed distal $[y, 1]$ ($B$), and one full closed arm plus open proximal $(0, y)$ on a second arm ($C = 1/8$, $B = C(1 + y)(m - 2)/((1 - y)(m - 1))$, $A = 1 - B - C$)—cancels dependence on the number of proximal traps and unconditionally guarantees:
+   - *Unconditional Finite Mixed Guarantee*: Mixing three rotation-symmetric families -- single center-free full arm ($A$), closed distal $[y, 1]$ ($B$), and one full closed arm plus open proximal $(0, y)$ on a second arm ($C = 1/8$, $B = C(1 + y)(m - 2)/((1 - y)(m - 1))$, $A = 1 - B - C$) -- cancels dependence on the number of proximal traps and unconditionally guarantees:
      $$V_2(K_{1, 4}) \ge \frac{449}{3584} > \frac{1}{8} = V_{\mathrm{part}, 2}(K_{1, 4}), \qquad V_2(K_{1, 5}) \ge \frac{961}{8000} > \frac{3}{25} = V_{\mathrm{part}, 2}(K_{1, 5}).$$
 
 ---
@@ -49,3 +49,13 @@ Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arith
 python -B -S verify_rostami_2612_38048_two_trap_stars.py
 python -B -S -O verify_rostami_2612_38048_two_trap_stars.py
 ```
+
+## References
+
+1. S. Rostami, *The Booby Trap Game on Trees and Beyond*, arXiv:2612.38048v1 (2026), https://doi.org/10.48550/arXiv.2612.38048.
+2. T. Lidbetter and K. Y. Lin, *A booby trap game*, Operations Research, Articles in Advance (2026), https://doi.org/10.1287/opre.2024.1518.
+3. E. C. Akrida, A. Deligkas, T. Melissourgos, and P. G. Spirakis, *Connected subgraph defense games*, Algorithmica 83 (2021), no. 11, 3403-3431, https://doi.org/10.1007/s00453-021-00858-z.
+4. S. Alpern, T. Bui, T. Lidbetter, and K. Papadaki, *Continuous patrolling games*, Operations Research 70 (2022), no. 6, 3076-3089, https://doi.org/10.1287/opre.2022.2346.
+5. S. Alpern, A. Morton, and K. Papadaki, *Patrolling games*, Operations Research 59 (2011), no. 5, 1246-1257, https://doi.org/10.1287/opre.1110.0983.
+6. V. J. Baston, F. A. Bostock, and T. S. Ferguson, *The number hides game*, Proceedings of the American Mathematical Society 107 (1989), no. 2, 437-447, https://doi.org/10.2307/2047834.
+7. H. C. Jung, *Exact Value of $S_6$ and Improved Loss Bounds for the Two-Trap Booby Trap Game on Trees*, Zenodo preprint v1.0.0 (25 Dec 2026), https://doi.org/10.5281/zenodo.25618939.

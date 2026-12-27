@@ -1,14 +1,21 @@
 # Complete Resolution of `Question 5 / Conjecture 5` ($N(A) = k$ for All $k \ge 1$) and All-Dimension Disproof of `Question 10 / Conjecture 10` (Magma Algebra Degenerations) (`arXiv:2612.38449v1`)
 
+## Priority, Prior Solutions & Exact Residual Contribution
+
+*Priority & Literature Disclosure*: Both target problems of **Ivan Kaygorodov, Abror Khudoyberdiyev, and Ramziddin Yusupov (`arXiv:2612.38449v1`, Dec 2026)** -- Question 5 / Conjecture 5 (`q:k`, `conj:k`, p. 34) and Question 10 / Conjecture 10 (`q:almost`, `conj:almost`, p. 37) -- were resolved prior to this directory's commit (`2026-12-24T23:05:27Z`), both externally on GitHub and in earlier directories of this repository:
+1. **Prior External Disproof of Conjecture 10**: GitHub user `minimumnz` (`https://github.com/khudoyberdiyevabror/MBMath/issues/1`, `2026-12-24T04:42:42Z`) disproved Conjecture 10 in all dimensions $n \ge 2$ using the same cyclic-square $\{0, 1\}$-algebra $e_i^2 = e_{(i + 1) \bmod n}$, the Zariski-closed codimension-$1$ character/ideal obstruction on magma algebras, and the dimension inequality $n^2 < 2n^2 - n$. Within this repository, see also the earlier directory `../93_kaygorodov_2612_38449_multiplicative_basis_conj3_conj10/` (`2026-12-24T17:50:47Z`).
+2. **Prior External Resolution of Conjecture 5 over $\mathbb{C}$**: Pranav Bijwe (`https://github.com/pranavbijwe/kaygorodov-conj5-exact-k-bases`, commit `5c9f1cea`, `2026-12-24T14:42:37Z`; see also `https://github.com/khudoyberdiyevabror/MBMath/issues/3`, `2026-12-24T16:46:29Z`) proved Conjecture 5 in every dimension $k \ge 3$ over $\mathbb{C}$ via commutative associative algebras with off-diagonal parameters algebraically independent over $\overline{\mathbb{Q}}$. Within this repository, an integer-coefficient $k$-dimensional family was also committed earlier in `../105_kaygorodov_2612_38449_multiplicative_basis_count_conj_k/` (`2026-12-24T19:57:13Z`).
+3. **Residual Value of This Directory**: Relative to Bijwe's transcendental-parameter construction over $\mathbb{C}$, Theorem 1 below provides a transcendental-free, small-integer structure-constant family $A_r(2, \dots, k)$ defined over $\mathbb{Q}$ (and over $\mathbb{C}$) via character Fourier inversion, without claiming priority over the prior resolutions above.
+
 ## Target Problem & Exact Scope
 
 **Ivan Kaygorodov, Abror Khudoyberdiyev, and Ramziddin Yusupov (`arXiv:2612.38449v1`, Dec 2026)** (*Algebras with a multiplicative basis: $2$-dimensional algebras, embeddings, and open questions*) define a **multiplicative basis** of a finite-dimensional algebra $A$ over $\mathbb{C}$ as a basis $\{e_1, \dots, e_n\}$ with $e_i e_j = \lambda_{ij} e_{k(i,j)}$ ($\lambda_{ij} \in \mathbb{C}$, zero allowed); it is **almost strictly multiplicative** if $\lambda_{ij} \in \{0, 1\}$, and **strictly multiplicative** if $\lambda_{ij} = 1$ (equivalently, a magma algebra $\mathbb{C}[S]$). The count $N(A) \in \mathbb{Z}_{\ge 0} \cup \{\infty\}$ enumerates multiplicative bases modulo permutation and nonzero scalar rescaling of basis vectors (not modulo $\operatorname{Aut}(A)$). An algebra $B$ is a **degeneration** of $A$ if $B \in \overline{\mathrm{GL}_n(\mathbb{C}) \cdot A} \subset \mathbb{C}^{n^3}$.
 
-In the concluding section, the authors pose two main open conjectures:
-- **`Question 5 / Conjecture 5` (`q:k`, `conj:k`)**: Can every positive integer $k \ge 1$ be realized as $N(A) = k$ for some finite-dimensional complex algebra $A$? (The authors explicitly note that they do not know a construction realizing $k = 5$.)
-- **`Question 10 / Conjecture 10` (`q:almost`, `conj:almost`)**: Is every finite-dimensional complex algebra with a multiplicative basis a degeneration of an algebra with a strictly multiplicative basis (a magma algebra)?
+In Section 5 (*Open questions and conjectures*, pp. 33-37), the authors pose two main open conjectures:
+- **`Question 5 / Conjecture 5` (`q:k`, `conj:k`, p. 34)**: Can every positive integer $k \ge 1$ be realized as $N(A) = k$ for some finite-dimensional complex algebra $A$? (The authors explicitly note that they do not know a construction realizing $k = 5$.)
+- **`Question 10 / Conjecture 10` (`q:almost`, `conj:almost`, p. 37)**: Is every finite-dimensional complex algebra with a multiplicative basis a degeneration of an algebra with a strictly multiplicative basis (a magma algebra)?
 
-Here we **unconditionally prove `Conjecture 5` for every integer $k \ge 1$** (explicitly realizing $k = 5$ in dimension $5$) and **unconditionally disprove `Conjecture 10` in every dimension $n \ge 2$** via two independent proofs.
+Here we record an independent derivation realizing `Conjecture 5` over $\mathbb{Q}$ for every integer $k \ge 1$ (explicitly realizing $k = 5$ in dimension $5$ with integer structure constants) and disproving `Conjecture 10` in every dimension $n \ge 2$ via two proofs (see the Priority & Literature Disclosure above).
 
 ---
 
@@ -39,9 +46,21 @@ Independently constructed and cross-verified via two zero-shared derivations:
 
 ## Independent Verification
 
+In `verify_kaygorodov_2612_38449_bases_and_magma.py`, `basis(n)` exhaustively enumerates $n$-element multiplicative bases among the $2^n - 1$ nonzero support-unique idempotent lines for $n = 1, \dots, 5$ (relying on the analytic Minimal Support Singleton Lemma and Finite-Power Peeling in Theorem 1 to reduce general multiplicative bases to idempotent lines), while `GEOM` certifies the exact tangent-space ranks of Theorem 3 for $n \in \{2, 3\}$ and all $16$ binary magma tables for $n = 2$ (Theorem 2 is purely algebraic).
+
 Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arithmetic, zero `assert`, dual-mode `-B -S` and `-B -S -O` byte-identical LF stdout, `14/14` isolated physical subprocess mutations killed):
 
 ```bash
 python -B -S verify_kaygorodov_2612_38449_bases_and_magma.py
 python -B -S -O verify_kaygorodov_2612_38449_bases_and_magma.py
 ```
+
+## References
+
+1. I. Kaygorodov, A. Khudoyberdiyev, and R. Yusupov, *Algebras with a multiplicative basis: $2$-dimensional algebras, embeddings, and open questions*, arXiv:2612.38449v1 (2026), https://doi.org/10.48550/arXiv.2612.38449; companion Lean 4 repository: https://github.com/khudoyberdiyevabror/MBMath.
+2. GitHub user `minimumnz`, *Counterexample to Conjecture 10 (Question 10) for all dimensions $n \ge 2$*, Issue #1 on `khudoyberdiyevabror/MBMath` (24 Dec 2026), https://github.com/khudoyberdiyevabror/MBMath/issues/1.
+3. P. Bijwe, *Exact $k$ Multiplicative Bases in Dimension $k$ (Resolution of Kaygorodov et al. Conjecture 5)*, GitHub repository `pranavbijwe/kaygorodov-conj5-exact-k-bases` (24 Dec 2026), https://github.com/pranavbijwe/kaygorodov-conj5-exact-k-bases (see also https://github.com/khudoyberdiyevabror/MBMath/issues/3).
+4. R. Bautista, P. Gabriel, A. V. Roiter, and L. Salmeron, *Representation-finite algebras and multiplicative bases*, Inventiones Mathematicae 81 (1985), no. 2, 217-285, https://doi.org/10.1007/BF01389052.
+5. A. J. Calderon Martin and F. J. Navarro Izquierdo, *Arbitrary algebras with a multiplicative basis*, Linear Algebra and its Applications 498 (2016), 106-116, https://doi.org/10.1016/j.laa.2015.01.021.
+6. I. Kaygorodov and Yu. Volkov, *The variety of two-dimensional algebras over an algebraically closed field*, Canadian Journal of Mathematics 71 (2019), no. 4, 819-842, https://doi.org/10.4153/S0008414X18000056.
+7. K. Fukova and J. Trlifaj, *Multiplicative bases and commutative semiartinian von Neumann regular algebras*, Journal of Pure and Applied Algebra 229 (2025), no. 10, Paper No. 108075, https://doi.org/10.1016/j.jpaa.2025.108075.

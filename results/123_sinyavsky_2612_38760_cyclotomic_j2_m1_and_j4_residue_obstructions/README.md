@@ -7,9 +7,9 @@
 Here we:
 1. Unconditionally prove **$m = 1$ ($a_1 + a_2 + a_3 = k$) for every integer $k \ge 4$** (prime and composite alike) via a universal second-cumulant Jordan totient divisibility obstruction $k^2 \mid (a_1^2 + a_2^2 + a_3^2)$;
 2. Completely parametrize all $m = 2$ survivors (odd $k \ge 5$) up to permutation as primitive Eisenstein square triples $(u^2, v^2, (u + v)^2; u^2 + uv + v^2)$ with $1 \le u < v, \gcd(u, v) = 1$;
-3. Derive a **non-interpolated exact residue-sum closed form on $\mathbb{P}^1$** for the fourth cumulant $F(u, v) := k^2(-120 \kappa_4(N))$, unconditionally closing the two infinite families **$u = 1$ ($v \ge 2$)** and **$u = 2$ (odd $v \ge 3$)**—each containing infinitely many odd composite $k$—and exhaustively certifying all **`27`** primitive Eisenstein parameters through **$k \le 150$** (extending the paper's $m = 2$ odd-composite bound from $k \le 35$ to $k \le 150$).
+3. Derive a **non-interpolated exact residue-sum closed form on $\mathbb{P}^1$** for the fourth cumulant $F(u, v) := k^2(-120 \kappa_4(N))$, unconditionally closing the two infinite families **$u = 1$ ($v \ge 2$)** and **$u = 2$ (odd $v \ge 3$)** -- each containing infinitely many odd composite $k$ -- and exhaustively certifying all **`27`** primitive Eisenstein parameters through **$k \le 150$** (extending the paper's $m = 2$ odd-composite bound from $k \le 35$ to $k \le 150$).
 
-*Honest Scope Note*: Neither the full $m = 2$ layer (general $u \ge 3$ for unbounded odd composite $k$) nor the complete `Conjecture 8.1` ($m \ge 3$) is settled here. Previously established cases from `arXiv:2612.38760v1` (even $k$, prime $k \ge 5$ for $m \le 2$, $(1, 1, 2k - 2; k)$, and $k = 21 \le 35$) are explicitly credited to the original paper.
+*Honest Scope & Related Repository Note*: Neither the full $m = 2$ layer (general $u \ge 3$ for unbounded odd composite $k$) nor the complete `Conjecture 8.1` (p. 16, $m \ge 3$) is settled here. Previously established cases from `arXiv:2612.38760v1` (Lemma 2.3 on p. 5, Proposition 5.5(iii) on pp. 12-13, Remark 5.7 on p. 13, and computational checks for $m = 1$ up to $k \le 81$ and $m = 2$ up to $k \le 35$) are credited to the original paper. Within this repository, Part II of the earlier directory `../84_eulerian_zeros_q83_and_zeta_nonfactorizability/` (`2026-12-24T14:42:47Z`) independently excluded odd-$k$ symmetric odd triples satisfying $a_1 \equiv a_2 \pmod{2k}$ and $a_1 + a_2 + a_3 \equiv k \pmod{2k}$ via $N_{\mathbf{a}, k}(-1) < 0$; on the $m = 1$ layer that criterion covers only the odd symmetric sub-slice $(a, a, k - 2a)$, whereas Theorem 1 here closes **all** coprime $m = 1$ triples (including asymmetric and even-entry triples such as $(1, 2, 6; 9)$) via $J_2$, and Theorems 2-3 treat the $m = 2$ Eisenstein square layer where $N_{\mathbf{a}, k}(-1) > 0$.
 
 ---
 
@@ -29,7 +29,7 @@ Independently derived and cross-verified via two zero-shared derivations:
 3. **Theorem 3 (Exact $\mathbb{P}^1$ Residue-Sum $J_4$ Obstruction for Infinite Odd-Composite Families $u = 1, 2$ and All $k \le 150$)**:
    If $N_{\mathbf{a}, k}(u) = \prod_{d \ge 2} \Phi_d(u)^{e_d}$ ($e_d \in \mathbb{Z}_{\ge 0}$), then its fourth cumulant must satisfy $-120 \kappa_4(N_{\mathbf{a}, k}) = \sum_{d \ge 2} e_d J_4(d) \in \mathbb{Z}_{> 0}$. On any primitive Eisenstein triple $(u^2, v^2, (u + v)^2; k = u^2 + uv + v^2)$, cubic Galois symmetrization via $h \equiv v u^{-1} \pmod k$ ($h^2 + h + 1 \equiv 0 \pmod k$) reduces the fourth-order root-of-unity correction exactly to
    $$F(u, v) := k^2\bigl(-120 \kappa_4(N)\bigr) = \frac{(k^4 - 1) S_4}{k^2} - \frac{2880\, a_1 a_2 a_3}{k} D(u, v), \qquad D(u, v) = \sum_{\xi^k = 1,\, \xi \neq 1} f(\xi^u) f(\xi^v),$$
-   where $f(x) = x / (1 - x)^2$. Applying the residue theorem on $\mathbb{P}^1$ to the rational differential $\frac{k t^k}{t^k - 1} f(t^u) f(t^v) \frac{dt}{t}$ (vanishing residues at $0$ and $\infty$, explicit Laurent expansions at $t = 1$, nontrivial $v$-th roots, and $u$-th roots) proves—with **zero interpolation**—the exact polynomial identities:
+   where $f(x) = x / (1 - x)^2$. Applying the residue theorem on $\mathbb{P}^1$ to the rational differential $\frac{k t^k}{t^k - 1} f(t^u) f(t^v) \frac{dt}{t}$ (vanishing residues at $0$ and $\infty$, explicit Laurent expansions at $t = 1$, nontrivial $v$-th roots, and $u$-th roots) proves -- with **zero interpolation** -- the exact polynomial identities:
    - **$u = 1$ (all $v \ge 2$, infinitely many odd composites $v \equiv 1 \pmod 3, v \ge 4$)**:
      $$F(1, v) = 2k^6 + 8k^5 - 24k^4 - 48k^3 + 206k^2 - 216k + 72 \equiv -72(3k - 1) \pmod{k^2}.$$
      Full cancellation would require $k \mid 72$; the only odd divisor $\ge 7$ is $9$, skipped by $k = v^2 + v + 1 \in \{7, 13, 21, \dots\}$. Hence $-120 \kappa_4(N) \notin \mathbb{Z}$ for all $v \ge 2$.
@@ -48,3 +48,13 @@ Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arith
 python -B -S verify_sinyavsky_2612_38760_j2_j4_residues.py
 python -B -S -O verify_sinyavsky_2612_38760_j2_j4_residues.py
 ```
+
+## References
+
+1. O. Sinyavsky, Y. Arkatov, and O. Heorhalina, *On the summatory function of $d(\mathbf{a}; n^k)$ and rings of invariants of cyclic groups*, arXiv:2612.38760v1 (2026), https://doi.org/10.48550/arXiv.2612.38760.
+2. A. Borzi and A. D'Ali, *Graded algebras with cyclotomic Hilbert series*, Journal of Pure and Applied Algebra 225 (2021), no. 12, Art. 106764, https://doi.org/10.1016/j.jpaa.2021.106764.
+3. R. P. Stanley, *Hilbert functions of graded algebras*, Advances in Mathematics 28 (1978), no. 1, 57-83, https://doi.org/10.1016/0001-8708(78)90045-2.
+4. T. Estermann, *On certain functions represented by Dirichlet series*, Proceedings of the London Mathematical Society (2) 27 (1928), 435-448, https://doi.org/10.1112/plms/s2-27.1.435.
+5. M. Hochster and J. A. Eagon, *Cohen-Macaulay rings, invariant theory, and the generic perfection of determinantal loci*, American Journal of Mathematics 93 (1971), no. 4, 1020-1058, https://doi.org/10.2307/2373744.
+6. V. Kac and K. Watanabe, *Finite linear groups whose ring of invariants is a complete intersection*, Bulletin of the American Mathematical Society (N.S.) 6 (1982), no. 2, 221-223, https://doi.org/10.1090/S0273-0979-1982-14989-8.
+7. G. Bhowmik and J.-C. Schlage-Puchta, *Natural boundaries of Dirichlet series*, Functiones et Approximatio Commentarii Mathematici 37 (2007), no. 1, 17-29, https://doi.org/10.7169/facm/1229618738.

@@ -2,12 +2,12 @@
 
 ## Target Problem & Exact Scope
 
-**Lukas Kling et al. (`arXiv:2612.36742v1`, Dec 2026)** study reduced degrevlex Grobner bases of generic and flag-generic homogeneous Artinian complete intersections of degree sequences $(d_1, \dots, d_n)$ over an algebraically closed field of characteristic $0$, formulating:
-- **Conjectures 2.10 & 4.9 (Maximal-Support Almost-Reverse-Lexicographic Grobner Bases)**: Every minimal reduced degrevlex Grobner basis generator of a generic complete intersection has full support on all standard monomials of its degree (support size equal to $H_d + 1$).
-- **Conjecture 4.5 (Principal-Minor & Row-Swap Description)**: The reduced degrevlex basis in degrees $d_1 \le d \le 1 + \sum_{i = 1}^n (d_i - 1)$ is governed by nonvanishing designated principal minors and exact row-swap ratios.
-- **Conjecture 4.12 (Flag-Generic Principal-Minor Nonvanishing)**: In the genuine flag-generic parameter space where each generator $f_i$ uses only the first $i$ variables $x_1, \dots, x_i$, the designated principal minors defining the almost-reverse-lexicographic initial ideal remain nonvanishing.
+**Filip Jonsson Kling, Samuel Lundqvist, Fatemeh Mohammadi, and Matthias Orth (`arXiv:2612.36742v1`, Dec 2026)** (*Grobner Bases of Generic ideals via Determinantal Methods*) study reduced degrevlex Grobner bases of generic and flag-generic homogeneous Artinian complete intersections of degree sequences $(d_1, \dots, d_n)$ over an algebraically closed field of characteristic $0$, formulating:
+- **Conjecture 2.10 (p. 7) & Conjecture 4.9 (p. 17) (Maximal-Support Almost-Reverse-Lexicographic Grobner Bases)**: Every minimal reduced degrevlex Grobner basis generator of a generic complete intersection has full support on all standard monomials of its degree (support size equal to $H_d + 1$), governed by simultaneous nonvanishing of all designated principal and row-swapped tail minors.
+- **Conjecture 4.12 (p. 18) (Flag-Generic Principal-Minor Nonvanishing)**: In the genuine flag-generic parameter space where each generator $f_i$ uses only the first $i$ variables $x_1, \dots, x_i$, the designated principal minors defining the almost-reverse-lexicographic initial ideal remain nonvanishing.
+- **Conjecture 4.5 (p. 15) (Principal-Minor & Row-Swap Description)**: Designated principal-minor nonvanishing in degrees $d_1 \le d \le 1 + \sum_{i = 1}^n (d_i - 1)$. *Prior Literature Note on Conjecture 4.5*: As already recorded in Proposition 4.6 and Corollary 4.7 (p. 16) of `arXiv:2612.36742v1`, Conjecture 4.5 follows from known cases of the Moreno-Socias conjecture for $n \le 3$ (Cimpoeas 2007, covering $(2, 3, m)$) and whenever $d_i \ge (\sum_{j < i} d_j) - i - 1$ for all $i \ge 2$ (Capaverde and Gao 2024, covering $(2, 2, 2, m)$ for every $m \ge 1$).
 
-Here we **unconditionally prove Conjectures 2.10, 4.9, 4.5, and 4.12 for the two infinite degree families $(2, 3, m)$ ($m \ge 3$) and $(2, 2, 2, m)$ ($m \ge 2$)** via **three cleanly separated explicit witness classes** (genuine flag witnesses, low-degree dense generic witnesses, and $t$-graded high-degree block-shifted sparse witnesses). We do not claim a resolution of the general arbitrary-degree maximal-support conjecture.
+Here we **unconditionally prove the open Conjectures 2.10, 4.9, and 4.12 for the two infinite degree families $(2, 3, m)$ ($m \ge 3$) and $(2, 2, 2, m)$ ($m \ge 2$)** -- and simultaneously furnish self-contained, Moreno-Socias-free explicit integer determinant witnesses for Conjecture 4.5 (via the flag specialization $V_{\mathrm{flag}} \subset V_{\mathrm{gen}}$) -- using **three cleanly separated explicit witness classes** (genuine flag witnesses, low-degree dense generic witnesses, and $t$-graded high-degree block-shifted sparse witnesses). We do not claim a resolution of the general arbitrary-degree maximal-support conjecture. (For the disjoint ternary family $(2, 2, m)$, see `../97_kling_2612_36742_degrevlex_generic_ci_22m/`.)
 
 ---
 
@@ -40,3 +40,13 @@ Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arith
 python -B -S verify_kling_2612_36742_23m_and_222m.py
 python -B -S -O verify_kling_2612_36742_23m_and_222m.py
 ```
+
+## References
+
+1. F. Jonsson Kling, S. Lundqvist, F. Mohammadi, and M. Orth, *Grobner Bases of Generic ideals via Determinantal Methods*, arXiv:2612.36742v1 (2026), https://doi.org/10.48550/arXiv.2612.36742.
+2. G. Moreno-Socias, *Degrevlex Grobner bases of generic complete intersections*, Journal of Pure and Applied Algebra 180 (2003), no. 3, 263-283, https://doi.org/10.1016/S0022-4049(02)00297-9.
+3. M. Cimpoeas, *Generic initial ideal for complete intersections of embedding dimension three with strong Lefschetz property*, Bulletin Mathematique de la Societe des Sciences Mathematiques de Roumanie (N.S.) 50 (2007), no. 1, 33-66.
+4. J. Capaverde and S. Gao, *Grobner bases of generic ideals*, Journal of Algebra 641 (2024), 27-48, https://doi.org/10.1016/j.jalgebra.2023.11.022.
+5. K. Pardue, *Generic sequences of polynomials*, Journal of Algebra 324 (2010), no. 4, 579-590, https://doi.org/10.1016/j.jalgebra.2010.04.018.
+6. R. Froberg, *An inequality for Hilbert series of graded algebras*, Mathematica Scandinavica 56 (1985), no. 2, 117-144, https://doi.org/10.7146/math.scand.a-12092.
+7. D. J. Anick, *Thin algebras of embedding dimension three*, Journal of Algebra 100 (1986), no. 1, 235-259, https://doi.org/10.1016/0021-8693(86)90076-1.
