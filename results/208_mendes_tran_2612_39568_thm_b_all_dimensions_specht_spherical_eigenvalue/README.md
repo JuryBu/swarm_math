@@ -1,6 +1,6 @@
 # Removing the d >= 10 Threshold in Mendes--Tran Theorem B (First S_d-Invariant Spherical Eigenvalue for All d >= 1, n >= 3)
 
-- **Target problem**: R. A. E. Mendes and T. Tran (*arXiv:2612.39568v1*, Theorem B, p. 2): for every orthogonal representation of the symmetric group $S_d$ on $\mathbb{R}^n$ with $d \ge 10$ and $n \ge 3$, the first positive $S_d$-invariant Laplacian eigenvalue on $S^{n-1}$ satisfies $\lambda_1(S^{n-1}, S_d) \le 4(n + 2)$.
+- **Target problem**: Ricardo A. E. Mendes and Bach Tran (`arXiv:2612.39568v1`, Theorem B, p. 2): for every orthogonal representation of the symmetric group $S_d$ on $\mathbb{R}^n$ with $d \ge 10$ and $n \ge 3$, the first positive $S_d$-invariant Laplacian eigenvalue on $S^{n-1}$ satisfies $\lambda_1(S^{n-1}, S_d) \le 4(n + 2)$.
 - **Status & honest scope**:
   - **Complete removal of the $d \ge 10$ hypothesis**: Theorem B holds unconditionally for **all** $d \ge 1$ and $n \ge 3$, without assuming faithfulness.
   - **Sharpness**: For the chiral octahedral rotation group $S_4 \subset \mathrm{SO}(3)$ ($d = 4, n = 3$), there are no non-radial invariant polynomials of degrees $1, 2, 3$, while $x^4 + y^4 + z^4$ is invariant, so the bound $4(n + 2) = 20$ is attained with equality.
@@ -30,3 +30,12 @@ python -B -S -O verify_mendes_tran_all_dim_specht_gap.py
 ```
 
 Verified byte-identically in both `-B -S` and `-B -S -O` modes on native Windows CPython 3.9 (`rc = 0`, `stderr = 0 B`, `stdout = 122 B`, `SHA-256 = 37061297289a86af451ae3b5c0f7bb07162ed135e5ce9969f198bbb3ff2b5b47`): enumerates all partitions of $d = 3 \dots 9$, verifies $\sum f^2 = d!$ and $\delta(\lambda) > 0$ for all $77$ modules with $f \ge 3$, verifies directly over the $24$ rotation matrices of the chiral octahedral group that degrees $1, 2, 3$ have no non-radial invariants while degree $4$ yields eigenvalue $20$, and rejects all $6/6$ physical source-code mutations.
+
+## Priority & Attribution Note
+
+This directory was committed to the public repository at `46aa046a` on `2026-12-25T05:40:51Z`. An external-priority audit as of 2026-12-27 UTC identified a subsequent independent convergent preprint by **Henry Chan Jung**, *The First Invariant Eigenvalue of a Sphere Under Symmetric, Alternating, and Classical Weyl Groups*, Zenodo `10.5281/zenodo.25641868` (v1.0.0 created `2026-12-25T21:52:49Z`, `+58,318 s` / 16.20 hours later; v1.0.1 `10.5281/zenodo.25662358`, `2026-12-26T16:41:47Z`), whose Theorem 2 independently removes the $d \ge 10$ hypothesis in Mendes--Tran Theorem B via the same finite $77$-partition check for $3 \le d \le 9$ and further extends the analysis to alternating groups $A_d$ (identifying the icosahedral exception $A_5 \subset \mathrm{SO}(3)$ with $\lambda_1 = 42$) and classical Weyl groups $B_d, D_d$. In addition, an earlier version of this README miswrote the second author's given-name initial of `arXiv:2612.39568v1` as "T. Tran"; the second author is **Bach Tran** (University of Oklahoma).
+
+## References
+
+- Ricardo A. E. Mendes and Bach Tran, *On the first eigenvalue of a sphere invariant under a compact or symmetric group*, `arXiv:2612.39568v1` (`2026-12-23`), Theorem B (p. 2), Theorem 4 (p. 6), Lemma 5 (pp. 6--7), and Lemma 6 (pp. 7--8).
+- Henry Chan Jung, *The First Invariant Eigenvalue of a Sphere Under Symmetric, Alternating, and Classical Weyl Groups*, Zenodo `10.5281/zenodo.25641868` (`2026-12-25T21:52:49Z`, v1.0.0; concept doi:10.5281/zenodo.25641867) -- independent post-commit convergent proof of the all-$d$ $S_d$ bound with extensions to $A_d, B_d, D_d$.

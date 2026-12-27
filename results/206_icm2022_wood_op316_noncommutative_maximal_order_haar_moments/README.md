@@ -1,6 +1,6 @@
 # Noncommutative Maximal-Order Haar Surjection Moments for ICM 2022 Wood Open Problem 3.16
 
-- **Target problem**: Melanie Matchett Wood, *Probability theory for random groups arising in number theory*, Proceedings of the ICM 2022 (*arXiv:2301.09687v1*, Open Problem 3.16, p. 24): generalize random symmetric matrix cokernel distributions to maximal orders $\mathcal{O}$ in semisimple $\mathbb{Q}_p$-algebras with an order-$2$ involution.
+- **Target problem**: Melanie Matchett Wood, *Probability theory for random groups arising in number theory*, in *Proceedings of the International Congress of Mathematicians 2022*, Vol. 6, EMS Press (2023), pp. 4476--4508 (Open Problem 3.16, p. 4501), doi:10.4171/ICM2022/145 (`arXiv:2301.09687v1`, Open Problem 3.16, p. 24): generalize random symmetric matrix cokernel distributions (stated in Open Problem 3.16 for maximal orders $\mathfrak{o}$ over $\mathbb{Z}_p$ in a semisimple $\mathbb{Q}_p$-algebra equipped with an order-two automorphism $\sigma$ and $\sigma$-Hermitian matrices $\sigma(M) = M^t$) to noncommutative maximal orders equipped with an order-$2$ anti-automorphism (ring involution).
 - **Status & honest scope**:
   - **Exact Haar-model resolution for the two fundamental local noncommutative maximal orders** (all primes $p$, including $p = 2$):
     1. **Split maximal order** $\mathcal{O} = M_d(\mathbb{Z}_p)$ with matrix anti-involution $H \mapsto U H^t U^{-1}$ ($U^t = \varepsilon U$, $\varepsilon = \pm 1$): exact measure-preserving bijection to symmetric/alternating $\mathbb{Z}_p$-matrices of size $nd$ and exact Morita cokernel equivalence.
@@ -25,3 +25,13 @@ python -B -S -O verify_wood_op316_noncomm_haar_moments.py
 ```
 
 Verified byte-identically in both `-B -S` and `-B -S -O` modes on native Windows CPython 3.9 (`rc = 0`, `stderr = 0 B`, `stdout = 73 B`, `SHA-256 = 9a064ecfb6ac7100c6fa9a2c441151b627fefd9dc0965f83dceb546887294443`): checks split maximal-order bijections modulo $2$ and $4$ (including the quotient-vs-integral fixed-point factor $4$ for alternating forms), exhaustively enumerates all $64$ reduced $2 \times 2$ integral Hermitian matrices over $\mathcal{O}_D/\mathfrak{m}^2$ at $p = 2$ using noncommutative multiplication (confirming exact surjection totals $120, 480, 720, 2880, 46080$ for shapes $(1), (2), (1,1), (2,1), (2,2)$), and rejects all $9/9$ physical source-code mutations.
+
+## Priority & Attribution Note
+
+An external-priority and primary-source bibliography audit as of 2026-12-27 UTC verified zero external collisions on the noncommutative maximal-order Haar surjection moment formulas proved above (commutative $\sigma$-Hermitian matrices over quadratic extensions of $\mathbb{Z}_p$ were treated by Jungin Lee, *Trans. Amer. Math. Soc.* **376** (2023), 8683--8720). The published EMS Press proceedings citation (Vol. 6, pp. 4476--4508, p. 4501) and the verbatim Open Problem 3.16 wording ("order two automorphism") have been added for bibliographic precision.
+
+## References
+
+- Melanie Matchett Wood, *Probability theory for random groups arising in number theory*, in *Proceedings of the International Congress of Mathematicians 2022*, Vol. 6, EMS Press (2023), pp. 4476--4508 (Open Problem 3.16, p. 4501), doi:10.4171/ICM2022/145; preprint `arXiv:2301.09687v1` (`2023-01-23`, p. 24).
+- Melanie Matchett Wood, *Random integral matrices and the Cohen--Lenstra heuristics*, *American Journal of Mathematics* **141** (2019), no. 2, 383--398, doi:10.1353/ajm.2019.0008.
+- Jungin Lee, *Joint distribution of the cokernels of random $p$-adic matrices*, *Transactions of the American Mathematical Society* **376** (2023), no. 12, 8683--8720, doi:10.1090/tran/9031 (`arXiv:2208.13476`).

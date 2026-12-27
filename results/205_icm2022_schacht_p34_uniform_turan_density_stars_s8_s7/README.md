@@ -1,7 +1,7 @@
 # Exact Uniform Turan Densities for 3-Uniform Stars S_8 and S_7 (ICM 2022 Mathias Schacht Problem 3.4)
 
-- **Target problem**: Mathias Schacht, *Extremal results for random discrete structures*, Proceedings of the ICM 2022 (EMS Press, Vol. 1, Problem 3.4, p. 5): determine the uniform Turan density $\pi_{\therefore}(S_k)$ of the $k$-star $S_k$ (a $3$-uniform hypergraph consisting of a center vertex and $k$ leaves, with all $\binom{k}{2}$ edges containing the center and two leaves).
-- **Prior frontier**: Lamaison (*arXiv:2408.09643*, Theorem 1.1) reduced $\pi_{\therefore}(F)$ to the supremum density of $F$-free palettes. Lin and Zhou (*arXiv:2510.12576v2*, Theorem 1.2 & Conjecture 5.1) proved $\pi_{\therefore}(S_k) = (k^2 - 5k + 7)/(k - 1)^2$ for all $k \ge 9$, leaving $k \in \{4, 5, 6, 7, 8\}$ open.
+- **Target problem**: Mathias Schacht, *Restricted problems in extremal combinatorics*, in *Proceedings of the International Congress of Mathematicians 2022*, Vol. 6, EMS Press (2023), pp. 4646--4658 (Problem 3.4, p. 4650; see also Problem 4.3(ii), p. 4653), doi:10.4171/ICM2022/193: determine the uniform Turan density $\pi_{\therefore}(S_k)$ of the $k$-star $S_k$ (a $3$-uniform hypergraph consisting of a center vertex and $k$ leaves, with all $\binom{k}{2}$ edges containing the center and two leaves).
+- **Prior frontier**: Christian Reiher, Vojtech Rodl, and Mathias Schacht (*J. Eur. Math. Soc.* **20** (2018), 1139--1159) gave a palette construction showing $\pi_{\therefore}(S_k) \ge (k^2 - 5k + 7)/(k - 1)^2$ for all $k \ge 3$ and proved equality for $k = 3$. Ander Lamaison (`arXiv:2408.09643v1`, Theorem 1.1) reduced $\pi_{\therefore}(F)$ to the supremum density of $F$-free palettes, Ander Lamaison and Zihao Wu (`arXiv:2409.03699v1`) proved optimality for $k \ge 48$, and Hao Lin and Wenling Zhou (`arXiv:2510.12576v2`, Theorem 1.2 & Conjecture 5.1) proved $\pi_{\therefore}(S_k) = (k^2 - 5k + 7)/(k - 1)^2$ for all $k \ge 9$, leaving $k \in \{4, 5, 6, 7, 8\}$ open. (Because the lower-bound palette is also $(\vec{\therefore})$-uniformly dense and $\pi_{\vec{\therefore}}(S_k) \le \pi_{\therefore}(S_k)$, our exact upper bounds for $k = 8$ and $k = 7$ simultaneously give $\pi_{\vec{\therefore}}(S_8) = 31/49$ and $\pi_{\vec{\therefore}}(S_7) = 7/12$ in Problem 4.3(ii).)
 - **Status & honest scope**:
   - **Unconditional exact resolution of the two highest open cases $k = 8$ and $k = 7$**:
     $$\pi_{\therefore}(S_8) = \frac{31}{49}, \qquad \pi_{\therefore}(S_7) = \frac{7}{12}.$$
@@ -32,3 +32,15 @@ python -B -S -O verify_schacht_p34_s8_s7.py
 ```
 
 Verified byte-identically in both `-B -S` and `-B -S -O` modes on native Windows CPython 3.9 (`rc = 0`, `stderr = 0 B`, `stdout = 288 B`, `SHA-256 = 47f6b29072ed8a5edc5e8854bff3c02b4b80a3146db07713b67ef06eadf6538c`): generates the full dyadic partition trees for $k = 8$ and $k = 7$, independently replays every leaf from root integer path coordinates using separate check routines, verifies exact partition volume $1$, verifies the old Lin--Zhou envelope failure point, exhaustively checks the weighted exponential clock law on all $64$ $3$-vertex digraphs, and rejects all $27/27$ physical source-code mutations in both modes.
+
+## Priority & Attribution Note
+
+An external-priority and primary-source bibliography audit as of 2026-12-27 UTC verified zero external collisions on the exact uniform Turan densities $\pi_{\therefore}(S_8) = 31/49$ and $\pi_{\therefore}(S_7) = 7/12$. An earlier version of the target-problem line mislisted the title and pagination of Mathias Schacht's ICM 2022 contribution (conflating it with his 2016 *Annals of Mathematics* paper); the published ICM 2022 chapter is *Restricted problems in extremal combinatorics*, Vol. 6, pp. 4646--4658, Problem 3.4 on p. 4650.
+
+## References
+
+- Mathias Schacht, *Restricted problems in extremal combinatorics*, in *Proceedings of the International Congress of Mathematicians 2022*, Vol. 6, EMS Press (2023), pp. 4646--4658 (Problem 3.4, p. 4650; Problem 4.3(ii), p. 4653), doi:10.4171/ICM2022/193.
+- Christian Reiher, Vojtech Rodl, and Mathias Schacht, *On a Turan problem in weakly quasirandom $3$-uniform hypergraphs*, *Journal of the European Mathematical Society (JEMS)* **20** (2018), no. 5, 1139--1159, doi:10.4171/JEMS/784.
+- Ander Lamaison, *Palettes determine uniform Turan density*, `arXiv:2408.09643v1` (`2024-08-19`), Theorem 1.1 (p. 4).
+- Ander Lamaison and Zihao Wu, *The uniform Turan density of large stars*, `arXiv:2409.03699v1` (`2024-09-05`).
+- Hao Lin and Wenling Zhou, *Turan density of stars in uniformly dense hypergraphs*, `arXiv:2510.12576v2` (`2026-05-07`), Theorem 1.2 (p. 2) & Conjecture 5.1 (p. 19).

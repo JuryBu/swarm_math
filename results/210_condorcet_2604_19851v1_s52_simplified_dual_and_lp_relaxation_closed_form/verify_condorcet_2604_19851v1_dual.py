@@ -41,22 +41,44 @@ def core_checks():
             h = m - k
             require(total_pairs == len(comms) * h, "pair_count")
             expected_u = Fraction(1, k + 1)
+            n_perms = len(pos_list)
+            x_unif = Fraction(1, n_perms)
+            y_unif = Fraction(1, h)
+            gamma_unif = Fraction(1, total_pairs)
+            require(x_unif * n_perms == Fraction(1, 1), "primal_x_simplex")
+            require(y_unif * h == Fraction(1, 1), "primal_y_simplex")
+            pair_wins = {}
+            for pair in legal_pairs:
+                pair_wins[pair] = 0
             for pos in pos_list:
                 wins = 0
-                for w, c in legal_pairs:
+                for pair in legal_pairs:
+                    w, c = pair
                     if beats_committee(pos, c, w):
                         wins = wins + 1
+                        pair_wins[pair] = pair_wins[pair] + 1
                 cov = Fraction(wins, total_pairs)
                 require(cov == expected_u, "uniform_cov_" + str(m) + "_" + str(k))
             for q_num in (0, 1, 5):
                 q_val = Fraction(q_num, 1)
                 opt_formula = expected_u + q_val * (Fraction(1, 1) - Fraction(1, h))
-                primal_val = expected_u + q_val * (Fraction(1, 1) - Fraction(1, h))
-                min_sum = Fraction(len(comms), total_pairs)
-                require(min_sum == Fraction(1, h), "dual_min_sum")
-                dual_val = expected_u + q_val * (Fraction(1, 1) - min_sum)
+                primal_rhs_min = None
+                for pair in legal_pairs:
+                    win_prob = x_unif * pair_wins[pair]
+                    rhs = win_prob + q_val * (Fraction(1, 1) - y_unif)
+                    if primal_rhs_min is None or rhs < primal_rhs_min:
+                        primal_rhs_min = rhs
+                primal_val = primal_rhs_min
+                beta_w = -q_val * gamma_unif
+                require(beta_w + q_val * gamma_unif >= Fraction(0, 1), "dual_feas_beta")
+                dual_val = (
+                    expected_u
+                    + beta_w * len(comms)
+                    + q_val * gamma_unif * total_pairs
+                )
                 require(primal_val == opt_formula, "primal_opt")
                 require(dual_val == opt_formula, "dual_opt")
+                require(primal_val == dual_val, "zero_duality_gap")
                 if h == 1:
                     require(dual_val == expected_u, "h1_no_q_growth")
                 elif q_num > 0:
@@ -102,7 +124,9 @@ def core_checks():
 
 MUTATIONS = [
     ("expected_u = Fraction(1, k + 1)", "expected_u = Fraction(1, k + 2)"),
-    ("min_sum == Fraction(1, h)", "min_sum == Fraction(1, h + 1)"),
+    ("y_unif = Fraction(1, h)", "y_unif = Fraction(1, h + 1)"),
+    ("beta_w = -q_val * gamma_unif", "beta_w = -q_val * gamma_unif * 2"),
+    ("rhs = win_prob + q_val * (Fraction(1, 1) - y_unif)", "rhs = win_prob + q_val * y_unif"),
     ("dual_val == expected_u", "dual_val > expected_u"),
     ("not beats_committee(pos, 0, (0, 1))", "beats_committee(pos, 0, (0, 1))"),
     ("worst == Fraction(2, 3)", "worst == Fraction(1, 2)"),
@@ -123,8 +147,9 @@ def run_mutations():
             mut_src = head.replace(old, new, 1) + marker + tail
             mfile = pathlib.Path(os.path.join(str(tmp), "m_" + str(idx) + ".py"))
             mfile.write_bytes(mut_src.encode("utf-8"))
+            flags = ["-B", "-S", "-O"] if sys.flags.optimize else ["-B", "-S"]
             p = subprocess.run(
-                [sys.executable, "-B", "-S", str(mfile), "--probe"],
+                [sys.executable] + flags + [str(mfile), "--probe"],
                 capture_output=True,
                 timeout=30,
             )

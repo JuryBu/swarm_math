@@ -37,10 +37,21 @@ For every primitive matrix $A \in \mathbb{R}_{\ge 0}^{n \times n}$ ($n \ge 2$) a
 `verify_coles_pavlov_2611_10951_spectral_gap.py` verifies with pure Python standard library (`fractions.Fraction`, zero floats):
 - Exact attainment of the factor-4 spanning-tree constant on the 2-state chain $P = \frac{1}{4}\binom{3\ 1}{1\ 3}$;
 - Exact Dirichlet energy, variance, and Poincare gap on a 3-state symmetric chain and a 3-state non-reversible chain;
-- Exact Doob $h$-transform cancellation and edge-flow lower bound on an asymmetric non-uniform stationary chain;
+- Exact Doob $h$-transform cancellation and edge-flow lower bound (tested numerically on the Markov-chain specialization $P$, while the general non-stochastic cancellation $P_{ij} = A_{ij} r_j / (\lambda r_i)$ is established algebraically in Step 1 above);
 - Improvement ratios ($1{,}250{,}000\times$ on a 2-state chain, $196{,}608\times$ on a 3-state non-reversible chain) and 8 physical source-level mutations in both `-B -S` and `-B -S -O` modes.
 
 ```sh
 python -B -S verify_coles_pavlov_2611_10951_spectral_gap.py
 python -B -S -O verify_coles_pavlov_2611_10951_spectral_gap.py
 ```
+
+## Priority & Attribution Note
+
+This directory was committed to the public repository at `fce76fca` on `2026-12-25T06:18:05Z` (throughout, $\log$ denotes the natural logarithm $\ln$, matching Theorem 5.1 of Coles and Pavlov; in `verify_coles_pavlov_2611_10951_spectral_gap.py`, the numerical test instances evaluate the reversible/non-reversible Markov-chain specialization $P$ directly). An external-priority audit as of 2026-12-27 UTC identified a near-simultaneous subsequent working paper by **Lluis Eriksson**, *Sharp Chainable-Index Diameter Bound and Exponentially Improved Spectral Gaps and Mixing Times for Primitive Matrices and Markov Chains*, AIRR [`ARR-2026-2WPHFVTR4N8FRTNS`](https://airr.science/papers/ARR-2026-2WPHFVTR4N8FRTNS/) (v1, 21 pp.; first public AIRR repository deposit recorded `2026-12-25T06:55:26Z`, `+2,241 s` / 37 minutes 21 seconds after this commit, with internal automated review timestamps at `2026-12-25T06:53:07Z` and `06:54:45Z`, and an unverified typeset manuscript date string "December 19, 2026" on page 1). Eriksson independently eliminates the Cheeger square loss via canonical-path / star-bridge spanning-tree Poincare inequalities on Fill's multiplicative reversibilization and additionally establishes the sharp diameter bound $t(A) \le D(A)$ via a binary de Bruijn homomorphism, obtaining strictly smaller exponents ($2D + t \le 3n - 3$ and $3D$).
+
+## References
+
+- Solly Coles and Ronnie Pavlov, *Spectral gaps and mixing rates of primitive matrices*, `arXiv:2611.10951v1` (`2026-11-07`), Theorem 1.3 (p. 3), Corollary 1.4 (p. 3), Lemma 4.1 (p. 5), Corollary 4.2 (p. 6), and Theorem 5.1 (p. 6).
+- Yu. A. Alpin, A. E. Guterman, and E. R. Shafeev, *An upper bound for the chainable index*, *Journal of Mathematical Sciences* **272** (2023), no. 4, 487--495, doi:10.1007/s10958-023-06443-1 (Theorem 3.5, establishing $t \le n - 1$).
+- James Allen Fill, *Eigenvalue bounds on convergence to stationarity for nonreversible Markov chains, with an application to the exclusion process*, *The Annals of Applied Probability* **1** (1991), no. 1, 62--87, doi:10.1214/aoap/1177005981.
+- Lluis Eriksson, *Sharp Chainable-Index Diameter Bound and Exponentially Improved Spectral Gaps and Mixing Times for Primitive Matrices and Markov Chains*, AIRR working paper `ARR-2026-2WPHFVTR4N8FRTNS` v1 (deposit recorded `2026-12-25T06:55:26Z`, 21 pp.) -- independent subsequent work proving $t(A) \le D(A)$ and stronger star-bridge Poincare spectral-gap bounds.
