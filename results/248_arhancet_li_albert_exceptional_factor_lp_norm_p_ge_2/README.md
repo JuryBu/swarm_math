@@ -1,12 +1,14 @@
-# Self-Dual Cone Seminorm-Supremum Proof of $L^p$ Spectral Norm Subadditivity ($p \ge 2$) for the 27-Dimensional Exceptional Albert Factor (Arhancet-Li `arXiv:2604.23232v2`)
+# Self-Dual Cone Seminorm-Supremum Proof of $L^p$ Spectral Norm Subadditivity ($p \ge 2$) for the 27-Dimensional Exceptional Albert Factor (Arhancet-Li `arXiv:2604.23232v2`, Question 10.1)
+
+> **PRIORITY PREEMPTION & ERRATUM NOTICE (`PREEMPTED`, `-11,478,024 s` / `-132.85 d`)**: Question 10.1 of `arXiv:2604.23232v2` was **completely resolved for all $1 \le p < \infty$** (covering both $H_3(\mathbb{O}_{\mathbb{C}})$ and $L^\infty(\Omega, H_3(\mathbb{O}_{\mathbb{C}}))$) prior to our commit (`2026-12-25T08:24:45Z`) by the first author **Cédric Arhancet**, *Spectral nonassociative $\mathrm{L}^p$-spaces for $\mathrm{JBW}^*$-algebras*, `arXiv:2608.14231` (`v1`: `2026-08-14T12:04:21Z`, `-132.85 days`; `v2`: `2026-09-29T12:52:44Z`, `-86.81 days`; Proposition 3.1, Theorem 3.10, Theorem 4.2, and Theorem 5.1), which also notes that the $p \ge 2$ subcase follows from Bruno Iochum's (1984, 1986) real $\mathrm{JBW}$ $L^{p/2}$-norm. An earlier version of this file omitted the second author's given name (**Lei Li**) and erroneously stated that $1 \le p < 2$ remained open. This directory is retained strictly as an expository, self-contained alternative proof of the known $p \ge 2$ subcase via bistochastic self-dual cone duality.
 
 ## Target Problem & Exact Scope
 
-**Cédric Arhancet and Li (`arXiv:2604.23232v2`, pp. 3, 38)**:
+**Cédric Arhancet and Lei Li (*Spectral versus interpolation norms in tracial nonassociative $\mathrm{L}^p$-spaces*, `arXiv:2604.23232v2`, p. 3 eq. (1.8) & p. 38 Question 10.1)**:
 
 For nonassociative JBW*-algebras—specifically the 27-dimensional exceptional Albert factor $H_3(\mathbb{O}_{\mathbb{C}})$ and its direct integrals, which admit no associative $C^*$-algebra embedding (so classical $JW^*$-algebra results do not cover them)—verifying that the spectral $L^p$ functional $\|x\|_p = (\tau((x^* \circ x)^{p/2}))^{1/p}$ defines a true norm (satisfies the triangle inequality) requires a genuinely nonassociative proof.
 
-*(Exact scope & boundary: We give a short, self-contained, associative-embedding-free proof of the triangle inequality for all $p \ge 2$ on every finite-dimensional Euclidean Jordan algebra $V$ (including $H_3(\mathbb{O})$ of rank $3$ and arbitrary rank) via self-dual positive-cone seminorm duality, and extend it to direct integrals over localizable measure spaces on the natural domain of bounded $p$-integrable sections (or finite normal faithful traces, clarifying that constant functions need not be $p$-integrable on infinite-measure spaces). The range $1 \le p < 2$ remains open.)*
+*(Exact scope & boundary: This note gives a short, self-contained, associative-embedding-free alternative proof of the triangle inequality for the known subcase $p \ge 2$ on every finite-dimensional Euclidean Jordan algebra $V$ (including $H_3(\mathbb{O})$ of rank $3$ and arbitrary rank) via self-dual positive-cone seminorm duality, extending to direct integrals over localizable measure spaces on the natural domain of bounded $p$-integrable sections. As noted above, the full range $1 \le p < \infty$ was already settled by Arhancet in `arXiv:2608.14231`.)*
 
 ## Main Theorem ($p \ge 2$ Spectral $L^p$ Norm for Exceptional Albert Factors)
 
@@ -30,3 +32,9 @@ is a norm on $V_{\mathbb{C}}$, and the corresponding $L^p$-integrated functional
 python -B -S verify_albert_exceptional_lp_norm.py
 python -B -S -O verify_albert_exceptional_lp_norm.py
 ```
+
+## References
+
+1. Cédric Arhancet and Lei Li, *Spectral versus interpolation norms in tracial nonassociative $\mathrm{L}^p$-spaces*, preprint (`v1` 25 Apr 2026; `v2` 5 May 2026), `arXiv:2604.23232v2` [math.OA], DOI: `10.48550/arXiv.2604.23232` (eq. (1.8), p. 3; Question 10.1, p. 38).
+2. Cédric Arhancet, *Spectral nonassociative $\mathrm{L}^p$-spaces for $\mathrm{JBW}^*$-algebras*, preprint (`v1` 14 Aug 2026; `v2` 29 Sep 2026), `arXiv:2608.14231v2` [math.FA], DOI: `10.48550/arXiv.2608.14231` (Proposition 3.1, p. 8; Theorem 3.10, p. 14; Theorem 4.2 & Theorem 5.1, p. 18 — resolves Question 10.1 for all $1 \le p < \infty$).
+3. Bruno Iochum, *Cônes autopolaires et algèbres de Jordan*, Lecture Notes in Mathematics, Vol. 1049, Springer, Berlin, 1984, DOI: `10.1007/BFb0071358`; and *Nonassociative $L^p$-spaces*, *Pacific Journal of Mathematics* **122** (1986), no. 2, 417–433, DOI: `10.2140/pjm.1986.122.417`.

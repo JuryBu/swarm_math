@@ -1,6 +1,6 @@
 # 19-Element Non-Commutative Frobenius Monoid Counterexample to Open Problem 3.10
 
-- **Target Problem**: Mahsa Shahzamanian (arXiv:2612.27017v1) Open Problem 3.10
+- **Target Problem**: M. H. Shahzamanian (M. Hossein Shahzamanian C., arXiv:2612.27017v1) Open Problem 3.10
 - **Classification**: Open Problem (Complete Disproof via Minimal 19-Element Counterexample)
 - **Formal Verification**: Lean 4.34.1 pure Init (24 modules, 304 decls, 213 theorems, 0 custom axioms)
 - **Initial Timestamp**: 2026-12-22

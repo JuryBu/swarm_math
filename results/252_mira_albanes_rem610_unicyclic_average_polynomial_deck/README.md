@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Mira-Albanés (`arXiv:2612.29742v1`, p. 25, Remark 6.10)**:
+**Jhon Jader Mira-Albanés (*On matching polynomials and matching matrices of graphs*, `arXiv:2612.29742v1`, p. 25, Remark 6.10)**:
 
 Remark 6.10 asks whether the specialized average polynomial $P_{\mathrm{avg}}(G; w_1, w_2)$ can be reconstructed from its vertex-deleted polynomial deck $\{P_{\mathrm{avg}}(G - v; w_1, w_2)\}_{v \in V(G)}$ (where specializing loses separate cycle variables compared to $F_{\mathrm{cyc}}$).
 
@@ -33,3 +33,10 @@ Otherwise $\delta(G) = 1$: pick a leaf $u$ and its unique neighbor $w$.
 python -B -S verify_mira_albanes_rem610_unicyclic_deck.py
 python -B -S -O verify_mira_albanes_rem610_unicyclic_deck.py
 ```
+
+## References
+
+1. Jhon Jader Mira-Albanés, *On matching polynomials and matching matrices of graphs*, preprint (17 Dec 2026), `arXiv:2612.29742v1` [math.CO], DOI: `10.48550/arXiv.2612.29742` (Remark 6.7, p. 24; Remark 6.10, p. 25).
+2. Jhon Jader Mira-Albanés and O. I. Giraldo Galeano, *The graph reconstruction conjecture and its extension to Farrell's $F$-polynomials*, in preparation (cited as `[22]` in Remark 6.10).
+3. Xueliang Li, Yongtang Shi, and Martin Trinks, *Polynomial reconstruction of the matching polynomial*, *Electronic Journal of Graph Theory and Applications* **3** (2015), no. 1, 27–34, DOI: `10.5614/ejgta.2015.3.1.4` (Theorem 6, pendant-edge matching-polynomial reconstruction).
+4. Post-commit independent overlap note: Zixuan He, *Reconstructing the averaged determinant of a connected unicyclic graph*, WorldResearchState `WRS-P012650-v1` (PDF compiled `2026-12-26T21:43:01Z`, published `2026-12-27`, +37.11 h after commit `bb75fca8`).

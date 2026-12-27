@@ -2,9 +2,9 @@
 
 ## Target Problem & Exact Scope
 
-**Kogiso (`arXiv:2612.38378v1`, pp. 10-11, 14)**:
+**Takeyoshi Kogiso (*Convex extraction and boundary determinants of order-ideal polynomials, with applications to type A friezes and alternating sign matrices*, `arXiv:2612.38378v1`, pp. 10–11 Question 7.8 & p. 14 §9 Question (1))**:
 
-Let $\Pi_n$ be the tetrahedral poset of join-irreducible elements of the alternating sign matrix lattice of order $n$, parametrized by nonnegative integer vectors $(a, d, b, c)$ with $a + d + b + c = n - 2$ where cover relations decrease one source coordinate $s \in \{a, d\}$ by $1$ and increase one target coordinate $t \in \{b, c\}$ by $1$. Given a signed path word $\sigma \in \{+, -\}^{N - 1}$ with $r$ maximal monotone runs, determine the minimal order $n_{\min}(\sigma)$ admitting an order-convex embedding of $\sigma$ into $\Pi_n$.
+Let $\Pi_n$ be the tetrahedral poset of join-irreducible elements of the alternating sign matrix lattice of order $n$, parametrized by nonnegative integer vectors $(a, d, b, c)$ with $a + d + b + c = n - 2$ (reordering Kogiso's eq. (8) coordinates $(a, b, c, d)$ to group the two source coordinates $\{a, d\}$ and two target coordinates $\{b, c\}$) where cover relations decrease one source coordinate $s \in \{a, d\}$ by $1$ and increase one target coordinate $t \in \{b, c\}$ by $1$. Given a signed path word $\sigma \in \{+, -\}^{N - 1}$ with $r$ maximal monotone runs, determine the minimal order $n_{\min}(\sigma)$ admitting an order-convex embedding of $\sigma$ into $\Pi_n$.
 
 *(Exact scope & boundary: We eliminate the unbounded search over both ambient order $n$ and starting vertex by proving an **exact $4^r$-direction finite translation-elimination formula** valid for **every** finite word $\sigma$ of arbitrary run count $r$, together with a complete classification of all oriented rooted order-convex embeddings in $\Pi_n$. We also prove the exact closed formula for every 3-run word $+^A -^B +^C$ and the exact 4-run family $(k-1, k, k, k-1)$ achieving $m = k$ vs. the upper bound $2k + 2$. This is an exponential-in-$r$ exact formula rather than a polynomial-time closed form; prior small exhaustions for $N \le 7$ are not claimed as new.)*
 
@@ -32,3 +32,9 @@ Order-convexity forces adjacent path vertices to be covers. If two consecutive s
 python -B -S verify_kogiso_asm_translation_elimination.py
 python -B -S -O verify_kogiso_asm_translation_elimination.py
 ```
+
+## References
+
+1. Takeyoshi Kogiso, *Convex extraction and boundary determinants of order-ideal polynomials, with applications to type A friezes and alternating sign matrices*, preprint (23 Dec 2026), `arXiv:2612.38378v1` [math.CO], DOI: `10.48550/arXiv.2612.38378` (Section 7.2 eq. (8), p. 10; Section 7.3 Question 7.8, p. 11; Section 9 Question (1), p. 14).
+2. Internal companion predecessor `results/102_kogiso_2612_38378_asm_threshold_poset_convex_paths_and_boundary_det` (commit `4e631f51`, `2026-12-24T19:35:14Z`).
+3. Post-commit independent overlap note: Zixuan He, *Minimum order and enumeration of convex paths in the ASM poset*, WorldResearchState `WRS-P012836-v1` (PDF compiled `2026-12-26T21:40:23Z`, published `2026-12-27`, +37.07 h after commit `bb75fca8`).

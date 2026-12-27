@@ -2,9 +2,9 @@
 
 ## Target Problem & Exact Scope
 
-**Manik Dhar and Zipei Luo (`arXiv:2510.08857v1`, pp. 2, 6)**:
+**Manik Dhar and Sammy Luo (*Iterated sumset expansion in $\mathbb{F}_p^n$*, `arXiv:2510.08857v1`, pp. 2, 6)**:
 
-Dhar and Luo prove $(p - 1)A = \mathbb{F}_p^2$ for four non-collinear points in the plane (Thm. 1.3) and ask for deterministic geometric conditions governing iterated sumset expansion for $(n + 2)$-point sets in $\mathbb{F}_p^n$, while also analyzing quadratic leading-form methods in the group algebra $\mathbb{F}_p[\mathbb{F}_p^n]$.
+Dhar and Luo prove $(p - 1)A = \mathbb{F}_p^2$ for four non-collinear points in the plane (Thm. 1.3, p. 2) and ask for deterministic geometric conditions governing iterated sumset expansion for $(n + 2)$-point sets in $\mathbb{F}_p^n$ (p. 2), while in §4 (p. 6) they discuss leading-form degree criteria for fixed-size point sets (such as $\binom{2n-1}{n} + 1$) in the group algebra $\mathbb{F}_p[\mathbb{F}_p^n]$. (*Author erratum*: an earlier revision of this file misspelled Sammy Luo's given name.)
 
 *(Exact scope & boundary: For every odd prime $p$, $n \ge 2$, and affinely spanning $(n + 2)$-point set $A \subset \mathbb{F}_p^n$, we prove the **exact necessary and sufficient condition** for $(n - 1)(p - 1)A = \mathbb{F}_p^n$ (namely: no three points of $A$ are collinear), together with the exact covering number $(n - 1)(p - 1) + D$ in the collinear degenerate case. Furthermore, we strictly separate the **quadratic leading-form subspace barrier** from the **true sumset covering threshold** via the explicit counterexample $n = 4, p = 3, a = (1, 1, 1, 2)$, which covers all $81$ points in $4$ steps while the quadratic leading-form algebra requires $6$ steps. We explicitly distinguish this deterministic $(n - 1)(p - 1)$ characterization from Dhar-Luo's random $\lceil c p \rceil$ Theorem 1.4 and Klopsch-Lev's classical $n(p - 1)$ positive diameter bound.)*
 
@@ -31,3 +31,9 @@ In the augmentation filtration $x_i = [e_i] - 1$, $R = \mathbb{F}_p[x_i]/(x_i^p)
 python -B -S verify_dhar_luo_sumsets_exact_iff.py
 python -B -S -O verify_dhar_luo_sumsets_exact_iff.py
 ```
+
+## References
+
+1. Manik Dhar and Sammy Luo, *Iterated sumset expansion in $\mathbb{F}_p^n$*, preprint (9 Oct 2025), `arXiv:2510.08857v1` [math.CO], DOI: `10.48550/arXiv.2510.08857` (Theorems 1.3–1.4 and deterministic $(n+2)$-point problem, p. 2; Section 4 leading-form discussion, p. 6).
+2. Sammy Luo, *The shift operator polynomial method*, preprint (2023), `arXiv:2311.08873` [math.CO].
+3. Benjamin Klopsch and Vsevolod F. Lev, *Generating abelian groups by addition only*, *Forum Mathematicum* **21** (2009), no. 1, 23–41, DOI: `10.1515/forum.2009.002` (`arXiv:0911.2966`).
