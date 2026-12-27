@@ -316,10 +316,12 @@ The supplemental finite-grid checks do not replace the continuous analytic proof
 
 ---
 
+*(Background on spherical maximal functions on two-step nilpotent and Métivier groups appears in Müller–Seeger [4] and Ryu–Seeger [5].)*
+
 ## References
 
 1. J. Roos and A. Seeger, *Problems on spherical maximal functions*, `arXiv:2511.11283v2` (2026), §7.3, Theorem 7.5 and Problem 7.6.
 2. J. Roos, A. Seeger, and R. Srivastava, *Lebesgue space estimates for spherical maximal functions on Heisenberg groups*, Int. Math. Res. Not. IMRN **2022**, no. 24, 19222–19257, DOI `10.1093/imrn/rnab246` (`arXiv:2103.09734`).
-3. *On the spherical maximal operator on Métivier groups*, research preprint `hexagon:2612.07118v2` (24 December 2026), pp. 77–85 (PDF SHA-256 `300d30a0999ad68a7cf2f84b5396166470839ceb949da23f579251e120ea82e9`; distinct from the unrelated `arXiv:2612.07118v2`).
-4. D. Müller and A. Seeger, *Singular spherical maximal operators on a class of two step nilpotent Lie groups*, Israel J. Math. **141** (2004), 315–340 (`arXiv:math/0307042`).
-5. J. Ryu and A. Seeger, *Spherical maximal functions on two step nilpotent Lie groups*, `arXiv:2309.07725` (2023).
+3. J. Roos and A. Seeger (sponsors; prepared by GPT Astra 6.3 Pro, `no-human-author-claimed`), *Solutions to problems on spherical maximal functions*, HexagonMath preprint `hexagon:2612.07118v2` (published `2026-12-24T10:23:28Z`), Problem 7.6 / Theorem 7.6 (pp. 77–81) and Problem 7.7 / Theorem 7.7 (pp. 82–85), PDF SHA-256 `300d30a0999ad68a7cf2f84b5396166470839ceb949da23f579251e120ea82e9` (distinct from the unrelated `arXiv:2612.07118v2`); companion Lean 4 formalization at `https://github.com/roos-j/lean-spherical` (`LeanSpherical/Auto/Problems/P7_6_MetivierGroups.lean`, commit `2be7246d13`, `2026-12-24T08:03:09Z`).
+4. D. Müller and A. Seeger, *Singular spherical maximal operators on a class of two step nilpotent Lie groups*, Israel J. Math. **141** (2004), 315–340, DOI `10.1007/BF02772226` (`arXiv:math/0307042`).
+5. J. Ryu and A. Seeger, *Spherical maximal functions on two step nilpotent Lie groups*, Adv. Math. **453** (2024), Paper No. 109846, 40 pp., DOI `10.1016/j.aim.2024.109846` (`arXiv:2309.07725v2`).

@@ -137,9 +137,9 @@ Decomposing $\omega = \omega_1 + \omega_2$ along $(q_1, p_1) \oplus (q_2, p_2)$,
 
 ---
 
-## References
+## References *(preserving source preprint numbering `[1],[2],[12],[14]`)*
 
 - [1] A. Sharipova, *Ivrii's Conjecture for 3-periodic multidimensional outer billiards*, `arXiv:2612.31983v1` [math.DS], 19 Dec 2026.
-- [2] M. Berezovik and M. Bialy, *Symplectic self-polar bodies and outer billiards*, Math. Ann. (2026), DOI `10.1007/s00208-026-03400-0` (`arXiv:2501.12165v1`).
-- [12] A. Sharipova, *Ivrii's conjecture for some cases in outer and symplectic billiards*, Discrete Contin. Dyn. Syst. **45** (2025), no. 3, 896-907.
-- [14] S. Tabachnikov, *Dual billiards*, Russian Math. Surveys **48** (1993), no. 6, 81-109.
+- [2] M. Berezovik and M. Bialy, *Outer billiards of symplectically self-polar convex bodies*, Math. Ann. **394** (2026), no. 1, Art. 5, DOI `10.1007/s00208-026-03400-0` (`arXiv:2501.12165v2`).
+- [12] A. Sharipova, *Ivrii's conjecture for some cases in outer and symplectic billiards*, Discrete Contin. Dyn. Syst. **45** (2025), no. 3, 896–907, DOI `10.3934/dcds.2024117`.
+- [14] S. Tabachnikov, *Dual billiards*, Russian Math. Surveys **48** (1993), no. 6, 81–109, DOI `10.1070/RM1993v048n06ABEH001092`.

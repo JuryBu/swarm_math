@@ -262,13 +262,13 @@ The accompanying self-contained script `verify_artstein_avidan_sec6.py` (Python 
 
 ## References
 
-1. Oliva, E. Werner, and Yalikun, *Illumination bodies for ball-convex bodies*, `arXiv:2607.13714v1` (2026).
-2. Artstein-Avidan, Proceedings of the ICM 2026, SIAM, pp. 619–635, §6 (Def. 6.2 and Thm. 6.3), `doi:10.1137/25M1803334` (2026).
-3. Artstein-Avidan and Chor, `arXiv:2505.19172v4` (Eqs. (3)–(4), Thms. 3, 5, 7, Lem. 9) (2025).
-4. Artstein-Avidan and Florentin, *An in-depth study of ball-bodies*, `arXiv:2505.09200` (2025).
-5. Artstein-Avidan and Florentin, *Symmetrizations of ball-bodies*, `arXiv:2602.14090v1` (2026).
-6. Bakó-Szabó, Besau, and Fodor, `arXiv:2608.29975v1` (§1.3, Cor. 1.6, Eq. (1.10)) (2026).
-7. Glasgo and E. Werner, *Gravitational illumination bodies*, `arXiv:2611.24618v1` (2026).
+1. B. Oliva, E. M. Werner, and D. Yalikun, *Illumination bodies for ball-convex bodies*, `arXiv:2607.13714v1` (2026).
+2. S. Artstein-Avidan, *A Duality Inspired Journey in Convex Geometric Analysis*, Proceedings of the ICM 2026, Vol. 4, SIAM, pp. 619–635, §6 (Def. 6.2 and Thm. 6.3), `doi:10.1137/25M1803334` (2026).
+3. S. Artstein-Avidan and A. Chor, *Some inequalities of isoperimetric type for the $c$-affine surface area*, `arXiv:2505.19172v4` (Eqs. (3)–(4), Thms. 3, 5, 7, Lem. 9) (2025).
+4. S. Artstein-Avidan and D. I. Florentin, *An in-depth study of ball-bodies*, `arXiv:2505.09200v3` (2025).
+5. S. Artstein-Avidan and D. I. Florentin, *Symmetrizations of ball-bodies*, `arXiv:2602.14090v1` (2026).
+6. A. Bakó-Szabó, F. Besau, and F. Fodor, *Sylvester's four point problem for ball-convex bodies*, `arXiv:2608.29975v1` (§1.3, Cor. 1.6, Eq. (1.10)) (2026).
+7. V. Glasgo and E. M. Werner, *Gravitational illumination bodies*, `arXiv:2611.24618v2` (2026).
 8. M. Ludwig, *General affine surface areas*, Adv. Math. **224** (2010), 2346–2360, `doi:10.1016/j.aim.2010.02.004`.
 9. E. Lutwak, *The Brunn–Minkowski–Firey theory II: Affine and geominimal surface areas*, Adv. Math. **118** (1996), 244–294, `doi:10.1006/aima.1996.0022`.
 10. C. M. Petty, *Affine isoperimetric problems*, Ann. New York Acad. Sci. **440** (1985), 113–127, `doi:10.1111/j.1749-6632.1985.tb14545.x`.

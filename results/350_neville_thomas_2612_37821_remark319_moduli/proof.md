@@ -1,8 +1,8 @@
-# Companion-Matrix Obstruction, Rank-Dependent Sharp Universal Moduli, and Pointwise Mod-4 Classification for the Second Huang-Ma Invariant (On Neville-Thomas `arXiv:2612.37821v1`, Remark 3.19)
+# Companion-Matrix Obstruction, Rank-Dependent Sharp Universal Moduli, and Pointwise Mod-4 Classification for the Second Huang-Ma Invariant (On Neville-Thomas `arXiv:2612.37821v1`, Remark 3.20, cited earlier as Remark 3.19)
 
 ## 1. Bibliographic Target, Sign Conventions, and Prior-Art Boundaries
 
-- **Primary Source**: Scott Neville and Hugh Thomas, *A skew-symmetrizable extension of the theory of cyclically ordered quivers*, `arXiv:2612.37821v1 [math.RT]` (posted 22 December 2026, 36 pages; Def. 1.2, Prop. 1.6, Def. 1.15, Prop. 1.18, Def. 1.19 pp. 3-7; Prop. 2.5 p. 11; Props. 2.16-2.17, Thms. 2.18-2.19 pp. 14-15; Def. 3.8 & Rem. 3.9 p. 16; Rem. 3.19 p. 17; Ex. 3.21 starting p. 18; Thm. 5.1 p. 26).
+- **Primary Source**: Scott Neville and Hugh Thomas, *A skew-symmetrizable extension of the theory of cyclically ordered quivers*, `arXiv:2612.37821v1 [math.RT]` (posted 22 December 2026, 36 pages; Def. 1.2, Prop. 1.6, Def. 1.15, Prop. 1.18, Def. 1.19 pp. 3-7; Prop. 2.5 p. 11; Props. 2.16-2.17, Thms. 2.18-2.19 pp. 14-15; Def. 3.8 & Rem. 3.9 p. 16; Ex. 3.19 & Rem. 3.20 p. 17; Ex. 3.21 starting p. 18; Thm. 5.1 p. 26).
 - **Referenced Source `[HM]`**: Min Huang and Qiling Ma, *A mutation invariant for skew-symmetrizable matrices*, `arXiv:2602.03194v1 [math.CO]` (3 February 2026; *Journal of Algebra* **712** (2027), 546-558, published online 2026, DOI `10.1016/j.jalgebra.2026.07.040`). Neville and Thomas's citations correspond in `arXiv:2602.03194v1` to **Definition 1.3** ($\delta(B) = \det(\mathfrak{S}(B)) \bmod 4$) and **Remark 1.5** ($\delta'(B) = \det(\mathfrak{S}'(B)) \bmod 4\det D$ for pairwise coprime $D$).
 - **Exact Conventions**:
   - For skew-symmetrizable $B \in M_n(\mathbb{Z})$ with fixed positive integer diagonal skew-symmetrizer $D = \operatorname{diag}(d_1, \dots, d_n)$ ($DB = -B^T D$, with $b_{uv} > 0$ denoting an arrow $u \to v$; note that allowing arbitrary fixed positive integral $D$ extends Neville-Thomas's per-component gcd-1 convention after Def. 1.2, particularly when isolated vertices occur, without affecting the braid-group theorem on the unweighted companion $U_C$). Given a linear ordering of $[n]$, Neville-Thomas (Prop. 2.5) define the upper-triangular companion matrix $U_B$ with $\operatorname{diag}(U_B) = D$ and **$U_B^T - U_B = DB$** (so $(U_B)_{ij} = -d_i b_{ij}$ for $i < j$), normalization $W_B = D^{-1/2} U_B D^{-1/2}$, and monic Alexander polynomial $\Delta_B(t) := (\det D)^{-1}\det(t U_B - U_B^T)$ (Def. 3.8, p. 16).
@@ -10,7 +10,7 @@
   - Huang-Ma's symmetrizations $\mathfrak{S}(B), \mathfrak{S}'(B)$ place $\operatorname{sgn}(b_{ij})\sqrt{|b_{ij} b_{ji}|}$ in the upper triangle ($i < j$, symmetric below) with diagonals $2$ and $2 d_i$, respectively. Under $U_C^T - U_C = C$, the unipotent companion $U_C$ has upper entries $-c_{ij}$, so **$U_C + U_C^T = \mathfrak{S}(-C)$** (congruent to $\mathfrak{S}(C)$ modulo $4$ in determinant, though not equal in $\mathbb{Z}$).
 - **Explicit Prior-Art & Scope Boundaries**:
   - The general skew-symmetric quotient parameterization $\gamma_{ij} = \gcd(d_i, d_j) b_{ij} / d_j$ and its composite mutation weight appear in Labardini-Fragoso and Zelevinsky (`arXiv:1306.3495`, Section 2, Eq. (2.1), Lem. 2.3, Def. 2.5, Lem. 2.7; specializing to $C = B D^{-1}$ and weight $d_k$ when $D$ is pairwise coprime) and in Zhang (`arXiv:2612.09602v1`, Section 2.2 Eq. (2.5); Zhang Prop. 5.7 also uses a similar square-root congruence factorization on specific path families). Huang-Ma (Remark 1.5) state the divisibility and mutation invariance of $\delta'(B)$. None of those ingredients are claimed as novel here.
-  - Neville-Thomas Remark 3.19 (p. 17) notes that it is unknown how to generalize $\delta'(B)$ and contrasts it with the failed constructions $V_B$ and $U_{DB}$ of Example 3.21. We do **not** claim to exclude *every conceivable* future lift of $\delta'(B)$; we give a complete obstruction, sharp rank-dependent universal modular invariance, and pointwise mod-$4$ theory for the natural quotient-companion lift $U_C$ and its weighted lift $U'_B = D^{1/2} U_C D^{1/2}$.
+  - Neville-Thomas Remark 3.20 (immediately following Example 3.19 on p. 17) notes that it is unknown how to generalize $\delta'(B)$ and contrasts it with the failed constructions $V_B$ and $U_{DB}$ of Example 3.21. We do **not** claim to exclude *every conceivable* future lift of $\delta'(B)$; we give a complete obstruction, sharp rank-dependent universal modular invariance, and pointwise mod-$4$ theory for the natural quotient-companion lift $U_C$ and its weighted lift $U'_B = D^{1/2} U_C D^{1/2}$.
 
 ---
 
@@ -81,3 +81,14 @@ Let $f(t) := \Delta_C(t) = \det(t U_C - U_C^T)$.
 2. *(Exact fixed-$D$ dichotomy for $t \equiv 2 \pmod 4$ under proper mutations, $n \ge 4$)*: *Fix $n \ge 4$ and pairwise coprime $D$. Then $\Delta_C(2) \bmod 4$ is invariant under all **proper** mutations of all $D$-skew-symmetrizable matrices **if and only if every $d_i$ is odd**.*
 
 **Proof of (2).** If all $d_i$ are odd, $2 \mid g_D$, so Theorem 3(1) gives proper-mutation invariance of all coefficients of $f(t) \bmod 2$; since $f(0) = (-1)^n$ is fixed in $\mathbb{Z}$, $f(2) \equiv f(0) + 2[t^1]f \pmod 4$ is proper-mutation invariant. Conversely, if some $d_k$ is even, the $4$-vertex diamond (plus $n - 4$ isolated vertices contributing $(2 - 1)^{n-4} = 1$) gives $f_\pm(2) - f_0(2) = 2(d_k^2 - 1) \equiv 2 \pmod 4$. *(Note: proper ordering updates are essential—even for $D = I_4$, reordering the initial diamond to $(2, 1, 3, 4)$ changes $f(2)$ from $9$ to $7$ independently of $D$, and mutating at $2$ while freezing order $(1, 2, 3, 4)$ changes $f(2)$ from $9$ to $15$.)* $\square$
+
+---
+
+## References
+
+1. M. Barot, C. Geiss, and A. Zelevinsky, *Cluster algebras of finite type and positive symmetrizable matrices*, Proc. Amer. Math. Soc. **134** (2006), no. 10, 3015–3024, DOI `10.1090/S0002-9939-06-08314-6`.
+2. M. Huang and Q. Ma, *A mutation invariant for skew-symmetrizable matrices*, J. Algebra **712** (2027), 546–558 (published online 2026), DOI `10.1016/j.jalgebra.2026.07.040`, `arXiv:2602.03194v1`.
+3. D. Labardini-Fragoso and A. Zelevinsky, *Strongly primitive species with potentials I: Mutations*, Bol. Soc. Mat. Mex. (3) **22** (2016), no. 1, 47–115, DOI `10.1007/s40590-015-0063-9`, `arXiv:1306.3495v1`.
+4. S. Neville and H. Thomas, *A skew-symmetrizable extension of the theory of cyclically ordered quivers*, preprint (22 December 2026), `arXiv:2612.37821v1 [math.RT]`.
+5. A. Seven, *Cluster algebras and semipositive symmetrizable matrices*, Proc. Amer. Math. Soc. **139** (2011), no. 10, 3443–3454, DOI `10.1090/S0002-9939-2011-10779-2`.
+6. G. Zhang, *Radical pairings and skew-symmetrizable matrices*, preprint (6 December 2026), `arXiv:2612.09602v1`.
