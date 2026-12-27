@@ -28,7 +28,7 @@ Suppose $g$ moves a vertex $v\in L$, $R_v\ne1$, and $g^q\in R_L$. Factor $g^q=\p
 
 *Proof of Theorem A.* The group $G$ is infinite by transitivity on levels of unbounded size, so each finite-index level product $R_L$ is infinite. Because level transitivity conjugates all finitely many factors $R_w$ ($w\in L$) onto one another, if any $R_v$ were finite then all of them and hence $R_L$ would be finite, a contradiction; thus every $R_v$ is infinite. For any finite-index subgroup $H\le G$, each intersection $S_v=H\cap R_v$ has finite index $[R_v:S_v]\le[G:H]$ in $R_v$ and is therefore infinite (in particular nontrivial). Define the internal product of intersected factors $S_L=\prod_{w\in L} S_w\le H$ (not merely $H\cap R_L$, whose factors need not individually lie in $H$). Then $[H:S_L]\le[G:S_L]=[G:R_L]\prod_{w\in L}[R_w:S_w]<\infty$. Choose $1\ne g\in H$ and a vertex $v$ moved by $g$ (by faithfulness), and take $q\ge1$ with $g^q\in S_L$. Applying the intrinsic rigid-factorization step above inside $H$ with $S_v$ and $S_L$ produces a commuting-power pair $(x,g)$ in $H$ and hence generalized torsion via [2, Prop. 3.3]. No transitivity of $H$ is required. ∎
 
-Another sufficient condition, independent of finite index, is a moved vertex $v$ where a return power $g^q$ fixes the entire subtree pointwise and $R_v\ne1$. This recovers the two-cycle, trivial-sections criterion of [1, Thms. 6 and 13]. The return section may also be nontrivial if it centralizes a nontrivial available rigid element. Merely having conjugate elements on disjoint subtrees is insufficient: one must control the return.
+Another sufficient condition, independent of finite index, is a moved vertex $v$ where a return power $g^q$ fixes the entire subtree pointwise and $R_v\ne1$. This recovers the two-cycle, trivial-sections criterion of [1, Thms. 6 and 13]. The return section may also be nontrivial if it centralizes a nontrivial available rigid element. Merely having conjugate elements on disjoint subtrees is insufficient: one must control the return (compare the related use of powers in rigid level stabilizers for Engel elements in [3, §4]).
 
 ## 3. A weakly branch action without generalized torsion
 
@@ -98,10 +98,10 @@ No minimality for the number of factors is asserted. These identities and Theore
 
 [1] J. Fariña-Asategui, J. Merladet Urigüen and A. Ng, *RFRS branch and weakly branch groups*, [arXiv:2612.40770v1](https://arxiv.org/html/2612.40770v1), 24 December 2026. Question 7 and §2.2 specify the existence problem and the conventions; Lemma 22 computes $t$ and $u$ in $G_3$; Theorems 6 and 13 supply the two-cycle trivial-section comparison; §4.1 and Theorems 24–25 give the concrete groups.
 
-[2] G. Naylor and D. Rolfsen, *Generalized torsion in knot groups*, Canad. Math. Bull. **59** (2016), 182–189, Lemma 3.2 and Proposition 3.3 (general power-commutator obstruction to bi-orderability).
+[2] G. Naylor and D. Rolfsen, *Generalized torsion in knot groups*, Canad. Math. Bull. **59**(1) (2016), 182–189, DOI `10.4153/CMB-2015-004-4`, Lemma 3.2 and Proposition 3.3 (general power-commutator obstruction to bi-orderability).
 
-[3] G. A. Fernández-Alcober, M. Noce and G. Tracey, *Engel elements in weakly branch groups*, J. Algebra **585** (2021), §4 (a related, distinct use of powers in rigid level stabilizers for Engel elements).
+[3] G. A. Fernández-Alcober, M. Noce, and G. M. Tracey, *Engel elements in weakly branch groups*, J. Algebra **554** (2020), 54–77, DOI `10.1016/j.jalgebra.2020.03.003`, §4 (a related, distinct use of powers in rigid level stabilizers for Engel elements).
 
-[4] R. Skipper and A. Thillaisundaram, *Growing GGS-groups*, [arXiv:2405.20961](https://arxiv.org/abs/2405.20961), §3 (provenance of the growing GGS family).
+[4] R. Skipper and A. Thillaisundaram, *GGS-groups acting on trees of growing degrees*, Comm. Algebra **54**(1) (2026; online 2025), 365–392, DOI `10.1080/00927872.2025.2525388`, [arXiv:2405.20961](https://arxiv.org/abs/2405.20961), §3 (provenance of the growing GGS family).
 
 The constructions and proofs above are mathematical arguments, not a claim of priority over all literature.

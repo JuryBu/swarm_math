@@ -119,3 +119,9 @@ PYTHONUTF8=0 python -B -S -O verify_q7_biorderability_and_branching.py
 PYTHONUTF8=0 python -B -S    verify_q7_biorderability_and_branching.py --mutate
 PYTHONUTF8=0 python -B -S -O verify_q7_biorderability_and_branching.py --mutate
 ```
+
+## Priority & Attribution Note
+
+A 14-source external priority audit (anchored to initial Q23 commit `652caf88ccc1c23b89d8c7ef62ef5cd741bfed03` at `2026-12-25T13:55:58Z` and upgraded Q23+Q7 commit `6205a99d7a810a34bf1eb73f55bb7a4537ba9494` at `2026-12-26T20:00:33Z`) confirmed zero prior or concurrent external resolutions of either Question 23 or Question 7 of Jorge Fariña-Asategui, Jon Merladet Urigüen, and Andrew Ng (*RFRS branch and weakly branch groups*, `arXiv:2612.40770v1`, submitted `2026-12-24T11:03:11Z`, DOI `10.48550/arxiv.2612.40770`; listed as open tasks `posed-7236` and `posed-7234` on IsItSolved, announced `2026-12-25`, each with `0` holders and `0` external reports as of `2026-12-27`).
+- **Saha–Krishna Full Citations (`README.md` line 23)**: S. Saha and K. V. Krishna, *A branch group in a class of non-contracting weakly regular branch groups*, `arXiv:2311.06393v1` (2023), §5; and *A class of non-contracting branch groups with non-torsion rigid kernels*, `arXiv:2501.04112v1` (2025), §2.
+- **Bibliographic Corrections Applied to `proof_q7_biorderability_and_branching.md`**: Reference `[2]` expanded with issue/DOI (`Canad. Math. Bull.` **59**(1) (2016), 182–189, DOI `10.4153/CMB-2015-004-4`); Reference `[3]` corrected from `J. Algebra 585 (2021)` to `J. Algebra 554 (2020), 54–77`, DOI `10.1016/j.jalgebra.2020.03.003`, and anchored explicitly at the end of Section 2; Reference `[4]` restored to its full title *GGS-groups acting on trees of growing degrees* with published venue *Comm. Algebra* **54**(1) (2026; online 2025), 365–392, DOI `10.1080/00927872.2025.2525388`.
