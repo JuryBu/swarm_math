@@ -2,9 +2,9 @@
 
 ## Target Problem & Exact Scope
 
-**Garreth Kemp (`arXiv:2612.39288v1`, 24 Dec 2026)** (*Branching number, cycle types, and the large $n$ limit of conjugacy class sum products*):
+**Garreth Kemp (`arXiv:2612.39288v1` [hep-th], submitted 23 Dec 2026, 65 pp.)** (*Branching number, cycle types, and the large $n$ limit of conjugacy class sum products*; `Section 2.5 Conjecture 1` on p. 13, `Section 4.2.1 Theorem 2` on pp. 29-30, `Section 4.2.2 Eq. (4.36)` on pp. 30-31; AI-assistance disclosure in Acknowledgments on p. 35):
 
-In the center $\mathcal{Z}(\mathbb{C}[S_n])$ of the symmetric group algebra, let $C_{(p)}$ denote the sum of all $p$-cycles. In the genus expansion (4.36) of the overlapping-support product $C_{(p)}^2$, any realizable nontrivial cycle type $\rho = (\rho_1, \dots, \rho_\ell)$ (all $\rho_r \ge 2$) satisfies $B(\rho) := \sum_{r=1}^\ell (\rho_r - 1) = 2(p - 1 - m)$ ($0 \le m \le p - 1$) and $\ell = \ell(\rho) \le m + 1$. Writing $d := m + 1 - \ell \ge 0$ (and $d := p$ when $m = p - 1, \rho = \emptyset$), Riemann–Hurwitz bounds the ribbon-graph genus by $0 \le g \le g_{\max} := \min\{d, p - 1 - m\}$, corresponding to $k = d - g$ generated fixed points inside $\operatorname{supp}(\alpha) \cup \operatorname{supp}(\beta)$, with Ivanov–Kerov structure constant $f_{(p),(p)}^{\rho \cup 1^{d-g}} \in \mathbb{Z}_{\ge 0}$.
+In the center $\mathcal{Z}(\mathbb{C}[S_n])$ of the symmetric group algebra, let $C_{(p)}$ denote the sum of all $p$-cycles. In the genus expansion (4.36) of the overlapping-support product $C_{(p)}^2$, any realizable nontrivial cycle type $\rho = (\rho_1, \dots, \rho_\ell)$ (all $\rho_r \ge 2$) satisfies $B(\rho) := \sum_{r=1}^\ell (\rho_r - 1) = 2(p - 1 - m)$ ($0 \le m \le p - 1$) and $\ell = \ell(\rho) \le m + 1$. Writing $d := m + 1 - \ell \ge 0$ (and $d := p$ when $m = p - 1, \rho = \emptyset$), Riemann-Hurwitz bounds the ribbon-graph genus by $0 \le g \le g_{\max} := \min\{d, p - 1 - m\}$, corresponding to $k = d - g$ generated fixed points inside $\operatorname{supp}(\alpha) \cup \operatorname{supp}(\beta)$, with Ivanov-Kerov structure constant $f_{(p),(p)}^{\rho \cup 1^{d-g}} \in \mathbb{Z}_{\ge 0}$.
 
 After computing $p = 2, 3, \dots, 9$, Section 4.2.2 explicitly poses the open problem:
 > *"Based on our computational results for $p = 2, 3, \ldots, 9$, we observe that, for fixed $p$ and $\rho$ arising from overlapping supports, the upper bound on the genus in (4.36), $g_{\max} = \min\{d, p - 1 - m\}$, is always attained. Furthermore, every genus in (4.36) is realised. I.e., for every $g$ satisfying $0 \le g \le g_{\max}$, the constant $f_{(p),(p)}^{\rho \cup 1^{d-g}} \neq 0$. It would be interesting to establish these observations analytically for arbitrary $p$."*
@@ -13,9 +13,14 @@ After computing $p = 2, 3, \dots, 9$, Section 4.2.2 explicitly poses the open pr
 1. **Theorem 1 (All-Genus Realization Theorem for Arbitrary $p \ge 2$)**: For **every** integer $p \ge 2$, every $0 \le m \le p - 1$, every realizable nontrivial cycle type $\rho$ with $B(\rho) = 2(p - 1 - m)$ and $\ell(\rho) \le m + 1$, and **every** integer $0 \le g \le g_{\max} = \min\{d, p - 1 - m\}$, we have
    $$f_{(p), (p)}^{\rho \cup 1^{d - g}} > 0.$$
    In particular, the upper bound $g_{\max}$ is always attained and every intermediate genus $0 \le g \le g_{\max}$ is realized by an explicit overlapping pair of $p$-cycles $(\alpha, \beta)$.
-2. **Theorem 2 (Multi-Orbit Riemann–Hurwitz Master Identity for Section 2.5 Conjecture 1)**: For arbitrary cycle types $\sigma, \tau$ and $\alpha \sim \sigma, \beta \sim \tau$ with $\gamma = \beta \circ \alpha$ of nontrivial cycle type $\rho$, $k = |\operatorname{supp}(\alpha) \cup \operatorname{supp}(\beta)| - |\rho|$ generated fixed points, $m = \frac{1}{2}(B(\sigma) + B(\tau) - B(\rho))$, and $c$ transitive $\langle \alpha, \beta \rangle$-orbits ($s_0$ inverse-cycle pairs where $\gamma|_{\Omega_j} = \mathrm{id}$, and $c_+ = c - s_0$ active orbits of genera $g_j$ and $\ell_j \ge 1$ nontrivial cycles),
+2. **Theorem 2 (Multi-Orbit Riemann-Hurwitz Master Identity for Section 2.5 Conjecture 1)**: For arbitrary cycle types $\sigma, \tau$ and $\alpha \sim \sigma, \beta \sim \tau$ with $\gamma = \beta \circ \alpha$ of nontrivial cycle type $\rho$, $k = |\operatorname{supp}(\alpha) \cup \operatorname{supp}(\beta)| - |\rho|$ generated fixed points, $m = \frac{1}{2}(B(\sigma) + B(\tau) - B(\rho))$, and $c$ transitive $\langle \alpha, \beta \rangle$-orbits ($s_0$ inverse-cycle pairs where $\gamma|_{\Omega_j} = \mathrm{id}$, and $c_+ = c - s_0$ active orbits of genera $g_j$ and $\ell_j \ge 1$ nontrivial cycles),
    $$k(\alpha, \beta) = m + c - \ell(\rho) - g = m + s_0 - \sum_{j=1}^{c_+}(\ell_j - 1 + g_j).$$
    Consequently, Conjecture 1 holds unconditionally whenever $\sigma = \tau$, and whenever $\sigma \cap \tau = \emptyset$ and the minimal branching sector $B_{\min}$ admits a planar single-cycle-per-orbit realization (including all equal-support two-cycle pairs $\sigma = (a_1, a_2) \neq \tau = (b_1, b_2)$ with $a_1 + a_2 = b_1 + b_2$).
+
+## Classical Context & Source Attribution Note
+
+- The $g = 0$ ($k = d$) endpoint-splicing base case $(c_1, \dots, c_d, c_{d+1}, I_{d+1}, \dots)$ is proved in `Theorem 2` (pp. 29-30) of Kemp (`arXiv:2612.39288v1`); `Block A` and `Master Super-Block B` extend that planar splicing template to arbitrary genus $0 \le g \le g_{\max}$.
+- As noted by Kemp on p. 30, positivity $f_{(p),(p)}^{\rho \cup 1^{d-g}} > 0$ in Theorem 1 can also be deduced non-constructively by combining Boccara's support-contraction bijection onto $|\operatorname{supp}(\alpha) \cap \operatorname{supp}(\beta)| = M = m + 1 + g$ (Boccara 1978; see also Desai `arXiv:2612.04448v1`, Section 6) with the classical theorem of Bertram (1972) and Boccara's integral formula (Boccara 1980) that every even permutation on $M$ points ($M - L = (m + 1 + g) - (m + 1 - g) = 2g$ even) factors into two full $M$-cycles. Theorem 1 provides a direct, character-free constructive permutation realization in Kemp's ribbon-graph framework, and Theorem 2 establishes the multi-orbit Riemann-Hurwitz identity for `Section 2.5 Conjecture 1`.
 
 ---
 
@@ -54,6 +59,17 @@ python -B -S verify_kemp_2612_39288_all_genus.py
 python -B -S -O verify_kemp_2612_39288_all_genus.py
 ```
 
-Verified on native Windows Python 3.9 (`PYTHONUTF8=0`, `-B -S` and `-B -S -O` byte-identical stdout):
+Verified in both `-B -S` and `-B -S -O` modes (byte-identical stdout, zero stderr):
 - Exhaustive explicit permutation construction, disjointness, transitivity, cycle-type $\rho$, fixed-point count $d - g$, and ribbon-graph Euler characteristic $2 - 2g$ verified across **all 434** admissible $(p, m, \rho, g)$ quadruples for $p = 2, 3, 4, 5, 6, 7, 8, 9$ (counts `[2, 5, 10, 19, 36, 64, 111, 187]`, covering the full computational scope of `arXiv:2612.39288v1` Section 4.2.2 and verifying all corner degeneracies $a_r=0, b_r=0, h_r=0, k=0, g=0, g=g_{\max}$).
 - Exhaustive symmetric-group verification of the multi-orbit Hurwitz master identity (Theorem 2) on multi-cycle products.
+
+## References
+
+1. Garreth Kemp, *Branching number, cycle types, and the large n limit of conjugacy class sum products*, `arXiv:2612.39288v1` [hep-th], submitted 23 December 2026, 65 pp.
+2. H. K. Farahat and Graham Higman, *The centres of symmetric group rings*, Proceedings of the Royal Society of London. Series A **250** (1959), no. 1261, 212-221, DOI: `10.1098/rspa.1959.0060`.
+3. Edward Bertram, *Even permutations as a product of two conjugate cycles*, Journal of Combinatorial Theory, Series A **12** (1972), no. 3, 368-380, DOI: `10.1016/0097-3165(72)90102-1`.
+4. G. Boccara, *Decompositions d'une permutation d'un ensemble fini en produit de deux cycles*, Discrete Mathematics **23** (1978), no. 3, 189-205, DOI: `10.1016/0012-365x(78)90001-8`.
+5. G. Boccara, *Nombre de representations d'une permutation comme produit de deux cycles de longueurs donnees*, Discrete Mathematics **29** (1980), no. 2, 105-134, DOI: `10.1016/0012-365x(80)90001-1`.
+6. A. Goupil and Gilles Schaeffer, *Factoring N-Cycles and Counting Maps of Given Genus*, European Journal of Combinatorics **19** (1998), no. 7, 819-834, DOI: `10.1006/eujc.1998.0215`.
+7. V. N. Ivanov and S. V. Kerov, *The Algebra of Conjugacy Classes in Symmetric Groups and Partial Permutations*, Journal of Mathematical Sciences **107** (2001), no. 5, 4212-4230, DOI: `10.1023/a:1012473607966`.
+8. Aryan Desai, *Separation probabilities for products of two random cycles*, `arXiv:2612.04448v1` [math.CO], submitted 2 December 2026.

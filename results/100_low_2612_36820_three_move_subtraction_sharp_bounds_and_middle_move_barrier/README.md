@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Richard M. Low (`arXiv:2612.36820v1`, 22 Dec 2026)** (*Equality of Outcome and Grundy Periods in Three-Move Subtraction Games*):
+**Richard M. Low (`arXiv:2612.36820v1` [math.CO], San Jose State University, submitted 22 Dec 2026, 18 pp.)** (*Equality of Outcome and Grundy Periods in Three-Move Subtraction Games*; `Theorem 1.1` on p. 2, `Theorem 3.1` on pp. 5-6, `Lemma 4.1` on pp. 6-7 and 9, `Section 9` open problems and Leiden Declaration / GPT-6.2 disclosure on p. 13):
 
 For any normal-play three-move subtraction set $S = \{x, y, z\}$ ($0 < x < y < z$), let $b(n) = g_S(n) = \operatorname{mex}\{b(n - s) : s \in S,\, s \le n\} \in \{0, 1, 2, 3\}$ be the Grundy sequence, $P = \{n \ge 0 : b(n) = 0\}$ the losing positions with indicator $\pi(n) = \mathbf{1}_P(n)$, $H = \{n \ge 0 : b(n) \in \{2, 3\}\}$ the high-value positions, $(q, \mu)$ the minimal period/preperiod of $\pi$, and $(p, \mu_g)$ the minimal period/preperiod of $b$. Theorem 1.1 of `arXiv:2612.36820v1` proves $p = q$ via the parameter $M = (y + z)/\gcd(x, y + z)$, giving $z$-dependent bounds $K \le M$ on same-class losing steps, $L \le M - 2$ on high-value $x$-runs, and $\mu_g - \mu \le y + (M - 2)x$.
 
@@ -23,9 +23,9 @@ Section 9 explicitly poses two open problems:
    - Maximal high-value $x$-runs satisfy $L \le 2r - 1$;
    - Excess preperiods satisfy $0 \le \mu_g - \mu \le z - x$;
    - **Exact tightness & odd-difference contrast**: The infinite family $S^{(r)} = \{1, 2r, 4r\}$ ($r \ge 1$) attains $K = 2r + 1$ and $L = 2r - 1$ identically ($\mu = \mu_g = 0$, period $3$ for $r = 1$ and $6r$ for $r \ge 2$), whereas for odd difference $z - y = x$ ($S = \{1, y, y + 1\}$) $K = y + 2 \to \infty$ is unbounded.
-3. **Theorem 3 (High Middle-Move Edge Recurrence Criterion, 8 Forbidden Families, Local Cycle Obstruction, and Cyclic Initial-Value Barrier)**:
+3. **Theorem 3 (High Middle-Move Edge Recurrence Criterion, 9 Forbidden Families, Local Cycle Obstruction, and Cyclic Initial-Value Barrier)**:
    - **Sharp transient threshold**: High middle-move edges $n \xrightarrow{y} n - y$ ($n, n - y \in H$) occur infinitely often $\iff$ one occurs at some $n \ge \mu + x + y$. The threshold $\mu + x + y$ is tight: transient edges occur at $n = \mu + x + y - 1$ for both phases $\phi \in \{0, 1\}$, e.g. $S = (2, 7, 8)$ ($n = 18$), $S = (1, 4, 10)$ ($n = 15$), and $S = (2, 5, 11)$ ($n = 18$).
-   - **Four-point losing footprint & 8 forbidden arithmetic families**: Any periodic high $y$-edge at $r \in \mathcal{H} \subseteq \mathbb{Z}_q$ forces $\{r - 2x, r - z, r - 2y, r - x - y - z\} \subseteq A$, unconditionally ruling out infinite high $y$-edges whenever $y = 2x$, $2y = 3x$, $z = x + y$, $z = y + 2x$, $z = 3x$, $z = 2y - 2x$, $z = 2y - x$, $z = 2y + x$, or $z = 3y$.
+   - **Four-point losing footprint & 9 forbidden arithmetic families**: Any periodic high $y$-edge at $r \in \mathcal{H} \subseteq \mathbb{Z}_q$ forces $\{r - 2x, r - z, r - 2y, r - x - y - z\} \subseteq A$, unconditionally ruling out infinite high $y$-edges whenever $y = 2x$, $2y = 3x$, $z = x + y$, $z = y + 2x$, $z = 3x$, $z = 2y - 2x$, $z = 2y - x$, $z = 2y + x$, or $z = 3y$ (9 distinct realizable relations under $0 < x < y < z$).
    - **Local graph constraints**: In the periodic high-value digraph $\Gamma_q$, no two $y$-arcs can be consecutive, no $z$-arc can precede a $y$-arc, and every $y$-arc on a directed cycle is flanked on both sides by $x$-arcs (no $2$-cycle with a $y$-arc exists in $\Gamma_q$).
    - **Cyclic initial-value barrier**: On $\mathbb{Z}_4$ with $S = \{1, 3, 6\}$, the cyclic word $(0132)^\infty$ satisfies all cyclic mex, backward outcome, Ferguson pairing, forced-two-step propagation, and zero-phase orientation laws while sustaining an infinite high $y$-edge $2 \xrightarrow{3} 3$. Hence no purely periodic-ring local argument can exclude periodic high $y$-edges for general $(x, y, z)$ without invoking normal-play initial values on $[0, z - 1]$. Exhaustive scan over all primitive triples with $z \le 22$ (embedded in verifier; extended to $z \le 85$, $83{,}500$ triples) finds zero periodic high $y$-edges.
 
@@ -48,7 +48,14 @@ python -B -S verify_low_2612_36820_subtraction.py
 python -B -S -O verify_low_2612_36820_subtraction.py
 ```
 
-Verified on native Windows Python 3.9 (`PYTHONUTF8=0`, `-B -S` and `-B -S -O` byte-identical stdout):
+Verified in both `-B -S` and `-B -S -O` modes (byte-identical stdout, zero stderr):
 - Regime A ($x \mid y$): `360` parameter triples ($1 \le x \le 4, 2 \le k \le 6, y < z \le y + 18$) plus exact tightness family $S_k = \{1, k, k + 1\}$ for $2 \le k \le 9$.
 - Regime B ($z - y = 2rx$): `216` parameter triples ($1 \le x \le 3, 1 \le r \le 4, x < y \le 20$) plus exact tightness family $S^{(r)} = \{1, 2r, 4r\}$ for $1 \le r \le 6$ and odd-difference contrast $(1, 10, 11)$.
 - Middle-move edges: tight transient witnesses $(2, 7, 8), (1, 4, 10), (2, 5, 11)$ at $n = \mu + x + y - 1$, exhaustive `1,336` primitive triples $z \le 22$ with `0` periodic high $y$-edges, and the mod-4 cyclic barrier $(0132)^\infty$ for $S = \{1, 3, 6\}$.
+
+## References
+
+1. Richard M. Low, *Equality of Outcome and Grundy Periods in Three-Move Subtraction Games*, `arXiv:2612.36820v1` [math.CO], submitted 22 December 2026, 18 pp.
+2. T. S. Ferguson, *On sums of graph games with last player losing*, International Journal of Game Theory **3** (1974), no. 3, 159-167, DOI: `10.1007/bf01763255`.
+3. Ingo Althofer and Jorg Bultermann, *Superlinear period lengths in some subtraction games*, Theoretical Computer Science **148** (1995), no. 1, 111-119, DOI: `10.1016/0304-3975(95)00019-s`.
+4. Urban Larsson and Indrajit Saha, *A brief conversation about subtraction games*, in *Games of No Chance 6*, MSRI Publications, Cambridge University Press (2025), 25-42, DOI: `10.1017/9781009565486.003`.
