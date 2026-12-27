@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Edgardo Roldan-Pensado (*Alternating Tverberg Partitions with Tolerance*, `arXiv:2612.40327v1`, p. 9, §5 Question 3)**:
+**Edgardo Roldán-Pensado (*Alternating Tverberg partitions with tolerance*, `arXiv:2612.40327v1`, p. 9, §5 Question 3)**:
 For an order-type homogeneous sequence $x_1, \dots, x_N \in \mathbb{R}^d$ (all increasing $(d+1)$-tuples share the same nonzero orientation) partitioned into alternating color classes $A_j = \{x_i : i \equiv j \pmod r\}$, let $c_0(d, r)$ be the minimum $N$ guaranteeing $\bigcap_{j=1}^r \operatorname{conv}(A_j) \ne \emptyset$. Question 3 asks: *"Is there an absolute constant $C$ such that $c_0(d, r) \le C d r$ for every $d$ and $r$?"*
 
 *(Exact scope & boundary: We resolve Question 3 unconditionally in the **affirmative** for **every** $d \ge 1$ and $r \ge 2$: **$c_0(d, r) \le 68 d r$** (and by deleting corrupted $r$-blocks, tolerance upper bound $c_t(d, r) \le 68 d r + r t$). No assumption of moment-curve realization, parity of $d$, or rank of the separation certificate is required. Remark: because $\sum_j (u_{i+1} - u_i)_j = 0$, the positive and negative increments across each block are equal, so each $r$-block actually has $\ell^1$ arc length $> 1$ rather than merely $> 1/2$, which tightens the same argument to $34dr$; we present the self-contained $68dr$ proof and do not claim optimality of the constant. Questions 1 and 2 of `2612.40327v1` remain open.)*
@@ -28,6 +28,15 @@ For an order-type homogeneous sequence $x_1, \dots, x_N \in \mathbb{R}^d$ (all i
    $$d \ge \frac{3}{32\pi} \sum_{i=1}^{N-1} \|u_{i+1} - u_i\|_1 > \frac{3}{32\pi} \cdot 34 d = \frac{51}{16\pi} d > d$$
    since $\frac{51}{16} = \frac{357}{112} > \frac{352}{112} = \frac{22}{7} > \pi$, contradiction. $\square$
 
+## Priority & Attribution Note
+
+- **Retrospective audit (15-source screen, commit `8619ee353b85`, `2026-12-25T10:31:58Z`, `POST_OUR_COMMIT_OVERLAP`)**: No prior external resolution of Question 3 ($c_0(d, r) \le C d r$) existed before our commit. A subsequent Lean 4 formalization in `rainwangphy/aftd-platform` (commit `5ae4d7a6faa8`, `2026-12-27T12:51:13Z`, $+50.32$ hours after our commit) formalizes only the source paper's known tolerance-deletion reduction $c_t(d,r) \le c_0(d,r) + rt$ (`AlternatingTverbergToleranceUpperBound.lean`) and does not address Question 3's bilinear bound $c_0(d,r) \le 68dr$.
+- **Bibliographic correction**: Normalized author diacritic (Roldán-Pensado) and sentence-case title from the arXiv source.
+
 ## Independent Zero-Float Verification
 
 `verify_roldan_pensado_q3_tverberg_68dr.py` verifies the exact rational constant chain ($\sum_{k=0}^5 4^k/k! = 643/15 > 36$, $51/16 > 22/7 > \pi$, and minimality of $68$ vs $67$), tests 125 zero-sum $\ell^1$-normalized color blocks (confirming variation $> 1/2$ and sharp $1$ symmetry), checks $D \ge \|b\|_1 / 2$ (and exact tightness) and the characteristic-function envelope across 36 orthant pairs and 1,476 rational grid points, verifies $\le d$ sign changes across 624 nonzero polynomials and perturbed non-moment order-type homogeneous sets in $d = 1, 2, 3$, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## References
+
+1. E. Roldán-Pensado, *Alternating Tverberg partitions with tolerance*, `arXiv:2612.40327v1` (2026), §5, p. 9, Question 3.
