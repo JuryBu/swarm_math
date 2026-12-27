@@ -2,11 +2,11 @@
 
 ## Target Problem & Exact Scope
 
-**Melanie Matchett Wood (`arXiv:2301.09687v1`, pp. 4-10, Theorems 2.3, 2.8, 2.10 & Open Problem 2.13)**:
+**Melanie Matchett Wood (*Proc. Int. Congr. Math. 2022*, Vol. 6, pp. 4476–4508, `doi:10.4171/icm2022/145`; `arXiv:2301.09687v1`, pp. 4–10, Theorems 2.3, 2.8, 2.10 & Open Problem 2.13)**:
 
 Theorem 2.10 of `arXiv:2301.09687v1` establishes uniqueness of a nonnegative rank distribution $x = (x_s)_{s \ge 0}$ with $\mathrm{Hom}$-moments $M_k = \sum_{s \ge 0} x_s p^{ks} = O(p^{(k^2 + bk)/2})$ for $b < 3$ once the signed parity sum $\sum (-1)^s x_s$ is also specified; Open Problem 2.13 asks for further natural additional moments determining distributions beyond the quadratic threshold.
 
-*(Exact scope & attribution: Using Euler-product perturbations and Jensen's zero-counting bound on geometric lattices goes back to Ostrovska-Turan (`arXiv:1808.03086v2`, pp. 4-6), so the entire-function technique itself is attributed to prior literature rather than claimed as novel. Our contribution is (1) the exact sharp exponent threshold $b < 2m - 1$ (and endpoint $M_N = o(p^{(N^2 + (2m-1)N)/2})$) when all $m$ residue-class masses $\sum_{s \equiv a \pmod m} x_s$ are prescribed alongside $\mathrm{Hom}$-moments $M_k$ ($m \ge 3$ strictly extends Wood Thm. 2.10's $b < 3$), (2) sharpness showing the critical $O(p^{(k^2 + (2m-1)k)/2})$ zero-moment difference space is **strictly one-dimensional** (spanned by $G(z) = (z^m - 1)A(z)$), and (3) a robust weak-convergence upgrade requiring **only** termwise convergence of moments and residue masses plus the subcritical bound on the **limit** sequence, without any uniform-in-$n$ constant $C$. This does not solve general random abelian groups or classify all possible additional moments.)*
+*(Exact scope & attribution: Using Euler-product perturbations and Jensen's zero-counting bound on geometric lattices goes back to Sofiya Ostrovska and Mehmet Turan (*Filomat* **34** (2020), no. 8, 2533–2540, `doi:10.2298/FIL2008533O`; preprint `arXiv:1808.03086v2`, pp. 4–6), so the entire-function technique itself is attributed to prior literature rather than claimed as novel. Our contribution is (1) the exact sharp exponent threshold $b < 2m - 1$ (and endpoint $M_N = o(p^{(N^2 + (2m-1)N)/2})$) when all $m$ residue-class masses $\sum_{s \equiv a \pmod m} x_s$ are prescribed alongside $\mathrm{Hom}$-moments $M_k$ ($m \ge 3$ strictly extends Wood Thm. 2.10's $b < 3$), (2) sharpness showing the critical $O(p^{(k^2 + (2m-1)k)/2})$ zero-moment difference space is **strictly one-dimensional** (spanned by $G(z) = (z^m - 1)A(z)$), and (3) a robust weak-convergence upgrade requiring **only** termwise convergence of moments and residue masses plus the subcritical bound on the **limit** sequence, without any uniform-in-$n$ constant $C$. This does not solve general random abelian groups or classify all possible additional moments.)*
 
 ## Main Theorems
 
@@ -28,3 +28,13 @@ The difference power series $D(z) = \sum (x_s - x'_s) z^s$ is entire and vanishe
 python -B -S verify_wood_mod_m_moment_threshold.py
 python -B -S -O verify_wood_mod_m_moment_threshold.py
 ```
+
+## Priority & Attribution Note
+
+- **Repository Priority Anchor**: First committed in this repository (`5abefb2a125124a51fb710bccff3f985fd9e044e`) on `2026-12-25T07:57:53Z` (Unix `1798185473`).
+- **Prior-Art & Internal Follow-Up Cross-Link**: The $q$-Euler product perturbation $A(z)$ and Jensen zero-counting framework on geometric progressions $p^k$ ($m = 1$) originate in discrete Stieltjes-class theory (Sofiya Ostrovska and Mehmet Turan, *Filomat* **34** (2020), 2533–2540 / `arXiv:1808.03086v2`), and the $m = 2$ rank-parity threshold $b < 3$ is Theorem 2.10 of Melanie Matchett Wood (*Proc. ICM 2022*, Vol. 6, pp. 4476–4508 / `arXiv:2301.09687v1`). Addressing Wood's Open Problem 2.13, this note establishes the sharp mod-$m$ residue-mass exponent threshold $b < 2m - 1$, strict one-dimensionality of the critical zero-moment difference space $\mathbb{R}\cdot(z^m - 1)A(z)$, and limit-only weak convergence without uniform pre-limit moment constants. For the subsequent internal extension to character-twisted $\mathrm{Hom}$-moments on finite abelian $P$-groups, see `results/329_icm2022_wood_open_problem_213_twisted_hom_moments` (committed `2026-12-25T12:47:54Z`).
+
+## References
+
+1. Melanie Matchett Wood, *Probability theory for random groups arising in number theory*, in *Proceedings of the International Congress of Mathematicians 2022*, Vol. 6, EMS Press, Berlin, 2023, pp. 4476–4508, `doi:10.4171/icm2022/145` (`arXiv:2301.09687v1` [math.NT], Section 2.2, Theorems 2.3, 2.8, 2.10, and Open Problem 2.13, pp. 4–10).
+2. Sofiya Ostrovska and Mehmet Turan, *Stieltjes Classes for Discrete Distributions of Logarithmic Type*, *Filomat* **34** (2020), no. 8, 2533–2540, `doi:10.2298/FIL2008533O` (published version of *Discrete Stieltjes classes for log-Heine type distributions*, `arXiv:1808.03086v2` [math.PR], Theorems 2.1–2.3, pp. 4–6).

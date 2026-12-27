@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**BCGS (`arXiv:2606.13928v1`, Def. 2, Lemma 9, §5 p. 19)**:
+**Pedro Baptista, Gabriel Coutinho, Chris Godsil, and Simon Schmidt (*Compact graphs and quantum automorphisms*, `arXiv:2606.13928v1`, Definition 2 [p. 5], Lemma 9 [p. 9], and Section 5 Open Question 3 [p. 19])**:
 
 For a finite graph with adjacency matrix $A$, the quantum fractional automorphism polytope/convex set $QP(A)$ is the closed convex set of matrices $(\rho(u_{ij}))$ as $\rho$ ranges over all states of the **universal** $C^*$-algebra $C(G^+(A))$ of the quantum automorphism group. Section 5 asks whether quantum isomorphism preserves $QP(A)$ (and separately whether polytopality of $QP(A)$ is preserved).
 
@@ -29,3 +29,13 @@ Because $\lambda(v)^t$, $u$, and $R(v)$ are magic unitaries with mutually commut
 python -B -S verify_bcgs_quantum_iso_qp.py
 python -B -S -O verify_bcgs_quantum_iso_qp.py
 ```
+
+## Priority & Attribution Note
+
+- **Repository Priority Anchor**: First committed in this repository (`5abefb2a125124a51fb710bccff3f985fd9e044e`) on `2026-12-25T07:57:53Z` (Unix `1798185473`).
+- **Prior-Art & Scope Boundary**: Lupini, Mančinska, and Roberson (*J. Funct. Anal.* **279** (2020), 108592, Theorem 4.6) proved that quantum isomorphism induces an algebra isomorphism between the quantum orbital algebras $QO(X_1)$ and $QO(X_2)$, while Baptista, Coutinho, Godsil, and Schmidt (`arXiv:2606.13928v1`, Section 5, p. 19) introduced the universal state-evaluation set $QP(A)$ and asked whether quantum isomorphism maps $QP(A_1)$ to $QP(A_2)$ (preserving the commutant $QO(X)'$) and whether polytopality of $QP(A)$ is preserved. This note resolves the forward state-set and commutant preservation $\Phi(QP(A_1)) \subseteq QP(A_2)$ and $\Phi(QO(X_1)') \subseteq QO(X_2)'$ for every tracial quantum isomorphism witness via left–right GNS coupling $W = \lambda(v)^t u R(v)$, demonstrates non-surjectivity ($10 \to 4$) of individual tracial channels on $K_4$ and $K_4 \sqcup K_1$, and leaves the polytopality equivalence open. (Sibling note `results/221_bcgs_2606_13928v1_s34_nonregular_pseudo_quantum_compactness` addresses the separate Section 3.4 Question 1 on non-regular pseudo quantum compactness.)
+
+## References
+
+1. Pedro Baptista, Gabriel Coutinho, Chris Godsil, and Simon Schmidt, *Compact graphs and quantum automorphisms*, `arXiv:2606.13928v1` [math.CO] (submitted June 11, 2026), Definition 2 (p. 5), Lemma 9 (p. 9), and Section 5, third bullet open question (p. 19).
+2. Martino Lupini, Laura Mančinska, and David E. Roberson, *Nonlocal games and quantum permutation groups*, *Journal of Functional Analysis* **279** (2020), no. 5, Art. 108592, `doi:10.1016/j.jfa.2020.108592` (`arXiv:1712.01820` [quant-ph], Theorem 4.6).

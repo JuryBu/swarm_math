@@ -2,11 +2,11 @@
 
 ## Target Problem & Exact Scope
 
-**Isabella Novik and Hailun Zheng (`arXiv:2505.20699v2`, p. 14, Problem 5.8)**:
+**Isabella Novik and Hailun Zheng (*Israel Journal of Mathematics*, to appear; `arXiv:2505.20699v2`, p. 14, Problem 5.8)**:
 
 Problem 5.8 asks which integers $m_2$ (the number of missing triangles: vertex triples whose three edges lie in the 1-skeleton while the triple itself is not a 2-face) are realizable by 3-dimensional simplicial spheres (or boundaries of simplicial 4-polytopes) with a prescribed $(f_0, f_1)$, highlighting the concrete instance $(f_0, f_1) = (10, 40)$ where the general upper bound is $U = 30$.
 
-*(Exact scope & attribution: For the general upper-tail forbidden gap on the missing-edge graph $H$, taking $(n - 2)$-element complements identifies $\Phi(H) = \sum_v \binom{d_v}{2} - t(H)$ with the small-shadow spectrum of $t = e$ sets of size $n - 2$ characterized by Griggs-Kalinowski-Leck-Roberts-Schmitz (`arXiv:2106.02226v3`, Thm. 2, Eq. (2)), so the graph-theoretic necessary condition $m_2 \in B + I(e)$ is attributed to that prior shadow theorem rather than claimed as new. For $(f_0, f_1) = (10, 40)$, we establish the **complete exact realizable spectrum** by combining the exact exclusion of $m_2 \in \{28, 29\}$ with nine explicit, self-contained 10-vertex integral 4-dimensional point configurations whose convex hulls are simplicial 4-polytopes realizing every remaining value $h \in \{20, 21, 22, 23, 24, 25, 26, 27, 30\}$. No classification of all 10-vertex triangulated 3-spheres or all $f$-vectors is claimed.)*
+*(Exact scope & attribution: For the general upper-tail forbidden gap on the missing-edge graph $H$, taking $(n - 2)$-element complements identifies $\Phi(H) = \sum_v \binom{d_v}{2} - t(H)$ with the small-shadow spectrum of $t = e$ sets of size $n - 2$ characterized by Jerrold R. Griggs, Thomas Kalinowski, Uwe Leck, Ian T. Roberts, and Michael Schmitz (*Order* **40** (2023), no. 3, 537–574, `doi:10.1007/s11083-022-09622-6`; `arXiv:2106.02226v3`, Thm. 2, Eq. (2), p. 3), so the graph-theoretic necessary condition $m_2 \in B + I(e)$ is attributed to that prior shadow theorem rather than claimed as new. For $(f_0, f_1) = (10, 40)$, we establish the **complete exact realizable spectrum** by combining the exact exclusion of $m_2 \in \{28, 29\}$ with nine explicit, self-contained 10-vertex integral 4-dimensional point configurations whose convex hulls are simplicial 4-polytopes realizing every remaining value $h \in \{20, 21, 22, 23, 24, 25, 26, 27, 30\}$. No classification of all 10-vertex triangulated 3-spheres or all $f$-vectors is claimed.)*
 
 ## Main Theorem
 
@@ -31,3 +31,13 @@ Conversely, **every** integer in $\{20, 21, 22, 23, 24, 25, 26, 27, 30\}$ is rea
 python -B -S verify_novik_zheng_10_40_polytopes.py
 python -B -S -O verify_novik_zheng_10_40_polytopes.py
 ```
+
+## Priority & Attribution Note
+
+- **Repository Priority Anchor**: First committed in this repository (`5abefb2a125124a51fb710bccff3f985fd9e044e`) on `2026-12-25T07:57:53Z` (Unix `1798185473`).
+- **Prior-Art & Neighbor Disambiguation**: The necessary shadow-spectrum exclusion $m_2 \in 20 + I(5) = \{20, 21, 22, 23, 24, 25, 26, 27, 30\}$ (ruling out $m_2 \in \{28, 29\}$) reduces via $(n-2)$-complements of missing edges to Theorem 2 of Griggs, Kalinowski, Leck, Roberts, and Schmitz (*Order* **40** (2023), 537–574). Our new contribution resolves the concrete $(f_0, f_1) = (10, 40)$ instance highlighted in Problem 5.8 of Novik and Zheng (`arXiv:2505.20699v2`, p. 14) by providing nine explicit, determinant-certified simplicial convex 4-polytopes in $\mathbb{Z}^4$ realizing every admissible value. Neighboring works citing `arXiv:2505.20699` address disjoint problems: John Seamons (`doi:10.5281/zenodo.24811523`, `2026-12-04T03:48:26Z`) studies one-point extensions of 16-vertex neighborly 4-polytopes, and Pranav Bijwe (`github.com/pranavbijwe/novik-zheng-neighborly-missing-gap`, `2026-12-25T23:00:29Z`) resolves Part 1 of Novik–Zheng's Section 6 conjecture on even-dimensional neighborly $2k$-spheres ($k \ge 2$).
+
+## References
+
+1. Isabella Novik and Hailun Zheng, *Missing faces of neighborly and nearly neighborly polytopes and spheres*, *Israel Journal of Mathematics* (to appear), `arXiv:2505.20699v2` [math.CO] (revised September 23, 2025), Section 5, Problem 5.8 (p. 14).
+2. Jerrold R. Griggs, Thomas Kalinowski, Uwe Leck, Ian T. Roberts, and Michael Schmitz, *The Saturation Spectrum for Antichains of Subsets*, *Order* **40** (2023), no. 3, 537–574, `doi:10.1007/s11083-022-09622-6` (`arXiv:2106.02226v3` [math.CO], Theorem 2 & Eq. (2), p. 3).

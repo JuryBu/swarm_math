@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Pazit Haim-Kislev and Yaron Ostrover (`arXiv:2111.09177v1`, p. 4, Conjecture 1.6 & Theorem 1.8)**, combined with **Chen (`arXiv:2611.26118v1`, Thm. 2.1)** and **Li-Zhang (`arXiv:2611.21220v1`, Thm. 1.1(1) & Rem. 1.10)**:
+**Pazit Haim-Kislev and Yaron Ostrover (*Int. J. Math.* **34** (2023), no. 4, 2350021, `doi:10.1142/S0129167X23500210`; `arXiv:2111.09177v1`, Proposition 1.5, Conjecture 1.6 & Theorem 1.8, pp. 3–4)**, combined with **Guanheng Chen (`arXiv:2611.26118v1`, Theorem 2 & Theorem 2.1, pp. 3, 6)** and **Wenyuan Li and Bingyu Zhang (`arXiv:2611.21220v1`, Theorem 1.1(1) & Remark 1.10, pp. 3, 5)**:
 
 For $1 \le p \le 2$, Conjecture 1.6 of `arXiv:2111.09177v1` predicts an exact formula for the equivariant symplectic capacities of $p$-products $X_1 \times_p X_2$ of convex domains. Theorem 1.8 resolves the case of concave toric factors, while general non-toric or non-concave factors remain open.
 
@@ -29,3 +29,16 @@ and on the single factor itself, $c_j^{\mathrm{GH}}(T) = \hat{c}_j(\operatorname
 python -B -S verify_hko23_mixed_non_toric_capacity.py
 python -B -S -O verify_hko23_mixed_non_toric_capacity.py
 ```
+
+## Priority & Attribution Note
+
+- **Repository Priority Anchor**: First committed in this repository (`5abefb2a125124a51fb710bccff3f985fd9e044e`) on `2026-12-25T07:57:53Z` (Unix `1798185473`).
+- **Explicit Prior-Art Partition (`PARTIAL_OVERLAP_NEEDS_NOTE`)**:
+  1. **Already Known in Cited Prior Literature ($k = 1$ GH Equality and All-$k$ GH Lower Bound)**: For $k = 1$, the exact capacity formula $c_1^{\mathrm{GH}}(K_1 \times_p K_2) = c_1^{\mathrm{EH}}(K_1 \times_p K_2) = \Psi(c_1^{\mathrm{GH}}(K_1), c_1^{\mathrm{GH}}(K_2))$ holds for arbitrary convex bodies by Proposition 1.5 of Haim-Kislev and Ostrover (*Int. J. Math.* **34** (2023), 2350021; `arXiv:2111.09177v1`, `2021-11-17T15:12:08Z`), as noted in Guanheng Chen's Remark (`arXiv:2611.26118v1`, p. 3). Furthermore, for all $k \ge 1$ and $1 \le p \le 2$, Guanheng Chen's Theorem 2 (`arXiv:2611.26118v1`, p. 3, `2026-11-19T13:46:14Z`) proves the general convex-domain lower bound $c_k^{\mathrm{GH}}(K_1 \times_p K_2) \ge \max_{i+j=k+1}\Psi(c_i^{\mathrm{GH}}(K_1), c_j^{\mathrm{GH}}(K_2))$, which together with $c_j^{\mathrm{GH}}(T) = jb$ yields the lower bound $c_k^{\mathrm{GH}}(E(a) \times_p T) \ge V_k$. (See also sibling note `results/218_icm2022_hko23_polydisc_pproduct_gh_capacity_zero_extension`, committed `2026-12-25T07:18:12Z`, which covers polydisc pairs $P(\mathbf{a}) \times_p P(\mathbf{b})$ and intersects the $n = 1, T = P(b,\dots,b)$ subcase.)
+  2. **Net-New Contributions of This Note**: (i) The matching **upper bound $c_k^{\mathrm{GH}}(E(a) \times_p T) \le V_k$ (and hence exact equality) for all $k \ge 2$ and all ellipsoid dimensions $n \ge 1$** for arbitrary non-toric, non-concave compact convex bodies $T \subset \mathbb{C}^m$ satisfying $0 \in \operatorname{int}(T)$, $P(b,\dots,b) \subset T$, and $\pi_1(T) \subset D(b)$, proved unconditionally via Clarke-dual zero-padding into the concave toric envelope $E(a) \times_p D(b)$; and (ii) **100% of the Chiu–Tamarkin sheaf-theoretic capacity equality $\hat{c}_k(\operatorname{int}(E(a) \times_p T)) = V_k$ for all $k \ge 1$**, where neither Haim-Kislev–Ostrover Proposition 1.5 nor Chen Theorem 2 applies directly without our convex-toric inner hull $X_W$.
+
+## References
+
+1. Pazit Haim-Kislev and Yaron Ostrover, *Remarks on symplectic capacities of $p$-products*, *International Journal of Mathematics* **34** (2023), no. 04, Art. 2350021, `doi:10.1142/S0129167X23500210` (`arXiv:2111.09177v1` [math.SG], Proposition 1.5, Conjecture 1.6, and Theorem 1.8, pp. 3–4).
+2. Guanheng Chen, *On Gutt-Hutchings capacities of Minkowski sums and products of convex domains*, `arXiv:2611.26118v1` [math.SG] (submitted November 19, 2026), Theorem 2 and Remark (p. 3), and Theorem 2.1 (p. 6).
+3. Wenyuan Li and Bingyu Zhang, *Capacities from the Chiu-Tamarkin complex II: Product formula and toric domains*, `arXiv:2611.21220v1` [math.SG] (submitted November 16, 2026), Theorem 1.1(1) (p. 3) and Remark 1.10 (p. 5).
