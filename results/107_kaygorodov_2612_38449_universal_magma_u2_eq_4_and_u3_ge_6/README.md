@@ -1,8 +1,12 @@
 # Complete Resolution of Conjecture `conj:U` ($U(2) = 4$) via Seven-Stratum Torus-Stabilized Stratification and Characteristic-Zero Nullstellensatz Certificates, plus the Strict 3D Lower Bound $6 \le N_{\mathrm{gen}}(3) \le U(3) \le 9$ (`arXiv:2612.38449v1`)
 
+> **External Priority Concession & Scope Split Note (`PARTIAL_OVERLAP`)**:
+> - **Theorem 1** ($U(2) = 4$, Section 5 `Question 6` / `Conjecture 6`, `conj:U`) was resolved earlier by **Pranav Bijwe**, `https://github.com/pranavbijwe/kaygorodov-u2-equals-4-proof` (commit `78217f9fb170`, `2026-12-24T12:54:03Z`, `-26,916 s` before commit `73986916`; publicly posted at `MBMath#2`, `2026-12-24T13:05:26Z`, `-26,233 s`). Full priority for $U(2) = 4$ belongs to Pranav Bijwe; our 34-witness explicit integer Nullstellensatz certificate ledger (`1,386` identities in $\mathbb{Z}[a, b, c, d]$) is retained as an independent self-contained verification.
+> - **Theorem 2** ($6 \le N_{\mathrm{gen}}(3) \le N(3) \le U(3) \le 9$, strictly improving Section 4 `Proposition 33`'s bound $N_{\mathrm{gen}}(3) \ge 5$ toward `Question 1` / `Conjecture 1`) is net-new and unpreempted.
+
 ## Target Problem & Exact Scope
 
-**Ivan Kaygorodov, Abror Khudoyberdiyev, and Ramziddin Yusupov (`arXiv:2612.38449v1`, Dec 2026)** (*Algebras with a multiplicative basis*, §5 `Question q:U` / `Conjecture conj:U` and §4 Proposition 33):
+**Ivan Kaygorodov, Abror Khudoyberdiyev, and Ramziddin Yusupov (`arXiv:2612.38449v1`, 23 Dec 2026)** (*Algebras with a multiplicative basis: $2$-dimensional algebras, embeddings, and open questions*, Section 5 `Question 6` (`q:U`) & `Conjecture 6` (`conj:U`), p. 34, and Section 4 `Proposition 33` & `Question 1` / `Conjecture 1`, p. 28):
 
 For a finite-dimensional (not necessarily associative or commutative) $\mathbb{C}$-algebra $A$, define $U(n)$ as the minimal cardinality $|S|$ of a single fixed finite magma $(S, \cdot)$ such that **every** $n$-dimensional $\mathbb{C}$-algebra embeds as a subalgebra into some scalar-twisted magma algebra $B_\Lambda = \mathrm{span}_{\mathbb{C}}\{f_s : s \in S\}$ with multiplication $f_s f_t = \lambda_{s, t} f_{s \cdot t}$, where the scalars $\lambda_{s, t} \in \mathbb{C}$ (allowing $\lambda_{s, t} = 0$) may vary freely with the algebra $A$. Similarly, let $N_{\mathrm{gen}}(n)$ denote the minimal dimension $m$ such that a generic $n$-dimensional $\mathbb{C}$-algebra embeds into *some* $m$-dimensional algebra with a multiplicative basis (allowing the magma to vary with $A$).
 
@@ -46,3 +50,9 @@ Verified on native Windows Python 3.9 (`PYTHONUTF8=0`, `-B -S` and `-B -S -O` by
 - Exact integer elimination of all $7$ strata across all $3,330$ orbits (`low = 2,205`, `singular = 300`, `dense = 825`, and `boundary II max = 5` attained on `859` orbits).
 - Exact coefficient-by-coefficient verification in $\mathbb{Z}[a, b, c, d]$ of all $5,775$ stratum covers ($1,386$ unique positive-$N$ Nullstellensatz identities) eliminating every one of the $825$ dominant orbits across all $7$ strata simultaneously.
 - Exhaustive integer verification of the $s \le 5$ weighted-basis closure dimension cap $\le 26 < 27$ establishing $U(3) \ge 6$.
+
+## References
+
+1. Ivan Kaygorodov, Abror Khudoyberdiyev, and Ramziddin Yusupov, *Algebras with a multiplicative basis: $2$-dimensional algebras, embeddings, and open questions*, `arXiv:2612.38449v1` [math.RA], December 23, 2026, 41 pp., DOI: `10.48550/arXiv.2612.38449` (`Proposition 33` & `Conjecture 1`, p. 28; `Question 6` & `Conjecture 6`, p. 34).
+2. Pranav Bijwe, *kaygorodov-u2-equals-4-proof: Complete proof and Lean 4 formalization of U(2) = 4 (Conjecture 6, arXiv:2612.38449v1)*, GitHub repository `https://github.com/pranavbijwe/kaygorodov-u2-equals-4-proof` (commit `78217f9fb170628d5e05c61d3516a6ad04330859`, `2026-12-24T12:54:03Z`) and `https://github.com/khudoyberdiyevabror/MBMath/issues/2` (`2026-12-24T13:05:26Z`).
+3. Elisabete Barreiro, Ivan Kaygorodov, and Jose M. Sanchez, *$k$-Modules Over Linear Spaces by $n$-Linear Maps Admitting a Multiplicative Basis*, Algebras and Representation Theory **22** (2019), no. 3, 615-626, DOI: `10.1007/s10468-018-9790-8`.
