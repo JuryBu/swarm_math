@@ -2,14 +2,14 @@
 
 ## Target Problem & Exact Scope
 
-**Hwang, Jang, Oh, and Oh (`arXiv:2612.40405v1`, p. 3, Conjecture 2(2); §3 & Theorem 5.10 p. 37)**:
+**Byung-Hak Hwang, Jihyeug Jang, Jaeseong Oh, and Se-jin Oh (*Graded dimensions of Specht modules: formulas and coefficient properties*, `arXiv:2612.40405v1`, p. 3, Conjecture 2(2); §3.3 & Theorem 5.10)**:
 For quantum characteristic $e \ge 3$, Conjecture 2(2) predicts that the graded dimension $\operatorname{grdim}_q S_e^{\Lambda_0}(\lambda)$ is log-concave whenever $\lambda$ is a hook partition $(m + 1, 1^n)$ or a two-row partition satisfying $m - n \equiv -1 \pmod e$. Writing $M = m + n$, $t = \min(m, n)$, and $L = \lfloor M/e \rfloor$, §7 of the preprint establishes unimodality for $e \ge 3$ (which does not imply log-concavity) and §6.4 exhibits non-real-rooted graded dimensions.
 
 *(Exact scope & boundary: We resolve the hook-shape branch **unconditionally across unbounded quantum characteristic $e \ge 3$ and unbounded short arm $t$** in three explicit regimes: (1) for every $e \ge 4$, a uniform cubic threshold $2L \ge t(t-1)(t+1)$ independent of $e$; (2) for $e = 3$ and all $t \ge 2$, the explicit threshold $L \ge 8 \cdot 3^t H_t$ with $H_t = \binom{t}{2}3^{t-1} + 2t \cdot 5^{t-1}$; and (3) all $e \ge 3$ and $t \le 2$ with zero lower bound on $L$. We reuse the exact hook enumeration from §3 and §5 of `2612.40405v1` without claiming it as new. Balanced hooks below these thresholds, arbitrary $e = 2$ partitions, and two-row partitions remain open.)*
 
 ## Complete Proof
 
-By the standardized hook branching recursion (`2612.40405v1`, eqs. (2.5), (3.8)-(3.10), Theorem 5.10), each insertion step $s \in \{1, \dots, M\}$ into the leg contributes weight $w_s \in \{-1, 0, +1\}$ according to $s \equiv -1, \text{other}, 0 \pmod e$, respectively, while arm steps carry weight $0$. Shifting $w_s$ by $+1$ to scores $\{0, 1, 2\}$ and replacing $n$-subsets by their complements when $n > m$ only shifts or reverses the coefficient sequence without altering log-concavity. The three label class sizes are
+By the standardized hook branching recursion (`2612.40405v1`, eqs. (2.4)–(2.8), Proposition 3.8, eqs. (3.10)–(3.13), Lemma 3.10, and Theorem 5.10), each insertion step $s \in \{1, \dots, M\}$ into the leg contributes weight $w_s \in \{-1, 0, +1\}$ according to $s \equiv -1, \text{other}, 0 \pmod e$, respectively, while arm steps carry weight $0$. Shifting $w_s$ by $+1$ to scores $\{0, 1, 2\}$ and replacing $n$-subsets by their complements when $n > m$ only shifts or reverses the coefficient sequence without altering log-concavity. The three label class sizes are
 $$B = \left\lfloor \frac{M+1}{e} \right\rfloor, \qquad C = L = \left\lfloor \frac{M}{e} \right\rfloor, \qquad A = M - B - C.$$
 Let $V_j$ be the number of ordered sequences of $t$ distinct labels with total score $j \in \{0, \dots, 2t\}$; then $V_j / t!$ is (up to shift and reversal) the coefficient sequence of $\operatorname{grdim}_q S_e^{\Lambda_0}(m+1, 1^n)$. Thus it suffices to prove $V_j^2 \ge V_{j-1} V_{j+1}$ with full contiguous positive support.
 
@@ -34,4 +34,12 @@ Let $V_j$ be the number of ordered sequences of $t$ distinct labels with total s
 
 ## Independent Zero-Float Verification
 
-`verify_hwang_jang_oh_oh_hook_log_concavity.py` verifies with exact integer arithmetic (zero floats): exact equivalence between direct SYT residue branching (`2612.40405v1` eq. (2.5)) and the $(B, A, C)$ subset model across $e \in \{3, 4, 5, 6\}$ and $m + n \le 12$, every intermediate Newton and union-bound inequality at and above the uniform cubic threshold $2L \ge t(t-1)(t+1)$ for $e \in \{4, 5, 6, 8\}, t \in \{2, \dots, 6\}$, the non-real-rooted log-concave witness $(e=4, M=4, t=2) \mapsto (2, 2, 2)$ and negative control $(B=5, A=1, C=5)$, strict integer Turan gaps $\ge 1$ of $(1+x+x^2)^t$ for $t = 2, \dots, 10$, exact $e = 3$ perturbation inequalities $|V_j - L^t p_j| \le L^{t-1} H_t$ at critical $L$ for $t \in \{2, 3\}$, exhaustive $t \le 2$ checks across $e \in [3, 15], M \in [2t, 55]$, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+`verify_hwang_jang_oh_oh_hook_log_concavity.py` verifies with exact integer arithmetic (zero floats): exact equivalence between direct SYT residue branching (`2612.40405v1` eqs. (2.4)–(2.6)) and the $(B, A, C)$ subset model across $e \in \{3, 4, 5, 6\}$ and $m + n \le 12$, every intermediate Newton and union-bound inequality at and above the uniform cubic threshold $2L \ge t(t-1)(t+1)$ for $e \in \{4, 5, 6, 8\}, t \in \{2, \dots, 6\}$, the non-real-rooted log-concave witness $(e=4, M=4, t=2) \mapsto (2, 2, 2)$ and negative control $(B=5, A=1, C=5)$, strict integer Turan gaps $\ge 1$ of $(1+x+x^2)^t$ for $t = 2, \dots, 10$, exact $e = 3$ perturbation inequalities $|V_j - L^t p_j| \le L^{t-1} H_t$ at critical $L$ for $t \in \{2, 3\}$, exhaustive $t \le 2$ checks across $e \in [3, 15], M \in [2t, 55]$, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## References
+
+1. Byung-Hak Hwang, Jihyeug Jang, Jaeseong Oh, and Se-jin Oh, *Graded dimensions of Specht modules: formulas and coefficient properties*, arXiv:2612.40405v1 (2026), DOI: `10.48550/arXiv.2612.40405`.
+2. Jonathan Brundan and Alexander Kleshchev, *Graded decomposition numbers for cyclotomic Hecke algebras*, *Advances in Mathematics* **222**(6) (2009), 1883–1942, DOI: `10.1016/j.aim.2009.06.018`.
+3. Jonathan Brundan, Alexander Kleshchev, and Weiqiang Wang, *Graded Specht modules*, *Journal für die reine und angewandte Mathematik* **2011**(655) (2011), 61–87, DOI: `10.1515/crelle.2011.033`.
+4. Jun Hu and Andrew Mathas, *Graded cellular bases for the cyclotomic Khovanov–Lauda–Rouquier algebras of type A*, *Advances in Mathematics* **225**(2) (2010), 598–642, DOI: `10.1016/j.aim.2010.03.002`.
+5. Richard P. Stanley, *Log-concave and unimodal sequences in algebra, combinatorics, and geometry*, *Annals of the New York Academy of Sciences* **576**(1) (1989), 500–535, DOI: `10.1111/j.1749-6632.1989.tb16434.x`.

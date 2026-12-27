@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Tom Johnston (`arXiv:2612.40891v1`, p. 2, Problem 5 & Theorem 3)**:
+**Tom Johnston (*Exact hyperplane covers using $O(2^n/n^2)$ hyperplanes*, `arXiv:2612.40891v1`, p. 2, Problem 5 & Theorem 3)**:
 Let $ec(n)$ be the maximum over all subsets $T \subseteq \{0, 1\}^n$ of the minimum number of real affine hyperplanes whose union intersected with $\{0, 1\}^n$ equals $T$ exactly. Problem 5 asks whether there exists a constant $c > 0$ such that $ec(n) = (c + o(1)) 2^n / n^2$ (and whether $c = 1$). Johnston Theorem 3 establishes the upper bound $ec(n) \le 2000 \cdot 2^n / n^2$ for $n \ge 3000$ (with underlying asymptotic integral constant $1722$).
 
 *(Exact scope & boundary: We strengthen the asymptotic upper constant by more than 7x, proving unconditionally
@@ -33,3 +33,11 @@ Write $N = 2^n$. Call a nonempty intersection of $\{0, 1\}^n$ with a real affine
 ## Independent Zero-Float Verification
 
 `verify_johnston_prob5_cube_covering_243.py` certifies with exact integer/rational arithmetic (zero floats): exact integer inequalities $20^{160} < 2^{100} 3^{24} 17^{136}$ and $40^8 < 2^{15} 11^8$, exact Sauer-Shelah truncated binomial sums for $d = 1, \dots, 120$, strict rational bracketing of $200 + \frac{320}{3\ln 2} 2^{-15/8} \in (2419538/10000, 2419539/10000) < 728/3 < 243$, exhaustive 2048-point private-coordinate and 512-point Cartesian product hyperplane exactness checks, exhaustive 512-sample replacement DRC verification on asymmetric bipartite graphs, counting lower-bound checks for $n = 1, \dots, 16$, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## References
+
+1. Tom Johnston, *Exact hyperplane covers using $O(2^n/n^2)$ hyperplanes*, arXiv:2612.40891v1 (2026), DOI: `10.48550/arXiv.2612.40891`.
+2. Noga Alon and Zoltán Füredi, *Covering the cube by affine hyperplanes*, *European Journal of Combinatorics* **14**(2) (1993), 79–83, DOI: `10.1006/eujc.1993.1011`.
+3. James Aaronson, Carla Groenland, Andrzej Grzesik, Tom Johnston, and Bartłomiej Kielak, *Exact hyperplane covers for subsets of the hypercube*, *Discrete Mathematics* **344**(9) (2021), 112490, DOI: `10.1016/j.disc.2021.112490`.
+4. Norbert Sauer, *On the density of families of sets*, *Journal of Combinatorial Theory, Series A* **13**(1) (1972), 145–147, DOI: `10.1016/0097-3165(72)90019-2`.
+5. Saharon Shelah, *A combinatorial problem; stability and order for models and theories in infinitary languages*, *Pacific Journal of Mathematics* **41**(1) (1972), 247–261, DOI: `10.2140/pjm.1972.41.247`.

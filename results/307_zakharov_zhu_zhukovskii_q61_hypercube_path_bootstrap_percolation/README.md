@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Pavel Zakharov, Fengxing Zhu, and Maksim Zhukovskii (*Graph Bootstrap Percolation on the Hypercube*, `arXiv:2612.40963v1`, p. 13, §6 Question 6.1)**:
+**Pavel Zakharov, Fengxing Zhu, and Maksim Zhukovskii (*Graph bootstrap percolation on the hypercube*, `arXiv:2612.40963v1`, p. 13, §6 Question 6.1)**:
 In $F$-bootstrap percolation on the $n$-dimensional hypercube $Q_n$, each edge is initially infected independently with probability $p$, and at each step any edge completing a copy of $F$ is added. While the paper resolves $\delta(F) \ge 2$, Question 6.1 asks for the asymptotic behavior of the critical probability $p_c(Q_n, F)$ as $n \to \infty$ for fixed hypercube subgraphs $F$ with $\delta(F) = 1$.
 
 *(Exact scope & boundary: We completely determine both the exact asymptotic threshold and the full critical-window limiting probability for the entire unbounded connected subfamily with $\Delta(F) \le 2, \delta(F) = 1$—namely **every fixed-length simple path $P_{m+1}$** ($m \ge 1$ edges). For every fixed $m \ge 3$, setting $q = m - 1$ and $N_{n, m} = (m - 2) 2^{n-1} (n)_m$, whenever $N_{n, m} p^q \to \lambda \in (0, \infty)$ we prove
@@ -27,3 +27,11 @@ Fix $m \ge 3$ and let $n \ge 2m - 1$.
 ## Independent Zero-Float Verification
 
 `verify_zzz_q61_hypercube_path_percolation.py` enumerates all simple paths from scratch without assuming counts on $(n, m) \in \{(3,3), (4,3), (4,4), (5,3), (5,4)\}$, verifies exact primary seed counts $24, 192, 384, 960, 3840$, unique bridge reconstruction, zero overlap with non-primary seeds, and full-cube closure, checks exhaustive $2^{12} = 4096$ initial states on $Q_3$ ($m = 3$: $4077/4096$ percolate), explicitly replays the deterministic constructive B1 algorithm edge-by-edge on $Q_5 (m=3)$ and $Q_7 (m=4)$ verifying 100% infection with zero repeated vertices, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## References
+
+1. Pavel Zakharov, Fengxing Zhu, and Maksim Zhukovskii, *Graph bootstrap percolation on the hypercube*, arXiv:2612.40963v1 (2026), DOI: `10.48550/arXiv.2612.40963`.
+2. Béla Bollobás, *Weakly $k$-saturated graphs*, in *Beiträge zur Graphentheorie (Kolloquium, Manebach, 1967)*, B. G. Teubner, Leipzig, 1968, pp. 25–31.
+3. József Balogh and Béla Bollobás, *Bootstrap percolation on the hypercube*, *Probability Theory and Related Fields* **134**(4) (2006), 624–648, DOI: `10.1007/s00440-005-0451-6`.
+4. József Balogh, Béla Bollobás, and Robert Morris, *Bootstrap percolation in high dimensions*, *Combinatorics, Probability and Computing* **19**(5–6) (2010), 643–692, DOI: `10.1017/S0963548310000271`.
+5. József Balogh, Béla Bollobás, and Robert Morris, *Graph bootstrap percolation*, *Random Structures & Algorithms* **41**(4) (2012), 413–440, DOI: `10.1002/rsa.20458`.

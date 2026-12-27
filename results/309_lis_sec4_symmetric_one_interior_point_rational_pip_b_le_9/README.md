@@ -2,8 +2,8 @@
 
 ## Target Problem & Exact Scope
 
-**Aleksandr Lis (`arXiv:2612.40751v1`, pp. 10-11, §4 & Theorem 4.10)**:
-A 2-dimensional convex rational polygon $P \subset \mathbb{R}^2$ is a *pseudo-integral polygon* (PIP) if its Ehrhart lattice-point count $L_P(k) = \#(k P \cap \mathbb{Z}^2)$ is a polynomial in $k \in \mathbb{Z}_{\ge 0}$. While Lis Theorem 4.10 proves $b := \#(\partial P \cap \mathbb{Z}^2) \le 11$ whenever $P$ has a unique interior lattice point ($i(P) = 1$), §4 asks whether $b \le 9$ holds universally (previously known for lattice polygons, triangles via McAllister-Williford `2501.00667`, and denominators $\le 17$ via Bohnert `2405.13404`).
+**Aleksandr Lis (*Unbounded number of boundary points in pseudo-integral polygons*, `arXiv:2612.40751v1`, pp. 10-11, §4 & Theorem 4.10)**:
+A 2-dimensional convex rational polygon $P \subset \mathbb{R}^2$ is a *pseudo-integral polygon* (PIP) if its Ehrhart lattice-point count $L_P(k) = \#(k P \cap \mathbb{Z}^2)$ is a polynomial in $k \in \mathbb{Z}_{\ge 0}$. While Lis Theorem 4.10 proves $b := \#(\partial P \cap \mathbb{Z}^2) \le 11$ whenever $P$ has a unique interior lattice point ($i(P) = 1$), §4 asks whether $b \le 9$ holds universally (previously known for lattice polygons, triangles via McAllister-Williford `arXiv:2501.00667v2`, and denominators $\le 17$ via Bohnert `arXiv:2405.13404v2`).
 
 *(Exact scope & boundary: We prove **unconditionally, with zero restriction on vertex count or denominator**, that every one-interior-point rational PIP $P$ admitting **any non-identity affine lattice automorphism** $\varphi(u) = A u + t$ ($A \in \mathrm{GL}_2(\mathbb{Z}), t \in \mathbb{Z}^2$) satisfies **$b \le 9$**, sharply attained by $\operatorname{conv}\{(-1,-1),(2,-1),(-1,2)\}$ and Bohnert's denominator-2 critical half-integral triangle $\operatorname{conv}\{(-3,1),(3,1),(0,-1/2)\}$ ($h = 1/2$). We also construct an infinite family of symmetric rational trapezoids $Q_{m, w}$ ($m \ge 10$) satisfying the first-layer Pick identity $2\operatorname{Area}(Q) = b = m$ and $i = 1$, yet failing pseudo-integrality at the second dilation $L(2) = 3m \ne 3m + 1$, proving full PIP reciprocity cannot be replaced by first-layer Pick. Asymmetric rational PIPs with $b \in \{10, 11\}$ remain open.)*
 
@@ -29,3 +29,13 @@ Translate the unique interior lattice point to the origin $0$. By Ehrhart-Macdon
 ## Independent Zero-Float Verification
 
 `verify_lis_sec4_symmetric_pip_b9.py` verifies with exact integer/rational arithmetic (zero floats): the large-edge inequalities $4(\lceil b/3 \rceil - 1) \ge b$ and $2h \le 4/(b-5) < 1$ across $b \in [10, 500]$, exhaustive exclusion of all finite-order unimodular rotations, $-I$, shears, and half-lattice-centered reflections, the parity contradiction for all reflection parameters $c \in [-8, 8]$ (both even and odd), sharp $b = 9$ attainment on both the lattice triangle ($L(k) = \binom{3k+2}{2}$) and Bohnert's critical denominator-2 triangle ($h = 1/2$, $2P$ hitting row $y = -1$ with $L(2) = 28 = 1 + 3 \cdot 9$), exact lattice-point scans on 45 symmetric rational trapezoids $Q_{m,w}$ ($m \in \{10, 11, 12, 13, 17, 20, 25, 31, 40\}$) confirming $i = 1, b = m, 2\operatorname{Area} = m, L(2) = 3m$, and kills 6 source-level semantic mutations in `-B -S` and `-B -S -O` modes.
+
+## References
+
+1. Aleksandr Lis, *Unbounded number of boundary points in pseudo-integral polygons*, arXiv:2612.40751v1 (2026), DOI: `10.48550/arXiv.2612.40751`.
+2. Tyrrell B. McAllister and Jason S. Williford, *Boundaries of pseudointegral polygons*, arXiv:2501.00667v2 (2025), DOI: `10.48550/arXiv.2501.00667`.
+3. Martin Bohnert, *Quasi-period collapse in half-integral polygons*, arXiv:2405.13404v2 (2024; v2 2025), DOI: `10.48550/arXiv.2405.13404`.
+4. Paul R. Scott, *On convex lattice polygons*, *Bulletin of the Australian Mathematical Society* **15**(3) (1976), 395–399, DOI: `10.1017/S0004972700022826`.
+5. Tyrrell B. McAllister and Kevin M. Woods, *The minimum period of the Ehrhart quasi-polynomial of a rational polytope*, *Journal of Combinatorial Theory, Series A* **109**(2) (2005), 345–352, DOI: `10.1016/j.jcta.2004.08.006`.
+6. Ian G. Macdonald, *Polynomials associated with finite cell-complexes*, *Journal of the London Mathematical Society* (2) **4**(1) (1971), 181–192, DOI: `10.1112/jlms/s2-4.1.181`.
+7. Eugène Ehrhart, *Sur les polyèdres rationnels homothétiques à $n$ dimensions*, *Comptes Rendus Hebdomadaires des Séances de l'Académie des Sciences, Paris* **254** (1962), 616–618.
