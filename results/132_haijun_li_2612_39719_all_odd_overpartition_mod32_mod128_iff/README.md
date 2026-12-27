@@ -2,9 +2,9 @@
 
 ## Target Problem & Exact Scope
 
-**Haijun Li (`arXiv:2612.39719v1`, Dec 2026)** (*proof_of_conjecture_6_1.tex*, lines 179–247, 302–504) studies coefficients $M_k(n) = [q^n] F(q)^k$ of the generating function
+**Haijun Li (`arXiv:2612.39719v1`, Dec 2026)** (*Proof of a conjecture on missing integers in overpartition $k$-tuples*, Conjecture 1.1, p. 2; Lemmas 2.1-2.2, pp. 3-4; Sections 3-4, pp. 4-8) proves Conjecture 6.1 of **Gitartha Kalita and Manjil P. Saikia (`arXiv:2612.30858v1`, Dec 2026)** (*On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, extending **Bipul Kumar Sarmah and Gitartha Kalita, `arXiv:2612.14686v1`**) for the generating function coefficients $M_k(n) = [q^n] F(q)^k$ of
 $$F(q) = \prod_{j \ge 1} \frac{1 + 3 q^j}{1 + q^j} = (1 + 2 A(q)) \prod_{j \ge 1} (1 + 4 x_j), \qquad A(q) = \sum_{j \ge 1} (-1)^j q^{j^2}, \quad x_j = \frac{q^j}{1 - q^j},$$
-proving modulo-$32$ and modulo-$128$ vanishing of $\delta F^k(N) := [q^{4N}] F^k - [q^N] F^k$ on restricted residue classes of non-square odd integers $N$.
+establishing modulo-$32$ ($k = 1 + 4m$) and modulo-$128$ ($k = 4 + 8m$) vanishing of $\delta F^k(N) := [q^{4N}] F^k - [q^N] F^k$ on restricted arithmetic progressions of non-square odd integers $N$.
 
 We remove the non-square and residue-class restrictions completely and prove two **unconditional exact closed forms and if-and-only-if criteria valid for every positive odd integer $N$ (including all odd squares)**:
 
@@ -32,3 +32,12 @@ Run in standard-library Python 3.9+ (computes coefficients directly from the raw
 python -B -S verify_haijun_li_2612_39719_all_odd_congruences.py
 python -B -S -O verify_haijun_li_2612_39719_all_odd_congruences.py
 ```
+
+## References
+
+1. Haijun Li, *Proof of a conjecture on missing integers in overpartition $k$-tuples*, arXiv:2612.39719v1 [math.NT], 23 Dec 2026, https://arxiv.org/abs/2612.39719v1 (DOI: https://doi.org/10.48550/arXiv.2612.39719).
+2. Gitartha Kalita and Manjil P. Saikia, *On the Parity Bias of Missing Integers in Overpartition $k$-Tuples*, arXiv:2612.30858v1 [math.NT], 18 Dec 2026, https://arxiv.org/abs/2612.30858v1 (DOI: https://doi.org/10.48550/arXiv.2612.30858).
+3. Bipul Kumar Sarmah and Gitartha Kalita, *Higher 2-adic Congruences for the parity bias of missing Integers in Overpartitions*, arXiv:2612.14686v1 [math.NT], 9 Dec 2026, https://arxiv.org/abs/2612.14686v1 (DOI: https://doi.org/10.48550/arXiv.2612.14686).
+4. Sylvie Corteel and Jeremy Lovejoy, *Overpartitions*, Transactions of the American Mathematical Society 356(4) (2004), 1623-1635, https://doi.org/10.1090/S0002-9947-03-03328-2.
+5. Subhash Chand Bhoria, Pramod Eyyunni, and Subhrangsu Santra, *On the number of missing integers in partitions*, International Journal of Number Theory (2026), 1-19, https://doi.org/10.1142/S1793042126501496.
+6. Michael D. Hirschhorn, *The Power of $q$: A Personal Journey*, Developments in Mathematics, vol. 49, Springer (2017), https://doi.org/10.1007/978-3-319-57762-3.

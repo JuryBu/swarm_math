@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-**Daisey (`arXiv:2612.37171v1`, Dec 2026)** introduces finite-type Laurent Phenomenon (LP) algebras over coefficient rings with variable freezing to $\mathbb{Q}[W, W^{-1}]$ (`sections/02-preliminaries.tex`, `04-boundary.tex`, `b-catalogue.tex`) and poses open directions in `sections/10-further-directions.tex` regarding higher-rank finite-type cluster graphs, realizable frozen rank-$3$ boundary types (`U001`, `U002`, `U003`), and parameter dependence.
+**Oliver Daisey (`arXiv:2612.37171v1`, Dec 2026)** (*Exchange polytopes of rank three Laurent phenomenon algebras*, Section 2, pp. 3-8; Section 4, pp. 11-16; Section 10, p. 31; Appendix B, pp. 32-33) classifies exchange graphs of rank-$3$ finite-type Laurent phenomenon (LP) algebras over coefficient rings with variable freezing to $\mathbb{Q}[W, W^{-1}]$ and poses open directions in Section 10 (p. 31) regarding higher-rank finite-type LP cluster graphs, realizable frozen rank-$3$ boundary types (`U001`, `U002`, `U003`), and parameter dependence of cluster counts in rank $4$ (where $\chi(S^3) = 0$).
 
 Here we perform **exact multivariate Laurent-polynomial closure** (zero floating-point arithmetic, full $\mathbb{Q}[x_1^{\pm 1}, x_2^{\pm 1}, x_3^{\pm 1}, x_4^{\pm 1}]$ variable keys, recursive primitive pseudo-remainder multivariate GCD, full LP1/LP2 irreducibility certification across all `724` directed mutations) on five concrete rank-$4$ seeds and establish:
 1. **Complete Combinatorial Closure & Exact `f`-Vectors of Five Rank-$4$ LP Seeds**:
@@ -23,9 +23,21 @@ We explicitly do **not** extrapolate these five seeds into an arbitrary-paramete
 
 ## Independent Verification
 
+Note on verification coverage: `verify_daisey_2612_37171_rank4_lp_clusters.py` asserts exact $f$-vectors on all five seeds, ridge-cycle distributions on the first three seeds, the $C_3 \square C_5$ isomorphism, frozen face type multisets, and the $19$-variable / $65$-cluster isomorphism between `(2, 3, 5, 7)` and `(1, 2, 3, 4)`.
+
 Run in standard-library Python 3.9+ (pure 7-bit ASCII, zero floating-point arithmetic, zero `assert`, dual-mode `-B -S` and `-B -S -O` byte-identical LF stdout, `29/29` isolated physical subprocess mutations killed in both modes):
 
 ```bash
 python -B -S verify_daisey_2612_37171_rank4_lp_clusters.py
 python -B -S -O verify_daisey_2612_37171_rank4_lp_clusters.py
 ```
+
+## References
+
+1. Oliver Daisey, *Exchange polytopes of rank three Laurent phenomenon algebras*, arXiv:2612.37171v1 [math.CO], 22 Dec 2026, https://arxiv.org/abs/2612.37171v1 (DOI: https://doi.org/10.48550/arXiv.2612.37171); companion rank-3 classification code: https://github.com/oliverdaisey/RankThreeLPAClassification.
+2. Oliver Daisey, *Rank two Laurent phenomenon algebras and cluster algebras*, arXiv:2610.17441 [math.CO], Oct 2026, https://arxiv.org/abs/2610.17441.
+3. Thomas Lam and Pavlo Pylyavskyy, *Laurent phenomenon algebras*, Cambridge Journal of Mathematics 4(1) (2016), 121-162, https://doi.org/10.4310/CJM.2016.v4.n1.a2.
+4. Thomas Lam and Pavlo Pylyavskyy, *Linear Laurent phenomenon algebras*, International Mathematics Research Notices 2016(10) (2016), 3163-3203, https://doi.org/10.1093/imrn/rnv237.
+5. Qiuning Du and Fang Li, *Some elementary properties of Laurent phenomenon algebras*, Electronic Research Archive 30(8) (2022), 3019-3041, https://doi.org/10.3934/era.2022153.
+6. Sergey Fomin and Andrei Zelevinsky, *Cluster algebras I: Foundations*, Journal of the American Mathematical Society 15(2) (2002 [published online 2001]), 497-529, https://doi.org/10.1090/S0894-0347-01-00385-X.
+7. Sergey Fomin and Andrei Zelevinsky, *Cluster algebras II: Finite type classification*, Inventiones Mathematicae 154(1) (2003), 63-121, https://doi.org/10.1007/s00222-003-0302-y.
