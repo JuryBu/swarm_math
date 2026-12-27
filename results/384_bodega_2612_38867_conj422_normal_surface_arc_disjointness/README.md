@@ -130,6 +130,6 @@ python -B -S -O verify_bodega_conj422_arc_disjointness.py --mutate
 5. J. Fernández de Bobadilla, *Nash problem for surface singularities is a topological problem*, [arXiv:1011.6335](https://arxiv.org/abs/1011.6335), Adv. Math. **230** (2012), 131–176, Theorem A, Corollary B, Lemma 5, and Theorem 29 (preprint numbering).
 6. M. Lejeune-Jalabert, *Arcs analytiques et résolution minimale des singularités des surfaces quasi homogènes*, in Séminaire sur les Singularités des Surfaces, Lecture Notes in Mathematics **777** (1980), 303–336.
 7. J. de la Bodega, *The embedded Nash problem in singular spaces: the case of surfaces*, [arXiv:2408.01533v2](https://arxiv.org/abs/2408.01533v2), Definition 2.11, Propositions 2.13–2.14, and Conjecture 3.13.
-8. Nguyen Hong Duc, *Curve selection lemma in spaces of arcs and the Nash problem*, [arXiv:2301.00128v1](https://arxiv.org/abs/2301.00128v1) (31 December 2022), Lemma 3.9 and Theorem 3.11 (discussed in Section 1; not used in the proof).
+8. Nguyen Hong Duc, *Curve selection lemma in arc spaces*, [arXiv:2301.00128v1](https://arxiv.org/abs/2301.00128v1) (31 December 2022), Lemma 3.9 and Theorem 3.11 (discussed in Section 1; not used in the proof).
 
 This proof does not use the withdrawn preprint [arXiv:1201.6310](https://arxiv.org/abs/1201.6310), does not rely on finite computation for the general theorem, and makes no claim of worldwide priority.

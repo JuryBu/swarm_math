@@ -2,7 +2,7 @@
 
 ## Overview
 
-In *Joint Interbank and Fire-Sale Contagion: Exact Liquidity Decoupling and the Cost of Sequential Triage* (`hexagon:2612.08550v1`, §§2, 4–7), J. Kurz studies the minimum cost $B_{\rm sim}$ of simultaneously committing liquidity so that full payment at par is the unique clearing fixed point versus $B_{\rm seq} = \min_\pi B_\pi$, the optimal-order cost of securing banks one at a time while retaining previous commitments, proving $R_2 = 3/2$ (Proposition 1) and observing a three-bank instance of ratio $839/499 \approx 1.68136$ (§7.3).
+In *Joint Interbank and Fire-Sale Contagion: Exact Liquidity Decoupling and the Cost of Sequential Triage* (`hexagon:2612.08550v1`, §§2, 4–7), J. Kurz studies the minimum cost $B_{\rm sim}$ of simultaneously committing liquidity so that full payment at par is the unique clearing fixed point versus $B_{\rm seq} = \min_\pi B_\pi$, the optimal-order cost of securing banks one at a time while retaining previous commitments, proving $R_2 = 3/2$ (Proposition 1) and observing a three-bank instance of ratio $839/499 \approx 1.68136$ (§§6–7; also archived by J. Kurz at Zenodo DOI [10.5281/zenodo.25662295](https://doi.org/10.5281/zenodo.25662295)).
 
 Defining $R_n = \sup B_{\rm seq}/B_{\rm sim}$ over all $n$-bank networks with $B_{\rm sim} > 0$, this directory establishes:
 
