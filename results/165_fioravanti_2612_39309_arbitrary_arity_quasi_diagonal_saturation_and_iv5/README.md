@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-In **Stefano Fioravanti** (`arXiv:2612.39309v1`, `paper_Freese_Tech.tex` lines 180-207, 349-373, 1269-1272, 1318-1326, 1357-1387), Freese's $r$-ary congruence construction $D = A^r(\alpha)$ is studied for algebras containing the six-element sublattice $E_1$, where Section IV.5 imposes an additional hypothesis forcing a diagonal congruence join above the projection kernel $\eta_0$ and asks whether this condition is ever realized.
+In **Stefano Fioravanti, Claudia Fracchia, and Ludovica Lisi**, *On Some Applications of Freese's Technique* (`arXiv:2612.39309v1`, submitted `2026-11-20T20:00:59Z`, Section II on pp. 1--2 and Section IV, Theorem IV.5 & Figure 12 on pp. 4--5), Freese's $r$-ary congruence construction $D = A^r(\alpha)$ is studied for algebras containing the six-element sublattice $E_1$, where Theorem IV.5 imposes an additional hypothesis forcing a diagonal congruence join above the projection kernel $\eta_0$ and Section IV asks whether this condition can be expressed directly on congruences of $A$.
 
 We establish the complete arity-free saturation theorem and minimal witness classification:
 
@@ -21,3 +21,16 @@ Run in standard-library Python 3.9+ (exhaustive partition meet/join closure over
 python -B -S verify_fioravanti_2612_39309_freese.py
 python -B -S -O verify_fioravanti_2612_39309_freese.py
 ```
+
+## Priority & Attribution Note (`PARTIAL_OVERLAP` with Sibling `Dir 139`)
+
+- **Coauthor attribution fix**: `arXiv:2612.39309v1` [1] (zero AI disclosure) is joint work of **Stefano Fioravanti, Claudia Fracchia, and Ludovica Lisi** (restoring the two coauthors omitted in an earlier revision).
+- **Internal overlap & distinct scope vs. sibling `Dir 139` (`-5,550 s`)**: Earlier sibling [Dir 139](../139_fioravanti_2612_39309_diagonal_saturation_and_e1_duplicate_congruences/README.md) (`e001d9fc`, `2026-12-25T00:07:30Z`) already established binary ($r = 2$) diagonal saturation and the universal vacuity of the hypothesis $\eta_0 \le (\beta_0 \wedge \beta_1) \vee (\delta_0 \wedge \delta_1)$ in Theorem IV.5 (together with non-lattice-invariance of $\sigma \wedge \eta_0 = 0$ across 4-element and 360-element unary algebras). The distinct contributions of the present directory are the arbitrary-arity ($r \ge 2$) quasi-diagonal saturation for general strict bottoms $\mu < \alpha$, the sharp one-coordinate-omitted collapse $\eta_0 \le \Delta_{\mathrm{part}}$ (nontrivial at $r \ge 3$), the exact 15-element generated sublattice $\mathbf{Z}_5^*$ on the 4-element pure set, and the minimal 5-element witness with $\mu > 0_A$. Zero external third-party collisions prior to commit `2cb9f23e` (`2026-12-25T01:40:00Z`).
+
+## References
+
+1. Stefano Fioravanti, Claudia Fracchia, and Ludovica Lisi, *On Some Applications of Freese's Technique*, `arXiv:2612.39309v1` [math.RA] (20 Nov 2026).
+2. Paolo Agliano, Stefano Bartali, and Stefano Fioravanti, *On Freese's technique*, International Journal of Algebra and Computation **33** (2023), no. 08, 1599--1616, DOI: `10.1142/s0218196723500601`.
+3. R. Freese, *Alan Day's early work: congruence identities*, Algebra Universalis **34** (1995), no. 1, 4--23, DOI: `10.1007/bf01200487`.
+4. Ralph Freese and Paolo Lipparini, *Finitely based congruence varieties*, Algebra Universalis **85** (2024), no. 1, Article 11, DOI: `10.1007/s00012-023-00840-6`.
+5. Bjarni Jonsson and Ivan Rival, *Lattice varieties covering the smallest nonmodular variety*, Pacific Journal of Mathematics **82** (1979), no. 2, 463--478, DOI: `10.2140/pjm.1979.82.463`.

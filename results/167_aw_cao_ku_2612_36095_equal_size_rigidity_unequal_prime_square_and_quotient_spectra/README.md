@@ -2,7 +2,7 @@
 
 ## Target Problem & Exact Scope
 
-In **Wee Chong Aw, Xiwang Cao, and Cheng Yeaw Ku** (`arXiv:2612.36095v1`, submitted 22 Dec 2026, `cyclic_roots_v2.tex` lines 156-162, 485-545, 676-698, 834-1245, 1360-1383, 1837-1842), Section 6 asks to identify other partitions of $\mathbb{Z}_n$ admitting universal separators and to determine how analogous constraints behave for more general circulant graphs. Complementing Directory 150 (finite Farey capacity criterion and order-9 mixing exclusions), we establish four audited structural results:
+In **Wee Chong Aw, Xiwang Cao, and Cheng Yeaw Ku**, *Constrained Cyclic Roots of Prime-Power Length and Uniform Mixing* (`arXiv:2612.36095v1`, 22 Dec 2026; revised `v2`, 23 Dec 2026, Section 1 on p. 2, Section 2 on pp. 7--8, Section 3 on p. 9, Section 4 on pp. 10--15, Section 5.1 on pp. 16--17, and Section 6 on p. 22; p. 22 acknowledges OpenAI ChatGPT assistance), Section 6 asks to identify other partitions of $\mathbb{Z}_n$ admitting universal separators and to determine how analogous constraints behave for more general circulant graphs. Complementing [Dir 150](../150_aw_cao_ku_2612_36095_universal_separator_farey_capacity_and_order9_mixing/README.md) (finite Farey capacity criterion and order-9 mixing exclusions), we establish four audited structural results:
 
 1. **All-Order Complement Symmetry & All-Divisor Equidistribution Necessity**: Over every $n \ge 2$, a subset $S \subseteq \mathbb{Z}_n$ ($0 < |S| < n$) is a universal sampling set iff its complement $\mathbb{Z}_n \setminus S$ is universal (via Jacobi's complementary-minor identity for $F^{-1} = F^*/n$). For every divisor $d \mid n$, the block-column Fourier rank bound forces $|S \cap C_u^{(d)}| \in \{\lfloor |S|/d \rfloor, \lceil |S|/d \rceil\}$ for all $u \in \mathbb{Z}_d$ (necessary at all $n$, not sufficient at general composite $n$).
 2. **Exact Rigidity of All Equal-Size Nondegenerate Partitions ($\forall n \ge 2, m \ge 2$)**: An equal-size partition $\mathcal{R}$ of $\mathbb{Z}_n$ into blocks of size $m \ge 2$ admits universal separators **if and only if** $n = p^e$ is a prime power, $m = p$, and $\mathcal{R}$ is the unique $p$-element subgroup coset partition $\mathcal{R}_{\mathrm{coset}}$ (with $\mathcal{R} = \{\mathbb{Z}_p\}$ for $e = 1$). In particular, no composite order $n$ with $\omega(n) \ge 2$ admits any equal-size ($m \ge 2$) universal-separator partition.
@@ -19,3 +19,17 @@ Run in standard-library Python 3.9+ (exact cyclotomic Fourier minor enumeration 
 python -B -S verify_aw_cao_ku_2612_36095_partitions_spectra.py
 python -B -S -O verify_aw_cao_ku_2612_36095_partitions_spectra.py
 ```
+
+## Priority & Attribution Note (`PARTIAL_OVERLAP` on Item 1 Complement Symmetry)
+
+- **Source-paper overlap on complement symmetry**: Complement invariance of universal sampling sets ($S$ is universal iff its complement is universal) for prime-power orders is already observed and proved in Section 2 (p. 7) of Aw, Cao, and Ku [1] (`arXiv:2612.36095v1/v2`, `-260,459 s` / `-129,703 s`; cf. Osgood--Siripuram--Wu [4]). Item 1 records the general-$n$ Jacobi complementary-minor form alongside the all-divisor residue-class equidistribution necessity used in Item 2.
+- **Unoverlapped main results & sibling boundary**: Items 2--4 -- the all-order rigidity of equal-size ($m \ge 2$) universal-separator partitions ($\iff n = p^e, m = p, \mathcal{R} = \mathcal{R}_{\mathrm{coset}}$), the infinite $(3p - 1)/2$-block non-coset proper-map family on $\mathbb{Z}_{p^2}$ with exhaustive $n = 4$ (`1/4`) and $n = 6$ (`0/41`) classifications, and the prime-power quotient-spectrum sum law with $\mathcal{V}_4$/$K_4$ escape witnesses -- had zero external collisions prior to commit `56b1e1d8` (`2026-12-25T01:49:25Z`) and are disjoint from sibling `Dir 150` (`-2,404 s`).
+
+## References
+
+1. Wee Chong Aw, Xiwang Cao, and Cheng Yeaw Ku, *Constrained Cyclic Roots of Prime-Power Length and Uniform Mixing*, `arXiv:2612.36095` [math.CO] (`v1`: 22 Dec 2026; `v2`: 23 Dec 2026).
+2. Chris Godsil, Natalie Mullin, and Aidan Roy, *Uniform Mixing and Association Schemes*, The Electronic Journal of Combinatorics **24** (2017), no. 3, Paper P3.22, DOI: `10.37236/4745` (`arXiv:1301.5889`).
+3. Uffe Haagerup, *Cyclic $p$-roots of prime length $p$ and related complex Hadamard matrices*, `arXiv:0803.2629` [math.AC] (2008).
+4. Brad Osgood, Aditya Siripuram, and William Wu, *Discrete Sampling and Interpolation: Universal Sampling Sets for Discrete Bandlimited Spaces*, IEEE Transactions on Information Theory **58** (2012), no. 7, 4176--4200, DOI: `10.1109/tit.2012.2193871` (`arXiv:1204.0992`).
+5. P. Stevenhagen and H. W. Lenstra, *Chebotarev and his density theorem*, The Mathematical Intelligencer **18** (1996), no. 2, 26--37, DOI: `10.1007/BF03027290`.
+6. Terence Tao, *An uncertainty principle for cyclic groups of prime order*, Mathematical Research Letters **12** (2005), no. 1, 121--127, DOI: `10.4310/MRL.2005.v12.n1.a11` (`arXiv:math/0308286`).
