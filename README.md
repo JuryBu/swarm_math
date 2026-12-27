@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (390 Entries)
+## Complete Catalog (391 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -428,6 +428,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 388 | [388_zhao_xu_2612_40920_q81_formal_balls_quasialgebraic_disproof](results/388_zhao_xu_2612_40920_q81_formal_balls_quasialgebraic_disproof/README.md) | Negative Answer to Question 8.1 of Zhao and Xu (arXiv:2612.40920v1) | Zero-Float Python Verifier |
 | 389 | [389_paul_2612_41353_charp_torus_and_torsor_git_nf_equivalence](results/389_paul_2612_41353_charp_torus_and_torsor_git_nf_equivalence/README.md) | Numerically Flat Bundles on Projective Torus and Principal-Bundle GIT Quotients in Arbitrary Characteristic (arXiv:2612.41353v1, §1.2) | Zero-Float Python Verifier |
 | 390 | [390_kalir_2612_39843_q539_strictly_koszul_char0_counterexample](results/390_kalir_2612_39843_q539_strictly_koszul_char0_counterexample/README.md) | Order-Ideal Obstruction to Strictly Koszul Presentations in Characteristic Zero (Kalir–Pollicove–Watson, Question 5.3.9) | Zero-Float Python Verifier |
+| 391 | [391_hong_ricard_2612_38713_rem214_distinct_trace_sharp_constant_one](results/391_hong_ricard_2612_38713_rem214_distinct_trace_sharp_constant_one/README.md) | Sharp Constant One for the Distinct-Index Trace Inequality in Every Integer Degree (Hong–Ricard, Remark 2.14) | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
