@@ -1,6 +1,6 @@
 # Counterexample to Minimal-Vertex Color-Group Minimality on $L(5,2)$
 
-- **Target paper**: Agarwal, Chbili, and Gupta, *arXiv:2612.37195v1*, Section 6, Question 6.4 (asking whether the minimum color-group order $a(M)$ of a PL $3$-manifold $M$ is always attained by a vertex-minimal crystallization).
+- **Target paper**: **Anshu Agarwal, Nafaa Chbili, and Raju Kumar Gupta**, *Crystallizations Through the Lens of Involutions*, [arXiv:2612.37195v1](https://arxiv.org/abs/2612.37195) [math.CO, math.GR, math.GT] (`2026-12-22T14:41:14Z`), Section 6, Question 6.4 (p. 18; asking in part whether the minimum color-group order $a(M)$ of a closed connected PL manifold $M$ is always attained by a vertex-minimal crystallization).
 - **Status**: **Strict negative answer (counterexample)** to the affirmative part of Question 6.4 on the PL $3$-manifold $L(5,2)$.
 - **Scope caveat**: This note proves $36 \le a(L(5,2)) \le 100 < 12{,}288$. It does **not** claim $a(L(5,2)) = 100$, does **not** claim $16$ is the smallest vertex threshold across all $3$-manifolds, and credits prior constructions explicitly below.
 
@@ -29,3 +29,14 @@ python -B -S -O verify_agarwal_2612_37195_l52_color_group.py
 ```
 
 Both modes verify the $16$-vertex and $20$-vertex crystallization conditions, full group closure (`12288` and `100`), independent Schreier chain, the general $4p^2$ formula for odd $p \in \{3, 5, 7\}$, the exhaustive $n \in \{2,4,6,8\}$ crystallization spectrum, and physical source-mutation rejection across both `-B -S` and `-B -S -O`.
+
+## Priority & Attribution Note
+
+1. **Relationship to Earlier Repository Entry (`results/54`)**: Within this repository, the minimum-vertex attainment sub-question of Question 6.4 on $L(5,2)$ (together with the general dimension-$n$ stabilizer unboundedness dichotomy) was already resolved `131,114 s` (`1.52 days`) prior to this entry (`aa66cbe572588eeb9984107dd26ece3789fc397b`, `2026-12-25T04:54:07Z`) in [`results/54_agarwal_chbili_gupta_q64_crystallization_lean4`](../54_agarwal_chbili_gupta_q64_crystallization_lean4/README.md) (`fd07b5c912fbd676e60587432e449bdf7291ac7f`, `2026-12-23T16:28:53Z`), which certified $100 = |G_{20}| < 128 \le |G_{16}|$ in pure-`Init` Lean 4.34.1. The standalone quantitative contributions of the present directory are the exact group order $|G_{16}| = 12{,}288$ (via both full BFS closure and an independent Schreier stabilizer chain), the closed-form order $|G(2,p,q,1)| = 4p^2$ for all odd $p \ge 3$ with $\gcd(p,q)=1$, the non-Cayley lower bound $a(L(5,2)) \ge 36$ from Theorem 1.2 of `arXiv:2612.37195v1`, and the exhaustive small-order maximum color-group spectrum $(2, 4, 36, 576)$ for $n \in \{2, 4, 6, 8\}$.
+2. **External Priority Status**: No external preprint or open-problem claim addressing Question 6.4 of `arXiv:2612.37195v1` was found across public repositories prior to our commits.
+
+## References
+
+1. Anshu Agarwal, Nafaa Chbili, and Raju Kumar Gupta, *Crystallizations Through the Lens of Involutions*, preprint (`2026-12-22T14:41:14Z`), [arXiv:2612.37195v1](https://arxiv.org/abs/2612.37195) [math.CO], 20 pp., DOI: `10.48550/arXiv.2612.37195` (Theorem 1.2, p. 2; Question 6.4, p. 18).
+2. Biplab Basak and Basudeb Datta, *Minimal crystallizations of 3-manifolds*, *Electronic Journal of Combinatorics* **21** (2014), no. 1, Paper #P1.61, 25 pp., DOI: [`10.37236/3956`](https://doi.org/10.37236/3956) ([arXiv:1308.6137v3](https://arxiv.org/abs/1308.6137): Lemma 1.3, Theorem 1.4, Theorem 1.6(i), Lemma 4.4, Figure 3(b), and Example 5.1).
+3. Michele Mulazzani and Andrei Vesnin, *The many faces of cyclic branched coverings of 2-bridge knots and links*, *Atti del Seminario Matematico e Fisico dell'Universita di Modena* **49** (2001), 177--215 ([arXiv:math/0106164v1](https://arxiv.org/abs/math/0106164), Section 6).
