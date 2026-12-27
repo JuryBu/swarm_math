@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (437 Entries)
+## Complete Catalog (438 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -475,6 +475,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 435 | [435_shin_2610_30283_syzygy_adjoint_uniform_counterexample_and_erection_criterion](results/435_shin_2610_30283_syzygy_adjoint_uniform_counterexample_and_erection_criterion/README.md) | Gaussian generation and rank in combinatorial adjoints | Zero-Float Python Verifier |
 | 436 | [436_keren_2610_12490_ternary_quartic_tracial_sos_and_octic_bound](results/436_keren_2610_12490_ternary_quartic_tracial_sos_and_octic_bound/README.md) | Trace-Positive Ternary Quartics and the Degree of a Binary Obstruction | Zero-Float Python Verifier |
 | 437 | [437_bai_dotsenko_2610_15858_antiprelie_symmetric_suboperads](results/437_bai_dotsenko_2610_15858_antiprelie_symmetric_suboperads/README.md) | Symmetric Operations in the Anti-Pre-Lie Operad and Its Quadratic Dual | Zero-Float Python Verifier |
+| 438 | [438_fujiwara_tanaka_2610_19787_hyperbolic_drift_dilution_and_sharp_planar_orders](results/438_fujiwara_tanaka_2610_19787_hyperbolic_drift_dilution_and_sharp_planar_orders/README.md) | Diluting Drift with Uniform Measures on Distinct Isometries | Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
