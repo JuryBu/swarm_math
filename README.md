@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (511 Entries)
+## Complete Catalog (512 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -549,6 +549,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 509 | [509_pal_2606_14953v1_flag_supervariety_compositional](results/509_pal_2606_14953v1_flag_supervariety_compositional/README.md) | Alternating Ranks of Flag-Preserving Pairs and Resolution of Pal's Conjecture 6.1.11 | 2 Independent Zero-Float Verifiers |
 | 510 | [510_magin_2511_18545v5_separating_semigroup_canonical](results/510_magin_2511_18545v5_separating_semigroup_canonical/README.md) | Realizations of Separating Canonical Degree Partitions (Magin Questions 1 and 2) | 2 Independent Zero-Float Verifiers |
 | 511 | [511_goginava_2606_04119v1_shrinking_conical_fourier](results/511_goginava_2606_04119v1_shrinking_conical_fourier/README.md) | Thin Sets of Rectangular Fourier Sums along Shrinking Cones (Goginava Questions 1 and 2) | 2 Independent Zero-Float Verifiers |
+| 512 | [512_halevi_2606_12982v2_tconvex_uniform_finiteness](results/512_halevi_2606_12982v2_tconvex_uniform_finiteness/README.md) | Uniform Finiteness in $\mathcal{K}^{\mathrm{eq}}$ for General $T$-Convex Valued Fields (Halevi–Hasson–Peterzil Question 3.12) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
