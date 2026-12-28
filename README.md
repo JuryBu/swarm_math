@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (532 Entries)
+## Complete Catalog (533 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -570,6 +570,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 530 | [530_dominik_mudrock_2604_13212v2_dp_scaling](results/530_dominik_mudrock_2604_13212v2_dp_scaling/README.md) | Disproof of Multiplicative Scaling for Fractional Correspondence (DP) Coloring | 2 Independent Zero-Float Verifiers |
 | 531 | [531_brr_2604_05956v2_oriented_ls_pontryagin](results/531_brr_2604_05956v2_oriented_ls_pontryagin/README.md) | Pontryagin Classes on Oriented Lee–Szczarba Covers (Resolution of Bustamante–Reyes–Riolo Conjecture 6.15) | 2 Independent Zero-Float Verifiers |
 | 532 | [532_suciu_2604_24986v2_elliptic_conf_koszul](results/532_suciu_2604_24986v2_elliptic_conf_koszul/README.md) | The First Cohomological Koszul Module of an Elliptic Configuration Space (Resolution of Suciu Conjecture 22.11 & Problem 22.8) | 2 Independent Zero-Float Verifiers |
+| 533 | [533_hu_jiang_2604_21398v2_plov_second_gap](results/533_hu_jiang_2604_21398v2_plov_second_gap/README.md) | Leading Coefficients and the Second Gap in Polynomial Volume Growth (Resolution of Hu–Jiang Conjecture 1.9 & Fivefold Spectrum) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
