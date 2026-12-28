@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (496 Entries)
+## Complete Catalog (498 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -534,6 +534,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 494 | [494_gong_yap_2607_19252v2_nonarchimedean_julia_counterexample](results/494_gong_yap_2607_19252v2_nonarchimedean_julia_counterexample/README.md) | Gong-Yap (arXiv:2607.19252v2) Conjecture 1.9 (IntroConjecture2): Wild Characteristic-3 Counterexample with Trivial Affine Stabilizer | 2 Independent Zero-Float Verifiers |
 | 495 | [495_gorai_karak_mondal_2607_17016v1_degenerate_cr_bishop_threshold](results/495_gorai_karak_mondal_2607_17016v1_degenerate_cr_bishop_threshold/README.md) | Gorai-Karak-Mondal (arXiv:2607.17016v1) Conjecture 1.10: Sharp Bishop Dichotomy for Degenerated CR Graphs of All Orders k >= 3 | 2 Independent Zero-Float Verifiers |
 | 496 | [496_cai_2607_25981v1_quasilinear_liouville_regularity](results/496_cai_2607_25981v1_quasilinear_liouville_regularity/README.md) | Cai (arXiv:2607.25981v1) Conjecture 3.1: Uniform Upper Decay and Global C^2 Regularity Obstruction for Finite-Mass n-Liouville Solutions | 2 Independent Zero-Float Verifiers |
+| 497 | [497_cavalieri_2607_17739v1_spinal_hanoi_just_infinite](results/497_cavalieri_2607_17739v1_spinal_hanoi_just_infinite/README.md) | Cavalieri-Garciarena-Noce (arXiv:2607.17739v1) Question 5.6 (q:general): Just Infiniteness of Odd Hanoihedral Groups and Exact Derived Abelianization of D_5 | 2 Independent Zero-Float Verifiers |
+| 498 | [498_maitra_2607_16911v1_multipartite_random_graphs_distances](results/498_maitra_2607_16911v1_multipartite_random_graphs_distances/README.md) | Maitra (arXiv:2607.16911v1) Section 7.3 (Conjecture 7.1 & Problem 7.2): Logarithmic Typical Distances Without Positive-Density Blocks, Extended-Mean Counterexample, and Degree-Fibre Monotonicity Failure | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
