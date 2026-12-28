@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (553 Entries)
+## Complete Catalog (557 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -591,6 +591,10 @@ A public, timestamped repository recording independently verified mathematical t
 | 551 | [551_ababneh_kahle_2602_10783v1_random_chain](results/551_ababneh_kahle_2602_10783v1_random_chain/README.md) | Conjecture 5.1 of Ababneh–Kahle (`arXiv:2602.10783v1`) and Conjecture 4.0.6 of Ababneh (2022): Typical Homology of Real Chain Complexes via Path Matching | 2 Independent Zero-Float Verifiers |
 | 552 | [552_dimca_sticlaru_2602_09966v5_jacobian_betti](results/552_dimca_sticlaru_2602_09966v5_jacobian_betti/README.md) | Conjecture 1.3 (`C1`) of Dimca–Sticlaru (`arXiv:2602.09966v5`): The Fourth Jacobian Exponent of a Non-Free Reduced Surface in $\mathbb{P}^3$ | 2 Independent Zero-Float Verifiers |
 | 553 | [553_oliveira_silva_2505_09035v2_polyharmonic_sobolev](results/553_oliveira_silva_2505_09035v2_polyharmonic_sobolev/README.md) | Conjecture 1 and Theorem 1.4 of de Oliveira–Silva (`arXiv:2505.09035v2`): Removable Origin Singularity and Extremizer Classification for Critical Radial Polyharmonic Sobolev Inequalities in Real Dimension | 2 Independent Zero-Float Verifiers |
+| 554 | [554_sack_2602_06004v1_biclosed_building](results/554_sack_2602_06004v1_biclosed_building/README.md) | Conjecture 9.4 of Sack (`arXiv:2602.06004v1`): Biclosed Graphical Ornamentations Form a Lattice Under Reachability Joins | 2 Independent Zero-Float Verifiers |
+| 555 | [555_boumova_drensky_2602_16202v1_cyclic_invariants](results/555_boumova_drensky_2602_16202v1_cyclic_invariants/README.md) | Conjecture 5.2 of Boumova–Drensky (`arXiv:2602.16202v1`): Complete Irredundant Degree-Profile Spectrum of Permutation-Stable Tensor Subalgebras and Counterexample in the $C_3$ Cyclic Invariant Algebra | 2 Independent Zero-Float Verifiers |
+| 556 | [556_craig_morton_robinson_2503_06657v2_conic_dqra](results/556_craig_morton_robinson_2503_06657v2_conic_dqra/README.md) | Problem 2.14 of Craig–Morton–Robinson (`arXiv:2503.06657v2` / *Order* 43, 2026): Conic Distributive Quasi Relation Algebras, Finite Odd Sugihara Chain Rigidity, and Countable Width-Two Split Counterexample | 2 Independent Zero-Float Verifiers |
+| 557 | [557_woloszyn_2505_09836v2_grz_star](results/557_woloszyn_2505_09836v2_grz_star/README.md) | Open Question 5 of Wołoszyn (`arXiv:2505.09836v2`): Exact Kripke Frame Correspondence, Transitive Syntactic Decomposition, Non-Elementarity, and Strong Incompleteness of $\mathsf{Grz}^*$ | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
