@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (484 Entries)
+## Complete Catalog (485 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -522,6 +522,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 482 | [482_forman_szoke_2609_15673v1_quadratic_complete_vf](results/482_forman_szoke_2609_15673v1_quadratic_complete_vf/README.md) | Forman-Szoke (arXiv:2609.15673v1) Conjecture 12.2: Exact Sharpness n <= 2, Four-Linear Obstruction S*S = 0, and Structural Separation of Entire Quadratic Flows | 2 Independent Zero-Float Verifiers |
 | 483 | [483_buff_huguin_vivas_2608_20008v1_parabolic_resultant_padic](results/483_buff_huguin_vivas_2608_20008v1_parabolic_resultant_padic/README.md) | Buff-Huguin-Vivas (arXiv:2608.20008v1) Conjecture 5.3: Exact p-Adic Valuation and Modulo-p^r Norm Congruence for Quadratic Parabolic Resultants at All Odd Prime Powers | 2 Independent Zero-Float Verifiers |
 | 484 | [484_ikeda_2608_18835v1_bounded_codim_ci_quotient_condition](results/484_ikeda_2608_18835v1_bounded_codim_ci_quotient_condition/README.md) | Ikeda (arXiv:2608.18835v1) Question 7.1: Complete Disproof of the Quotient Condition for Bounded-Codimension Complete Intersections for All c >= 1 | 2 Independent Zero-Float Verifiers |
+| 485 | [485_cunningham_2608_23306v1_schrodinger_resonance_strings](results/485_cunningham_2608_23306v1_schrodinger_resonance_strings/README.md) | Cunningham (arXiv:2608.23306v1) Section 1.2 Conjecture: Sharp Count N of Logarithmic Resonance Slopes Without Face-Nondegeneracy Assumptions | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
