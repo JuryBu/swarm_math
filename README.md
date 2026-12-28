@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (557 Entries)
+## Complete Catalog (558 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -595,6 +595,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 555 | [555_boumova_drensky_2602_16202v1_cyclic_invariants](results/555_boumova_drensky_2602_16202v1_cyclic_invariants/README.md) | Conjecture 5.2 of Boumova–Drensky (`arXiv:2602.16202v1`): Complete Irredundant Degree-Profile Spectrum of Permutation-Stable Tensor Subalgebras and Counterexample in the $C_3$ Cyclic Invariant Algebra | 2 Independent Zero-Float Verifiers |
 | 556 | [556_craig_morton_robinson_2503_06657v2_conic_dqra](results/556_craig_morton_robinson_2503_06657v2_conic_dqra/README.md) | Problem 2.14 of Craig–Morton–Robinson (`arXiv:2503.06657v2` / *Order* 43, 2026): Conic Distributive Quasi Relation Algebras, Finite Odd Sugihara Chain Rigidity, and Countable Width-Two Split Counterexample | 2 Independent Zero-Float Verifiers |
 | 557 | [557_woloszyn_2505_09836v2_grz_star](results/557_woloszyn_2505_09836v2_grz_star/README.md) | Open Question 5 of Wołoszyn (`arXiv:2505.09836v2`): Exact Kripke Frame Correspondence, Transitive Syntactic Decomposition, Non-Elementarity, and Strong Incompleteness of $\mathsf{Grz}^*$ | 2 Independent Zero-Float Verifiers |
+| 558 | [558_graffeo_lella_2601_16765v2_nested_hilb_tnt](results/558_graffeo_lella_2601_16765v2_nested_hilb_tnt/README.md) | Conjecture 3.8 of Graffeo–Lella (`arXiv:2601.16765v2`): Full-Parameter Classification of Generically Reduced Elementary Components for Nested Hilbert Schemes $((1,s),(1,k,2))$ | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
