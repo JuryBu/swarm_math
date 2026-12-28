@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (493 Entries)
+## Complete Catalog (494 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -531,6 +531,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 491 | [491_hartel_rautenbach_2607_26606v1_digraph_acyclic_separator](results/491_hartel_rautenbach_2607_26606v1_digraph_acyclic_separator/README.md) | Hartel-Rautenbach (arXiv:2607.26606v1) Conjecture 1: Tight Extremal Arc Bound m >= 3n - 3 for Strongly Connected Digraphs Without Acyclic Separators | 2 Independent Zero-Float Verifiers |
 | 492 | [492_area_2608_04802v2_askey_wilson_bernstein_nonorthogonality](results/492_area_2608_04802v2_askey_wilson_bernstein_nonorthogonality/README.md) | Area (arXiv:2608.04802v2) Conjecture 4.6 (conj:spectralnotOP): Simultaneous Generic Non-Orthogonality of Askey-Wilson Affine Bernstein Connection Coefficients for All n >= 2 | 2 Independent Zero-Float Verifiers |
 | 493 | [493_tong_2607_19202v1_k_strong_honest_degree](results/493_tong_2607_19202v1_k_strong_honest_degree/README.md) | Tong (arXiv:2607.19202v1) Problem 4.11 (qndegrees): Degree-One Dichotomy for Higher-Arity Strong Honest Definitions | 2 Independent Zero-Float Verifiers |
+| 494 | [494_gong_yap_2607_19252v2_nonarchimedean_julia_counterexample](results/494_gong_yap_2607_19252v2_nonarchimedean_julia_counterexample/README.md) | Gong-Yap (arXiv:2607.19252v2) Conjecture 1.9 (IntroConjecture2): Wild Characteristic-3 Counterexample with Trivial Affine Stabilizer | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
