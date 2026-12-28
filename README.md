@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (520 Entries)
+## Complete Catalog (521 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -558,6 +558,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 518 | [518_kovalyov_2605_28408v1_buchi_finite_axiomatization](results/518_kovalyov_2605_28408v1_buchi_finite_axiomatization/README.md) | Complete Negative Resolution of Kovalyov's Question 1 on Finite Axiomatizability, Power Induction, and Quantifier Elimination in Base-$k$ Buchi Arithmetic | 2 Independent Zero-Float Verifiers |
 | 519 | [519_christensen_neshveyev_2605_23728v1_groupoid_prim](results/519_christensen_neshveyev_2605_23728v1_groupoid_prim/README.md) | Complete Negative Resolution and Sharp Orbit-Transversal Criterion for Christensen--Neshveyev Question 1.10 on Isotropy Induction in Amenable Etale Groupoid C*-Algebras | 2 Independent Zero-Float Verifiers |
 | 520 | [520_brown_2605_06962v1_flower_ergodic_opt](results/520_brown_2605_06962v1_flower_ergodic_opt/README.md) | Complete All-Odd-Order Nonzero Disproof of Brown's Flower Ergodic Optimization Conjecture for the Circle Doubling Map | 2 Independent Zero-Float Verifiers |
+| 521 | [521_benhida_curto_exner_2309_05888v2_grws_magic_square](results/521_benhida_curto_exner_2309_05888v2_grws_magic_square/README.md) | Sharp Fractional-Power Bernstein Interpolation Cutoff and Complete Boundary-Inclusive Classification of Geometrically Regular Weighted Shifts | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
