@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (507 Entries)
+## Complete Catalog (508 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -545,6 +545,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 505 | [505_hemmer_turek_2606_28731v2_twisted_foulkes_two_centers](results/505_hemmer_turek_2606_28731v2_twisted_foulkes_two_centers/README.md) | Hemmer–Turek (arXiv:2606.28731v2, Conjecture 7.11): Two Centers and the Indecomposable Summands of Twisted Foulkes Modules | 2 Independent Zero-Float Verifiers |
 | 506 | [506_bromboszcz_2606_31452v1_four_conics_pog_defect3](results/506_bromboszcz_2606_31452v1_four_conics_pog_defect3/README.md) | Bromboszcz (arXiv:2606.31452v1, Problem 3.11): Four Smooth Conics with a Plus-One Generated Union of Defect Three | 2 Independent Zero-Float Verifiers |
 | 507 | [507_block_2601_21118v3_presburger_sigma4_scott](results/507_block_2601_21118v3_presburger_sigma4_scott/README.md) | Countable Presburger Groups of Exact Scott Sentence Complexity \(\Sigma_4\) | 2 Independent Zero-Float Verifiers |
+| 508 | [508_luger_reiffenstein_2606_04611v2_pontryagin_relation_sum](results/508_luger_reiffenstein_2606_04611v2_pontryagin_relation_sum/README.md) | Additivity of Generalized Values Without Common Pole Vectors and Proof of Luger–Reiffenstein Conjecture 4.16 | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
