@@ -1,8 +1,11 @@
-# Vitaliy Dolgorukov (arXiv:2612.30854v1) Conjecture 1 — Complete Pure-Init Lean 4.34.1 Resolution
+# Vitaliy Dolgorukov (arXiv:2612.30854v1) Conjecture 1 - Complete Pure-Init Lean 4.34.1 Resolution
 
 ## Target Open Problem
-- **Source**: Vitaliy Dolgorukov, *Coalition Announcement Logic* / two-agent S5 coalition announcement logic (`arXiv:2612.30854v1`, 18 Dec 2026), **Conjecture 1**.
-- **Question**: In two-agent S5 Coalition Announcement Logic (CAL, containing both public announcements and coalition announcements whose announcements are epistemic logic `EL` formulas), does the two-step coalition modality `[<{a}>][<{a}>]phi -> [<{a}>]phi` hold validly on every pointed two-agent S5 model with at most 4 worlds, and is the threshold 4 sharp?
+- **Source**: Vitaliy Dolgorukov, *Two consecutive coalition announcements can do more than one* (`arXiv:2612.30854v1`, 18 Dec 2026), **Conjecture 1**.
+- **Question**: In two-agent S5 Coalition Announcement Logic (CAL, containing both public announcements and coalition announcements whose announcements are epistemic logic `EL` formulas), does the two-step coalition modality `<[a]><[a]>phi -> <[a]>phi` (matching Dolgorukov's `\cdia{a}` macro and `Dolgorukov/Core.lean` `.cdia ca`) hold validly on every pointed two-agent S5 model with at most 4 worlds, and is the threshold 4 sharp?
+
+## Priority & Subsequent Convergent Confirmation
+- No prior external resolution existed at initial commit (`2026-12-23T23:41:10Z`). A post-dated non-Lean finite computer check (`AMR-2026-186` in `jacksundaynature/discrete-notes`, commit `678cf2d2`, `2026-12-26T08:13:36Z`, `+203,546` seconds later) independently confirmed the $|W| \le 4$ case.
 
 ## Complete Resolution Summary
 Completely formalized in a self-contained, zero-custom-axiom pure-`Init` Lean 4.34.1 project (`packages: []`, ZERO `Mathlib`, ZERO `sorry`, ZERO `native_decide`, ZERO `partial`, ZERO `._unsafe_rec`), proving **both** the arbitrary-atom all-formula positive theorem for $|W| \le 4$ AND the sharp 5-state counterexample directly in the Lean kernel (never replacing the theorem with finite enumeration):
@@ -23,5 +26,13 @@ Completely formalized in a self-contained, zero-custom-axiom pure-`Init` Lean 4.
   - Isolated standalone replay `python -B -S verify_dolgorukov_cal_conj1.py` and `-B -S -O`: `rc=0`, `48.265s / 49.156s`, `stdout=1,533 B` (SHA-256 `c7103d0f6fc1996e`, **byte-for-byte identical across Linux & native Windows and across `-B -S` & `-B -S -O`**), `stderr=0 B`.
 
 ## Archived Files
-- `DolgorukovCalConj1_Lean4.tar.gz` (19,553 B, SHA-256 `1d0f8de791f512fb...`) — Extract (`tar -xzf DolgorukovCalConj1_Lean4.tar.gz`) and run `python -B -S DolgorukovCalConj1_Lean4/tools/Accept.py`.
-- `verify_dolgorukov_cal_conj1.py` (3,502 B, SHA-256 `c4023169a9ebb974...`) — Standalone pinned-digest replay entry point (`python -B -S verify_dolgorukov_cal_conj1.py` or `--finite-only`).
+- `DolgorukovCalConj1_Lean4.tar.gz` (19,553 B, SHA-256 `1d0f8de791f512fb...`) - Extract (`tar -xzf DolgorukovCalConj1_Lean4.tar.gz`) and run `python -B -S DolgorukovCalConj1_Lean4/tools/Accept.py`.
+- `verify_dolgorukov_cal_conj1.py` (3,502 B, SHA-256 `c4023169a9ebb974...`) - Standalone pinned-digest replay entry point (`python -B -S verify_dolgorukov_cal_conj1.py` or `--finite-only`).
+
+## References
+- V. Dolgorukov, "Two consecutive coalition announcements can do more than one", arXiv:2612.30854v1 [cs.LO], 18 Dec 2026. https://arxiv.org/abs/2612.30854
+- T. Agotnes and H. van Ditmarsch, "Coalitions and announcements", Proceedings of the 7th International Joint Conference on Autonomous Agents and Multiagent Systems (AAMAS 2008), IFAAMAS (2008), 673-680.
+- T. Agotnes, P. Balbiani, H. van Ditmarsch, and P. Seban, "Group announcement logic", Journal of Applied Logic 8(1) (2010), 62-81. https://doi.org/10.1016/j.jal.2008.12.002
+- R. Galimullin and N. Alechina, "Coalition and group announcement logic", arXiv:1810.02769 [cs.LO], 2018. https://arxiv.org/abs/1810.02769
+- R. Galimullin, Coalition announcements, PhD thesis, University of Nottingham, 2019.
+- R. Galimullin, "Coalition and Relativised Group Announcement Logic", Journal of Logic, Language and Information 30(3) (2021), 451-489. https://doi.org/10.1007/s10849-020-09327-2
