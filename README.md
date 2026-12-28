@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (477 Entries)
+## Complete Catalog (478 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -515,6 +515,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 475 | [475_araujo_2609_27157_empty_intersection_ramsey_triangles](results/475_araujo_2609_27157_empty_intersection_ramsey_triangles/README.md) | Araujo (arXiv:2609.27157v1) Problem 1.1: Empty-Intersection Monochromatic Triangles and Exact Limit h(k)/k -> 3/2 | 2 Independent Zero-Float Verifiers |
 | 476 | [476_fromentin_godelle_2609_04757v1_type_d_alternating_breadth](results/476_fromentin_godelle_2609_04757v1_type_d_alternating_breadth/README.md) | Fromentin-Godelle (arXiv:2609.04757v1) Section 4.3: Alternating Breadth and Condition A for Even-Rank Type D Central Powers | 2 Independent Zero-Float Verifiers |
 | 477 | [477_garoufalidis_li_2609_01506v1_fk3_rmatrix_deformations](results/477_garoufalidis_li_2609_01506v1_fk3_rmatrix_deformations/README.md) | Garoufalidis-Li (arXiv:2609.01506v1) Question 5.1: Complete Local Deformation Scheme of the 144x144 Left FK3 Braid Operator | 2 Independent Zero-Float Verifiers |
+| 478 | [478_hu_2511_12806v3_matroidal_ordinary_resurgence](results/478_hu_2511_12806v3_matroidal_ordinary_resurgence/README.md) | Hu (arXiv:2511.12806v3) Question 1.1: Finite Rank-Function Formula for Ordinary Resurgence of Base-Cover Matroidal Ideals and Fano Separation 9/5 > 12/7 | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
