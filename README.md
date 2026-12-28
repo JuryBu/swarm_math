@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (498 Entries)
+## Complete Catalog (499 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -536,6 +536,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 496 | [496_cai_2607_25981v1_quasilinear_liouville_regularity](results/496_cai_2607_25981v1_quasilinear_liouville_regularity/README.md) | Cai (arXiv:2607.25981v1) Conjecture 3.1: Uniform Upper Decay and Global C^2 Regularity Obstruction for Finite-Mass n-Liouville Solutions | 2 Independent Zero-Float Verifiers |
 | 497 | [497_cavalieri_2607_17739v1_spinal_hanoi_just_infinite](results/497_cavalieri_2607_17739v1_spinal_hanoi_just_infinite/README.md) | Cavalieri-Garciarena-Noce (arXiv:2607.17739v1) Question 5.6 (q:general): Just Infiniteness of Odd Hanoihedral Groups and Exact Derived Abelianization of D_5 | 2 Independent Zero-Float Verifiers |
 | 498 | [498_maitra_2607_16911v1_multipartite_random_graphs_distances](results/498_maitra_2607_16911v1_multipartite_random_graphs_distances/README.md) | Maitra (arXiv:2607.16911v1) Section 7.3 (Conjecture 7.1 & Problem 7.2): Logarithmic Typical Distances Without Positive-Density Blocks, Extended-Mean Counterexample, and Degree-Fibre Monotonicity Failure | 2 Independent Zero-Float Verifiers |
+| 499 | [499_katsabekis_2607_15366v2_monomial_curve_acm_carry](results/499_katsabekis_2607_15366v2_monomial_curve_acm_carry/README.md) | Katsabekis (arXiv:2607.15366v2) Cases 2 & 3: Complete Finite Arithmetic Carry Criteria for ACM Projective Closures of Triangular Monomial Curves in P^4 | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
