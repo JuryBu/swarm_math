@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (526 Entries)
+## Complete Catalog (527 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -564,6 +564,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 524 | [524_delhaye_2601_18559v2_reflection_qg_brownian](results/524_delhaye_2601_18559v2_reflection_qg_brownian/README.md) | Nonnormality, Finite-Time Logistic Lower Bound, and Exact Two-Point Spectral Limit for Brownian Motion on Infinite-Colour Free Reflection Quantum Groups | 2 Independent Zero-Float Verifiers |
 | 525 | [525_mahaman_2605_18568v2_diffop_hopf_algebroid](results/525_mahaman_2605_18568v2_diffop_hopf_algebroid/README.md) | Complete Curve Classification of Hopf Algebroid Structures on Rings of Grothendieck Differential Operators and Counterexample to $R(A)$-Local Projectivity Necessity | 2 Independent Zero-Float Verifiers |
 | 526 | [526_gratz_stevenson_2604_19123v2_thick_distributivity](results/526_gratz_stevenson_2604_19123v2_thick_distributivity/README.md) | A Centralizer Obstruction to Distributivity in Stable Module Categories and Retraction Obstructions for Artin Gorenstein Algebras | 2 Independent Zero-Float Verifiers |
+| 527 | [527_kumashiro_miyashita_2506_04899v5_fiber_trace](results/527_kumashiro_miyashita_2506_04899v5_fiber_trace/README.md) | Disproof of Kumashiro--Miyashita Conjecture 3.14 and Exact Branchwise Rank Criterion for Canonical Traces of One-Dimensional Graded Fiber Products | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
