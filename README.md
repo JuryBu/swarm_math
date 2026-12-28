@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (486 Entries)
+## Complete Catalog (487 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -524,6 +524,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 484 | [484_ikeda_2608_18835v1_bounded_codim_ci_quotient_condition](results/484_ikeda_2608_18835v1_bounded_codim_ci_quotient_condition/README.md) | Ikeda (arXiv:2608.18835v1) Question 7.1: Complete Disproof of the Quotient Condition for Bounded-Codimension Complete Intersections for All c >= 1 | 2 Independent Zero-Float Verifiers |
 | 485 | [485_cunningham_2608_23306v1_schrodinger_resonance_strings](results/485_cunningham_2608_23306v1_schrodinger_resonance_strings/README.md) | Cunningham (arXiv:2608.23306v1) Section 1.2 Conjecture: Sharp Count N of Logarithmic Resonance Slopes Without Face-Nondegeneracy Assumptions | 2 Independent Zero-Float Verifiers |
 | 486 | [486_gaxiola_jaramillo_2608_22175v1_free_rare_events_w1](results/486_gaxiola_jaramillo_2608_22175v1_free_rare_events_w1/README.md) | Gaxiola-Jaramillo (arXiv:2608.22175v1) Theorem 3.1 & Remark 3.2: Sharp Two-Sided Intensity Factor S/sqrt(l) and Exact First-Order Constant 4/(3 pi) in Free Poisson Approximation | 2 Independent Zero-Float Verifiers |
+| 487 | [487_yu_zha_2608_08177v1_fbm_smoluchowski_kramers_endpoint](results/487_yu_zha_2608_08177v1_fbm_smoluchowski_kramers_endpoint/README.md) | Yu-Zha (arXiv:2608.08177v1) Conjecture 2.9: Sharp Uniform-in-Time Total Variation Endpoint Rate O(m^(2H-1)) and Additive O(m) Rate for Fractional Smoluchowski-Kramers Approximation | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
