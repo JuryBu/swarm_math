@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (530 Entries)
+## Complete Catalog (531 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -568,6 +568,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 528 | [528_tringali_wen_2604_26901v1_large_power_monoids](results/528_tringali_wen_2604_26901v1_large_power_monoids/README.md) | Complete Proof of Tringali--Wen Conjecture 5.1 on Automorphisms of the Large Power Monoids of the Integers | 2 Independent Zero-Float Verifiers |
 | 529 | [529_erdmann_lim_2604_21619v1_bn_descent_radical](results/529_erdmann_lim_2604_21619v1_bn_descent_radical/README.md) | Complete Proof of Erdmann--Lim Conjecture 4.4: Radical Layers and Uniform $n$-Loop Ext-Quiver of Characteristic-2 Type-$B_n$ Descent Algebras | 2 Independent Zero-Float Verifiers |
 | 530 | [530_dominik_mudrock_2604_13212v2_dp_scaling](results/530_dominik_mudrock_2604_13212v2_dp_scaling/README.md) | Disproof of Multiplicative Scaling for Fractional Correspondence (DP) Coloring | 2 Independent Zero-Float Verifiers |
+| 531 | [531_brr_2604_05956v2_oriented_ls_pontryagin](results/531_brr_2604_05956v2_oriented_ls_pontryagin/README.md) | Pontryagin Classes on Oriented Lee–Szczarba Covers (Resolution of Bustamante–Reyes–Riolo Conjecture 6.15) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
