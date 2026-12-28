@@ -38,12 +38,12 @@ A public, timestamped repository recording independently verified mathematical t
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
-| 1 | [01_central_slice_postnikov_icm2018](results/01_central_slice_postnikov_icm2018/README.md) | Central Slice Closed-Band Baues Isomorphism & Odd-Dimensional Phase Transition | Pure-Init Lean 4 Archive |
-| 2 | [02_exact_volume_valuation_rank_drop](results/02_exact_volume_valuation_rank_drop/README.md) | Exact Volume-Form Valuation Rank Drop & 3D Polynomial Automorphism Obstructions | Pure-Init Lean 4 Archive |
+| 1 | [01_central_slice_postnikov_icm2018](results/01_central_slice_postnikov_icm2018/README.md) | Central Slice Closed-Band Cubical Core and Odd-Dimensional Phase Transition | Pure-Init Lean 4 Archive |
+| 2 | [02_exact_volume_valuation_rank_drop](results/02_exact_volume_valuation_rank_drop/README.md) | Exact Volume-Form Valuation Rank Drop and 3D Polynomial Automorphism Obstructions | Pure-Init Lean 4 Archive |
 | 3 | [03_bhmpw_char_p_local_h_disproof](results/03_bhmpw_char_p_local_h_disproof/README.md) | All-Prime, All-Rank Disproof of Characteristic-p Local h-Polynomial Unimodality | Pure-Init Lean 4 Archive |
-| 4 | [04_kalai_1974_cascade_conjecture](results/04_kalai_1974_cascade_conjecture/README.md) | Kalai (1974) / Soberón Cascade Conjecture: Full (d, r=2, k=1) and All-(d, r, k=0) Families | Pure-Init Lean 4 Archive |
-| 5 | [05_alon_sivashankar_covering](results/05_alon_sivashankar_covering/README.md) | Alon–Sivashankar Top-Residue Infinite Family for All Alphabets b >= 3 | Pure-Init Lean 4 Archive |
-| 6 | [06_polytope_support_disjointness_odd_girth](results/06_polytope_support_disjointness_odd_girth/README.md) | Support-Disjointness Graph Perfection and Odd-Girth Theory for Probability Polytopes | Pure-Init Lean 4 Archive |
+| 4 | [04_kalai_1974_cascade_conjecture](results/04_kalai_1974_cascade_conjecture/README.md) | Kalai (1974) / Soberon Cascade Conjecture: Discrete and Zero-Dimensional Cores for (d, r=2, k=1) and (d, r, k=0) | Pure-Init Lean 4 Archive |
+| 5 | [05_alon_sivashankar_covering](results/05_alon_sivashankar_covering/README.md) | Alon-Sivashankar Pseudoshattering Pairs: Top-Residue Staged Formalization Core | Pure-Init Lean 4 Archive |
+| 6 | [06_polytope_support_disjointness_odd_girth](results/06_polytope_support_disjointness_odd_girth/README.md) | Support-Disjointness Graph Perfection and Logarithmic Odd-Girth Flow Polytopes | Pure-Init Lean 4 Archive |
 | 7 | [07_set_partition_anti_ramsey_q61](results/07_set_partition_anti_ramsey_q61/README.md) | Deductive Lean 4 Certificates for Set-Partition Anti-Ramsey Numbers at r = 5, 6 and Supporting Lemmas for Question 6.1 | Pure-Init Lean 4 Archive |
 | 8 | [08_matroid_base_polytope_extension_complexity](results/08_matroid_base_polytope_extension_complexity/README.md) | All-Power Additivity Families for Matroid Base Polytope Extension Complexity and Exact xc(Delta(2,6)^2) = 24 | Pure-Init Lean 4 Archive + Zero-Float Python Verifier |
 | 9 | [09_free_rational_curves_conj75_dimca_sticlaru](results/09_free_rational_curves_conj75_dimca_sticlaru/README.md) | Resolution of Sticlaru's Free Rational Curves Conjecture 7.5 and the Even-Degree C_{2k} Subfamily of Dimca-Sticlaru Conjecture 4.5 | Pure-Init Lean 4 Archive |
