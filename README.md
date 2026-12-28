@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (470 Entries)
+## Complete Catalog (471 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -508,6 +508,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 468 | [468_izhakian_knebusch_2609_28356_almost_subtractive_localization_walks](results/468_izhakian_knebusch_2609_28356_almost_subtractive_localization_walks/README.md) | Common Maximal Almost-Subtractive Extensions in Localizations and NE-Dual Walk Intersections for Izhakian-Knebusch (arXiv:2609.28356v1) Problems 7.3 and 14.8 | 2 Independent Zero-Float Verifiers |
 | 469 | [469_kaneko_yokoyama_2605_15052_quasipolish_spatiality_aca0](results/469_kaneko_yokoyama_2605_15052_quasipolish_spatiality_aca0/README.md) | Kaneko-Yokoyama Question 3.14 (arXiv:2605.15052v3): Uniform Cut-Tree Collapse, Canonical Soundness Equivalence to ACA_0, and Existential Spatiality Separation over RCA_0 | 2 Independent Zero-Float Verifiers |
 | 470 | [470_sun_guo_ge_das_2609_23707_additive_hoffman_trees](results/470_sun_guo_ge_das_2609_23707_additive_hoffman_trees/README.md) | Sun-Guo-Ge-Das Problem 1 (arXiv:2609.23707v1): Complete Classification and Logarithmic Boundary for the First Additive Hoffman Interval on Trees | 2 Independent Zero-Float Verifiers |
+| 471 | [471_sharvit_2609_13214_permutation_towers_dihedral_stabilizers](results/471_sharvit_2609_13214_permutation_towers_dihedral_stabilizers/README.md) | Sharvit Conjecture 7.3 & Questions 8.1-8.3 (arXiv:2609.13214v1): Minimum Permutation-Tower Length, Exact Dihedral Left-Regular Stabilizers, and Type-B Separation | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
