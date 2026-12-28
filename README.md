@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (570 Entries)
+## Complete Catalog (571 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -608,6 +608,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 568 | [568_khrypchenko_2512_24881v4_poset_rad](results/568_khrypchenko_2512_24881v4_poset_rad/README.md) | Problem 6.1 of Khrypchenko (`arXiv:2512.24881v4` / *JoNAS* 1(1), Paper 2): Exact Active-Component Criterion and Path-Support Classification for Proper Totally Compatible Structures on Incidence Radicals | 2 Independent Zero-Float Verifiers |
 | 569 | [569_banerjee_1902_09748v3_minors_gb](results/569_banerjee_1902_09748v3_minors_gb/README.md) | Question 1.2 of Banerjee–Ghosh–Selvaraja (`arXiv:1902.09748v3` / *JRMS* 41, pp. 1–8): Diagonal Initial Ideals and Gröbner Bases for Products of Interval Maximal-Minor Ideals | 2 Independent Zero-Float Verifiers |
 | 570 | [570_caprace_2601_15266v2_proj_irrep](results/570_caprace_2601_15266v2_proj_irrep/README.md) | Questions 4.5 & 4.12 and Counterexamples to Lemma 4.4, Proposition 4.8, and Corollary 4.11 of Caprace–Janssens–Thilmany (`arXiv:2601.15266v2`) | 2 Independent Zero-Float Verifiers |
+| 571 | [571_nicklasson_2502_18222v2_det_matroid](results/571_nicklasson_2502_18222v2_det_matroid/README.md) | Refutation of Question 5.13 and Conjecture 5.15 of Nicklasson–Tsakiris (`arXiv:2502.18222v2`) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
