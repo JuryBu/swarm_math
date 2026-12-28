@@ -1,9 +1,51 @@
-# C. La Piana (arXiv:2512.08797v3) Theorem 3.3 ($C_4$ Quantum Magic Squares) — All-Order Matrix Hull Equivalence & Exact Gram Certificates (Pure-Init Lean 4.34.1)
+# Francesca La Piana (arXiv:2512.08797v3) Theorem 3.3 ($C_4$ QMS) - Pure-Init Lean 4.34.1
 
-## Target Open Problem & Honest Scope Separation
-- **Source**: C. La Piana, *Graph quantum magic squares and Arveson extreme points* (`arXiv:2512.08797v3`), **Theorem 3.3** (concerning whether every $C_4$ quantum magic square lies in the matrix convex hull of projective $C_4$ quantum magic squares) and the accompanying DDN/SDP/graph-disjoint-union constructions (`arXiv:1912.07332` p. 15).
-- **Attribution**: The first-order linear-kernel characterization of Arveson extreme points was independently formalized earlier on 2026-12-21 in `L4H-20261221-192024-BC12-GraphQuantumMagicSquareArvesonExtremePoints`; we credit that work in full and do not claim priority on it or on known $C_5$ results.
-- **Honest Scope Boundary**: All kernel theorems below are proved in a self-contained pure-`Init` Lean 4.34.1 project (`packages: []`, ZERO `Mathlib`, ZERO `sorry`, ZERO `native_decide`, ZERO `partial`, ZERO `._unsafe_rec`) over an explicit Hermitian scalar field interface (conjugation, positive cone, and nonnegative scalar norm square roots — a scalar-level law, not a matrix square-root or common-dilation postulate). Because the package intentionally avoids importing `Mathlib` and does not construct analytic Cauchy complex numbers inside pure `Init`, instantiation at standard analytic $\mathbb{C}$ and spectral-functional Halmos operators with canonical normalized branch / commuting defect data remain outside the self-contained pure-`Init` boundary.
+## Target Claim & Primary Source Reconciliation
+- **Source**: Francesca La Piana (University of Oslo), *Graph Quantum Magic Squares and Free
+  Spectrahedra*, arXiv:2512.08797v3 (v1 submitted 9 Dec 2025; v2 19 Jan 2026; v3 3 Mar 2026;
+  24 pp.), **Theorem 3.3** (`Draft_GQMS.tex`, lines 541-556, PDF pp. 9-10) and **Appendix
+  A.1** (`Draft_GQMS.tex`, lines 1377-1424, PDF p. 21).
+- **Mathematical Relationship to Source Theorem 3.3**: In `arXiv:2512.08797v3`, Theorem 3.3
+  asserts the existence of a $C_4$ quantum magic square $B \in \mathcal{M}_2^{(C_4)} \setminus
+  \mathrm{mconv}(\mathcal{P}^{(C_4)})_2$ (formed by $\mathbb{Z}_4$-averaging the $4 \times 4$
+  counterexample seed $A$ of De las Cuevas, Drescher, and Netzer, Theorem 16, p. 15) based on
+  a floating-point CVXPY dual SDP witness $Y$ in Appendix A.1. This Lean 4.34.1 development
+  algebraically **refutes** that separation claim over our pure-`Init` Hermitian scalar
+  interface: Theorem `LaPiana.PSD.c4_matrix_hull_iff` (`no_c4_counterexample`) proves every
+  $C_4$ quantum magic square dilates to the matrix convex hull of projective $C_4$ quantum
+  magic squares, and `Seed.lean` / `Gram.lean` / `NoSeparation.lean` prove in exact rational
+  arithmetic (common denominator `1,083,245,042,880`) that La Piana's $\mathbb{Z}_4$-averaged
+  matrix $B$ has an explicit rank-`6` positive-semidefinite primal slack (`nullity = 26`,
+  Slater strict feasibility fails) and nonnegative dual objective $\mathrm{Tr}(Y M_B) \ge 0$
+  for every admissible PSD dual $Y$ (`exact_no_negative_dual`).
+- **Source Disclosure**: `arXiv:2512.08797v3` contains zero generative-AI disclosures.
+
+## Priority & Literature Note
+- **Initial Repository Commit**: `5fcffb6bd773f2b57fbd2f128676867c52319bde`
+  (`2026-12-24T05:38:29Z`).
+- **Prior Overlapping Works on Companion Problems in `arXiv:2512.08797v3`**:
+  1. **Odd-Cycle / $C_5$ Strict Separation (Section 4 / Question 1.3)**: Resolved prior to
+     this commit in `the-omega-institute/trureturing` Issue `#19303` (`2026-10-19T21:41:10Z`)
+     and merged PR `#19515` (`2026-10-20T23:43:55Z`), proving
+     $\mathrm{mconv}(\mathcal{P}^{(C_5)}) \subsetneq \mathcal{M}^{(C_5)}$:
+     https://github.com/the-omega-institute/trureturing/pull/19515
+  2. **First-Order Arveson Extreme Point Characterization**: Cataloged prior to this commit on
+     Lean4Human as `L4H-20261221-151522-0782-GraphQuantumMagicSquareArvesonExtremePoints`
+     (`2026-12-21T15:15:22Z`; corresponding to internal build tag
+     `L4H-20261221-192024-BC12-GraphQuantumMagicSquareArvesonExtremePoints` cited in the
+     earlier README). We claim no priority on $C_5$ or first-order Arveson extreme-point
+     criteria.
+
+## Verification Scope Note
+- Self-contained pure-`Init` Lean 4.34.1 package (`LaPianaC4Thm33_Lean4.tar.gz`, `48,928`
+  bytes, SHA-256 `80a09089eb50ff0246aac9768b253b88032b16f06ee0f96f289035aab9efb39c`, `28`
+  library modules, zero `Mathlib`, zero `sorry`, standard core axiom closure `{Quot.sound,
+  Classical.choice, propext}`).
+- All matrix-hull theorems quantify over an explicit pure-`Init` Hermitian scalar field
+  interface (`StarScalars` / `PositiveScalars` with scalar norm square roots); instantiation
+  at Cauchy-complete analytic $\mathbb{C}$ in `Mathlib` lies outside the zero-dependency
+  `Init` boundary, while the DDN/La Piana singular-SDP primal Gram factorization and dual
+  non-separation theorems are unconditionally exact over $\mathbb{Z}$ and $\mathbb{Q}$.
 
 ## Mechanically Certified Kernel Theorems (`LaPiana.PSD` & Exact Certificates)
 1. **All-Order $C_4$ Matrix Convex Hull Equivalence (`LaPiana.PSD.c4_matrix_hull_iff` & `no_c4_counterexample`)**:
@@ -22,3 +64,16 @@
   - `python -B -S Accept.py` (`108.516s`) and `python -B -S -O Accept.py` (`107.000s`): both `rc=0`, `stderr=0 B`, byte-identical `288 B` stdout (SHA-256 `5dd30b89902775562070a762fe8f88f3b33694b74e1d82ea2b3215fe427b9560`).
   - **Kernel & Audit Metrics**: `owner scan: owned=1231 forbidden=0 deps=[Quot.sound, Classical.choice, propext]`; `cold build; leanchecker modules=28; private canaries=2/2; consumers=0/1; Lean physical edits=30/30`; `Python CheckError edits=12`; final sentinel `LAPIANA_C4_GRAM_CERTIFICATES_PASSED`.
   - Isolated archive wrapper dual-mode cold replay (4 additional full cold builds): `214.453s / 214.812s`, `rc=0`, `stderr=0 B`, byte-identical `419 B` stdout (SHA-256 `88f7d61415354fd3...`).
+
+## References
+1. Francesca La Piana, *Graph Quantum Magic Squares and Free Spectrahedra*, arXiv:2512.08797v3
+   (2026), https://arxiv.org/abs/2512.08797v3
+2. Gemma De las Cuevas, Tom Drescher, and Tim Netzer, *Quantum magic squares: Dilations and
+   their limitations*, Journal of Mathematical Physics 61 (2020), 111704,
+   https://doi.org/10.1063/5.0022344
+3. Eric Evert and J. William Helton, *Arveson extreme points span free spectrahedra*,
+   Mathematische Annalen 375 (2019), 629-653, https://doi.org/10.1007/s00208-019-01858-9
+4. William B. Arveson, *Subalgebras of C*-algebras*, Acta Mathematica 123 (1969), 141-224,
+   https://doi.org/10.1007/bf02392388
+5. Paul R. Halmos, *Two subspaces*, Transactions of the American Mathematical Society 144
+   (1969), 381-389, https://doi.org/10.1090/s0002-9947-1969-0251519-5

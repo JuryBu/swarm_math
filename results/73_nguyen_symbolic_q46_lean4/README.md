@@ -1,8 +1,41 @@
-# Thai Thanh Nguyen (arXiv:2612.31989v1) Question 4.6 — Complete Pure-Init Lean 4.34.1 Resolution
+# Thai Thanh Nguyen (arXiv:2612.31989v1) Question 4.6 - Pure-Init Lean 4.34.1 Resolution
 
 ## Target Open Problem
-- **Source**: Thai Thanh Nguyen, *Asymptotic v-numbers of symbolic powers of ideals of fat points and multiplicity codes* (`arXiv:2612.31989v1`, 19 Dec 2026), **Question 4.6** (Section 4, lines 545-548 of primary TeX).
-- **Question**: Over a field $k$ of positive characteristic $p > 0$, for a nonzero proper homogeneous ideal $I$ in a polynomial ring $S = k[x_1, \dots, x_N]$, must the initial degree of symbolic powers $\alpha(I^{(n)})$ strictly increase at every step, i.e., $\alpha(I^{(n+1)}) > \alpha(I^{(n)})$ for all $n \ge 1$? (Appendix A.3 proves strict increase in characteristic zero; Appendix A.4 establishes a $p$-th power necessary condition for adjacent plateaus over perfect fields.)
+- **Source**: Thai Thanh Nguyen, *Asymptotic V-numbers of symbolic powers of ideals of fat
+  points and multiplicity codes*, arXiv:2612.31989v1 (submitted 19 Dec 2026; 26 pp.),
+  **Question 4.6** (`asym_v-num_paper.tex`, lines 544-547, PDF p. 9; note `.tex` title uses
+  uppercase `V` while arXiv metadata uses lowercase `v`).
+- **Statement**: For a nonzero proper graded ideal $I$ of $S = k[x_1, \dots, x_N]$ over a
+  field $k$ of positive characteristic $p > 0$, must $\alpha(I^{(n-1)}) < \alpha(I^{(n)})$
+  hold for all $n \ge 1$?
+- **Source Coverage & Disclosure**: Appendix A of `arXiv:2612.31989v1`
+  (`asym_v-num_paper.tex`, lines 1588-1641, PDF pp. 25-26) already proves derivation descent
+  (Lemma A.1), affirmative strict increase in characteristic zero (Proposition A.3), and the
+  single-step ($A = 1$) $p$-th power necessary condition over perfect fields (Proposition
+  A.4). The manuscript discloses proofreading and expository assistance from OpenAI ChatGPT 6
+  Astra (`asym_v-num_paper.tex`, line 1428, PDF p. 24).
+
+## Priority & Literature Note
+- **Initial Repository Commit**: `5b06b1bc938cf438b5a68ec04c8ce0354e0ac2cd`
+  (`2026-12-24T00:40:56Z`).
+- **External Literature Status**: As of 28 Dec 2026 UTC, no competing disproof or
+  formalization of Question 4.6 (or of the higher-order Hasse-Schmidt plateau bound for
+  $p^{e-1} \le A < p^e$ and imperfect-field separation) was found in subsequent arXiv
+  versions, classical mathematical databases, preprint servers, or open-problem formalization
+  repositories. Companion Question 4.7 (`asym_v-num_paper.tex`, lines 550-553, uniform
+  asymptotic step $A > 0$) is distinct from the step-1 Question 4.6 disproved here.
+
+## Verification Scope Note
+- Self-contained pure-`Init` Lean 4.34.1 package (`NguyenSymbolicQ46_Lean4.tar.gz`, `80,227`
+  bytes, SHA-256 `04e901a71fb87e9a7b51d0b619c4a89e2a79e8049b32ff7bc1a579ce6106ef66`, `35`
+  library modules, zero `Mathlib`, zero `sorry`, zero custom axioms beyond `{propext,
+  Classical.choice, Quot.sound}`).
+- Proves the all-prime positive-characteristic plateau $\alpha(I_p^{(1)}) = \dots =
+  \alpha(I_p^{(p)}) = p$ (`Nguyen.AllPrime.q46_all_prime_disproof`), the all-$n$
+  characteristic-2 formula $\alpha(I_2^{(n)}) = 2 \lfloor (n+1)/2 \rfloor$
+  (`ExactTwo.char2_exact_symbolic_alpha_all_n`), higher-order Hasse-Schmidt plateau descent
+  (`PerfectPlateau.perfect_field_plateau_bound`), and the $\mathbb{F}_2(t)$ imperfect-field
+  counterexample $t u^2 \in I_2^{(2)}$.
 
 ## Complete Resolution Summary
 Completely formalized in a self-contained, zero-custom-axiom pure-`Init` Lean 4.34.1 project (`packages: []`, ZERO `Mathlib`, ZERO `sorry`, ZERO `native_decide`, ZERO `partial`, ZERO `._unsafe_rec`), disproving Question 4.6 unconditionally in **every positive characteristic $p > 0$** over **every field $k$ of characteristic $p$**, giving an exact all-$n$ symbolic initial-degree formula in characteristic $2$, establishing the optimal Hasse-Schmidt higher-order plateau bound over arbitrary/perfect fields, and exhibiting an explicit imperfect-field counterexample to naive $p$-th root extraction:
@@ -40,3 +73,20 @@ Completely formalized in a self-contained, zero-custom-axiom pure-`Init` Lean 4.
 python -B -S verify_nguyen_symbolic_q46.py
 python -B -S -O verify_nguyen_symbolic_q46.py
 ```
+
+## References
+1. Thai Thanh Nguyen, *Asymptotic V-numbers of symbolic powers of ideals of fat points and
+   multiplicity codes*, arXiv:2612.31989v1 (2026), https://arxiv.org/abs/2612.31989v1
+2. Susan M. Cooper, Alexandra Seceleanu, Stefan O. Tohaneanu, Maria Vaz Pinto, and Rafael H.
+   Villarreal, *Generalized minimum distance functions and algebraic invariants of Geramita
+   ideals*, Advances in Applied Mathematics 112 (2020), 101940,
+   https://doi.org/10.1016/j.aam.2019.101940
+3. Aldo Conca, *A note on the V-invariant*, Proceedings of the American Mathematical Society
+   152 (2024), 2349-2351, https://doi.org/10.1090/proc/16767
+4. Antonino Ficarra and Emanuele Sgroi, *Asymptotic behaviour of the v-number of homogeneous
+   ideals*, Journal of Algebra 704 (2026), 273-297,
+   https://doi.org/10.1016/j.jalgebra.2026.04.057
+5. Hailong Dao, Alessandro De Stefani, Eloisa Grifo, Craig Huneke, and Luis Nunez-Betancourt,
+   *Symbolic Powers of Ideals*, in *Singularities and Foliations. Geometry, Topology and
+   Applications*, Springer Proceedings in Mathematics & Statistics, vol. 222 (2018), 387-432,
+   https://doi.org/10.1007/978-3-319-73639-6_13
