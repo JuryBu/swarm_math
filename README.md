@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (564 Entries)
+## Complete Catalog (566 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -602,6 +602,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 562 | [562_kiani_2601_01120v1_gen_bin_edge_reg](results/562_kiani_2601_01120v1_gen_bin_edge_reg/README.md) | Questions 6.2 & 6.3 of Kiani–Saeedi Madani–Zhu (`arXiv:2601.01120v1`): Connectivity Thresholds, Exact Join Formula, and Top-Degree Non-Cut Classification for Generalized Binomial Edge Ideals | 2 Independent Zero-Float Verifiers |
 | 563 | [563_cueto_2512_24277v2_tritangent_lift](results/563_cueto_2512_24277v2_tritangent_lift/README.md) | Conjecture 12.6 of Cueto–Len–Markwig–Ren (`arXiv:2512.24277v2`): Arithmetic Descent and `{0, 8}` Dichotomy for Tropical Tritangent Classes over Henselian Valued Fields | 2 Independent Zero-Float Verifiers |
 | 564 | [564_antoniuk_2512_23886v1_path_power_ramsey](results/564_antoniuk_2512_23886v1_path_power_ramsey/README.md) | Conjecture 6.2 / 22 of Antoniuk–Dudek–Ruciński (`arXiv:2512.23886v1` / *EJC* 33(4) P4.26): Disproof of the Deterministic Path-Power Monochromatic Edge Conjecture, Exact Extremal Constant $\gamma_{k,m}$, and Infinite Pell Families | 2 Independent Zero-Float Verifiers |
+| 565 | [565_pompili_2601_07520v1_lir_flir](results/565_pompili_2601_07520v1_lir_flir/README.md) | Question 7.8 of Pompili–Smertnig (`arXiv:2601.07520v1`): A Non-Krull Laurent Intersection Ring Over Every Nonfield Krull Domain and Every Field | 2 Independent Zero-Float Verifiers |
+| 566 | [566_abram_2601_08150v2_mutoperhedron](results/566_abram_2601_08150v2_mutoperhedron/README.md) | Problem 9.18 of Abram–Bastidas–Dequêne–Morales–Park–Thomas (`arXiv:2601.08150v2`): Explicit Subset-Sum Realization of Every Mutoperhedron | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
