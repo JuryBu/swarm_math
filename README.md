@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (505 Entries)
+## Complete Catalog (506 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -543,6 +543,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 503 | [503_kaur_2607_03922v1_strong_hayashi_groups](results/503_kaur_2607_03922v1_strong_hayashi_groups/README.md) | Kaur–Sharma–Singh (arXiv:2607.03922v1, Problem 4.3): Centralizer-Chain and Mark Characterization of Strong Hayashi Finite Groups | 2 Independent Zero-Float Verifiers |
 | 504 | [504_bagnara_sotomayor_2606_27977v2_three_prime_three_composite_class_sizes](results/504_bagnara_sotomayor_2606_27977v2_three_prime_three_composite_class_sizes/README.md) | Bagnara–Sotomayor (arXiv:2606.27977v2, Question 3.7): No Finite Group Has Exactly Three Prime and Three Composite Conjugacy Class Sizes | 2 Independent Zero-Float Verifiers |
 | 505 | [505_hemmer_turek_2606_28731v2_twisted_foulkes_two_centers](results/505_hemmer_turek_2606_28731v2_twisted_foulkes_two_centers/README.md) | Hemmer–Turek (arXiv:2606.28731v2, Conjecture 7.11): Two Centers and the Indecomposable Summands of Twisted Foulkes Modules | 2 Independent Zero-Float Verifiers |
+| 506 | [506_bromboszcz_2606_31452v1_four_conics_pog_defect3](results/506_bromboszcz_2606_31452v1_four_conics_pog_defect3/README.md) | Bromboszcz (arXiv:2606.31452v1, Problem 3.11): Four Smooth Conics with a Plus-One Generated Union of Defect Three | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
