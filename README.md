@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (542 Entries)
+## Complete Catalog (543 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -580,6 +580,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 540 | [540_cglp_2406_07004v4_lusztig_tildeA_signs](results/540_cglp_2406_07004v4_lusztig_tildeA_signs/README.md) | Positivity of Diagonalizing Signs in the Affine Type A Alcove Basis (Conjecture 7.10) | 2 Independent Zero-Float Verifiers |
 | 541 | [541_greaves_zhu_2509_09425v2_pancake_spectral_gap](results/541_greaves_zhu_2509_09425v2_pancake_spectral_gap/README.md) | Limiting Spectral Gap of Generalised Pancake Graphs for Every Fixed Modulus (Conjecture 1) | 2 Independent Zero-Float Verifiers |
 | 542 | [542_bahturin_olshanskii_2603_09655v1_subalgebra_free](results/542_bahturin_olshanskii_2603_09655v1_subalgebra_free/README.md) | Exact Limiting Density of Finite-Field Algebras Without Nonzero Proper Subalgebras (Problem 10) | 2 Independent Zero-Float Verifiers |
+| 543 | [543_andruskiewitsch_2603_12428v1_rack_cocycles_omega](results/543_andruskiewitsch_2603_12428v1_rack_cocycles_omega/README.md) | Solvable Subracks Need Not Lift, and Octahedral Rack Cocycles Need Not Descend (Questions 2.18 and 2.19) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
