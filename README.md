@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (522 Entries)
+## Complete Catalog (523 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -560,6 +560,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 520 | [520_brown_2605_06962v1_flower_ergodic_opt](results/520_brown_2605_06962v1_flower_ergodic_opt/README.md) | Complete All-Odd-Order Nonzero Disproof of Brown's Flower Ergodic Optimization Conjecture for the Circle Doubling Map | 2 Independent Zero-Float Verifiers |
 | 521 | [521_benhida_curto_exner_2309_05888v2_grws_magic_square](results/521_benhida_curto_exner_2309_05888v2_grws_magic_square/README.md) | Sharp Fractional-Power Bernstein Interpolation Cutoff and Complete Boundary-Inclusive Classification of Geometrically Regular Weighted Shifts | 2 Independent Zero-Float Verifiers |
 | 522 | [522_petrov_2605_24976v1_tilted_toeplitz_jmu](results/522_petrov_2605_24976v1_tilted_toeplitz_jmu/README.md) | Two Contour and Mixed-Moment Isomonodromic Realizations of Petrov's Tilted Toeplitz Tau Function | 2 Independent Zero-Float Verifiers |
+| 523 | [523_bauer_michor_vialard_2605_27086v1_wasserstein_ebin](results/523_bauer_michor_vialard_2605_27086v1_wasserstein_ebin/README.md) | Exact Collapse of Equal-Volume Fibers and Complete Identification of the Smooth Wasserstein--Ebin Length Pseudodistance | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
