@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (475 Entries)
+## Complete Catalog (477 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -513,6 +513,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 473 | [473_bosch_2603_15859_quantum_cluster_sl3_rescaling](results/473_bosch_2603_15859_quantum_cluster_sl3_rescaling/README.md) | Bosch Conjecture 8.1 (arXiv:2603.15859v5): Exact Two-Mutation Quantum Cluster Factorization for sl_3, Unique Integer Rescaling k*, and Codomain Localization Dichotomy | 2 Independent Zero-Float Verifiers |
 | 474 | [474_ilienko_molchanov_visona_2608_19976_valuation_hit_measure_obstruction](results/474_ilienko_molchanov_visona_2608_19976_valuation_hit_measure_obstruction/README.md) | Ilienko-Molchanov-Visona Conjecture 1.1 (arXiv:2608.19976v2): Nested-Chain Total-Variation Obstruction, Endpoint BV Characterization, and Translation-Invariant Continuous Planar Counterexample | 2 Independent Zero-Float Verifiers |
 | 475 | [475_araujo_2609_27157_empty_intersection_ramsey_triangles](results/475_araujo_2609_27157_empty_intersection_ramsey_triangles/README.md) | Araujo (arXiv:2609.27157v1) Problem 1.1: Empty-Intersection Monochromatic Triangles and Exact Limit h(k)/k -> 3/2 | 2 Independent Zero-Float Verifiers |
+| 476 | [476_fromentin_godelle_2609_04757v1_type_d_alternating_breadth](results/476_fromentin_godelle_2609_04757v1_type_d_alternating_breadth/README.md) | Fromentin-Godelle (arXiv:2609.04757v1) Section 4.3: Alternating Breadth and Condition A for Even-Rank Type D Central Powers | 2 Independent Zero-Float Verifiers |
+| 477 | [477_garoufalidis_li_2609_01506v1_fk3_rmatrix_deformations](results/477_garoufalidis_li_2609_01506v1_fk3_rmatrix_deformations/README.md) | Garoufalidis-Li (arXiv:2609.01506v1) Question 5.1: Complete Local Deformation Scheme of the 144x144 Left FK3 Braid Operator | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
