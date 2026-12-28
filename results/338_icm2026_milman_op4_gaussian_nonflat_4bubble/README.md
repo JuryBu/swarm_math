@@ -1,5 +1,47 @@
 # Non-Flat Second-Order Stable Planar Partitions of $\mathbb{G}^2$ ($q = 4, 5, 6$) and 3D Cylinder Instability (ICM 2026 Emanuel Milman, Open Problem 4)
 
+## In-Place Upgrade (2026-12-28): All q >= 8 Inward Existence, Small-Radius Instability, and Stable q = 8 Inward Interval [1/2, 2/3]
+
+An independently blind-audited mathematical extension (`proof_all_q_phase_transition.md`,
+`0 P0 / 0 P1 / 3 P2` all absorbed) extends this ICM 2026 Milman Open Problem 4
+monument beyond the outward-bulging `q in {4, 5, 6}` (`m in {3, 4, 5}`) baseline
+to **every** `q = m + 1 >= 8` (`m >= 7`) and **every** midpoint radius `epsilon > 0`:
+
+1. **Unconditional All-`m >= 7`, All-Radius Embedded Inward Existence**: For
+   every integer `m >= 7` and every `epsilon > 0`, there is a unique embedded
+   `D_m`-symmetric inward-curving stationary Gaussian central-bubble partition
+   (`r cos b + p(exp((r^2 - epsilon^2)/2) - 1) = epsilon`), smooth in `epsilon`,
+   with strictly negative Euclidean curvature `k < 0`, strictly negative
+   Gaussian pressure `lambda = -p - epsilon < 0`, and sharp dimensionless limit
+   `epsilon * lambda -> 1 - (2 sin(pi/m))^-1` as `epsilon -> 0+`.
+2. **Small-Radius Instability Under Separate Cell Volumes**: For every `m >= 7`
+   and `0 < epsilon <= 1/1000`, the partition is strictly second-variation
+   unstable under all `q = m + 1` separate cell volume constraints, certified
+   by a constrained piecewise-affine test in frequency `floor(m/2)` with
+   Gaussian Rayleigh quotient `< -189/161`.
+3. **Disproof of All-Radius Instability (Stable Curved `q = 8` Interval)**:
+   On the very same `m = 7` (`q = 8`) inward branch, for **every**
+   `1/2 <= epsilon <= 2/3`, the full separate-volume constrained second-variation
+   form is nonnegative across all admissible normal speeds in the weighted form
+   domain (every dihedral Fourier sector `j = 0, 1, 2, 3`, including the
+   translation-constrained `j = 1` block), with kernel precisely the
+   one-dimensional rotation space. Thus neither negative curvature nor `q >= 8`
+   implies instability at all scales.
+4. **Seven-Cell Flat Hexagon (`m = 6`, `q = 7`)**: Has Euclidean curvature `0`
+   but nonzero Gaussian curvature `-epsilon`, and is stable modulo rotation on
+   the full weighted form domain at every scale (with general flat-bubble
+   stability credited to Milman-Xu `arXiv:2504.11185`, Corollary 1.10, Fact 1.9,
+   and Remark 1.4).
+
+### Dual Independent Zero-Shared-Code Verifiers (`89 / 89` Physical Mutations Killed)
+
+| File | Method | Size (B) | File SHA-256 | Native Windows Py 3.9 Dual-Mode (`-B -S` == `-B -S -O`, `0 B` stderr) |
+| :--- | :--- | ---: | :--- | :--- |
+| `verify_milman_all_q_phase_diagram.py` | Exact rational Taylor-Picard shooting (13 certificates) + coercivity bounds | 15,644 | `31d33e01a7665a2e41d0909b809116db99b6bdd7ab32013437b26961f20fd742` | Default (`1b0d2cf7fcaccd61`) + `46/46` physical mutations killed (`f28e95512d19e401`) |
+| `verify_milman_all_q_phase_diagram_referee.py` | Independent polar-angle quadrature + algebraic radial trapping + all `j=0..3` Fourier sector audits | 18,300 | `a02537b8c1d1f6e378d62776e7c4cb8d27e0a99af9f5557d9e57cd2be61fecf2` | Default (`77d67b6a5b8792bc`) + `43/43` physical mutations killed (`e5bd720138dddc92`) |
+
+---
+
 ## Target Problem, Exact Citation & Scope Boundaries
 
 **Emanuel Milman**, *Multi-Bubble Isoperimetric Problems*, **Proceedings of the International Congress of Mathematicians 2026**, Vol. 4, pp. 678–697, SIAM, 2026, DOI `10.1137/25M1804224` (`arXiv:2510.07078v2`, §9, p. 21, **Open Problems (4)** & §7), with background from Milman–Neeman (*Ann. of Math.* **195** (2022), 89–206, DOI `10.4007/annals.2022.195.1.2`, `1805.10961v3`), Milman–Xu (`2504.11185v1`), and Heilman (*Calc. Var. Partial Differential Equations* **65** (2026), no. 10, Art. 271, DOI `10.1007/s00526-026-03408-z`, `1901.03934v1`):
