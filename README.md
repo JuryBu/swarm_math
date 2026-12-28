@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (500 Entries)
+## Complete Catalog (501 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -538,6 +538,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 498 | [498_maitra_2607_16911v1_multipartite_random_graphs_distances](results/498_maitra_2607_16911v1_multipartite_random_graphs_distances/README.md) | Maitra (arXiv:2607.16911v1) Section 7.3 (Conjecture 7.1 & Problem 7.2): Logarithmic Typical Distances Without Positive-Density Blocks, Extended-Mean Counterexample, and Degree-Fibre Monotonicity Failure | 2 Independent Zero-Float Verifiers |
 | 499 | [499_katsabekis_2607_15366v2_monomial_curve_acm_carry](results/499_katsabekis_2607_15366v2_monomial_curve_acm_carry/README.md) | Katsabekis (arXiv:2607.15366v2) Cases 2 & 3: Complete Finite Arithmetic Carry Criteria for ACM Projective Closures of Triangular Monomial Curves in P^4 | 2 Independent Zero-Float Verifiers |
 | 500 | [500_hibi_2607_18679v2_nonmodular_lattice_linear_presentation](results/500_hibi_2607_18679v2_nonmodular_lattice_linear_presentation/README.md) | Hibi–Seyed Fakhari (arXiv:2607.18679v2) Conjecture 2.4: Characteristic-Independent Counterexamples of Orders 12 (Pentagon Face Lattice) and 11 to Linear Presentation of Nonmodular Join–Meet Ideals | 2 Independent Zero-Float Verifiers |
+| 501 | [501_catino_2607_16045v1_inverse_brace_clifford](results/501_catino_2607_16045v1_inverse_brace_clifford/README.md) | Catino–Mazzotta–Tieni (arXiv:2607.16045v1 / Semigroup Forum 2026) Open Question: The Additive Semigroup of Every Inverse Left Brace Is Clifford | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
