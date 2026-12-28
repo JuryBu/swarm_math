@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (516 Entries)
+## Complete Catalog (517 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -554,6 +554,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 514 | [514_buzaglo_rogalski_2606_04917v1_hopf_h1n_cosemisimple](results/514_buzaglo_rogalski_2606_04917v1_hopf_h1n_cosemisimple/README.md) | Cosemisimplicity and Noncommutative Cosemisimple Hopf Quotients of $H_1(n)$ (Buzaglo–Rogalski Q8.9 & Bichon Q8.4) | 2 Independent Zero-Float Verifiers |
 | 515 | [515_goodearl_zhang_2605_24835v1_poisson_flag_height](results/515_goodearl_zhang_2605_24835v1_poisson_flag_height/README.md) | Flag-Height Jumps and Rigidity for Rational Poisson Surfaces (Goodearl--Zhang Q0.7 & Q0.9) | 2 Independent Zero-Float Verifiers |
 | 516 | [516_crossley_2605_27614v2_odd_knorrer_sign_group](results/516_crossley_2605_27614v2_odd_knorrer_sign_group/README.md) | Disproof of Crossley's Diagonal-Quadratic Sign-Group Equivalence Conjecture (Conjecture 4.11) | 2 Independent Zero-Float Verifiers |
+| 517 | [517_panyushev_2605_28796v1_frobenius_parabolic_complement](results/517_panyushev_2605_28796v1_frobenius_parabolic_complement/README.md) | All-Rank Resolution of Panyushev's Minimal Frobenius Parabolic Complement Conjecture (Conjecture 7.5) and Refutation of Universal Containment in Conjecture 7.1(i) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
