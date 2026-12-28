@@ -1,0 +1,44 @@
+# Two Contour and Mixed-Moment Isomonodromic Realizations of Petrov's Tilted Toeplitz Tau Function
+
+## Target Problem
+
+- **Source**: L. Petrov, *A Borodin--Okounkov--Geronimo--Case identity for tilted Toeplitz minors*, [arXiv:2605.24976v1](https://arxiv.org/abs/2605.24976v1) (2026), Theorem 4.4, Proposition 4.6, Definition 5.4, eq. (5.11), Conjecture 5.12, and Remark 5.13:
+  For a symbol $\phi = G\phi_-\phi_+$ of winding zero with rational logarithmic derivative $\partial_z\log\phi$ and rational row/column tilt profiles $\theta_i, \xi_j$ ($0 \le i, j < N$) on an invertible Gram chart $\Gamma = RC$, Petrov defines the tilted Toeplitz Fredholm tau $\mathcal{T} = \det\Gamma \cdot \det(I - \Pi K|_{\ker R})$ and poses the closure / finite-dimensional isomonodromic realization problem (Conjecture 5.12 & eq. (5.11)) up to explicit scalar factors, asking how the compressed Fredholm operator, the seven shifted-block families of (5.11) on symmetric Laurent flows, and the scalar JMU tau normalization close in finite dimension.
+
+## Result Summary
+
+We establish a complete local determinant-level resolution on fixed-monodromy leaves (fixed pole orders, divisor multiplicities, and logarithmic residues) via **two complementary explicit realizations** (`proof.md`):
+
+- **Two-Circle IIKS Lift of the Actual Oblique Compression (§2)**: Without requiring head invertibility $R|_{P_N H}$ (unlike Petrov's canonical-tail graph realization), we lift $\det_{\ker R}(I - \Pi K|_{\ker R})$ to an explicit trace-class off-diagonal two-contour IIKS operator $L$ of numerator dimension $2 + 2N$ on separated circles $|w| = s < 1 < r = |z|$ with $S(w,z) = (z-w)^{-1} - u(w)v(z)$ rational in both spectral arguments.
+- **Pivot-Free $2N$-Dimensional Mixed-Moment RHP & Exact JMU Tau Identity (Theorem, §§3, 5)**: On a zero-avoiding contour in the analyticity annulus, a single collective polynomial dressing $P(z) = \begin{pmatrix}zI - M_1 M^{-1} & M \\ -M^{-1} & 0\end{pmatrix}$ solves the $2N$-dimensional unit-multiindex mixed-moment RHP $Y_1 = P Y_0$ **if and only if** $D = \det M \ne 0$ (both sufficiency by direct construction and necessity by a two-line Liouville converse), yielding a rational Lax pair $(A_1, B_1)$ of size $2N$ independent of pole orders and the exact local JMU tau identity
+  $$\mathcal{T} = \tau_1 \, \frac{\exp(\operatorname{tr}\Lambda c_\infty)}{\tau_0 G^N Z}, \qquad \Lambda = \operatorname{diag}(I_N, -I_N),$$
+  with explicit closed-form bare pair-interaction $\tau_0$ (eq. (8), verified across arbitrary finite higher-order irregular poles and polynomial infinity) and infinity leading-coefficient correction $\operatorname{tr}(\Lambda c_\infty)$, and with **no spurious extra $\det\Gamma$ factor** once $\mathcal{T}$ already includes $\det\Gamma$.
+- **Explicit Finite Augmented Period System & All Seven Shifted-Block Families (§4)**: Effective reduction modulo $d_\phi r = r' + (\phi'/\phi)r$ (handling both irregular poles and resonant regular orders) gives a closed finite augmented period differential system (5) over the rational function field of the full marked data, and explicit identities (6)--(7) close **all seven shifted-block families** of Petrov (5.11) on symmetric Laurent flows—clearly distinguishing the five blocks requiring full-symbol moments from the two blocks ($R_m Q h_a^{(r)}$ and its bilinear transpose) that reduce purely to one-sided Wiener--Hopf Taylor jets.
+- **Precise Continuation, Cartier Zero Divisor vs. Pure-Braid Monodromy, and Restricted Subfamilies (§6)**: On any connected component of a smooth ambient stratum containing a solvable point ($D \ne 0$), $\tau_1$ extends holomorphically **locally in each branch chart or globally on a simply connected branch cover**, while its effective Cartier zero divisor descends globally on the component and coincides with $\operatorname{div}(D)$ with multiplicities. Two explicit exact counterexamples separate distinct global obstructions:
+  1. **Pure-braid scalar monodromy**: $N = 1$, $\phi(z) = (1-z/a)^{1/2}(1-z/b)^{1/3}$ ($|a|,|b| > 2$); braiding labeled pole $a$ once around $b$ multiplies $\tau_1$ by $\exp(2\pi i/6) \ne 1$ while leaving $D = \Gamma = G = Z = 1$ and $c_\infty$ unchanged.
+  2. **Restricted vanishing subfamily**: $N = 1$, $(u,v) = (1/3,1/4)$, $(d,e) = (-27/20, 1/2)$ gives $\Gamma = -9/160 \ne 0$ yet $D \equiv 0$ identically in $g$, whereas $\partial_d D = 10g/11 \ne 0$ in the ambient stratum.
+
+## Independent Audit & Two-Round Revisions Incorporated
+
+This manuscript underwent **two full, independent, zero-shared-code adversarial blind referee rounds** (each auditing the anonymous manuscript from scratch against `arXiv:2605.24976v1`, primary Riemann--Hilbert / JMU / Toeplitz literature, OpenAlex / Semantic Scholar / DataCite / zbMATH forward citation records including Tierz `2610.29844v1` and Liu--Tripathi `2604.24747v2` Remark 1.4, and independent pure Python 3.9 exact verifiers):
+
+- **Round 1 Audit (`1 P0 / 0 P1 / 4 P2`)**: Caught that zero-divisor continuation requires an ambient connected component containing at least one solvable point ($D \ne 0$, exhibited via the $N=1$, $\Gamma = -9/160 \ne 0$, $D \equiv 0$ subfamily), plus four attribution/scope clarifications (Daems--Kuijlaars, Bertola, Bertola--Cafasso; determinant-level vs. gauge equivalence; symmetric Laurent vs. general marked coordinates). All five findings were fully resolved before Round 2.
+- **Round 2 Audit (`VERDICT: MINOR_REVISION`, `0 P0 / 1 P1 / 3 P2`)**: Confirmed the two-circle IIKS lift, collective shift, finite period closure, all seven Laurent blocks through order 4, bare and dressed JMU identities across Fuchsian and finite irregular orders 1--4 plus polynomial infinity, and the ambient section ($\Gamma = -9/160, D/g = 0, (\partial_d D)/g = 10/11$). All four Round 2 findings have been incorporated into `proof.md`:
+  1. **P1.1 (Branch-chart / simply-connected-cover scalar continuation vs. downstairs Cartier zero divisor, Abstract, §1, §5, §6)**: Restricted global single-valued holomorphic continuation of the scalar $\tau_1$ to branch charts / simply connected branch covers while proving global descent of the effective Cartier zero divisor on smooth ambient components, explicitly recording the $N = 1$, $\alpha = 1/2, \beta = 1/3$ pure-braid $\exp(2\pi i/6)$ monodromy witness.
+  2. **P2.1 (Full-symbol moments vs. one-sided Taylor jets, Abstract, §1, §4)**: Explicitly separated full-symbol moment blocks (rows 1, 2, 3, 4, 6) from pure one-sided jet blocks (rows 5, 7) and clarified that finite differential closure over (5) does not imply rational reconstruction of full-symbol moments (e.g. $\sum t^{2n}/(n!)^2$) from finite one-sided jets alone.
+  3. **P2.2 (Two-line Liouville solvability converse, §3, §6)**: Added the explicit proof that any normalized solution $\widetilde Y_1$ has constant lower-left block $C$, lower-right block $CH$, and $-CM = I$, so $D = 0$ excludes every normalized solution.
+  4. **P2.3 (In-text antecedent and forward-literature comparisons, §2, §5, References)**: Integrated direct in-text comparisons with Baik--Liao--Liu [BLL], Liu--Tripathi v1/v2 (Remark 1.4) [LT], Palmer [Pa], Borodin--Deift [BD], Bertola--Gekhtman [BG], Bertola [Be] (noting the residue sign convention difference), and Tierz [Ti].
+
+## Executable Verification Artifacts
+
+Two completely independent, zero-shared-code pure Python 3.9 standard-library exact-arithmetic scripts (zero floats, zero `ast.Div`, zero `assert`, 7-bit ASCII, LF) verify the two-circle IIKS identities, non-polynomial rational tilts ($N=2,3$), all seven shifted Laurent blocks through order 4, bare and dressed JMU residue forms across Fuchsian, finite irregular orders 1--4, and polynomial infinity, and the ambient vanishing section ($\Gamma = -9/160, D/g = 0, (\partial_d D)/g = 10/11$), with **physical single-line mathematical mutations 100% killed across both `-B -S` and `-B -S -O`** (byte-identical stdout, exit code `0`, empty stderr):
+
+```bash
+python -B -S verify_petrov_2605_24976v1_tilted_toeplitz.py
+python -B -S -O verify_petrov_2605_24976v1_tilted_toeplitz.py
+python -B -S verify_petrov_2605_24976v1_referee.py
+python -B -S -O verify_petrov_2605_24976v1_referee.py
+```
+
+- `verify_petrov_2605_24976v1_tilted_toeplitz.py`: Author exact-arithmetic certificate (two-circle IIKS kernel/Schur identities, mixed-moment collective dressing $P(z)$, seven Petrov (5.11) blocks, bare and dressed JMU variation identities, and full physical mutation suite in `-B -S` and `-B -S -O`).
+- `verify_petrov_2605_24976v1_referee.py`: Independent Round 2 blind-referee certificate (exact rational bordered-matrix vs. $D/(Z\det\Gamma)$ comparison at $N=2, 3$, all seven Laurent blocks through order 4, bare/dressed JMU residue tests across finite poles of orders 1--4 + logs + polynomial infinity, ambient section $\Gamma = -9/160$, `39/39` physical single-line mutations killed in both `-B -S` and `-B -S -O`).
