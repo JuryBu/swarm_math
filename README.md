@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (514 Entries)
+## Complete Catalog (515 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -552,6 +552,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 512 | [512_halevi_2606_12982v2_tconvex_uniform_finiteness](results/512_halevi_2606_12982v2_tconvex_uniform_finiteness/README.md) | Uniform Finiteness in $\mathcal{K}^{\mathrm{eq}}$ for General $T$-Convex Valued Fields (Halevi–Hasson–Peterzil Question 3.12) | 2 Independent Zero-Float Verifiers |
 | 513 | [513_walton_2509_21001v2_mixing_non_surjunctive_subshift](results/513_walton_2509_21001v2_mixing_non_surjunctive_subshift/README.md) | A Mixing Subshift Conjugate to a Proper Subshift of Itself (Walton Q4.24 & Ceccherini-Silberstein–Coornaert 2012 Q3) | 2 Independent Zero-Float Verifiers |
 | 514 | [514_buzaglo_rogalski_2606_04917v1_hopf_h1n_cosemisimple](results/514_buzaglo_rogalski_2606_04917v1_hopf_h1n_cosemisimple/README.md) | Cosemisimplicity and Noncommutative Cosemisimple Hopf Quotients of $H_1(n)$ (Buzaglo–Rogalski Q8.9 & Bichon Q8.4) | 2 Independent Zero-Float Verifiers |
+| 515 | [515_goodearl_zhang_2605_24835v1_poisson_flag_height](results/515_goodearl_zhang_2605_24835v1_poisson_flag_height/README.md) | Flag-Height Jumps and Rigidity for Rational Poisson Surfaces (Goodearl--Zhang Q0.7 & Q0.9) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
