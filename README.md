@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (480 Entries)
+## Complete Catalog (481 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -518,6 +518,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 478 | [478_hu_2511_12806v3_matroidal_ordinary_resurgence](results/478_hu_2511_12806v3_matroidal_ordinary_resurgence/README.md) | Hu (arXiv:2511.12806v3) Question 1.1: Finite Rank-Function Formula for Ordinary Resurgence of Base-Cover Matroidal Ideals and Fano Separation 9/5 > 12/7 | 2 Independent Zero-Float Verifiers |
 | 479 | [479_chen_ai_2609_07468v1_self_affine_eigenmatrix](results/479_chen_ai_2609_07468v1_self_affine_eigenmatrix/README.md) | Chen-Ai (arXiv:2609.07468v1) Conjecture 4.11: Bidirectional All-Prime Disproof, Quantifier Separation, and Exact Cylinder-Trace Criterion for Spectral Eigenmatrices | 2 Independent Zero-Float Verifiers |
 | 480 | [480_jang_2605_01722v2_s1_action_even_weights](results/480_jang_2605_01722v2_s1_action_even_weights/README.md) | Jang (arXiv:2605.01722v2) Question 1.2: Complete Disproof of Distinct-Point Even-Weight Pairing for Oriented Smooth S^1-Actions in Sharp Dimension 6 (and Dimension 8) | 2 Independent Zero-Float Verifiers |
+| 481 | [481_mishra_2607_10353v2_ball_covering_subspace_reversal](results/481_mishra_2607_10353v2_ball_covering_subspace_reversal/README.md) | Mishra-Paul-Sain-Sohel (arXiv:2607.10353v2) Question 3.36: Exact Maximum Signed Reversal b(Y)-b(X) = 2k-n-1 via Rational Polyhedral Norms with Contractive Cubical Sections | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
