@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (535 Entries)
+## Complete Catalog (536 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -573,6 +573,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 533 | [533_hu_jiang_2604_21398v2_plov_second_gap](results/533_hu_jiang_2604_21398v2_plov_second_gap/README.md) | Leading Coefficients and the Second Gap in Polynomial Volume Growth (Resolution of Hu–Jiang Conjecture 1.9 & Fivefold Spectrum) | 2 Independent Zero-Float Verifiers |
 | 534 | [534_ardaiz_gale_2604_13749v3_gen_brownstein_lee](results/534_ardaiz_gale_2604_13749v3_gen_brownstein_lee/README.md) | Generalized Brownstein--Lee Conjecture for All Finite Simple Graphs | 2 Independent Zero-Float Verifiers |
 | 535 | [535_kania_2510_16488v4_ellipsoid_schur_horn](results/535_kania_2510_16488v4_ellipsoid_schur_horn/README.md) | Equal Diagonals with a Prescribed Barycentre (Kania Problem 6.1) | 2 Independent Zero-Float Verifiers |
+| 536 | [536_kakariadis_2603_29958v1_sos_right_translate_cp](results/536_kakariadis_2603_29958v1_sos_right_translate_cp/README.md) | Complete Positivity of Canonical Maps Between Group Sums-of-Squares Operator Systems (Question 5.12) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
