@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (489 Entries)
+## Complete Catalog (490 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -527,6 +527,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 487 | [487_yu_zha_2608_08177v1_fbm_smoluchowski_kramers_endpoint](results/487_yu_zha_2608_08177v1_fbm_smoluchowski_kramers_endpoint/README.md) | Yu-Zha (arXiv:2608.08177v1) Conjecture 2.9: Sharp Uniform-in-Time Total Variation Endpoint Rate O(m^(2H-1)) and Additive O(m) Rate for Fractional Smoluchowski-Kramers Approximation | 2 Independent Zero-Float Verifiers |
 | 488 | [488_freitas_salavessa_2608_09557v1_spherical_lunes_polya](results/488_freitas_salavessa_2608_09557v1_spherical_lunes_polya/README.md) | Freitas-Salavessa (arXiv:2608.09557v1) Theorem D & Remark 1.3: Exact All-Order Dirichlet Polya Critical Slope c*, Uniform Tail Cutoff T(n, p), and Logarithmic Second-Order Shift | 2 Independent Zero-Float Verifiers |
 | 489 | [489_badger_palmer_2608_21246v2_space_filling_holder_constant](results/489_badger_palmer_2608_21246v2_space_filling_holder_constant/README.md) | Badger-Palmer (arXiv:2608.21246v2) Question 4.4: Dimension-Independent Holder Constant <= 24 (Supremum) and <= 8*sqrt(15) (Euclidean) for Critical Space-Filling Surjections I^m -> I^(m+1) | 2 Independent Zero-Float Verifiers |
+| 490 | [490_diaz_2607_26321v1_bhargava_cube_factorial_beta](results/490_diaz_2607_26321v1_bhargava_cube_factorial_beta/README.md) | Diaz (arXiv:2607.26321v1) Conjecture 7.7: Unconditional Proof of the Finite-Place Mean Formula beta_C for the Bhargava Factorial of the Integer Cubes | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
