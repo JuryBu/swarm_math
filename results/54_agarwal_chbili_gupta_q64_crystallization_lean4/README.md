@@ -1,9 +1,9 @@
 # Unboundedness Dichotomy, Low-Dimensional Finiteness, and Explicit Counterexample for Agarwal-Chbili-Gupta (arXiv:2612.37195v1) Question 6.4 (Pure-Init Lean 4.34.1)
 
-- **Target Problem**: A. Agarwal, N. Chbili, and R. K. Gupta, arXiv:2612.37195v1 (December 22, 2026), Question 6.4 (unboundedness of color-group stabilizer orders across crystallizations of closed PL manifolds, minimal-order characterization, and whether minimal color-group order is always attained at minimum-vertex crystallizations)
-- **Classification**: Open Problem (Complete Unboundedness Dichotomy across All Orientable & Non-Orientable Dimensions + Explicit Disproof of the Minimum-Vertex Attainment Question via L(5,2) — Independently Audited & Pure-Init Lean 4.34.1 Certified)
+- **Target Problem**: Anshu Agarwal, Nafaa Chbili, and Raju Kumar Gupta, *Crystallizations Through the Lens of Involutions*, `arXiv:2612.37195v1` (submitted 2026-12-22), Section 6, Question 6.4 (p. 18)
+- **Classification**: Open Problem (Complete Unboundedness Dichotomy across All Orientable & Non-Orientable Dimensions + Explicit Disproof of the Minimum-Vertex Attainment Question via L(5,2) -- Independently Audited & Pure-Init Lean 4.34.1 Certified)
 - **Formal Verification**: Self-contained pure-Init Lean 4.34.1 archive (`packages: []`, 22 modules, 607 mathematical declarations using at most `propext`/`Quot.sound`, ZERO `Classical.choice`, ZERO `sorry`, ZERO `._unsafe_rec`, 22/22 `leanchecker` kernel replay, 20/20 physical Lean mutations rejected, 2/2 private axiom canaries rejected, external read-only consumer passed, native Windows verified `42.613s rc=0 stderr=""`, sentinel `AGARWAL_Q64_CRYSTALLIZATION_VERIFIED`) + independent zero-float Python 3.9+ verifier (`234 B` exact dual-mode, 16/16 semantic mutations killed)
-- **Initial Timestamp**: 2026-12-24
+- **Initial Timestamp**: 2026-12-23 (`2026-12-23T16:28:53Z`, commit `fd07b5c912fb`)
 
 ## Summary
 
@@ -29,7 +29,21 @@ Addresses Question 6.4 of Agarwal, Chbili, and Gupta (`arXiv:2612.37195v1`) for 
   The package does NOT claim to compute the global minimum `a(L(5,2))` (only `a(L(5,2)) <= 100 < 128 <= |G_16|`) nor to formalize PL homeomorphism invariance inside Lean.
 - **Priority Note**: Live primary-source verification on 2026-12-23 against arXiv (`2612.37195v1`, submitted 2026-12-22) and public formal-mathematics registries confirmed no prior public resolution.
 
+### Four-Part Scope Breakdown of Question 6.4 and Sibling Cross-Reference
+
+- **Resolved Sub-Questions (2 of 4)**: (a) Unboundedness vs. finiteness of vertex-stabilizer orders `s(Gamma)` across crystallizations (finite for `n = 1, 2`; unbounded via constructive proper-dipole chains for every `n >= 3`, orientable or non-orientable); and (b) negative resolution (counterexample on `L(5,2)`) of whether the minimum color-group order `a(M)` is always attained by a vertex-minimal crystallization (`|G(K_{5,2})| = 100 < 128 <= |G(M_{2,3})| = 12,288`).
+- **Remaining Open Sub-Questions (2 of 4)**: (c) Determining the exact set of integers realizable as `s(Gamma)` for a fixed closed PL manifold `M`; and (d) characterizing those closed PL manifolds `M` that achieve the lower bound `a(M) = 2*k(M) + 2`.
+- **Topological Attribution for `K_{5,2}` & Sibling Directory 202**: Uniqueness of the 16-vertex minimal crystallization `M_{2,3}` of `L(5,2)` is due to Basak and Datta (2014), while the 20-vertex crystallization `K_{5,2} = G(2,5,2,1)` of `L(5,2)` comes from the 2-bridge branched-covering construction of Mulazzani and Vesnin (2001, Section 6). Subsequent sibling directory 202 (`2026-12-25`) additionally evaluates the exact full group order `|G(M_{2,3})| = 12,288` and the general formula `|G(2,p,q,1)| = 4*p^2`.
+
 ## Verification Artifacts
 
-- `AgarwalQ64Crystallization_Lean4.tar.gz` (33,470 B, SHA-256 `0acbd7cbc54d44872d7626d3c80e6b7fd34cc764de327afb1e92c3903988dc91`) — Pure-Init Lean 4.34.1 verification bundle (`tar -xzf AgarwalQ64Crystallization_Lean4.tar.gz` then `python -B -S tools/Accept.py`)
-- `verify_agarwal_q64_crystallization_lean4.py` (9,350 B, SHA-256 `73a9b6b5a6835454894940c56081259f58eba3f900a238ffc6f161c49b689478`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_agarwal_q64_crystallization_lean4.py`, byte-identical to `tools/Verify.py`)
+- `AgarwalQ64Crystallization_Lean4.tar.gz` (33,470 B, SHA-256 `0acbd7cbc54d44872d7626d3c80e6b7fd34cc764de327afb1e92c3903988dc91`) -- Pure-Init Lean 4.34.1 verification bundle (`tar -xzf AgarwalQ64Crystallization_Lean4.tar.gz` then `python -B -S tools/Accept.py`)
+- `verify_agarwal_q64_crystallization_lean4.py` (9,350 B, SHA-256 `73a9b6b5a6835454894940c56081259f58eba3f900a238ffc6f161c49b689478`) -- Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_agarwal_q64_crystallization_lean4.py`, byte-identical to `tools/Verify.py`)
+
+## References
+
+1. Anshu Agarwal, Nafaa Chbili, and Raju Kumar Gupta, *Crystallizations Through the Lens of Involutions*, arXiv preprint `arXiv:2612.37195v1` (2026-12-22). DOI: `10.48550/arXiv.2612.37195`
+2. Massimo Ferri and Carlo Gagliardi, *Crystallisation moves*, Pacific Journal of Mathematics 100(1) (1982), 85-103. DOI: `10.2140/pjm.1982.100.85`
+3. Javier Bracho and Luis Montejano, *The combinatorics of colored triangulations of manifolds*, Geometriae Dedicata 22(3) (1987), 303-328. DOI: `10.1007/bf00147939`
+4. Michele Mulazzani and Andrei Vesnin, *The many faces of cyclic branched coverings of 2-bridge knots and links*, Atti del Seminario Matematico e Fisico dell'Universita di Modena 49 (2001), 177-215; arXiv preprint `arXiv:math/0106164v1` (Section 6).
+5. Biplab Basak and Basudeb Datta, *Minimal Crystallizations of 3-Manifolds*, The Electronic Journal of Combinatorics 21(1) (2014), Paper P1.61, 25 pp. DOI: `10.37236/3956`

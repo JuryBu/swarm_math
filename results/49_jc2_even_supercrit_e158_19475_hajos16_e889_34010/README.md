@@ -13,11 +13,30 @@
 
 All four components passed independent clean-room verification with 0 critical/major defects. Erdos #889 reductions apply inside the 40-consecutive-start frozen 4-center model (threshold p > max(0, d - 10)); all four parent open conjectures remain open.
 
+### Scope Clarifications and Prior-Work Attribution
+
+- **JC2 Oriented Quadratic-Cover Branch**: Component (1) applies to the Valqui-Guccione-Guccione oriented quadratic-cover specialization `[P, Q]_{x,s} = s*x^4 - b*x^2 - 1` (`Q = s*(x - U)^2 + C(s)`, `(mu_0, mu_1, mu_2, mu_3) = (-1, 0, -b, 0)`), extending low-degree exclusions of Valqui, Guccione, and Guccione (2017) (`q in {2, 3}`); see also Christopher Albert (`https://github.com/itpplasma/jc2`, commits through 2026-12-12) and sibling directory 366.
+- **Erdos #158 Constant Rounding, Prior Framework, and Same-Commit Supersession**: Exact Machin interval arithmetic gives `sqrt(560 / (47 * pi)) = 1.94746718358... < 1.94746719 < 1.9475`. This bound is immediately superseded in the same commit (`bb1775ea`, 2026-12-22) by directory 50 (`liminf A(X)/sqrt(X) < 1.93136525`). The finite prefix/band framework builds on problem context from Erdos, Sarkozy, and Sos (1994), Cilleruelo, Ruzsa, and Vinuesa (2010), and informal notes by Cinna Davis (`https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-158-two-representations`, 2026-12-12 / Lean update 2026-12-22); see also empirical greedy computations by Zeraoulia Rafik (`10.5281/zenodo.18452184`, 2026-02-01).
+- **Hajos 16-Cut Structured Join Model**: Component (3) operates on the odd-clique forest-deletion join model rather than arbitrary simple Eulerian graphs; compare the general weighted multigraph routed even-cut splicing criterion in `https://github.com/1337isnot1337/solved-conjectures/tree/main/results/hajos-cycle-decomposition` (2026-12-14).
+- **Erdos #889 Subsequent Work**: Component (4) reduces the frozen 40-start 4-center table from 34,028 to 34,010 cells; see subsequent independent work on `v_1(n) <= 1` by Vincent Zhu (`https://github.com/vzhu08/math-results/tree/main/results/erdos-889`, 2026-12-27).
+
 ## Verification Artifacts
 
-- `parents_34028_frozen.txt` (616,510 B, SHA-256 `388af8b2471533b6...`) — Exact machine-checked certificate / input data file
-- `verify_jc2_all_even_supercritical_and_q15_17.py` (15,451 B, SHA-256 `fc577a965a06cd3c...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_all_even_supercritical_and_q15_17.py`)
-- `verify_erdos158_dual_laplace_19475_and_L883.py` (21,880 B, SHA-256 `a7d609c261e3a773...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos158_dual_laplace_19475_and_L883.py`)
-- `verify_hajos_16cut_36row_and_reflection_folding.py` (38,936 B, SHA-256 `9e8fdccad5ee4495...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos_16cut_36row_and_reflection_folding.py`)
-- `verify_erdos889_frozen_34010_and_height_lt_2p90.py` (17,321 B, SHA-256 `2e81fe1f5c58181a...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_frozen_34010_and_height_lt_2p90.py`)
-- `verify_quadruple_jc2_e158_hajos16_e889_cleanroom_audit.py` (61,214 B, SHA-256 `0e9438cb30749bd0...`) — Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_quadruple_jc2_e158_hajos16_e889_cleanroom_audit.py`)
+- `parents_34028_frozen.txt` (616,510 B, SHA-256 `388af8b2471533b6...`) -- Exact machine-checked certificate / input data file
+- `verify_jc2_all_even_supercritical_and_q15_17.py` (15,451 B, SHA-256 `fc577a965a06cd3c...`) -- Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_jc2_all_even_supercritical_and_q15_17.py`)
+- `verify_erdos158_dual_laplace_19475_and_L883.py` (21,880 B, SHA-256 `a7d609c261e3a773...`) -- Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos158_dual_laplace_19475_and_L883.py`)
+- `verify_hajos_16cut_36row_and_reflection_folding.py` (38,936 B, SHA-256 `9e8fdccad5ee4495...`) -- Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_hajos_16cut_36row_and_reflection_folding.py`)
+- `verify_erdos889_frozen_34010_and_height_lt_2p90.py` (17,321 B, SHA-256 `2e81fe1f5c58181a...`) -- Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_erdos889_frozen_34010_and_height_lt_2p90.py`)
+- `verify_quadruple_jc2_e158_hajos16_e889_cleanroom_audit.py` (61,214 B, SHA-256 `0e9438cb30749bd0...`) -- Zero-float deterministic Python 3.9+ verifier (`python -B -S verify_quadruple_jc2_e158_hajos16_e889_cleanroom_audit.py`)
+
+## References
+
+1. Hyman Bass, Edwin H. Connell, and David Wright, *The Jacobian conjecture: Reduction of degree and formal expansion of the inverse*, Bulletin of the American Mathematical Society 7(2) (1982), 287-330. DOI: `10.1090/s0273-0979-1982-15032-7`
+2. Christian Valqui, Jorge A. Guccione, and Juan J. Guccione, *On the shape of possible counterexamples to the Jacobian Conjecture*, Journal of Algebra 471 (2017), 13-74. DOI: `10.1016/j.jalgebra.2016.08.039`
+3. Jorge A. Guccione, Juan J. Guccione, Rodrigo Horruitiner, and Christian Valqui, *Some algorithms related to the Jacobian Conjecture*, Pro Mathematica 33(66) (2026), 58-110. DOI: `10.18800/promathematica.202501.003`
+4. P. Erdos, A. Sarkozy, and T. Sos, *On Sum Sets of Sidon Sets, I*, Journal of Number Theory 47(3) (1994), 329-347. DOI: `10.1006/jnth.1994.1040`
+5. Javier Cilleruelo, Imre Z. Ruzsa, and Carlos Vinuesa, *Generalized Sidon sets*, Advances in Mathematics 225(5) (2010), 2786-2807. DOI: `10.1016/j.aim.2010.05.010`
+6. Gang Yu, *An upper bound for B_2[g] sets*, Journal of Number Theory 122(1) (2007), 211-220. DOI: `10.1016/j.jnt.2006.04.008`
+7. Genghua Fan and Baogang Xu, *Hajos' conjecture and projective graphs*, Discrete Mathematics 252(1-3) (2002), 91-101. DOI: `10.1016/s0012-365x(01)00290-4`
+8. Nathaniel Dean and Mekkia Kouider, *Gallai's conjecture for disconnected graphs*, Discrete Mathematics 213(1-3) (2000), 43-54. DOI: `10.1016/s0012-365x(99)00167-3`
+9. P. Erdos and J. L. Selfridge, *Some problems on the prime factors of consecutive integers*, Illinois Journal of Mathematics 11(3) (1967), 428-430. DOI: `10.1215/ijm/1256054564`
