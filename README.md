@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (644 Entries)
+## Complete Catalog (645 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -682,6 +682,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 642 | [642_chp_2504_12965v2_lax_comma_effective_descent](results/642_chp_2504_12965v2_lax_comma_effective_descent/README.md) | 642 — Complete Characterization of Effective Descent Morphisms in Topological Lax Comma Categories $\mathbf{Top}//X$ and Upper-Vietoris Non-Preservation (Clementino–Hofmann–Prezado *Order* 43 (2026) / `arXiv:2504.12965v2`, §3 Open Problem) | 2 Independent Zero-Float Verifiers |
 | 643 | [643_km_2502_21184v5_staircase_poset_disproof](results/643_km_2502_21184v5_staircase_poset_disproof/README.md) | 643 — Disproof of the Shellability and Bounded-Möbius Conjectures for Staircase-Dominant Composition Posets and Sharp Stabilizer-Rank Threshold (Khoroshkin–Makedonskyi `arXiv:2502.21184v5`, Conjectures 2.41 & 2.42) | 2 Independent Zero-Float Verifiers |
 | 644 | [644_llmpz_2504_07631v2_super_adp_octahedral](results/644_llmpz_2504_07631v2_super_adp_octahedral/README.md) | 644 — Octahedrality and 2-Roughness of Infinite-Dimensional Super ADP Banach Spaces (Langemets–Lõo–Martín–Perreau–Rueda Zoca, *Proc. Edinb. Math. Soc.* 2026, Question 6.1) | 2 Independent Zero-Float Verifiers |
+| 645 | [645_hu_2504_01146v1_ver4_quartic_center_disproof](results/645_hu_2504_01146v1_ver4_quartic_center_disproof/README.md) | 645 — Tensor-Square Obstruction to Quartic Central Polynomials in $\mathrm{Ver}_4^+$ (Hu, *J. Algebra* 2026, Conjecture 5.4 / MIT Thesis Conjecture 2.10.4) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
