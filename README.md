@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (666 Entries)
+## Complete Catalog (667 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -704,6 +704,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 664 | [664_biswas_stergiopoulou_2502_00868v1_spli_sfli_finiteness](results/664_biswas_stergiopoulou_2502_00868v1_spli_sfli_finiteness/README.md) | When the Homological Length of Injectives Detects Finiteness of a Group (Biswas–Stergiopoulou, *Bull. Lond. Math. Soc.* 58 (2026), Question 3.25) | 2 Independent Zero-Float Verifiers |
 | 665 | [665_kousek_2502_03112v1_asymmetric_sumsets_thresholds](results/665_kousek_2502_03112v1_asymmetric_sumsets_thresholds/README.md) | Sharp Upper-Density Thresholds for Both Orientations of an Asymmetric Infinite Sumset (Kousek, *Forum Math. Sigma* 14 (2026), Question 7.3) | 2 Independent Zero-Float Verifiers |
 | 666 | [666_mackey_mellon_2502_00555v1_spin_factor_fixed_point](results/666_mackey_mellon_2502_00555v1_spin_factor_fixed_point/README.md) | Closed-Ball Fixed Points for Biholomorphic Automorphisms of Infinite-Dimensional Spin Factors | 2 Independent Zero-Float Verifiers |
+| 667 | [667_monsalve_seco_2501_12298v1_dirichlet_point_spectrum](results/667_monsalve_seco_2501_12298v1_dirichlet_point_spectrum/README.md) | Complete Point-Spectrum Classification of Shifted Multipliers on Weighted Dirichlet Spaces | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
