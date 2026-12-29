@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (620 Entries)
+## Complete Catalog (622 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -658,6 +658,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 618 | [618_magalhaes_2507_19162v2_ominimal_semigroup_green_stability](results/618_magalhaes_2507_19162v2_ominimal_semigroup_green_stability/README.md) | Green Stability of Definably Compact Semigroups in o-Minimal Structures | 2 Independent Zero-Float Verifiers |
 | 619 | [619_dancer_2507_16492v2_popov_vinberg_binomial_positivity](results/619_dancer_2507_16492v2_popov_vinberg_binomial_positivity/README.md) | A Positive Newton Recurrence for the Intersection Betti Numbers of Popov-Vinberg Varieties | 2 Independent Zero-Float Verifiers |
 | 620 | [620_campbell_2507_18579v1_steenrod_classical_generators](results/620_campbell_2507_18579v1_steenrod_classical_generators/README.md) | Steenrod Generators for Finite Special Orthogonal and Special Unitary Groups | 2 Independent Zero-Float Verifiers |
+| 621 | [621_hazrat_2507_19879v3_kumjian_pask_k0gr_lifting](results/621_hazrat_2507_19879v3_kumjian_pask_k0gr_lifting/README.md) | Lifting Graded Dimension-Group Maps for Higher-Rank Graph Algebras | 2 Independent Zero-Float Verifiers |
+| 622 | [622_touikan_2507_01839v2_cocommensurability_q45](results/622_touikan_2507_01839v2_cocommensurability_q45/README.md) | Dihedral Outer Actions on a Free Group of Rank Two and Common Finite Extensions | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
