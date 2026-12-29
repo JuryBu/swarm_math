@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (658 Entries)
+## Complete Catalog (660 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -696,6 +696,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 656 | [656_epstein_2502_20544v2_locally_ua_components](results/656_epstein_2502_20544v2_locally_ua_components/README.md) | 656 — Negative Resolution of Epstein's Question 2 on Local Unit-Additivity of Irreducible Components & Complete Projective Boundary (*J. Pure Appl. Algebra* 229(11) (2025), 108112 / `arXiv:2502.20544v2`) | 2 Independent Zero-Float Verifiers |
 | 657 | [657_frank_2502_17959v3_multiplier_b_reflexivity](results/657_frank_2502_17959v3_multiplier_b_reflexivity/README.md) | Changing Coefficients in the Reflexivity Problem for Multiplier Modules (Frank, *NYJM* 32 (2026), Remark 3.5) | 2 Independent Zero-Float Verifiers |
 | 658 | [658_bashir_pompili_2502_09418v2_vmarot_mori_tame](results/658_bashir_pompili_2502_09418v2_vmarot_mori_tame/README.md) | Local Tameness at a Unique Regular Divisorial Prime (Bashir–Pompili, *Comm. Algebra* 54 (2026), Problem 5.7) | 2 Independent Zero-Float Verifiers |
+| 659 | [659_karagulyan_2502_05882v1_bmo_blo_log_moment](results/659_karagulyan_2502_05882v1_bmo_blo_log_moment/README.md) | Optimal Logarithmic Radial Moment for Maximal Averages on BMO and BLO (Karagulyan, *J. Geom. Anal.* 36 (2026), Remark 1.2) | 2 Independent Zero-Float Verifiers |
+| 660 | [660_han_kim_2502_10821v2_numrad_mideal_asplund](results/660_han_kim_2502_10821v2_numrad_mideal_asplund/README.md) | Numerical-Radius M-Ideals of Compact Operators, Fourth-Dual Radiality, and Asplundness (Han–Kim, *LMA* 74 (2026), Theorem 2.7 & Question 2.10) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
