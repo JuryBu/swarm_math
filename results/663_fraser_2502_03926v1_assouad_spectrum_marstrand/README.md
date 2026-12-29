@@ -1,0 +1,17 @@
+# Compact Cantor Graphs Disproving the Marstrand Projection Theorem for the Assouad Spectrum (Fraser, *Res. Math. Sci.* 12 (2025), Question 3.2 & FFK 2026, Question 2.12)
+
+## Target Problem
+- **Source**: J. M. Fraser, *Applications of dimension interpolation to orthogonal projections*, *Research in the Mathematical Sciences* **12** (2025), `doi:10.1007/s40687-025-00496-9` (`arXiv:2502.03926v1`), **Question 3.2** (p. 11); also explicitly asked for bounded planar sets as **Question 2.12** (p. 10) in K. J. Falconer, J. M. Fraser, and A. Käenmäki (`arXiv:2606.28830v1`, whose Theorems 2.7–2.9 are exclusively unbounded uniformly discrete counterexamples).
+- **Question**: Given a compact set $X \subset \mathbb{R}^d$, $1 \le k < d$, and $\theta \in (0,1)$, is the fixed-ratio Assouad spectrum $\dim_{\mathrm{A}}^\theta P_V(X)$ constant for almost every $V \in G(d, k)$?
+
+## Main Results (`paper.md`)
+1. **Simultaneous Negative Resolution Across All $\theta \in (0,1)$ and All $1 \le k < d$ (Theorem)**: For every integer $h \ge 2$ ($s = 1 - 1/h$, $p = 1 + s/2$), constructs a single compact planar $3$-Lipschitz Cantor graph $X \subset \mathbb{R}^2$ and two disjoint nonempty open arcs $U, W \subset G(2,1)$ such that for **every** $\theta \in (0,1)$ simultaneously,
+   $$\dim_{\mathrm{A}}^\theta(P_V X) = s \quad (V \in U), \qquad \dim_{\mathrm{A}}^\theta(P_V X) \ge \min\!\left\{1,\; s\frac{1-\theta/p}{1-\theta}\right\} > s \quad (V \in W).$$
+   For any prescribed $\theta \in (0,1)$, choosing $h$ sufficiently large achieves exact sector constants $s$ and $1$ (e.g., $\theta = 1/2, h = 5$ gives exact values $4/5$ on $U$ and $1$ on $W$). The same separation holds for the upper/regularised Assouad spectrum and the quasi-Assouad dimension ($s$ vs. $1$).
+2. **Rank-Encoded One-Sided Slope Mesh**: Inside pairwise incomparable separated base-$2^h$ Cantor cylinders $0^{j-1}2$ ($L = b^{-4j}$, $R = L^p$, $r = R^{1/q_j}$ with $q_j$ dense in $(0,1)$), setting $f(x_i) = \sigma_a(x_i - v) + ir$ with upward-rounded slopes $\sigma_a \ge t$ prevents sign cancellation in $y - tx$, relaxing the directional mesh requirement from $L/r$ to $L/R = m^{2j} \le m^{3j}$ so all directional cylinders embed inside a single compact $3$-Lipschitz graph.
+3. **Full Grassmannian Extension ($1 \le k < d$)**: Taking $Y = \eta X + [-1,1]^{k-1}$ and orthogonal quotient coordinates $H = P_V F$ yields $B_H(0, 1/4) \times A \subseteq P_V Y \subseteq B_H(0, \sqrt{k}+1) \times A$ on genuine nonempty open sets in $G(d, k)$, increasing all projected spectra and quasi-Assouad bounds by exactly $k - 1$.
+
+## Independent Offline Verification
+Two independently authored, zero-shared-code pure Python 3.9+ standard-library exact-arithmetic scripts verify exact Cantor separation, cylinder budgets, global $3$-Lipschitz extension, one-sided mesh rounding, greedy and dynamic-programming covering numbers, rational exponent inequalities ($8{,}448$ + $1{,}224$ evaluations, $6{,}885$ scale cells, $3{,}486$ cylinder pairs, $2{,}304$ occupancy windows), Grassmannian lifted fibers, and physical single-line mathematical mutations (`37/37` combined mutants killed: `18/18` primary + `19/19` independent):
+- `python -B -S verify_assouad_spectrum_marstrand.py` (byte-identical under `-O`; `--mutate` kills `18/18` physical mutants)
+- `python -B -S independent_verify_assouad_spectrum_marstrand.py` (byte-identical under `-O`; `--mutate` kills `19/19` physical mutants)
