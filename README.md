@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (675 Entries)
+## Complete Catalog (676 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -713,6 +713,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 673 | [673_postinghel_prendergast_smith_2412_19364v2_movable_cone](results/673_postinghel_prendergast_smith_2412_19364v2_movable_cone/README.md) | Extreme Rays of the Movable Cone for $n+2$ General Points on $\mathbb{P}^n \times \mathbb{P}^{n+1}$ | 2 Independent Zero-Float Verifiers |
 | 674 | [674_au_2412_17196v4_witten_b2_kummer](results/674_au_2412_17196v4_witten_b2_kummer/README.md) | Two Kummer Congruences for the Witten Zeta Values of Type $B_2$ | 2 Independent Zero-Float Verifiers |
 | 675 | [675_elias_juteau_young_2412_18678v1_exotic_nilcoxeter](results/675_elias_juteau_young_2412_18678v1_exotic_nilcoxeter/README.md) | The Two Roundabout Relations in Affine Rank Two: Exact Hilbert Polynomial, Frobenius Property, and Non-Symmetry | 2 Independent Zero-Float Verifiers |
+| 676 | [676_laclair_mastroeni_mccullough_peeva_2412_18499v1_strongly_t_chordal_matroid](results/676_laclair_mastroeni_mccullough_peeva_2412_18499v1_strongly_t_chordal_matroid/README.md) | Strongly T-Chordal Matroids Need Not Be Supersolvable (9-Point Minimal Rank-3 Counterexample) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
