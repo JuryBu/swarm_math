@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (671 Entries)
+## Complete Catalog (672 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -709,6 +709,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 669 | [669_ambrosi_coppola_fite_2501_04803v2_local_quadratic_twists](results/669_ambrosi_coppola_fite_2501_04803v2_local_quadratic_twists/README.md) | Quadratic Twists over Residue Fields Need Not Lift to Completions Up to Isogeny | 2 Independent Zero-Float Verifiers |
 | 670 | [670_cai_schwede_tucker_2501_07528v2_mixed_char_ppt](results/670_cai_schwede_tucker_2501_07528v2_mixed_char_ppt/README.md) | Exact Mixed-Characteristic Plus-Pure Thresholds on Regular Arithmetic Surfaces | 2 Independent Zero-Float Verifiers |
 | 671 | [671_aird_2501_09501v1_tropical_schutzenberger](results/671_aird_2501_09501v1_tropical_schutzenberger/README.md) | Exact Minimum Dimension ($n^* = 7$) and Classification of Non-Maximal Schützenberger Groups of Tropical Matrices | 2 Independent Zero-Float Verifiers |
+| 672 | [672_haesemeyer_weibel_2501_01567v2_1dubois_normality](results/672_haesemeyer_weibel_2501_01567v2_1dubois_normality/README.md) | Seminormality, Torsion in Differentials, and Strict 1-Du Bois Singularities | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
