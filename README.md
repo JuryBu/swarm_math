@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (660 Entries)
+## Complete Catalog (661 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -698,6 +698,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 658 | [658_bashir_pompili_2502_09418v2_vmarot_mori_tame](results/658_bashir_pompili_2502_09418v2_vmarot_mori_tame/README.md) | Local Tameness at a Unique Regular Divisorial Prime (Bashir–Pompili, *Comm. Algebra* 54 (2026), Problem 5.7) | 2 Independent Zero-Float Verifiers |
 | 659 | [659_karagulyan_2502_05882v1_bmo_blo_log_moment](results/659_karagulyan_2502_05882v1_bmo_blo_log_moment/README.md) | Optimal Logarithmic Radial Moment for Maximal Averages on BMO and BLO (Karagulyan, *J. Geom. Anal.* 36 (2026), Remark 1.2) | 2 Independent Zero-Float Verifiers |
 | 660 | [660_han_kim_2502_10821v2_numrad_mideal_asplund](results/660_han_kim_2502_10821v2_numrad_mideal_asplund/README.md) | Numerical-Radius M-Ideals of Compact Operators, Fourth-Dual Radiality, and Asplundness (Han–Kim, *LMA* 74 (2026), Theorem 2.7 & Question 2.10) | 2 Independent Zero-Float Verifiers |
+| 661 | [661_ma_yau_zuo_2502_04956v3_char2_icis_conjectures](results/661_ma_yau_zuo_2502_04956v3_char2_icis_conjectures/README.md) | Disproof of Both Contact-Equivalence Conjectures and Ambient Modality for Positive-Characteristic Plane ICIS (Ma–Yau–Zuo, *Pacific J. Math.* 340 (2026), Conjectures 8.2, 8.3 & Proposition 4.3) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
