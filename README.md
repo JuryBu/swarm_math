@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (579 Entries)
+## Complete Catalog (580 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -617,6 +617,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 577 | [577_brescia_2511_21175v2_pseudocentre_chain](results/577_brescia_2511_21175v2_pseudocentre_chain/README.md) | Arbitrarily Long Descending Pseudocentre Chains in Finite Congruence $p$-Groups (`arXiv:2511.21175v2`, Question 4.11) | 2 Independent Zero-Float Verifiers |
 | 578 | [578_dali_2512_11778v1_veronese_apolar_gb](results/578_dali_2512_11778v1_veronese_apolar_gb/README.md) | Minimum Squarefree Support ($N = 16$) and Non-Existence of Revlex-Universal Quadratic Gröbner Bases for the $3 \times 3$ Symmetric Determinant (`arXiv:2512.11778v1`, Question 5.16) | 2 Independent Zero-Float Verifiers |
 | 579 | [579_liechti_2306_17628v2_skew_reciprocal_spec](results/579_liechti_2306_17628v2_skew_reciprocal_spec/README.md) | Dir 579: Dimension-Eight Reversal for Reciprocal and Skew-Reciprocal Integral Matrices | 2 Independent Zero-Float Verifiers |
+| 580 | [580_bremner_2512_04190v1_ats_operator_rank](results/580_bremner_2512_04190v1_ats_operator_rank/README.md) | Dir 580: Edge Variables and Submaximal Rank for Ternary Operator Identities | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
