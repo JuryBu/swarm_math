@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (647 Entries)
+## Complete Catalog (648 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -685,6 +685,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 645 | [645_hu_2504_01146v1_ver4_quartic_center_disproof](results/645_hu_2504_01146v1_ver4_quartic_center_disproof/README.md) | 645 — Tensor-Square Obstruction to Quartic Central Polynomials in $\mathrm{Ver}_4^+$ (Hu, *J. Algebra* 2026, Conjecture 5.4 / MIT Thesis Conjecture 2.10.4) | 2 Independent Zero-Float Verifiers |
 | 646 | [646_sv_2503_18918v1_orthosymplectic_left_quotients](results/646_sv_2503_18918v1_orthosymplectic_left_quotients/README.md) | 646 — Disproof and Super-Parity Repaired Equivariant Isomorphism for Orthosymplectic Quadratic Left Quotients (Sam–VandeBogert, *J. Comb. Algebra* 2026, Conjecture 7.2.2) | 2 Independent Zero-Float Verifiers |
 | 647 | [647_ams_2503_18184v2_lpa_kronecker_square_socle](results/647_ams_2503_18184v2_lpa_kronecker_square_socle/README.md) | 647 — Finite-Height Vertices, Proof of Conjecture 4.9, and Disproof of Conjecture 4.6 for Leavitt Path Algebras of Kronecker Squares (Alarfaj–Martín Barquero–Srivastava, *Algebr. Represent. Theory* 29 (2026)) | 2 Independent Zero-Float Verifiers |
+| 648 | [648_budzynski_2503_10583v1_broom_tree_complex_symmetry](results/648_budzynski_2503_10583v1_broom_tree_complex_symmetry/README.md) | 648 — Complex Symmetry on a Two-Level Infinite Broom with Nondensely Defined Square (Budzyński, *Ann. Funct. Anal.* 16 (2025), Example 6) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
