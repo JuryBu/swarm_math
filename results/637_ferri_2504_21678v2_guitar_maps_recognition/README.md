@@ -1,0 +1,16 @@
+# 637 — Exact Cardinal Recognition Invariant for Compositions and Inverses of Reflection Guitar Maps (Ferri `arXiv:2504.21678v2`, Question 3.7)
+
+## Problem Source
+- **Paper**: Davide Ferri, *Reflections and Drinfeld twists for set-theoretic Yang–Baxter maps*, [arXiv:2504.21678v2](https://arxiv.org/abs/2504.21678v2); *Annali di Matematica Pura ed Applicata* 205 (2026), 3213–3243, [doi:10.1007/s10231-026-01703-2](https://doi.org/10.1007/s10231-026-01703-2).
+- **Target**: **Question 3.7** (`quest:composing_guitar_maps`, TeX line 527, PDF p. 8): *"What compositions and what inverses of guitar maps are still guitar maps for some reflection?"*
+
+## Result Summary (`SOLVED_COMPLETE`)
+1. **Unified Recognition & Exact Cardinal Invariant (ZFC, Arbitrary Cardinality)**: Reduces both compatible compositions $J_{r'}(h)\circ J_r(k)$ (at $r$, with columns $A_b = d_{h(b)}d_{k(h(b))}^{-1}d_{k(b)}$) and inverse arrows $J_r(k)^{-1}$ (at $r'=FrF^{-1}$, with columns $A_b = d_{k(b)}^{-1}$) to a single column-recognition invariant $N_r(A) = \sum_\pi \sum_{(M_e)} \prod_C |H_C|$ built from column fibers $D_b$, left-action profiles $P(t)=(s_{s_a(t)})$, ordinal-rank disjoint partial-matching decompositions, spanning-tree path transports, and cycle/edge fixed points—valid for arbitrary finite or infinite sets without assuming invertibility of $r$, left non-degeneracy, or bijectivity of reflections.
+2. **Involutive Simplification & Independent Finite Elimination**: Drops profiles and edge colorings for involutive right non-degenerate solutions via Lebed–Vendramin Theorem 3.1(2), and gives an independent sum–product variable-elimination criterion on finite sets.
+3. **Separating Certificates & Primary-Text Clarifications**: Gives explicit separating certificates (order sensitivity distinguishing $k(h(b))$ from the printed $h(k(b))$ in Corollary 3.6; a 3-element lifting obstruction built on Lebed–Vendramin Examples 1.4/3.4 where every inverse column occurs yet no inverse lift exists; a 4-element compatible composition with zero lifts; and an arbitrary-cardinality permutation family separating reverse arrows at $r'$ vs $r$), and notes the ancillary conjugation order in Lemma 2.2(ii) (matching Ghobadi Theorem 2.2).
+
+## Independent Verification & Audit
+- **Independent Zero-Code Referee Audit**: Passed with `0 P0 / 0 P1 / 3 P2` (`MINOR_REVISION`); all three P2 suggestions (explicit right non-degeneracy / scope assumptions, attribution of Example 2's base construction to Lebed–Vendramin Examples 1.4 & 3.4, and precise separation of Corollary 3.6 and Lemma 2.2(ii) remarks) are incorporated into `proof.md`.
+- **Dual Independent Offline Verifiers** (Python 3.9+ stdlib-only, 7-bit ASCII, LF, byte-identical `-B -S` vs `-B -S -O`):
+  - `verify_guitar_maps_drinfeld.py`: Full census across orders $2,3,4$ (involutive, left/right racks, permutation solutions), $S_3$ conjugation rack, and separating examples; **`34/34`** controlled physical mutations rejected in both modes.
+  - `verify_guitar_maps_independent.py`: Independent zero-code re-implementation of brute-force reflection enumeration, graph-transport invariant, variable elimination, 512 edge-relation color partitions, dihedral racks/shelf, and separating examples; **`32/32`** controlled physical mutations rejected in both modes.
