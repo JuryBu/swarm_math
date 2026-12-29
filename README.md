@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (631 Entries)
+## Complete Catalog (632 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -669,6 +669,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 629 | [629_gillet_2412_11587v2_positive_contractions_lp](results/629_gillet_2412_11587v2_positive_contractions_lp/README.md) | Continuity Points and Similar Operator Topologies on Positive Contractions of $\ell_p$ (Gillet, *Illinois J. Math.* 2025, Open Problems 5.1 & 5.2) | 2 Independent Zero-Float Verifiers |
 | 630 | [630_banic_erceg_jelic_kennedy_2507_01155v1_hausdorff_specification](results/630_banic_erceg_jelic_kennedy_2507_01155v1_hausdorff_specification/README.md) | Separating Hausdorff Initial Specification from Hausdorff Specification for Surjective Closed Relations (Banič–Erceg–Jelić–Kennedy, *Topology Appl.* 2026, Problem 6.11) | 2 Independent Zero-Float Verifiers |
 | 631 | [631_ganapathy_2506_15134v1_modular_polarization_q13](results/631_ganapathy_2506_15134v1_modular_polarization_q13/README.md) | Uniform Frobenius Bounds for Polarizations of Modular Finite-Group Invariants (Ganapathy, `arXiv:2506.15134v1`, Question 1.3) | 2 Independent Zero-Float Verifiers |
+| 632 | [632_bai_chen_2410_07248v2_bicellular_real_zeros_conj46](results/632_bai_chen_2410_07248v2_bicellular_real_zeros_conj46/README.md) | Minimal Order-18 Disproof, Infinite Subdivision Family, and Hook-Class Theorem for Transitive Two-Class Cycle Polynomials (Bai–Chen, `arXiv:2410.07248v2`, Conjecture 4.6) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
