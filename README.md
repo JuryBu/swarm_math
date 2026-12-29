@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (607 Entries)
+## Complete Catalog (609 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -645,6 +645,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 605 | [605_lam_nguyen_2509_12170v1_kac_real_zeros_isomoment_nonuniversality](results/605_lam_nguyen_2509_12170v1_kac_real_zeros_isomoment_nonuniversality/README.md) | Moments Do Not Determine the Constant Term in the Mean Real-Zero Count of a Kac Polynomial | 2 Independent Zero-Float Verifiers |
 | 606 | [606_andoni_yang_2509_01528v2_uniform_conformality_as_disk](results/606_andoni_yang_2509_01528v2_uniform_conformality_as_disk/README.md) | Round Small Spheres and Asymptotic Similarities on the Disk | 2 Independent Zero-Float Verifiers |
 | 607 | [607_mitrovic_verret_2508_12588v1_exponential_graph_growth](results/607_mitrovic_verret_2508_12588v1_exponential_graph_growth/README.md) | A Block-Kernel Criterion for Exponential Local Graph Growth | 2 Independent Zero-Float Verifiers |
+| 608 | [608_berasategui_2508_16893v3_chebyshev_thresholding_optimal_power](results/608_berasategui_2508_16893v3_chebyshev_thresholding_optimal_power/README.md) | Ordered Cuts and the Optimal Power for Chebyshev Thresholding | 2 Independent Zero-Float Verifiers |
+| 609 | [609_zhang_2504_20005v3_nonintegral_carnot_curvature_exponent](results/609_zhang_2504_20005v3_nonintegral_carnot_curvature_exponent/README.md) | Nonintegral Curvature Exponents Near the Quaternionic Heisenberg Group | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
