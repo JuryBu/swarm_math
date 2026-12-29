@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (592 Entries)
+## Complete Catalog (594 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -630,6 +630,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 590 | [590_colin_2510_26164v1_hecke_dga_formality](results/590_colin_2510_26164v1_hecke_dga_formality/README.md) | Formality of the Differential Graded Hecke Algebra of a Disk in Arbitrary Characteristic | 2 Independent Zero-Float Verifiers |
 | 591 | [591_cuong_2510_24220v1_golod_eventual_betti_recurrence](results/591_cuong_2510_24220v1_golod_eventual_betti_recurrence/README.md) | Eventual Betti Recurrence Characterization of Golod Rings and Strict Serre Radius Gap | 2 Independent Zero-Float Verifiers |
 | 592 | [592_howes_2511_01058v1_sylow_double_cosets_burnside](results/592_howes_2511_01058v1_sylow_double_cosets_burnside/README.md) | Disproof of Conjugacy-Type Lumpability and Uniform Maximal-Orbit Asymptotics for the Sylow–Burnside Process | 2 Independent Zero-Float Verifiers |
+| 593 | [593_mccoy_sell_2510_26127v2_ucc_flat_manifolds_classification](results/593_mccoy_sell_2510_26127v2_ucc_flat_manifolds_classification/README.md) | Complete Classification of Arithmetic Cusp Uniqueness (UCC) for Compact Flat Manifolds (McCoy-Sell Question 1.5) | 3 Independent Zero-Float Verifiers |
+| 594 | [594_lehner_2110_01413v5_cyclic_k0_rationalization_image](results/594_lehner_2110_01413v5_cyclic_k0_rationalization_image/README.md) | Arbitrary Cyclic Torsion (Including Odd Torsion) in $\operatorname{im}(\widetilde{K}_0(\mathbb{Z}G) \to \widetilde{K}_0(\mathbb{Q}G))$ for Virtually Free Groups (Lehner `arXiv:2110.01413v5`) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
