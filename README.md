@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (575 Entries)
+## Complete Catalog (576 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -613,6 +613,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 573 | [573_cabello_2512_18023v1_compact_ext](results/573_cabello_2512_18023v1_compact_ext/README.md) | Refutation of Injectivity and Surjectivity for the Adjoint Map on First Compact $\operatorname{Ext}$ (`arXiv:2512.18023v1` / *JPAA* 230, Problem 4) | 2 Independent Zero-Float Verifiers |
 | 574 | [574_murthy_2512_16730v7_tpp_ratio](results/574_murthy_2512_16730v7_tpp_ratio/README.md) | Sharp Triple Product Ratio for Finite Groups with a Cyclic Normal Subgroup of Prescribed Index (`arXiv:2512.16730v7`, Conjectures 1.3 & 5.1) | 2 Independent Zero-Float Verifiers |
 | 575 | [575_bremner_2512_11703v2_dendriform_veronese](results/575_bremner_2512_11703v2_dendriform_veronese/README.md) | Quadratic Integral Presentation and Koszulness of the Veronese Square of the Dendriform Operad (`arXiv:2512.11703v2`, Conjecture 6.2) | 2 Independent Zero-Float Verifiers |
+| 576 | [576_hartlieb_2512_14262v2_kummer_brauer](results/576_hartlieb_2512_14262v2_kummer_brauer/README.md) | Vanishing of the Topological Brauer Group of All Generalized Kummer Varieties (`arXiv:2512.14262v2`, Question 1.4) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
