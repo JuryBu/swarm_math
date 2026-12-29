@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (582 Entries)
+## Complete Catalog (583 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -620,6 +620,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 580 | [580_bremner_2512_04190v1_ats_operator_rank](results/580_bremner_2512_04190v1_ats_operator_rank/README.md) | Dir 580: Edge Variables and Submaximal Rank for Ternary Operator Identities | 2 Independent Zero-Float Verifiers |
 | 581 | [581_bonzio_2503_10816v3_mccarthy_finite_basis](results/581_bonzio_2503_10816v3_mccarthy_finite_basis/README.md) | Dir 581: Independent Four-Identity Equational Bases for Three Pointed Involuted Unital Bands | 2 Independent Zero-Float Verifiers |
 | 582 | [582_gottesman_2511_03385v2_lattice_pure_injective](results/582_gottesman_2511_03385v2_lattice_pure_injective/README.md) | Dir 582: First-Degree Interval Obstruction to Purity for Finite Lattices | 2 Independent Zero-Float Verifiers |
+| 583 | [583_oudrane_2308_08077v4_sobolev_sheaf_cusp](results/583_oudrane_2308_08077v4_sobolev_sheaf_cusp/README.md) | Oudrane (2026) Section 6 Question 1: Negative Answer for All Finite Sobolev Orders $s \ge 1/2$ on a Fixed Quadratic Cusp Complement | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
