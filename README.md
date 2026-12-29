@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (679 Entries)
+## Complete Catalog (680 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -717,6 +717,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 677 | [677_nguyen_nguyen_quy_2411_19011v2_normality_perturbation](results/677_nguyen_nguyen_quy_2411_19011v2_normality_perturbation/README.md) | Normality of Nearby Cartier Sections of Excellent Local Rings (All Characteristics) | 2 Independent Zero-Float Verifiers |
 | 678 | [678_walton_yadav_2411_18453v2_braided_module_smatrix](results/678_walton_yadav_2411_18453v2_braided_module_smatrix/README.md) | Which Module $S$-Matrix Detects Weak Factorizability of Semisimple Braided Module Categories? | 2 Independent Zero-Float Verifiers |
 | 679 | [679_argudin_monroy_bravo_parra_2411_17581v1_silting_ttf_trace](results/679_argudin_monroy_bravo_parra_2411_17581v1_silting_ttf_trace/README.md) | The Trace Ideal of a Silting TTF Class Over an Arbitrary Unital Ring | 2 Independent Zero-Float Verifiers |
+| 680 | [680_aliaga_pernecka_smith_2412_04312v2_lipschitz_free_diagonal](results/680_aliaga_pernecka_smith_2412_04312v2_lipschitz_free_diagonal/README.md) | Diagonal Elements on Bi-Lipschitz Curve Fragments in Lipschitz-Free Spaces | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
