@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (596 Entries)
+## Complete Catalog (597 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -634,6 +634,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 594 | [594_lehner_2110_01413v5_cyclic_k0_rationalization_image](results/594_lehner_2110_01413v5_cyclic_k0_rationalization_image/README.md) | Arbitrary Cyclic Torsion (Including Odd Torsion) in $\operatorname{im}(\widetilde{K}_0(\mathbb{Z}G) \to \widetilde{K}_0(\mathbb{Q}G))$ for Virtually Free Groups (Lehner `arXiv:2110.01413v5`) | 2 Independent Zero-Float Verifiers |
 | 595 | [595_chandgotia_2510_11969v3_si_homshift_nontrivial_cocycle](results/595_chandgotia_2510_11969v3_si_homshift_nontrivial_cocycle/README.md) | Negative Resolution of Question 7.8 of Chandgotia–Gangloff–Hellouin de Menibus–Oprocha (`arXiv:2510.11969v3`) | 2 Independent Zero-Float Verifiers |
 | 596 | [596_cox_rosicky_2506_20278v3_pure_injectives_commutative_projections](results/596_cox_rosicky_2506_20278v3_pure_injectives_commutative_projections/README.md) | Affirmative Resolution of Question 5.5 of Cox–Feigert–Kamsma–Mazari-Armida–Rosický (`arXiv:2506.20278v3`) | 2 Independent Zero-Float Verifiers |
+| 597 | [597_benjamini_blachar_yadin_2510_06441v1_lamplighter_critical_recurrence](results/597_benjamini_blachar_yadin_2510_06441v1_lamplighter_critical_recurrence/README.md) | Affirmative Resolution of Conjecture 1.4 of Benjamini–Blachar–Yadin (`arXiv:2510.06441v1`) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
