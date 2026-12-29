@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (590 Entries)
+## Complete Catalog (591 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -628,6 +628,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 588 | [588_autissier_2511_21241v1_iterated_polynomials_ff](results/588_autissier_2511_21241v1_iterated_polynomials_ff/README.md) | Asymptotic Counting and Normalized Limit for Iterated Polynomials over a Fixed Finite Field | 2 Independent Zero-Float Verifiers |
 | 589 | [589_luo_2407_20019v2_metric_quadrilateral_non_embeddable](results/589_luo_2407_20019v2_metric_quadrilateral_non_embeddable/README.md) | A Compact Planar-Topology Metric Quadrilateral with No Planar Bi-Lipschitz Embedding | 2 Independent Zero-Float Verifiers |
 | 590 | [590_colin_2510_26164v1_hecke_dga_formality](results/590_colin_2510_26164v1_hecke_dga_formality/README.md) | Formality of the Differential Graded Hecke Algebra of a Disk in Arbitrary Characteristic | 2 Independent Zero-Float Verifiers |
+| 591 | [591_cuong_2510_24220v1_golod_eventual_betti_recurrence](results/591_cuong_2510_24220v1_golod_eventual_betti_recurrence/README.md) | Eventual Betti Recurrence Characterization of Golod Rings and Strict Serre Radius Gap | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
