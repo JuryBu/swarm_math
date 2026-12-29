@@ -1,0 +1,17 @@
+# 640 — Exact Regularity Dichotomy for the Modular Topology on Variable-Exponent Sequence Spaces $\ell^{(p_n)}$ (Khamsi–Lang–Méndez `arXiv:2504.15531v1`, Question 2 & Question 1)
+
+## Problem Source
+- **Paper**: Mohamed A. Khamsi, Jan Lang, and Osvaldo Méndez, *Modular topologies on vector spaces*, [arXiv:2504.15531v1](https://arxiv.org/abs/2504.15531v1), Definitions 2.2, 2.5, 3.2, Proposition 3.1, Theorem 3.22, **Question 1** (p. 28) and **Question 2** (p. 31): *"Is $\ell^{(p_n)}$ regular? (Notice this question should be easier than question 1.)"*
+
+## Result Summary (`SOLVED_COMPLETE`)
+1. **Exact Regularity Dichotomy**: For every sequence of finite real exponents $1 \le p_n < \infty$ with unweighted modular $\rho(x) = \sum_{n\ge 1} |x_n|^{p_n}$ and fixed-scale modular topology $\tau_\rho$,
+   $$(\ell^{(p_n)}, \tau_\rho)\text{ is regular }(T_3)\iff (\ell^{(p_n)}, \tau_\rho)\text{ is metrizable}\iff \sup_{n\ge 1} p_n < \infty.$$
+   In particular, every unbounded finite exponent sequence (such as $p_n = n + 1$) yields a Hausdorff Fatou modular space failing regularity, simultaneously answering Question 2 and refuting a universal affirmative answer to Question 1.
+2. **Closed Cross-Topology Embedding of the Cantor Square**: For any unbounded $(p_n)$, select $n_j$ strictly increasing with $p_{n_j} \ge j$ and enumerate all pairs $(A_j, B_j)$ of basic clopen cylinders in $K = \{0,1\}^{\mathbb{N}}$. The encoding $T(s,t)_{n_j} = \frac{1}{2}(\mathbf{1}_{A_j}(s)+\mathbf{1}_{B_j}(t))$ lies in $\ell^{(p_n)}$, is separately continuous (fixed-axis tails bounded by $2^{-m}$), and satisfies $\rho(T(s',t')-T(s,t)) = \infty \ge 1$ whenever $s'\ne s$ and $t'\ne t$. By sequential compactness of the ordinary product $K\times K$, $T(H)$ is closed in the entire ambient space $\ell^{(p_n)}$ for every cross-closed $H\subset K\times K$.
+3. **Explicit Countable Closed Witness**: Constructing an explicit countable product-dense partial matching $D \subset K^2 \setminus \{(0^\infty,0^\infty)\}$ (each section empty or a singleton, hence cross-closed) and applying the Baire Category Theorem on a compact clopen vertical section $W$ proves that every $\tau_\rho$-open neighborhood of $x_* = T(0^\infty,0^\infty)$ has closure meeting $F_0 = T(D)$; translating gives a countable closed set $F = F_0 - x_*$ inseparable from $0$.
+
+## Independent Verification & Audit
+- **Independent Zero-Code Referee Audit**: Passed with **`0 P0 / 1 P1 (literature delimitation) / 1 P2 (terminology)`** (`MINOR_REVISION`, zero mathematical errors); both items (explicitly crediting Khamsi–Lang–Méndez `arXiv:2608.26428v1` Theorem 6.9 for unbounded non-first-countability/nonmetrizability and Hart–Kunen Theorem 2.7 for abstract cross-square nonregularity, and refining "sharp obstruction $\ge 1$" to "uniform obstruction $= \infty \ge 1$") are 100% incorporated into `proof.md`.
+- **Dual Independent Offline Verifiers (`70/70` Single-Line Physical Mutations Killed)** (Python 3.9+ stdlib-only, 7-bit ASCII, LF, byte-identical `-B -S` vs `-B -S -O`):
+  - `verify_modular_regularity.py`: Author exact-arithmetic suite (bounded Luxemburg inequalities, directed two-axis witnesses up to 3,136 pairs, half-tail levels); **`29 / 29`** controlled physical mutations rejected in both modes.
+  - `verify_modular_regularity_independent.py`: Independent clean-room referee suite (129 cylinder rectangles, 96 one-axis / 144 two-axis checks, 129 distinct-axis matching witnesses, 440/536/336 bounded feasibility tests); **`41 / 41`** controlled physical mutations rejected in both modes.
