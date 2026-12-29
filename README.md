@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (601 Entries)
+## Complete Catalog (602 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -639,6 +639,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 599 | [599_hevessy_raunig_2509_11852v2_bilateral_shift_periodic_shadowing](results/599_hevessy_raunig_2509_11852v2_bilateral_shift_periodic_shadowing/README.md) | Complete Resolution of Question 4.13 of Hevessy–Raunig (`arXiv:2509.11852v2`, *J. Math. Anal. Appl.*) | 2 Independent Zero-Float Verifiers |
 | 600 | [600_garzella_jagathese_2509_06211v3_smooth_fano_quasi_f_split](results/600_garzella_jagathese_2509_06211v3_smooth_fano_quasi_f_split/README.md) | Smooth Counterexamples to Question 4.11 and Critical-Capacity Height-Two Theorem for Garzella–Jagathese (`arXiv:2509.06211v3`, *Nagoya Math. J.* 2026) | 2 Independent Zero-Float Verifiers |
 | 601 | [601_an_quy_2509_09447v1_cm_cover_dual_ext_counterexamples](results/601_an_quy_2509_09447v1_cm_cover_dual_ext_counterexamples/README.md) | Complete Refutation of Question 3.6 of An–Quy (`arXiv:2509.09447v1`, *Acta Math. Vietnam.* 2026) at Sharp Krull Dimensions | 2 Independent Zero-Float Verifiers |
+| 602 | [602_shapirovsky_2509_17612v2_locally_tabular_unbounded_modal_depth](results/602_shapirovsky_2509_17612v2_locally_tabular_unbounded_modal_depth/README.md) | Locally Tabular Normal Unimodal Logic of Unbounded Modal Depth | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
