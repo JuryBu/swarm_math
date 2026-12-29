@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (588 Entries)
+## Complete Catalog (589 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -626,6 +626,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 586 | [586_navarra_2511_22346v1_switching_rook_10cell](results/586_navarra_2511_22346v1_switching_rook_10cell/README.md) | Navarra–Qureshi–Rinaldo (2511.22346v1) Conjecture 2.4 & Theorem 2.3: Minimal 10-Cell Counterexample, Unbounded Edge-Connected Polyomino Family, and Disproof of Dinu–Navarra Conj. 3.7 & Jahangir–Navarra Conj. 4.9 | 2 Independent Zero-Float Verifiers |
 | 587 | [587_stees_2511_03818v2_triple_linking_metabolizers](results/587_stees_2511_03818v2_triple_linking_metabolizers/README.md) | Affirmative Solution to Stees's Question 4.4: Sharp Odd-Prime Triple Linking Obstruction on Every Metabolizer | 2 Independent Zero-Float Verifiers |
 | 588 | [588_autissier_2511_21241v1_iterated_polynomials_ff](results/588_autissier_2511_21241v1_iterated_polynomials_ff/README.md) | Asymptotic Counting and Normalized Limit for Iterated Polynomials over a Fixed Finite Field | 2 Independent Zero-Float Verifiers |
+| 589 | [589_luo_2407_20019v2_metric_quadrilateral_non_embeddable](results/589_luo_2407_20019v2_metric_quadrilateral_non_embeddable/README.md) | A Compact Planar-Topology Metric Quadrilateral with No Planar Bi-Lipschitz Embedding | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
