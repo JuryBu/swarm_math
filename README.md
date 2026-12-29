@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (613 Entries)
+## Complete Catalog (614 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -651,6 +651,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 611 | [611_dey_hrbek_le_gros_2508_20281v1_infinite_dim_restricted_flat_gl](results/611_dey_hrbek_le_gros_2508_20281v1_infinite_dim_restricted_flat_gl/README.md) | A Residue-Field Test for Direct Limits in Restricted Flat Dimension | 2 Independent Zero-Float Verifiers |
 | 612 | [612_uchiumi_2508_10236v3_equivariant_arrangement_minimal_period](results/612_uchiumi_2508_10236v3_equivariant_arrangement_minimal_period/README.md) | Minimal Periods of Equivariant Characteristic Quasi-Polynomials | 2 Independent Zero-Float Verifiers |
 | 613 | [613_bergeron_2508_12171v1_quasisymmetric_flag_polypositroid](results/613_bergeron_2508_12171v1_quasisymmetric_flag_polypositroid/README.md) | Noncrossing Flag Matroids Are Forest Moment Polytopes | 2 Independent Zero-Float Verifiers |
+| 614 | [614_nagpal_snowden_yu_2508_04624v1_filtered_coresolutions](results/614_nagpal_snowden_yu_2508_04624v1_filtered_coresolutions/README.md) | Finite Filtered Coresolutions for Generic Symmetric Modules | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
