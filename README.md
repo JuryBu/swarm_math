@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (637 Entries)
+## Complete Catalog (638 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -675,6 +675,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 635 | [635_ji_patkos_yue_2505_23128v2_poset_induced_saturation](results/635_ji_patkos_yue_2505_23128v2_poset_induced_saturation/README.md) | Linear Induced Saturation Bound for Arbitrary Disjoint Unions of Chains and Nine Repeated-Longest Constant Templates (Ji–Patkós–Yue, *Order* 43 (2026), Conjecture 1.1) | 2 Independent Zero-Float Verifiers |
 | 636 | [636_garti_2505_12804v1_galvin_threshold_bad_family](results/636_garti_2505_12804v1_galvin_threshold_bad_family/README.md) | Unconditional ZFC Refutation of Alouf's Singular Galvin Threshold Question via Index-Cutoff Bad-Family Assembly (Garti, *C. R. Math.* 363 (2025), Question 12) | 2 Independent Zero-Float Verifiers |
 | 637 | [637_ferri_2504_21678v2_guitar_maps_recognition](results/637_ferri_2504_21678v2_guitar_maps_recognition/README.md) | 637 — Exact Cardinal Recognition Invariant for Compositions and Inverses of Reflection Guitar Maps (Ferri `arXiv:2504.21678v2`, Question 3.7) | 2 Independent Zero-Float Verifiers |
+| 638 | [638_escardo_simpson_2504_21551v3_midpoint_superconvex](results/638_escardo_simpson_2504_21551v3_midpoint_superconvex/README.md) | 638 — Two Distinct Superconvex Extensions of a Noncancellative Midpoint (and Finite Real Convex) Algebra (Escardó–Simpson `arXiv:2504.21551v3`, Post-Proposition 4.21) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
