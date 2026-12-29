@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (651 Entries)
+## Complete Catalog (652 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -689,6 +689,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 649 | [649_ss_2503_10826v2_compound_gluing_gap_equidist](results/649_ss_2503_10826v2_compound_gluing_gap_equidist/README.md) | 649 — Complete All-Moduli Gap Equidistribution Classification for Compound, Free, and Iterated-Gluing Complete-Intersection Numerical Semigroups (Shor–Sim, *J. Number Theory* 281 (2026), §1.2) | 2 Independent Zero-Float Verifiers |
 | 650 | [650_ggh_2503_03498v2_quantale_pure_states_hausdorff](results/650_ggh_2503_03498v2_quantale_pure_states_hausdorff/README.md) | 650 — Complete Hausdorff Classification, Inclusion-Maximality Criterion, and Sharp $2^{d-1}$ Cardinality Bound for Quantized Pure States of $B(H)$ (Gutiérrez García–Höhle, *Appl. Categor. Struct.* 34(1) (2026), Ex. 4 / `arXiv:2503.03498v2`, Ex. 5.5) | 2 Independent Zero-Float Verifiers |
 | 651 | [651_choi_2502_21270v2_virasoro_conformal_block_splitting](results/651_choi_2502_21270v2_virasoro_conformal_block_splitting/README.md) | 651 — Complete Algebraic Splitting of Discrete-Series Virasoro Coinvariant Bundles on $\overline{M}_{0,4}$ and $\overline{\mathcal{M}}_{1,1}$ & Integral Chow Chern-Class Stabilization (Choi, *J. Algebra* 708 (2026), Conj. 5.10 & Q. 5.11) | 2 Independent Zero-Float Verifiers |
+| 652 | [652_genevois_2502_17917v1_flat_braid_virtually_raag](results/652_genevois_2502_17917v1_flat_braid_virtually_raag/README.md) | 652 — Complete Virtual-RAAG Classification for Flat Braid Groups $\mathrm{FB}_n$ ($1 \le n \le 8$ Threshold) (Genevois, *Pacific J. Math.* 340 (2026), Question 1.4) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
