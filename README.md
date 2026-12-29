@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (628 Entries)
+## Complete Catalog (629 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -666,6 +666,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 626 | [626_du_tong_yang_2507_19735v3_wco_diff_compactness](results/626_du_tong_yang_2507_19735v3_wco_diff_compactness/README.md) | A Two-Scale Compactness Test for Differences of Weighted Composition Operators | 2 Independent Zero-Float Verifiers |
 | 627 | [627_mari_2506_19020v2_ricci_embedded_eigenvalues](results/627_mari_2506_19020v2_ricci_embedded_eigenvalues/README.md) | A Threshold Eigenfunction at Maximal Spectral Bottom | 2 Independent Zero-Float Verifiers |
 | 628 | [628_chan_zhang_2507_06940v1_poisson_loz_rank](results/628_chan_zhang_2507_06940v1_poisson_loz_rank/README.md) | Quadratic Poisson Brackets with Fixed Central Rank and Unbounded Log-Ozone Order | 2 Independent Zero-Float Verifiers |
+| 629 | [629_gillet_2412_11587v2_positive_contractions_lp](results/629_gillet_2412_11587v2_positive_contractions_lp/README.md) | Continuity Points and Similar Operator Topologies on Positive Contractions of $\ell_p$ (Gillet, *Illinois J. Math.* 2025, Open Problems 5.1 & 5.2) | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
