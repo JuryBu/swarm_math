@@ -44,3 +44,14 @@ python -B -S -O verify_blind_referee_bonzio_mccarthy_fb.py --mutate
 - `verify_bonzio_mccarthy_finite_basis.py`: Primary exact algebraic verifier.
 - `verify_blind_referee_bonzio_mccarthy_fb.py`: Independent from-scratch blind-referee verifier.
 - `README.md`: Summary and exact reproduction instructions.
+
+## Lean 4 Formalization (`Dir581Lean4.tar.gz`)
+
+- `Dir581Lean4.tar.gz`: Self-contained Lean 4.34.1 pure-Init (`FULL` for the universal three-algebra finite-basis and HSP/ISP core: 17 production modules + `Challenge.lean`, 156 exported theorems) formalization covering the four-identity equational bases for `L`, `R`, and `C` (with 12 deletion countermodels showing irredundancy), unique normal forms for signed words over arbitrary variable types, universal completeness of the `C` support / Boolean-fiber tripartition, free algebras of arbitrary rank with universal property, exact cardinalities at every finite rank `n` (including `n = 0`), and strict inclusion `ISP < HSP`. Verified on native Windows via `lake --wfail build Dir581Core Challenge` and `lake env leanchecker -v` with zero `sorry` and standard axioms only.
+
+## Citation & Provenance Corrigenda (per Independent Audit)
+
+- Reference [4] in `proof.md` has been corrected to James G. Raftery, *The Equational Definability of Truth Predicates*, Reports on Mathematical Logic **41** (2006), 95–149, §13 Example 9 (pp. 142–143).
+- Reference [5] in `proof.md` (Da Ré & Szmuc, *Immune logics*, Australasian Journal of Logic **18** (2021), `doi:10.26686/ajl.v18i1.6582`): actual page range is **29–52** (Fact 4.6 on pp. 46–47), not 39–69.
+- Reference [6] in `proof.md` (Cao & Štěpnička, 2020, `PMC7274352`): published in *Information Processing and Management of Uncertainty in Knowledge-Based Systems (IPMU 2020)*, Part I, CCIS **1237**, 93–106 (`doi:10.1007/978-3-030-50146-4_8`), not *Fuzzy Sets and Systems*.
+- Provenance note: the 2-element quotient of `C` merging `{t, f}` already appears in Bonzio & St. John (`arXiv:2503.10816v3`, Prop. 7.3) and is cited accordingly rather than claimed as a new construction; the four-identity bases are irredundant via 12 deletion countermodels but are not claimed to be of minimum possible cardinality among all finite bases.
