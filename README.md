@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (728 Entries)
+## Complete Catalog (729 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -766,6 +766,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 726 | [726_alvarez_2406_14665v3_nonnoether_2gen_tf](results/726_alvarez_2406_14665v3_nonnoether_2gen_tf/README.md) | 726: Affirmative Resolution of Álvarez–Herbera–Příhoda's Non-Noetherian Local Two-Generator Module Decomposition Question (`arXiv:2406.14665v3`) | 2 Independent Zero-Float Verifiers |
 | 727 | [727_ivan_leader_2406_01459v1_l1_lattice_grids](results/727_ivan_leader_2406_01459v1_l1_lattice_grids/README.md) | 727_ivan_leader_2406_01459v1_l1_lattice_grids | 2 Independent Zero-Float Verifiers |
 | 728 | [728_ekim_2406_03290v2_tfree_sparse_ramsey](results/728_ekim_2406_03290v2_tfree_sparse_ramsey/README.md) | 728_ekim_2406_03290v2_tfree_sparse_ramsey | 2 Independent Zero-Float Verifiers |
+| 729 | [729_amelotte_2405_19258v2_poly_coprod_delooping](results/729_amelotte_2405_19258v2_poly_coprod_delooping/README.md) | 729_amelotte_2405_19258v2_poly_coprod_delooping | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
