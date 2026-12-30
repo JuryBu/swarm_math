@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (708 Entries)
+## Complete Catalog (710 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -746,6 +746,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 706 | [706_loginov_2408_11645v3_epiga_fano_obstruction](results/706_loginov_2408_11645v3_epiga_fano_obstruction/README.md) | Result 706 — Affirmative Resolution of Question 1.12 of Loginov (*Épiga*, 2026) in Dimension Three | 2 Independent Zero-Float Verifiers |
 | 707 | [707_li_sundaram_2408_08421v4_segre_characters](results/707_li_sundaram_2408_08421v4_segre_characters/README.md) | Result 707 — Complete Resolution of Conjectures 4.24–4.26 of Li and Sundaram (*ECA*, 2025) | 2 Independent Zero-Float Verifiers |
 | 708 | [708_buchanan_frankl_2408_08598v1_odd_cover](results/708_buchanan_frankl_2408_08598v1_odd_cover/README.md) | Result 708 — Negative Resolution of Question 2 of Buchanan–Frankl et al. (*J. Graph Theory*, 2026/2027) | 2 Independent Zero-Float Verifiers |
+| 709 | [709_kettinger_2408_04117v3_hesse_dynamics](results/709_kettinger_2408_04117v3_hesse_dynamics/README.md) | Three Questions on the Hessian Map of the Elliptic $j$-Line | 2 Independent Zero-Float Verifiers |
+| 710 | [710_terwilliger_2408_11282v2_nucleus](results/710_terwilliger_2408_11282v2_nucleus/README.md) | Terwilliger Problem 14.3: Intersecting Extremal Cliques Obstruct Indicator Bases for the Nucleus | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
