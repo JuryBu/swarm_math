@@ -33,3 +33,7 @@ python -B -S verify_tropical_schutzenberger.py --mutate
 python -B -S independent_verify_tropical_schutzenberger.py
 python -B -S independent_verify_tropical_schutzenberger.py --mutate
 ```
+
+## Lean 4 Formalization (`Dir671Lean4.tar.gz`)
+
+- `Dir671Lean4.tar.gz`: Self-contained Lean 4.34.1 pure-Init (`PARTIAL_LEAN4_CORE`, 32 exported theorems) formalization verifying the 7x7 tetrahedral color-preserving two-sided action (exact cardinality 12 without assuming bijectivity), restriction to even vertex permutations (`A_4`), free-scalar gauge rigidity and two-sided ray separation, ordinary `A_4` small-orbit involutions and degree-10 `V \sqcup E` 2-closure, and the 168 invertible Fano incidence bases with unique duality (scope limited to `PARTIAL_LEAN4_CORE`; does not formalize the full Green `H`-class realization bridge, arbitrary degree <= 6 exclusion, or complete degree-7 census). Verified on native Windows via `lake --wfail build Dir671Core Challenge` and `lake env leanchecker -v` with zero `sorry` and standard axioms only.
