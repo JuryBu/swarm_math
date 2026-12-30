@@ -1,0 +1,35 @@
+{
+  "schema": "swarm_math_public_cert_v1",
+  "dir_name": "634_kochetov_koval_2506_00610v2_sym_2cocycle_torsion",
+  "generated_utc": "2026-12-30T14:24:49Z",
+  "manuscript_file": "proof.md",
+  "manuscript_sha256": "72cb1a4e9aaa283729ad85fe864b61fb745e03c4a66f000078c8f5b78c4fedaa",
+  "readme_sha256": "fd6c63d085303e9fa8b940cd7bdaf64994cdcfca91bbee2a0aab0c445d823036",
+  "verifier_files": [
+    {
+      "path": "audit_verify_kochetov_koval_sym_2cocycle.py",
+      "sha256": "3f4e1da2cfed2affd358eed1f83c1043a67a6f184eb326dd080cbf29103d9c8d",
+      "dual_mode_pass": true
+    },
+    {
+      "path": "verify_kochetov_koval_sym_2cocycle.py",
+      "sha256": "f3e3ded86a645a7e4ee3e6dd3f860126e47d9c6b0a5209310c5f8788bd34036a",
+      "dual_mode_pass": true
+    }
+  ],
+  "verified_tier": "MEDIUM",
+  "problem_nature": "COUNTEREXAMPLE",
+  "downgrade_audit_pass": true,
+  "downgrade_report_sha256": "b664012143cf8f80455efa3c24d37065e3a0d5b633ca586f18cd133163436fe9",
+  "lean4_status": "VERIFIED_LEAN4",
+  "lean4_sources_sha256": "1472c36c87816761f8e2fc5e0921b1f9161133eb92f1bced2a7f0a68c6ef4159",
+  "lean4_sorry_count": 0,
+  "lean4_axiom_count": 0,
+  "lean4_native_decide_count": 0,
+  "lean4_toolchain": "Lean 4.34.1",
+  "non_leanable_dual_review_sha256": null,
+  "major_three_layer_and_g1_g5_sha256": null,
+  "preliminary_timestamp_only": false,
+  "bounty_status": "NONE",
+  "bounty_paid_received_usd": 0
+}

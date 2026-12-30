@@ -7,7 +7,7 @@
 
 Take the 4-level poset $P = P_0 \sqcup \{A, B\}$ obtained by adjoining two incomparable apices $A, B$ above the 13-cell face poset $P_0$ of the octahedron boundary modulo its antipodal map ($\mathbb{RP}^2$), and set $G = \bigoplus_{i \in P} \mathbb{F}_2 e_i \cong (\mathbb{Z}/2)^{15}$ ($|G| = 32,768$). Defining $S \subset \mathcal{P}_G$ via the $96$ three-chain pairs $T_{ijk} = [u_{ij}, u_{jk}]$ plus the $2 \times 48$ four-chain auxiliary pairs $L_q = [u_{ij}, u_{kl}]$ and $D_q = [u_{jk}, u_{ij}+u_{kl}]$ gives:
 1. **Realizable Generic Graded Contraction Support**: $|S| = 192$ distinct unordered pairs with zero identity or diagonal pairs; $S \in \mathcal{S}(G)$ (exact two-step rebracketing closure on all $288$ active ordered triples out of $|G|^3 = 35,184,372,088,832$, realized explicitly by a $32,768$-dimensional commutative associative graded algebra and a $98,304$-dimensional rational Lie algebra $\otimes \mathfrak{sl}_2(\mathbb{Q})$).
-2. **Exact $\mathbb{Z}/2$-Torsion Quotient**: All $144$ surviving defining relations (after formal cancellation per Definition 14) yield a $144 \times 192$ integer matrix whose complete exact Smith Normal Form has invariant factors $1^{95}, 2$ ($48$ zero diagonals), proving
+2. **Exact $\mathbb{Z}/2$-Torsion Quotient**: All $144$ surviving defining relations (counted up to overall sign after formal cancellation per Definition 14; not claimed minimal) yield a $144 \times 192$ integer matrix whose complete exact Smith Normal Form has invariant factors $1^{95}, 2$ ($48$ zero diagonals), proving
    $$
    \mathcal{F}_S / \langle \mathcal{R}_S \rangle \;\cong\; \mathbb{Z}^{96} \oplus \mathbb{Z}/2.
    $$
@@ -36,3 +36,7 @@ python3 -B -S -O audit_verify_kochetov_koval_sym_2cocycle.py
 python3 -B -S audit_verify_kochetov_koval_sym_2cocycle.py --mutate
 python3 -B -S -O audit_verify_kochetov_koval_sym_2cocycle.py --mutate
 ```
+
+## Lean 4 Formalization (`Dir634Lean4.tar.gz`)
+
+- `Dir634Lean4.tar.gz`: Self-contained Lean 4.34.1 pure-Init (`PARTIAL_LEAN4_CORE`, 17 modules, 55 exported theorems) formalization of the finite-support integer counterexample `(Fin 96 -> Int) x (Z/2)` (including contraction support closure on all 288 triples, surviving row completeness, integral Smith normal form change-of-basis certificates, quotient decomposition, and independent upper/lower torsion witnesses; does not formalize the ambient Lie algebra realization or general support classification). Verified by native Windows `lake --wfail build Dir634Core Challenge` and `lake env leanchecker -v` with zero `sorry` and standard axioms only.
