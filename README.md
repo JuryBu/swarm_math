@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (681 Entries)
+## Complete Catalog (683 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -719,6 +719,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 679 | [679_argudin_monroy_bravo_parra_2411_17581v1_silting_ttf_trace](results/679_argudin_monroy_bravo_parra_2411_17581v1_silting_ttf_trace/README.md) | The Trace Ideal of a Silting TTF Class Over an Arbitrary Unital Ring | 2 Independent Zero-Float Verifiers |
 | 680 | [680_aliaga_pernecka_smith_2412_04312v2_lipschitz_free_diagonal](results/680_aliaga_pernecka_smith_2412_04312v2_lipschitz_free_diagonal/README.md) | Diagonal Elements on Bi-Lipschitz Curve Fragments in Lipschitz-Free Spaces | 2 Independent Zero-Float Verifiers |
 | 681 | [681_kruglikov_2412_04151v2_relative_killing_trace](results/681_kruglikov_2412_04151v2_relative_killing_trace/README.md) | The Determinant Connection and Curvature Trace of the Relative Killing Equation | 2 Independent Zero-Float Verifiers |
+| 682 | [682_monahan_2411_09488v2_spherical_quotient_singularities](results/682_monahan_2411_09488v2_spherical_quotient_singularities/README.md) | Meridian Covers and Quotient Singularities of Spherical Embeddings | 2 Independent Zero-Float Verifiers |
+| 683 | [683_tranchida_2411_10299v1_psl2_strongly_non_self_polar](results/683_tranchida_2411_10299v1_psl2_strongly_non_self_polar/README.md) | A Discriminant Test for Strongly Non-Self-Polar Triangles of Involutions in $\mathrm{PSL}_2(q)$ | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
