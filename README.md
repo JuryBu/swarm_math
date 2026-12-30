@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (696 Entries)
+## Complete Catalog (697 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -734,6 +734,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 694 | [694_gthjr_2409_19113v1_sarason_block_toeplitz](results/694_gthjr_2409_19113v1_sarason_block_toeplitz/README.md) | Polynomial Toeplitz Data and Closed Shift-Covariant Realizations on Hardy Spaces | 2 Independent Zero-Float Verifiers |
 | 695 | [695_grechkoseeva_vasilev_2409_15873v2_j1_cube_isospectral](results/695_grechkoseeva_vasilev_2409_15873v2_j1_cube_isospectral/README.md) | Metabelian Groups Isospectral to the Direct Cube of the First Janko Group | 2 Independent Zero-Float Verifiers |
 | 696 | [696_macias_tarrio_spiridon_stoenica_2409_17837v2_enriques_bn](results/696_macias_tarrio_spiridon_stoenica_2409_17837v2_enriques_bn/README.md) | Two-Node Counterexample for the First Brill--Noether Locus on an Enriques Surface | 2 Independent Zero-Float Verifiers |
+| 697 | [697_guerra_lamy_zemas_2409_18068v1_hsystem_lojasiewicz](results/697_guerra_lamy_zemas_2409_18068v1_hsystem_lojasiewicz/README.md) | Sharp Gradient Łojasiewicz Inequality for All Degenerate Spherical 2D H-System Bubbles | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
