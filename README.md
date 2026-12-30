@@ -732,7 +732,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 692 | [692_cekic_siffert_2410_08591v2_magnetic_steklov_branches](results/692_cekic_siffert_2410_08591v2_magnetic_steklov_branches/README.md) | Recovering Full Branch Expansions from the Magnetic Steklov Spectrum on a Surface | 2 Independent Zero-Float Verifiers |
 | 693 | [693_crawford_gaddis_won_2409_17890v1_taft_downup_gorenstein](results/693_crawford_gaddis_won_2409_17890v1_taft_downup_gorenstein/README.md) | Complete AS-Gorenstein Criterion for Noncommutative Taft Invariants of Down-Up Algebras | 2 Independent Zero-Float Verifiers |
 | 694 | [694_gthjr_2409_19113v1_sarason_block_toeplitz](results/694_gthjr_2409_19113v1_sarason_block_toeplitz/README.md) | Polynomial Toeplitz Data and Closed Shift-Covariant Realizations on Hardy Spaces | 2 Independent Zero-Float Verifiers |
-| 695 | [695_grechkoseeva_vasilev_2409_15873v2_j1_cube_isospectral](results/695_grechkoseeva_vasilev_2409_15873v2_j1_cube_isospectral/README.md) | 695_grechkoseeva_vasilev_2409_15873v2_j1_cube_isospectral | 2 Independent Zero-Float Verifiers |
+| 695 | [695_grechkoseeva_vasilev_2409_15873v2_j1_cube_isospectral](results/695_grechkoseeva_vasilev_2409_15873v2_j1_cube_isospectral/README.md) | Metabelian Groups Isospectral to the Direct Cube of the First Janko Group | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
