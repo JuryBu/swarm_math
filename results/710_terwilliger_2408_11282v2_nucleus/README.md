@@ -29,3 +29,7 @@ python -B -S -O independent_verify_nucleus.py
 python -B -S independent_verify_nucleus.py --mutate
 python -B -S -O independent_verify_nucleus.py --mutate
 ```
+
+## Lean 4 Formalization (`Dir710Lean4.tar.gz`)
+
+- `Dir710Lean4.tar.gz`: Self-contained Lean 4.34.1 pure-Init (`PARTIAL_LEAN4_CORE`, 13 modules, 31 exported theorems) formalization covering Theorem 1 in universal spectral-projection form, the first-ball criterion, Schur closure vs orthogonal indicator basis equivalence, the infinite cocktail-party counterexample family for every `r >= 3` and every base vertex (with explicit spectral matrices, eigenvalues, first Krein rows, and exact dimension `r + 2`), and the literal Problem 14.6 constant-vector statement (does not claim full Grassmann/Johnson/bipartite-diameter-2 classification). Verified on native Windows via `lake --wfail build Dir710Core Challenge` and `lake env leanchecker -v` with zero `sorry` and standard axioms only.
