@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (725 Entries)
+## Complete Catalog (724 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -383,7 +383,6 @@ A public, timestamped repository recording independently verified mathematical t
 | 343 | [343_baylar_2612_40931_universal_pendant_log_concavity](results/343_baylar_2612_40931_universal_pendant_log_concavity/README.md) | Universal Strict Log-Concavity and Unimodality of Uniform Hypergraph Pendant Extensions ($b \ge 3$) | Zero-Float Python Verifier |
 | 344 | [344_icm2022_schwartz_conj511_orthogonal_billiards](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md) | A 32-Bounce Same-Side Counterexample, Support-Line Folding Proof, Arbitrary-Length Rank-3 Exclusion, and Six Sharp Class Minima for Orthogonal Triangular Billiards (ICM 2022 Richard Schwartz, Conjecture 5.11) | Pure-Init Lean 4 Archive + Zero-Float Python Verifier |
 | 345 | [345_skiba_2612_33030_sigma_pairs_sublattice](results/345_skiba_2612_33030_sigma_pairs_sublattice/README.md) | Unconditional Negative Resolution of Skiba's Problem 5.4 (arXiv:2612.33030v1) | Zero-Float Python Verifier |
-| 346 | [346_hayat_khan_2612_32925_tricyclic_3_dist_eigs](results/346_hayat_khan_2612_32925_tricyclic_3_dist_eigs/README.md) | Complete Classification of Connected Tricyclic Graphs with Exactly Three Distinct Distance Eigenvalues (Problem 5.1 in Hayat and Murad ul Islam Khan, arXiv:2612.32925v1) | Zero-Float Python Verifier |
 | 347 | [347_geneson_2612_35538_pdim_variance_q86](results/347_geneson_2612_35538_pdim_variance_q86/README.md) | Disproof of the $K_n / K_{1,n-1}$ Variance-Maximizer Suggestion, $\frac{\pi^2}{6}n^2$ Amplification, and Exact Odd-Order Minimizers (Question 8.6 in Geneson-Lu-Worley, arXiv:2612.35538v1) | Zero-Float Python Verifier |
 | 348 | [348_wang_wu_2612_41223_subcubic_spanning_ore_q42](results/348_wang_wu_2612_41223_subcubic_spanning_ore_q42/README.md) | Affirmative Resolution of Question 4.2 in Wang and Wu (`arXiv:2612.41223v1`): Subcubic Spanning Trees with Prescribed Odd-Degree Vertices under Ore's Condition | Zero-Float Python Verifier |
 | 349 | [349_sharipova_2612_31983_outer_billiards_q23](results/349_sharipova_2612_31983_outer_billiards_q23/README.md) | Affirmative Resolution of Sharipova's Question 2.3 on 4-Periodic Multidimensional Outer Billiards (`arXiv:2612.31983v1`) | Zero-Float Python Verifier |
