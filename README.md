@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (691 Entries)
+## Complete Catalog (692 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -729,6 +729,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 689 | [689_panyushev_2410_09876v1_nilpotent_plane_strata](results/689_panyushev_2410_09876v1_nilpotent_plane_strata/README.md) | Orbit Strata of a Projected Nilpotent Plane | 2 Independent Zero-Float Verifiers |
 | 690 | [690_brian_farah_2410_08789v3_shift_absorption_q71](results/690_brian_farah_2410_08789v3_shift_absorption_q71/README.md) | Absorption of a One-Sided Shift by Countably Many Bilateral Shifts | 2 Independent Zero-Float Verifiers |
 | 691 | [691_hedicke_neeb_2410_08083v1_elliptic_lie_semigroup_boundary](results/691_hedicke_neeb_2410_08083v1_elliptic_lie_semigroup_boundary/README.md) | Compactly Embedded Fixed Algebras and Two Boundary Phenomena in the Symplectic Cover | 2 Independent Zero-Float Verifiers |
+| 692 | [692_cekic_siffert_2410_08591v2_magnetic_steklov_branches](results/692_cekic_siffert_2410_08591v2_magnetic_steklov_branches/README.md) | Recovering Full Branch Expansions from the Magnetic Steklov Spectrum on a Surface | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
