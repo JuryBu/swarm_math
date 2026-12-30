@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (700 Entries)
+## Complete Catalog (702 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -738,6 +738,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 698 | [698_chou_matsumura_rhoades_2410_02105v2_gkm_image](results/698_chou_matsumura_rhoades_2410_02105v2_gkm_image/README.md) | Root-Wall Congruences for Grassmannian Spanning Lines | 2 Independent Zero-Float Verifiers |
 | 699 | [699_gardella_lee_thiel_2409_03362v2_commutator_sqzero](results/699_gardella_lee_thiel_2409_03362v2_commutator_sqzero/README.md) | A Commutator That Is a Sum of Cube-Zero but Not Square-Zero Elements | 2 Independent Zero-Float Verifiers |
 | 700 | [700_denisi_rios_ortiz_tsakanikas_xie_2409_12054v3_enriques_flop](results/700_denisi_rios_ortiz_tsakanikas_xie_2409_12054v3_enriques_flop/README.md) | Smoothness of Flops of Enriques Manifolds | 2 Independent Zero-Float Verifiers |
+| 701 | [701_buch_chaput_perrin_2409_11387v2_horospherical_two_weight](results/701_buch_chaput_perrin_2409_11387v2_horospherical_two_weight/README.md) | Two-Weight Orbit Closures and Picard-One Horospherical Fibrations | 2 Independent Zero-Float Verifiers |
+| 702 | [702_daans_kala_man_widmer_yatsyna_2409_11082v2_pnas_units](results/702_daans_kala_man_widmer_yatsyna_2409_11082v2_pnas_units/README.md) | Unit Values and Reflecting Lines of a Definite Quadratic Lattice | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
