@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (715 Entries)
+## Complete Catalog (716 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -753,6 +753,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 713 | [713_fernandes_piedade_2407_16003v2_string_c_groups](results/713_fernandes_piedade_2407_16003v2_string_c_groups/README.md) | Fernandes–Piedade Conjecture 1.2: Intersection Property for All 32 Imprimitive High-Rank Permutation Diagrams | 2 Independent Zero-Float Verifiers |
 | 714 | [714_epstein_guerrieri_loper_2407_15637v2_sbid_recomp](results/714_epstein_guerrieri_loper_2407_15637v2_sbid_recomp/README.md) | Epstein–Guerrieri–Loper Question 2: Polynomial Reciprocal Complements are Strong Bézout Intersection Domains | 2 Independent Zero-Float Verifiers |
 | 715 | [715_hull_minasyan_osin_2407_16069v3_acyl_mixing](results/715_hull_minasyan_osin_2407_16069v3_acyl_mixing/README.md) | Hull–Minasyan–Osin Question 3.10: Faithful Highly Topologically Transitive Non-$\mu$-Mixing Actions of Acylindrically Hyperbolic Groups | 2 Independent Zero-Float Verifiers |
+| 716 | [716_medeiros_sampaio_souza_2408_00851v1_holder_complex](results/716_medeiros_sampaio_souza_2408_00851v1_holder_complex/README.md) | Medeiros–Sampaio–Souza Remark 5.9: Weighted-Multigraph Normal Form for $b$-Reduced Hölder Complexes | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
