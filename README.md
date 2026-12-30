@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (711 Entries)
+## Complete Catalog (712 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -749,6 +749,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 709 | [709_kettinger_2408_04117v3_hesse_dynamics](results/709_kettinger_2408_04117v3_hesse_dynamics/README.md) | Three Questions on the Hessian Map of the Elliptic $j$-Line | 2 Independent Zero-Float Verifiers |
 | 710 | [710_terwilliger_2408_11282v2_nucleus](results/710_terwilliger_2408_11282v2_nucleus/README.md) | Terwilliger Problem 14.3: Intersecting Extremal Cliques Obstruct Indicator Bases for the Nucleus | 2 Independent Zero-Float Verifiers |
 | 711 | [711_kramer_murat_garcia_2408_03843v2_coset_fibration](results/711_kramer_murat_garcia_2408_03843v2_coset_fibration/README.md) | Kramer–Murat García Problem 3.13: Homotopy Lifting for Discrete-Fibre Coset Projections | 2 Independent Zero-Float Verifiers |
+| 712 | [712_kunos_larose_2407_18167v1_slupecki_posets](results/712_kunos_larose_2407_18167v1_slupecki_posets/README.md) | Kunos–Larose–Pazmiño Pullas Question (7): A Minimum Height-One Non-Słupecki Idempotent-Trivial Poset | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
