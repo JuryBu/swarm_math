@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (704 Entries)
+## Complete Catalog (706 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -742,6 +742,8 @@ A public, timestamped repository recording independently verified mathematical t
 | 702 | [702_daans_kala_man_widmer_yatsyna_2409_11082v2_pnas_units](results/702_daans_kala_man_widmer_yatsyna_2409_11082v2_pnas_units/README.md) | Unit Values and Reflecting Lines of a Definite Quadratic Lattice | 2 Independent Zero-Float Verifiers |
 | 703 | [703_biringer_et_al_2409_03967v3_characteristic_covers](results/703_biringer_et_al_2409_03967v3_characteristic_covers/README.md) | Locally Finite Characteristic Covers of Surfaces | 2 Independent Zero-Float Verifiers |
 | 704 | [704_eilers_zegers_2408_17386v2_quantum_lens_prefix](results/704_eilers_zegers_2408_17386v2_quantum_lens_prefix/README.md) | A Prefix Obstruction for Equivariant Quantum Lens Spaces | 2 Independent Zero-Float Verifiers |
+| 705 | [705_ron_george_yadin_2408_11543v2_metric_boundary](results/705_ron_george_yadin_2408_11543v2_metric_boundary/README.md) | Result 705 — Negative Resolution of Question 2.17 of Ron-George and Yadin (*Geometriae Dedicata*, 2026) | 2 Independent Zero-Float Verifiers |
+| 706 | [706_loginov_2408_11645v3_epiga_fano_obstruction](results/706_loginov_2408_11645v3_epiga_fano_obstruction/README.md) | Result 706 — Affirmative Resolution of Question 1.12 of Loginov (*Épiga*, 2026) in Dimension Three | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
