@@ -1,0 +1,35 @@
+{
+  "schema": "swarm_math_public_cert_v1",
+  "dir_name": "723_ganguli_kumar_2406_15600v1_modp_determinant",
+  "generated_utc": "2026-12-30T14:48:50Z",
+  "manuscript_file": "manuscript.md",
+  "manuscript_sha256": "c4ceaa1f2ec0ca23ac2bcea7e3608c84778db100167b9dbcf6e442fd0129a517",
+  "readme_sha256": "5c651489b288ca1839988d839f336a7c7653c8768d169538606898d2c4ff36e1",
+  "verifier_files": [
+    {
+      "path": "independent_verify_ganguli_kumar_modp.py",
+      "sha256": "a694c890bf796835416137eb304335ca07ef4fef2335f3954be1885d09afc603",
+      "dual_mode_pass": true
+    },
+    {
+      "path": "verify_ganguli_kumar_modp.py",
+      "sha256": "cec96717bc126e9d083ebb2202ed7954a96837e3b973ba2583df87c301f6dfcd",
+      "dual_mode_pass": true
+    }
+  ],
+  "verified_tier": "MEDIUM",
+  "problem_nature": "COMPLETE_RESOLUTION",
+  "downgrade_audit_pass": true,
+  "downgrade_report_sha256": "bed1ee44897c55379ba26794688467b0e2d271d38d229877673b1fbe2efdbff8",
+  "lean4_status": "VERIFIED_LEAN4",
+  "lean4_sources_sha256": "042d5c63e89134b604f0a01ba32036d3db70e8f319064c5fa1d61183947a8715",
+  "lean4_sorry_count": 0,
+  "lean4_axiom_count": 0,
+  "lean4_native_decide_count": 0,
+  "lean4_toolchain": "Lean 4.34.1",
+  "non_leanable_dual_review_sha256": null,
+  "major_three_layer_and_g1_g5_sha256": null,
+  "preliminary_timestamp_only": false,
+  "bounty_status": "NONE",
+  "bounty_paid_received_usd": 0
+}
