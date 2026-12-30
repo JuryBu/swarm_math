@@ -34,7 +34,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (722 Entries)
+## Complete Catalog (725 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -760,6 +760,9 @@ A public, timestamped repository recording independently verified mathematical t
 | 720 | [720_francone_2407_15114v2_spherical_minor_signs](results/720_francone_2407_15114v2_spherical_minor_signs/README.md) | Francone Conjecture 1.0.3: Exact Signs in Generalized Spherical-Minor Identities and the \((E_6, F_4)\) Counterexample | 2 Independent Zero-Float Verifiers |
 | 721 | [721_choi_yoon_2407_11313v2_venustus_betti](results/721_choi_yoon_2407_11313v2_venustus_betti/README.md) | Choi–Yoon Conjecture 7.6: A 13-Element Connected Chordal Counterexample to Rational Betti Unimodality for Venustus Real Toric Manifolds | 2 Independent Zero-Float Verifiers |
 | 722 | [722_speckhofer_2407_05187v1_haar_hardy_linear](results/722_speckhofer_2407_05187v1_haar_hardy_linear/README.md) | Speckhofer Question 4.3: Linear-Depth Stabilization and Identity Factorization in All Haar System Hardy Spaces | 2 Independent Zero-Float Verifiers |
+| 723 | [723_ganguli_kumar_2406_15600v1_modp_determinant](results/723_ganguli_kumar_2406_15600v1_modp_determinant/README.md) | Ganguli–Kumar Conjectures 5.1 & 5.2: Signed Mod-$p$ Determinant Formula for the Local-Constancy Matrix | 2 Independent Zero-Float Verifiers |
+| 724 | [724_bfz_2406_12982v2_confining_meet_failure](results/724_bfz_2406_12982v2_confining_meet_failure/README.md) | Balasubramanya–Fournier-Facio–Zaremsky Question 11.1: Failure of Meets in $\mathrm{Conf}_\rho(G)$ via Binary Product Delays | 2 Independent Zero-Float Verifiers |
+| 725 | [725_agoston_2406_08913v3_ordered_nn_kraft](results/725_agoston_2406_08913v3_ordered_nn_kraft/README.md) | Ágoston–Dumitrescu–Sagdeev–Singh–Zeng Problem 1: Closest-Pair Dyadic Mass Inequality for Ordered Nearest-Neighbor Graphs | 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
