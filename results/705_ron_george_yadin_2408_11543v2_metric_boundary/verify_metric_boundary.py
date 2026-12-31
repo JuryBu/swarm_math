@@ -265,8 +265,24 @@ def run_mutations():
     source = pathlib.Path(__file__).read_bytes().decode("ascii").splitlines(keepends=True)
     cutoff = next(i for i, line in enumerate(source) if line.startswith("def test_lifts"))
     killed = 0
+    drv_src = (
+        "import importlib.util, sys\n"
+        "sp = importlib.util.spec_from_file_location('cand', sys.argv[1])\n"
+        "m = importlib.util.module_from_spec(sp)\n"
+        "sp.loader.exec_module(m)\n"
+        "if sys.argv[2] != ','.join(map(str, m.mode())):\n"
+        "    print('MODE MISMATCH')\n"
+        "    sys.exit(3)\n"
+        "try:\n"
+        "    print(m.baseline())\n"
+        "except m.Mismatch as exc:\n"
+        "    print('FAIL: ' + str(exc))\n"
+        "    sys.exit(1)\n"
+    )
     with tempfile.TemporaryDirectory() as tmp:
         path = pathlib.Path(tmp).joinpath("candidate.py")
+        drv = pathlib.Path(tmp).joinpath("run_mut.py")
+        drv.write_bytes(drv_src.encode("ascii"))
         for old, new in mutations():
             ids = [i for i, line in enumerate(source[:cutoff]) if old in line]
             need(len(ids) == 1, "unique mutation target: " + old)
@@ -276,7 +292,7 @@ def run_mutations():
             need(sum(a != b for a, b in zip(copy, source)) == 1, "physical single line")
             path.write_bytes("".join(copy).encode("ascii"))
             expect_mode = ",".join(map(str, mode()))
-            proc = subprocess.run(child_args() + [str(path), "--child", expect_mode], capture_output=True)
+            proc = subprocess.run(child_args() + [str(drv), str(path), expect_mode], capture_output=True)
             need(proc.returncode == 1 and not proc.stderr and proc.stdout.startswith(b"FAIL: "), "kill: " + old)
             killed += 1
     return "PASS physical_mathematical_mutants=%d/%d" % (killed, len(mutations()))
@@ -284,12 +300,7 @@ def run_mutations():
 
 def main():
     args = sys.argv[1:]
-    if len(args) == 2 and args[0] == "--child":
-        if args[1] != ",".join(map(str, mode())):
-            print("MODE MISMATCH")
-            return 3
-        print(baseline())
-    elif args == ["--mutate"]:
+    if args == ["--mutate"]:
         baseline()
         print(run_mutations())
     elif not args:

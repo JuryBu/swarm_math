@@ -5,11 +5,12 @@ Verifies four orthogonal algebraic and metric mechanisms of the proof:
      the three distinct subgroups H = ker(G2 -> Sym(D)), K_D = {g : h(g)=0 for all h in D},
      and N = H cap K_D (strictly N < K_D, N < H, K_D not subset of H, [K_D:N] = [G2:H] = 2),
      plus non-geodesicity, left-increment identity, and component-formula exactness.
-  2. Non-abelian order-24 finite normal kernel N = Q8 x C3 inside W = Q8 |x_rho Heis_3(Z)
-     where rho(u, v, z) = Ad(i^u j^v) in Inn(Q8) = C2 x C2: explicitly exercises BOTH steps
-     of the rank >= 2 lift: (a) taking powers to centralize non-abelian N via W -> Aut(N),
-     and (b) taking commutator-order power m=3 to obtain commuting independent generators of Z^2.
-  3. Rectangular exterior connectivity on Z^2 \ [-R1, R1] x [-R2, R2] via explicit BFS and
+  2. Non-abelian order-24 finite normal kernel N = Q8 x C3 inside the central quotient
+     W = Q8 |x_rho (Heis_3(Z) / 3Z) where rho(u, v, z) = Ad(i^u j^v) in Inn(Q8) = C2 x C2:
+     explicitly exercises BOTH steps of the rank >= 2 lift: (a) taking powers to centralize
+     non-abelian N via W -> Aut(N), and (b) taking commutator-order power m=3 to obtain
+     commuting independent generators of Z^2.
+  3. Rectangular exterior connectivity on Z^2 minus [-R1, R1] x [-R2, R2] via explicit BFS and
      exact symmetric-pair upper bound L(x) + L(-x) = 2c on exterior points.
   4. A posteriori quasi-isometry and boundary unboundedness on non-geodesic scaled Z (2|x-y|).
 Python 3.9+ standard library only.
@@ -139,7 +140,7 @@ def verify_three_subgroups_separation():
     return len(h_sub), len(kd_sub), len(n_sub)
 
 
-# ---- 2. Non-abelian order-24 finite normal kernel N = Q8 x C3 inside W = Q8 |x Heis_3(Z) ----
+# ---- 2. Non-abelian order-24 finite normal kernel N = Q8 x C3 in Q8 |x (Heis_3(Z)/3Z) ----
 # Q8 elements encoded as (sign, idx) with sign in (+1, -1), idx in {0:1, 1:i, 2:j, 3:k}
 Q8_TABLE = {
     (0, 0): (1, 0), (0, 1): (1, 1), (0, 2): (1, 2), (0, 3): (1, 3),
@@ -173,7 +174,7 @@ def q8_conj_by_uv(q, u, v):
 
 
 def w_mul(x, y):
-    """Multiply in W = Q8 |x_rho Heis_3(Z): elements are (q, u, v, z) with z mod 3."""
+    """Multiply in W = Q8 |x_rho (Heis_3(Z)/3Z): elements are (q, u, v, z) with z mod 3."""
     q1, u1, v1, z1 = x
     q2, u2, v2, z2 = y
     q_new = q8_mul(q1, q8_conj_by_uv(q2, u1, v1))
@@ -343,10 +344,10 @@ MUTANTS = [
     ("c = 3 if e != 0 else 0", "c = 1 if e != 0 else 0"),
     ("return -4 * sigma * y[0]", "return 4 * sigma * y[0]"),
     ("return fn(g2_mul(si, y)) - fn(si)", "return fn(g2_mul(si, y))"),
-    ("need(len(h_sub) == 21 and len(kd_sub) == 6 and len(n_sub) == 3,",
-     "need(len(h_sub) == 21 and len(kd_sub) == 3 and len(n_sub) == 3,"),
-    ("need(tau in kd_sub and tau not in h_sub and tau not in n_sub,",
-     "need(tau in kd_sub and tau in h_sub and tau not in n_sub,"),
+    ("if g2_limit(1, s) == 0 and g2_limit(-1, s) == 0:",
+     "if g2_limit(1, s) == 0 and g2_limit(-1, s) == 0 and s[2] == 0:"),
+    ("n_sub = [s for s in h_sub if s in kd_sub]",
+     "n_sub = [s for s in h_sub if s[2] == 1]"),
     ("inc_flip = g2_len(g2_mul(s_flip, x_pos)) - g2_len(x_pos)",
      "inc_flip = g2_len(g2_mul(x_pos, s_flip)) - g2_len(x_pos)"),
     ("if (u % 2) == 1 and idx in (2, 3):", "if (u % 2) == 1 and idx in (1, 3):"),
@@ -387,9 +388,26 @@ def run_mutations():
     if f_o:
         cmd_base.append("-" + "O" * f_o)
     sig = "%d,%d,%d" % (f_b, f_s, f_o)
+    drv_src = (
+        "import importlib.util, sys\n"
+        "sp = importlib.util.spec_from_file_location('cand', sys.argv[1])\n"
+        "m = importlib.util.module_from_spec(sp)\n"
+        "sp.loader.exec_module(m)\n"
+        "fb, fs, fo = m.child_flags()\n"
+        "if sys.argv[2] != '%d,%d,%d' % (fb, fs, fo):\n"
+        "    sys.exit(53)\n"
+        "try:\n"
+        "    m.run_all(verbose=False)\n"
+        "except m.Fail as exc:\n"
+        "    print('FAIL: %s' % exc)\n"
+        "    sys.exit(41)\n"
+        "print('PASS')\n"
+    )
     with tempfile.TemporaryDirectory(prefix="indep-mbdry-mut-") as td:
         target = Path(td).joinpath("mut_trial.py")
-        cmd = cmd_base + [str(target), "--child", sig]
+        drv = Path(td).joinpath("run_mut.py")
+        drv.write_bytes(drv_src.encode("ascii"))
+        cmd = cmd_base + [str(drv), str(target), sig]
         target.write_bytes(raw)
         base = subprocess.run(cmd, capture_output=True, timeout=60, check=False)
         need(base.returncode == 0 and base.stdout == b"PASS\n" and base.stderr == b"", "baseline_failed")
@@ -411,17 +429,7 @@ def run_mutations():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["--child"]:
-        f_b, f_s, f_o = child_flags()
-        if sys.argv[2:] != ["%d,%d,%d" % (f_b, f_s, f_o)]:
-            sys.exit(53)
-        try:
-            run_all(verbose=False)
-        except Fail as exc:
-            print("FAIL: %s" % exc)
-            sys.exit(41)
-        print("PASS")
-    elif sys.argv[1:] == ["--mutate"]:
+    if sys.argv[1:] == ["--mutate"]:
         run_mutations()
     elif not sys.argv[1:]:
         run_all(verbose=True)

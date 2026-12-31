@@ -1,0 +1,35 @@
+{
+  "schema": "swarm_math_public_cert_v1",
+  "dir_name": "705_ron_george_yadin_2408_11543v2_metric_boundary",
+  "generated_utc": "2026-12-31T23:40:16Z",
+  "manuscript_file": "manuscript.md",
+  "manuscript_sha256": "d11e8c3ab514985e52d4bbc0c64a2597cf09fcd51d9c43c763fe280a1769b075",
+  "readme_sha256": "dc071d3d9568cf8b657aa32e364dfdbfda2dff4f3c1e704763598c05e09b4f86",
+  "verifier_files": [
+    {
+      "path": "independent_verify_metric_boundary.py",
+      "sha256": "4469ad6fabba4e4cb1d1253161402ee32edf87fa44fc1455160babfb09d860ee",
+      "dual_mode_pass": true
+    },
+    {
+      "path": "verify_metric_boundary.py",
+      "sha256": "1a16f5aa4deaff84564bac9c5586a79ad9e387452cb931a1df5a43b67630fe29",
+      "dual_mode_pass": true
+    }
+  ],
+  "verified_tier": "MEDIUM",
+  "problem_nature": "COMPLETE_RESOLUTION",
+  "downgrade_audit_pass": true,
+  "downgrade_report_sha256": "41425f5762bae6ccdadc61d12e8ed1a0d15a7e38376e70c0b37b60a3629135ea",
+  "lean4_status": "VERIFIED_LEAN4",
+  "lean4_sources_sha256": "dd628774ce19eb51f3dca9dec83d3a342e0f9a9ca1ba2cc71a5d457f21580374",
+  "lean4_sorry_count": 0,
+  "lean4_axiom_count": 0,
+  "lean4_native_decide_count": 0,
+  "lean4_toolchain": "Lean 4.34.1",
+  "non_leanable_dual_review_sha256": null,
+  "major_three_layer_and_g1_g5_sha256": null,
+  "preliminary_timestamp_only": false,
+  "bounty_status": "NONE",
+  "bounty_paid_received_usd": 0
+}
