@@ -364,9 +364,12 @@ def variants(s):
 
 
 def main():
-    if len(sys.argv) == 2:
-        next(f for f in SUITES if f.__name__ == sys.argv[1])()
+    if len(sys.argv) == 2 and sys.argv[1] != "--mutations":
+        matches = [f for f in SUITES if f.__name__ == sys.argv[1]]
+        check(bool(matches), "unknown suite: " + sys.argv[1])
+        matches[0]()
         return
+    check(len(sys.argv) in (1, 2), "unexpected arguments")
     s = audit_source(pathlib.Path(__file__).read_bytes())
     for f in SUITES:
         f()

@@ -14,7 +14,7 @@ sys.stderr.reconfigure(encoding="utf-8", newline="\n")
 
 def ck(b, msg):
     if not b:
-        raise ValueError(msg)
+        raise ValueError("FAIL: " + msg)
 
 
 def coeff(a):
@@ -317,8 +317,10 @@ if __name__ == "__main__":
     if sys.argv[1:] == ["--child"]:
         try:
             mainchecks()
-        except ValueError:
-            sys.exit(19)
+        except ValueError as exc:
+            if str(exc).startswith("FAIL: "):
+                sys.exit(19)
+            raise
     else:
         mainchecks()
         if sys.argv[1:] == ["--mutations"]:

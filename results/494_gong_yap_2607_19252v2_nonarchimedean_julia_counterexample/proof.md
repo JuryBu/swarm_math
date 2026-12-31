@@ -112,4 +112,4 @@ For contrast, over any algebraically closed complete non-Archimedean field of od
 
 [2] M. Baker and R. Rumely, *Potential Theory and Dynamics on the Berkovich Projective Line*, Mathematical Surveys and Monographs 159, American Mathematical Society, 2010.
 
-[3] P. Ingram, *The filled Julia set of a Drinfeld module and uniform bounds for torsion*, arXiv:1210.3059v2 (2012), Lemma 3.1 and Proposition 3.2.
+[3] P. Ingram, *The filled Julia set of a Drinfeld module and uniform bounds for torsion*, arXiv:1210.3059v2 (v1 2012-10-10; v2 2013-08-08), Lemma 3.1 and Proposition 3.2.
