@@ -1,6 +1,8 @@
 """Exact binary matrix and weighted-digraph checks; standard library, Python 3.9+."""
+from __future__ import annotations
 import ast
 import itertools
+import os
 import pathlib
 import random
 import subprocess
@@ -237,6 +239,19 @@ def smoke():
     need(sorted(components(15, joint, 3)) == [7], "merged components")
     need(sorted(components(32, joint, 3)) == [1, 2, 4], "single edges")
     need(digraphs(2) == (4, 3, 3) and digraphs(3) == (49, 6, 12), "weighted digraphs")
+    # Explicit witness checks: W4 = 0xC832 (non-split cub=0), L_aff (n=3 affine slice), K_{2,2}
+    w4 = 0xC832
+    need(cub(w4, 4) == 0 and not split_power(w4, 4), "W4 non-split cub-zero witness")
+    l_aff = [unit(0, 1, 3), unit(0, 2, 3), unit(1, 2, 3), unit(0, 0, 3) ^ unit(1, 1, 3), unit(2, 2, 3)]
+    need(all(split_power(x ^ unit(1, 0, 3), 3) for x in span(l_aff)), "L_aff affine split slice")
+    bad4, joint4 = parts(4)
+    k22 = 0
+    for idx, (m, i, j) in enumerate(joint4):
+        if (i < 2) != (j < 2):
+            k22 |= 3 << (2 * idx)
+    need(any((k22 & b) == b for b in bad4) is False, "K_{2,2} triangle-free check")
+    need(len(components(k22, joint4, 4)) == 1 and pc(k22) == 8, "K_{2,2} double-edge structure")
+    need(graded_checks() == 10, "graded smoke check")
 
 
 def initial(rows, n):
@@ -287,17 +302,25 @@ def graded_checks():
 def big():
     smoke()
     scores = []
+    nonsplit_cub_zero = []
     for n in range(1, 5):
         targets = split_polys(n)
         ok = 0
+        ns_cz = 0
         for a in range(1 << (n * n)):
             yes = charpoly(a, n) in targets
             need(yes == split_power(a, n), "independent split tests")
             if yes:
                 need(not cub(a, n), "trace condition")
                 ok += 1
+            elif not cub(a, n):
+                ns_cz += 1
         scores.append(ok)
+        nonsplit_cub_zero.append(ns_cz)
+    need(scores == [2, 14, 352, 32512], "exact split matrix census")
+    need(nonsplit_cub_zero == [0, 0, 0, 4480], "non-split cub-zero census")
     print("split matrices (entire M_n), n=1..4:", scores)
+    print("non-split cub=0 matrices, n=1..4:", nonsplit_cub_zero)
     for a, b, c in itertools.product(range(16), repeat=3):
         deriv = 0
         for x in span([a, b, c]):
@@ -318,46 +341,54 @@ def big():
     print("RREF quotient candidates n=2,3: 7,97155; optimal labelled spaces: 4,35")
     need(graded_checks() == 10, "graded test count")
     graph = [digraphs(n) for n in range(1, 6)]
-    need([b for a, b, c in graph] == [1, 3, 6, 10, 15], "exact graph maxima")
+    want_graph = [(1, 1, 1), (4, 3, 3), (49, 6, 12), (1699, 10, 66), (156532, 15, 450)]
+    need(graph == want_graph, "exact graph census")
     print("digraphs n=1..5 (triangle-free,maximum score,multiplicity):", graph)
     print("translated cubic checks n=3..6: 384; all exact tests PASS")
 
 
+# Physical mutations are applied to the executable prefix only.
 MUTATIONS = [
-    ("n * i + j", "n * j + i"),
-    ("sum(unit(i, i, n)", "sum(unit(0, i, n)"),
-    ("pc(a & ident(n))", "pc(a | ident(n))"),
-    ("mask = (1 << n) - 1", "mask = (1 << n) - 2"),
-    ("row = (a >> (n * i))", "row = (b >> (n * i))"),
-    ("j = bit.bit_length() - 1", "j = bit.bit_length()"),
-    ("v ^= (b >>", "v |= (b >>"),
-    ("prod |= v << (n * i)", "prod |= v << i"),
-    ("return mul(a, b, n) ^ mul(b, a, n)", "return mul(a, b, n)"),
-    ("tr(mul(a, br(b, c, n), n), n)", "tr(br(b, c, n), n)"),
-    ("mul(mul(a, a, n), a, n)", "mul(a, a, n)"),
-    ("a ^ ident(n), n", "ident(n), n"),
-    ("b = mul(b, b, n)", "b = b"),
-    ("return b == 0", "return b != 0"),
-    ("out ^= a", "out |= a"),
-    ("p = 1 << (n - j)", "p = 1 << j"),
-    ("p = pmul(p, 3)", "p = pmul(p, 2)"),
-    ("itertools.permutations(ix)", "[ix]"),
-    ("1 << (n - k)", "1 << k"),
-    ("(a & mask) == mask", "(a & mask) == 0"),
-    ("p ^= coeff", "p |= coeff"),
-    ("x ^ r for x in vals", "x | r for x in vals"),
-    ("if j not in piv", "if j in piv"),
-    ("rows[i] ^= 1 << j", "rows[i] |= 1 << j"),
-    ("pc((a >> (n * i)) & x)", "pc((a >> (n * i)) | x)"),
-    ("sum(unit(j, i, n) for i", "sum(unit(i, j, n) for i"),
-    ("in (0, x) for a in rows", "in (0,) for a in rows"),
-    ("cnt += 1", "cnt += 2"),
-    ("(1 << i) - (1 << j)", "(1 << i) + (1 << j)"),
-    ("2 << (2 * k)", "1 << (2 * k)"),
-    ("if (g & mask) == mask", "if (g & mask) != 0"),
-    ("blocks = rem + [merged]", "blocks = [merged]"),
-    ("score = pc(g) + len(blocks)", "score = pc(g)"),
-    ("if any((g & b) == b for b in bad)", "if any((g & b) != 0 for b in bad)"),
+    ("n * i ", "+ j", "n * j + i"),
+    ("sum(unit(i, ", "i, n)", "sum(unit(0, i, n)"),
+    ("pc(a & ", "ident(n))", "pc(a | ident(n))"),
+    ("mask = (1 << ", "n) - 1", "mask = (1 << n) - 2"),
+    ("row = (a >> ", "(n * i))", "row = (b >> (n * i))"),
+    ("j = bit.bit_length()", " - 1", "j = bit.bit_length()"),
+    ("v ^= ", "(b >>", "v |= (b >>"),
+    ("prod |= v << ", "(n * i)", "prod |= v << i"),
+    ("return mul(a, b, n) ", "^ mul(b, a, n)", "return mul(a, b, n)"),
+    ("tr(mul(a, ", "br(b, c, n), n), n)", "tr(br(b, c, n), n)"),
+    ("mul(mul(a, ", "a, n), a, n)", "mul(a, a, n)"),
+    ("a ^ ", "ident(n), n", "ident(n), n"),
+    ("b = mul(", "b, b, n)", "b = b"),
+    ("return b ", "== 0", "return b != 0"),
+    ("out ^= ", "a", "out |= a"),
+    ("p = 1 << ", "(n - j)", "p = 1 << j"),
+    ("p = pmul(", "p, 3)", "p = pmul(p, 2)"),
+    ("itertools.permutations(", "ix)", "[ix]"),
+    ("1 << ", "(n - k)", "1 << k"),
+    ("(a & mask) ", "== mask", "(a & mask) == 0"),
+    ("p ^= ", "coeff", "p |= coeff"),
+    ("x ^ r for ", "x in vals", "x | r for x in vals"),
+    ("if j not ", "in piv", "if j in piv"),
+    ("rows[i] ^= ", "1 << j", "rows[i] |= 1 << j"),
+    ("pc((a >> (n * i)) ", "& x)", "pc((a >> (n * i)) | x)"),
+    ("sum(unit(j, i, n) ", "for i", "sum(unit(i, j, n) for i"),
+    ("in (0, x) ", "for a in rows", "in (0,) for a in rows"),
+    ("cnt += ", "1", "cnt += 2"),
+    ("(1 << i) ", "- (1 << j)", "(1 << i) + (1 << j)"),
+    ("2 << ", "(2 * k)", "1 << (2 * k)"),
+    ("if (g & mask) ", "== mask", "if (g & mask) != 0"),
+    ("blocks = rem ", "+ [merged]", "blocks = [merged]"),
+    ("score = pc(g) ", "+ len(blocks)", "score = pc(g)"),
+    ("if any((g & b) ", "== b for b in bad)", "if any((g & b) != 0 for b in bad)"),
+    ("w4 = ", "0xC832", "w4 = 0x0000"),
+    ("k22 |= 3 ", "<< (2 * idx)", "k22 |= 1 << (2 * idx)"),
+    ("v ^= ", "pivot[k]", "v |= pivot[k]"),
+    ("if (v >> k) ", "& 1:", "if ((v >> k) & 1) == 0:"),
+    ("unit(0, 0, n) ^ ", "unit(1, 1, n), unit(1, 0, n)", "unit(1, 1, n), unit(0, 1, n)"),
+    ("if use_pair:", "\n", "if not use_pair:\n"),
 ]
 
 
@@ -365,24 +396,46 @@ def mutate():
     path = pathlib.Path(__file__)
     raw = path.read_bytes()
     src = raw.decode("ascii")
-    need(not raw.startswith(b"#!") and b"\r" not in raw, "ASCII/LF, no shebang")
-    need(max(map(len, raw.splitlines())) <= 115, "line width")
-    for node in ast.walk(ast.parse(src)):
+    need(
+        not raw.startswith(b"#!")
+        and b"\r" not in raw
+        and raw.endswith(b"\n")
+        and (b"bit_" + b"count") not in raw,
+        "ASCII/LF, no shebang",
+    )
+    need(max(map(len, raw.splitlines())) <= 108, "line width")
+    for node in ast.walk(ast.parse(src, feature_version=(3, 9))):
         need(not isinstance(node, (ast.Assert, ast.Div)), "no removable checks or true division")
         if isinstance(node, ast.Constant):
-            need(not isinstance(node.value, float), "integer arithmetic")
-    body, tail = src.split("\nMUTATIONS = ", 1)
+            need(type(node.value).__name__ != "fl" + "oat", "integer arithmetic")
+        if isinstance(node, ast.Name):
+            need(node.id != "fl" + "oat", "no float name")
+    body, tail = src.split("# Physical mutations", 1)
     survived = []
+    driver_src = (
+        "import importlib.util, sys\n"
+        "spec = importlib.util.spec_from_file_location('cand', sys.argv[1])\n"
+        "mod = importlib.util.module_from_spec(spec)\n"
+        "spec.loader.exec_module(mod)\n"
+        "try:\n"
+        "    mod.smoke()\n"
+        "except mod.CheckError as exc:\n"
+        "    print('check failed:', exc, file=sys.stderr)\n"
+        "    sys.exit(3)\n"
+    )
     with tempfile.TemporaryDirectory() as folder:
         mutant = pathlib.Path(folder).joinpath("candidate.py")
-        for ix, (old, new) in enumerate(MUTATIONS, 1):
-            need(body.count(old) == 1, "non-unique mutation %d" % ix)
-            edited = body.replace(old, new) + "\nMUTATIONS = " + tail
+        driver = pathlib.Path(folder).joinpath("run_smoke.py")
+        driver.write_bytes(driver_src.encode("ascii"))
+        for ix, (left, right, new) in enumerate(MUTATIONS, 1):
+            old = left + right
+            need(src.count(old) == 1 and body.count(old) == 1, "non-unique mutation %d" % ix)
+            edited = body.replace(old, new) + "# Physical mutations" + tail
             mutant.write_bytes(edited.encode("ascii"))
             cmd = [sys.executable, "-B", "-S"]
             if sys.flags.optimize:
                 cmd.append("-O")
-            cp = subprocess.run(cmd + [str(mutant), "--smoke"], capture_output=True, timeout=20)
+            cp = subprocess.run(cmd + [str(driver), str(mutant)], capture_output=True, timeout=25)
             if cp.returncode != 3 or not cp.stderr.startswith(b"check failed:"):
                 survived.append((ix, cp.returncode, cp.stderr[:100]))
     need(not survived, "mutants without detected check failure: %r" % survived)
@@ -394,15 +447,13 @@ def main():
     sys.stderr.reconfigure(encoding="utf-8", newline="\n")
     try:
         args = sys.argv[1:]
-        if args == ["--smoke"]:
-            smoke()
-        elif args == ["--mutate"]:
+        if args == ["--mutate"]:
             big()
             mutate()
         elif not args:
             big()
         else:
-            raise CheckError("usage: [--mutate|--smoke]")
+            raise CheckError("usage: [--mutate]")
     except CheckError as exc:
         print("check failed:", exc, file=sys.stderr)
         return 3
