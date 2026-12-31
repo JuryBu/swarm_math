@@ -9,7 +9,7 @@ sys.stderr.reconfigure(encoding="utf-8", newline="\n")
 
 def need(ok, name):
     if not ok:
-        raise ValueError(name)
+        raise ValueError("FAIL: " + name)
 
 
 def parity(s):
@@ -45,7 +45,9 @@ def rank(rows, p):
         if j is None:
             continue
         rows[i], rows[j] = rows[j], rows[i]
-        w = pow(rows[i][col] % p, -1, p)
+        piv = rows[i][col] % p
+        need(piv != 0 and math.gcd(piv, p) == 1, "nonzero invertible pivot")
+        w = pow(piv, -1, p)
         row = [v * w % p for v in rows[i]]
         for j in range(i + 1, len(rows)):
             c = rows[j][col] % p
@@ -70,6 +72,18 @@ def finite_field(name, p, expected_pair):
     n = len(t)
     ix = range(n)
     need(all(t[t[a][b]][c] == t[a][t[b][c]] for a in ix for b in ix for c in ix), "group law")
+    ord_hist = {}
+    for a in ix:
+        cur, k = a, 1
+        while cur != 0:
+            cur, k = t[cur][a], k + 1
+            need(k <= n, "element order bound")
+        ord_hist[k] = ord_hist.get(k, 0) + 1
+    nonabel = any(t[a][b] != t[b][a] for a in ix for b in ix)
+    if name == "D8":
+        need(ord_hist == {1: 1, 2: 5, 4: 2} and nonabel, "D8 order histogram and nonabelian")
+    elif name == "Q8":
+        need(ord_hist == {1: 1, 2: 1, 4: 6} and nonabel, "Q8 order histogram and nonabelian")
     inv = [row.index(0) for row in t]
     classes = sorted({tuple(sorted({t[t[s][g]][inv[s]] for s in ix})) for g in ix})
     vectors = list(itertools.product(range(p), repeat=n))
@@ -222,8 +236,11 @@ def trunc(k, m):
                 out ^= times((f >> (k * i)) & wm, (g >> (k * j)) & wm) << (k * (i + j))
         return out
     bs = [1 << i for i in range(size)]
+    exp_sq = (1 | (4 if k >= 3 else 0)) & wm
+    need(times(3, 3) == exp_sq and times(3, 2) == (6 & wm), "char-2 polynomial carryless product")
     for a, b, c in itertools.product(bs, repeat=3):
         need(mul(mul(a, b), c) == mul(a, mul(b, c)), "truncated associativity")
+    need(mul(3, 3) == exp_sq, "non-basis truncated square")
     u = set()
     z = set()
     for a in range(1 << size):
@@ -245,6 +262,8 @@ def trunc(k, m):
 
 
 def main():
+    if len(sys.argv) != 1:
+        raise SystemExit("usage: independent_verify_group_ring_cdelta.py")
     finite_field("S3", 2, (False, True))
     finite_field("S3", 3, (True, False))
     finite_field("D8", 2, (True, True))

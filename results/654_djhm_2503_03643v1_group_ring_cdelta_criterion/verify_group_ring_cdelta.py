@@ -13,7 +13,7 @@ sys.stderr.reconfigure(encoding="utf-8", newline="\n")
 
 def ck(ok, why):
     if not ok:
-        raise ValueError(why)
+        raise ValueError("FAIL: " + why)
 
 
 class Field:
@@ -22,6 +22,7 @@ class Field:
         self.a = [[(i ^ j) if n == 4 else (i + j) % n for j in range(n)] for i in range(n)]
         self.m = [[self.times(i, j) for j in range(n)] for i in range(n)]
         self.neg = [row.index(0) for row in self.a]
+        ck(all(1 in row for row in self.m[1:]), "field inverse")
         self.inv = [0] + [row.index(1) for row in self.m[1:]]
 
     def times(self, i, j):
@@ -79,6 +80,7 @@ SIZES = {"C2": 2, "C3": 3, "S3": 6, "D8": 8, "Q8": 8, "A4": 12, "D8xC3": 24}
 def group(n):
     k = SIZES[n]
     tab = [[mulg(n, x, y) for y in range(k)] for x in range(k)]
+    ck(all(0 in row for row in tab), "left inverse")
     inv = [row.index(0) for row in tab]
     ck(all(tab[inv[i]][i] == 0 for i in range(k)), "inverse")
     ck(all(tab[tab[i][j]][l] == tab[i][tab[j][l]] for i, j, l in itertools.product(range(k), repeat=3)),
@@ -442,20 +444,35 @@ def suite():
             ck((counts[-1] == counts[0]) == expected, "classification")
             if counts[0] <= 729:
                 total += direct(name, *tabs[g], fs)
+    ck(regular("F2", "C3", tabs, fibers)[0] == (8, 8, 3, 1, 1, 8), "binary cyclic 3")
     ck(regular("F2", "S3", tabs, fibers)[0] == (64, 8, 12, 2, 2, 8), "binary symmetric")
     ck(regular("F3", "S3", tabs, fibers)[0] == (729, 27, 324, 81, 81, 243), "ternary symmetric")
+    m_rows = dict(member_rows("F3", "C2"))
+    ck(len(m_rows) == 9 and m_rows.get("02") == (1, 1, 0, 0, 1), "members F3 C2 unit 2g")
+    ck(m_rows.get("11") == (1, 0, 0, 0, 1) and m_rows.get("00") == (1, 0, 1, 1, 1), "members F3 C2")
     print("direct element comparisons:", total)
 
 
-def members(name, g):
-    # Stream exact member masks, even for grids too large to materialize.
+def validate_members_args(name, g):
+    if name not in COEFF or g not in SIZES or (g == "D8xC3" and name != "F2"):
+        raise SystemExit("usage: verifier.py [--mutate | --members BASE GROUP]")
+
+
+def member_rows(name, g):
+    validate_members_args(name, g)
     tab, classes = group(g)
     size, qs = COEFF[name]
     fs = [Fiber(q, g, tab, classes) for q in qs]
     for x in itertools.product(range(size), repeat=len(tab)):
         u, j, s = (all(a) for a in zip(*(f.flags([i % f.f.q for i in x]) for f in fs)))
         z = all(len({x[i] for i in c}) == 1 for c in classes)
-        print("".join(map(str, x)), *(int(v) for v in (z, u, j, j, s)))
+        yield "".join(map(str, x)), tuple(int(v) for v in (z, u, j, j, s))
+
+
+def members(name, g):
+    # Stream exact member masks, even for grids too large to materialize.
+    for tag, flags in member_rows(name, g):
+        print(tag, *flags)
 
 def changes():
     return [
@@ -481,11 +498,19 @@ def changes():
         ("int(i in c) for i", "int(i == c[0]) for i"),
         ("n // math.prod(qs)", "n // max(qs)"),
         ("mulg(\"D8\", x % 8, y % 8)", "mulg(\"Q8\", x % 8, y % 8)"),
+        ("i % f.f.q for i in x", "i % 2 for i in x"),
     ]
 
 
 def mutate():
-    src = pathlib.Path(__file__).read_bytes().decode("ascii")
+    raw = pathlib.Path(__file__).read_bytes()
+    ck(raw.isascii() and b"\r" not in raw, "encoding")
+    src = raw.decode("ascii")
+    ck(max(len(line) for line in src.splitlines()) <= 115, "line width")
+    nodes = list(ast.walk(ast.parse(src)))
+    ck(not any(isinstance(o, (ast.Div, ast.Assert)) for o in nodes), "forbidden syntax")
+    has_f = any(isinstance(o, ast.Constant) and type(o.value).__name__ == "float" for o in nodes)
+    ck(not has_f, "float literal")
     top, sep, tail = src.partition("def changes():")
     ck(sep != "", "partition")
     opts = ["-B", "-S"] + (["-O"] if sys.flags.optimize else [])
@@ -500,7 +525,8 @@ def mutate():
             # Only one physical site, even when the expression occurs in multiple constructors.
             fn.write_bytes((top.replace(a, b, 1) + sep + tail).encode("ascii"))
             r = subprocess.run(cmd + [str(fn)], stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=90)
-            ck(r.returncode != 0 or r.stdout != base.stdout, "survivor %d" % i)
+            ok = r.returncode != 0 and b"ValueError: FAIL:" in r.stderr and b"SyntaxError" not in r.stderr
+            ck(ok, "survivor %d" % i)
             kills += 1
     print("physical mutants:", kills, "killed:", kills, "survivors: 0")
 
