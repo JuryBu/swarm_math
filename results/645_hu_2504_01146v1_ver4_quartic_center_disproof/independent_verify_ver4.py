@@ -10,7 +10,7 @@ sys.stderr.reconfigure(encoding="ascii", errors="strict", newline="\n")
 
 def need(cond, label):
     if not cond:
-        raise RuntimeError(label)
+        raise ValueError("FAIL: " + label)
 
 
 def one(n):
@@ -194,13 +194,44 @@ def witness(h):
                          "enlarged quartic obstruction")
                     count += 1
                     triples.append(col)
+        d2 = lift(d, d, 0)
+        u2 = one(s * s)
+
+        def lift3(a2, a):
+            return add(tensor(a2, u), tensor(u2, a), tensor(d2, comm(a, d)))
+
+        X3, B3, C3, E3 = [lift3(a2, a) for a2, a in ((X, x), (B, b), (C, c), (E, e))]
+        need(mul(B3, B3) == C3, "cube extra letter")
+        w3 = 1 << (tpos(0, 0, 0, 1) * s + pos[0, 1])
+        need(mv(E3, w3) == w3, "cube test vector")
+        cert3 = 1 << (tpos(0, 2, 0, 3) * s + pos[0, 1])
+        piv202 = 1 << (tpos(0, 4, 0, 2) * s + pos[0, 2])
+        triples3 = []
+        for i in range(5):
+            for j in range(5 - i):
+                for k in range(5 - i - j):
+                    if i + j + k == 0:
+                        continue
+                    v3 = repeat(X3, i, repeat(B3, j, repeat(C3, k, w3)))
+                    col3 = mv(E3, v3) ^ v3
+                    need(v3 == repeat(X3, i, repeat(B3, j + 2 * k, w3)), "cube C specialization")
+                    need((col3 == 0) == ((i, j, k) == (0, 0, 4)), "cube C^4 zero")
+                    need(bool(col3 & cert3) == ((i, j, k) == (4, 0, 0)), "cube isolated X^4")
+                    if (i, j, k) == (2, 0, 2):
+                        need(col3 == piv202, "cube (2,0,2) pivot")
+                    triples3.append(col3)
+        need(rank(triples) == 22 and rank(triples3) == 23, "square 22 vs cube 23")
         print("quartic minor=%s det=%d isolated=X^4" %
               (",".join(encoded), determinant2(minor)))
         print("enlarged quartic: triples=%d rank_on_w=%d isolated=X^4"
               % (count, rank(triples)))
+        print("enlarged quartic cube: triples=%d nonzero_pairs=23 rank_on_w3=%d isolated=X^4"
+              % (len(triples3), rank(triples3)))
 
 
 def main():
+    sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+    sys.stderr.reconfigure(encoding="utf-8", newline="\n")
     for m, n in ((0, 1), (1, 1), (0, 2), (2, 1)):
         units(m, n)
     for h in range(1, 7):
