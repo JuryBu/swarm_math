@@ -1,4 +1,5 @@
 """Exact permutation/coset checks for the Fernandes--Piedade tables, independent of the kernel proof."""
+import ast
 import hashlib
 import itertools
 import pathlib
@@ -12,7 +13,7 @@ sys.stderr.reconfigure(encoding="utf-8", newline="\n")
 
 def need(ok, msg):
     if not ok:
-        raise ValueError(msg)
+        raise ValueError("FAIL: " + msg)
 
 
 def one(n):
@@ -438,6 +439,12 @@ MUT = [
 
 def mutate():
     src = pathlib.Path(__file__).read_bytes()
+    need(src.isascii() and b"\r" not in src, "encoding")
+    need(max(len(line) for line in src.splitlines()) <= 115, "line width")
+    nodes = list(ast.walk(ast.parse(src)))
+    need(not any(isinstance(n, (ast.Div, ast.Assert)) for n in nodes), "forbidden syntax")
+    has_flt = any(isinstance(n, ast.Constant) and type(n.value).__name__ == "float" for n in nodes)
+    need(not has_flt, "float literal")
     code, tail = src.split(b"# Replace a short fragment", 1)
     lines = code.decode("ascii").splitlines(keepends=True)
     with tempfile.TemporaryDirectory() as d:
@@ -452,7 +459,8 @@ def mutate():
             path.write_bytes("".join(alt).encode("ascii") + b"# Replace a short fragment" + tail)
             args = [sys.executable, "-B", "-S"] + (["-O"] if sys.flags.optimize else [])
             run = subprocess.run(args + [str(path), "--micro"], capture_output=True, timeout=18)
-            need(run.returncode != 0, "surviving mutant: " + anchor)
+            ok = run.returncode != 0 and b"ValueError: FAIL:" in run.stderr and b"SyntaxError" not in run.stderr
+            need(ok, "surviving mutant: " + anchor)
     print("PASS physical one-line mutants %d/%d" % (len(MUT), len(MUT)))
 
 

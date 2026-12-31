@@ -11,58 +11,32 @@ sys.stdout.reconfigure(encoding="utf-8", newline="\n")
 sys.stderr.reconfigure(encoding="utf-8", newline="\n")
 
 SPEC = {
-    "folded_ab_order": 8,  # mut_01
-    "folded_bc_order": 12,  # mut_02
-    "folded_inter_order": 2,  # mut_03
-    "folded_cube_swap": (1, 0, 2, 3, 4, 5, 6),  # mut_04
-    "row16_ranks_checked": 4,  # mut_05
-    "t5_subsets": 128,  # mut_06
-    "t5_pairs_checked": 16384,  # mut_07
-    "t5_ab_span_dim": 3,  # mut_08
-    "t5_a_only_dim": 2,  # mut_09
-    "t7_defect_cube_is_z": 1,  # mut_10
-    "t7_proper_forbids_z": 1,  # mut_11
-    "t7_pairs_checked": 16384,  # mut_12
-    "t8_left_cube_mask": 15,  # mut_13
-    "t8_right_cube_mask": 3,  # mut_14
-    "t8_m7_pairs": 16384,  # mut_15
-    "t8_m9_nondist_hits": 4,  # mut_16
-    "t8_odd_prefix_fails": 1,  # mut_17
-    "t9_m5_row3_full_order": 28800,  # mut_18
-    "t9_m5_row4_i2_full_order": 28800,  # mut_19
-    "t9_m5_intervals_checked": 36,  # mut_20
-    "t9_m7_intervals_checked": 126,  # mut_21
-    "t9_m5_tip_split_order": 48,  # mut_22
-    "phi_involution_ok": 1,  # mut_23
-    "t8_r26_reduces_r25": 1,  # mut_24
+    "folded_ab_order": 8,
+    "folded_bc_order": 12,
+    "folded_inter_order": 2,
+    "folded_cube_swap": (1, 0, 2, 3, 4, 5, 6),
+    "row16_ranks_checked": 4,
+    "t5_subsets": 128,
+    "t5_pairs_checked": 16384,
+    "t5_ab_span_dim": 3,
+    "t5_a_only_dim": 2,
+    "t7_defect_cube_is_z": 1,
+    "t7_proper_forbids_z": 1,
+    "t7_pairs_checked": 16384,
+    "t8_left_cube_mask": 15,
+    "t8_right_cube_mask": 3,
+    "t8_m7_pairs": 16384,
+    "t8_m9_nondist_hits": 4,
+    "t8_odd_prefix_fails": 1,
+    "t9_m5_row3_full_order": 28800,
+    "t9_m5_row4_i2_full_order": 28800,
+    "t9_m5_intervals_checked": 36,
+    "t9_m7_intervals_checked": 126,
+    "t9_m5_tip_split_order": 48,
+    "phi_involution_ok": 1,
+    "t8_r26_reduces_r25": 1,
 }
 
-MUTATION_DELTAS = (
-    ("folded_ab_order", "8", "10"),
-    ("folded_bc_order", "12", "6"),
-    ("folded_inter_order", "2", "4"),
-    ("folded_cube_swap", "(1, 0, 2, 3, 4, 5, 6)", "(0, 1, 2, 3, 4, 5, 6)"),
-    ("row16_ranks_checked", "4", "3"),
-    ("t5_subsets", "128", "127"),
-    ("t5_pairs_checked", "16384", "16383"),
-    ("t5_ab_span_dim", "3", "4"),
-    ("t5_a_only_dim", "2", "1"),
-    ("t7_defect_cube_is_z", "1", "0"),
-    ("t7_proper_forbids_z", "1", "0"),
-    ("t7_pairs_checked", "16384", "16380"),
-    ("t8_left_cube_mask", "15", "7"),
-    ("t8_right_cube_mask", "3", "7"),
-    ("t8_m7_pairs", "16384", "16382"),
-    ("t8_m9_nondist_hits", "4", "0"),
-    ("t8_odd_prefix_fails", "1", "0"),
-    ("t9_m5_row3_full_order", "28800", "14400"),
-    ("t9_m5_row4_i2_full_order", "28800", "57600"),
-    ("t9_m5_intervals_checked", "36", "35"),
-    ("t9_m7_intervals_checked", "126", "125"),
-    ("t9_m5_tip_split_order", "48", "24"),
-    ("phi_involution_ok", "1", "0"),
-    ("t8_r26_reduces_r25", "1", "0"),
-)
 
 
 def fail_if(cond, code):
@@ -643,22 +617,55 @@ def verify_all():
     return r16, t5_p, t7_p, t8_p, t8_nd, t9_5, t9_7
 
 
+PROCEDURAL_MUTATIONS = (
+    ("return tuple(p[q[i]] for i in range(len(p)))", "return tuple(p[i] for i in range(len(p)))"),
+    ("arr[a], arr[b] = arr[b], arr[a]", "arr[a], arr[b] = arr[a], arr[b]"),
+    ("parity ^= (clen - 1) & 1", "parity ^= clen & 1"),
+    ("out |= 1 << dest", "out |= 1 << i"),
+    ("return (b1 ^ act_mask(p1, b2), perm_mul(p1, p2))", "return (b1 ^ b2, perm_mul(p1, p2))"),
+    ("return (u ^ b ^ act_mask(p, u), p)", "return (b ^ act_mask(p, u), p)"),
+    ("return (b ^ (z if perm_sign(p) else 0), p)", "return (b ^ (0 if perm_sign(p) else z), p)"),
+    ("pivots[kb] ^= x", "pivots[kb] = pivots[kb]"),
+    ("return x == 0", "return x != 0"),
+    ("d_sum = rref_basis(list(dual_basis(b1)) + list(dual_basis(b2)))",
+     "d_sum = rref_basis(list(dual_basis(b1)))"),
+    ("return rref_basis([(1 << c0) ^ (1 << c) for c in cols[1:]])",
+     "return rref_basis([(1 << c) for c in cols[1:]])"),
+    ("oj = z ^ (1 << j) ^ (1 << (j + 1))", "oj = z ^ (1 << j)"),
+    ("u |= 1 << j", "u |= 1 << 0"),
+    ("b = perm_swap(m, [(0, 1), (2, 3)])", "b = perm_swap(m, [(0, 1)])"),
+    ("exp_basis = even_subspace_basis([0, 1, 2])", "exp_basis = even_subspace_basis([0, 1])"),
+    ("c_j = z if j <= 3 else 0", "c_j = z if j <= 2 else 0"),
+    ("if (3 in sel) and (4 in sel):", "if (3 in sel) or (4 in sel):"),
+    ("    u_mask = v_mask ^ (1 << (h - 1)) ^ (1 << h)\n", "    u_mask = v_mask ^ (1 << (h - 1))\n"),
+    ("vecs.extend(even_subspace_basis(cols))", "vecs.extend(())"),
+    ("extra = v_mask if j == h else 0", "extra = v_mask if j == h + 1 else 0"),
+    ("v9 = (1 << x9) - 1  # [0,1,2,3], even weight 4", "v9 = (1 << (x9 - 1)) - 1"),
+    ("return (perm_mul(t1, b2), perm_mul(b1, t2), 1 ^ s2)",
+     "return (perm_mul(t1, t2), perm_mul(b1, b2), 1 ^ s2)"),
+    ("elif row == 4 and k == t_idx - 1:", "elif row == 4 and k == t_idx + 2:"),
+    ("return math.factorial(c_len) * math.factorial(c_len - 1)",
+     "return math.factorial(c_len) * math.factorial(c_len)"),
+)
+
+
 def run_mutations():
     src_bytes = Path(__file__).read_bytes()
     fail_if(not src_bytes.isascii() or b"\r" in src_bytes, "STYLE_ENCODING")
     fail_if(max(len(line) for line in src_bytes.splitlines()) > 115, "STYLE_WIDTH")
     tree = ast.parse(src_bytes)
-    fail_if(any(isinstance(node, (ast.Div, ast.Assert)) for node in ast.walk(tree)), "STYLE_AST")
+    nodes = list(ast.walk(tree))
+    fail_if(any(isinstance(node, (ast.Div, ast.Assert)) for node in nodes), "STYLE_AST")
+    fail_if(any(isinstance(n, ast.Constant) and type(n.value).__name__ == "float" for n in nodes), "STYLE_FLOAT")
     src = src_bytes.decode("ascii")
+    core, sep, tail = src.partition("\nPROCEDURAL_MUTATIONS = (")
+    fail_if(not sep, "MUT_SPLIT")
     killed = 0
     with tempfile.TemporaryDirectory() as td:
         tmp = Path(td, "mutated_independent.py")
-        for idx, (key, old_val, new_val) in enumerate(MUTATION_DELTAS, 1):
-            tag = "mut_" + ("%02d" % idx)
-            old_line = '    "' + key + '": ' + old_val + ",  # " + tag
-            new_line = '    "' + key + '": ' + new_val + ",  # " + tag
-            fail_if(src.count(old_line) != 1, "MUT_ANCHOR_" + str(idx))
-            mutated = src.replace(old_line, new_line)
+        for idx, (old_frag, new_frag) in enumerate(PROCEDURAL_MUTATIONS, 1):
+            fail_if(core.count(old_frag) != 1, "MUT_ANCHOR_" + str(idx))
+            mutated = core.replace(old_frag, new_frag, 1) + sep + tail
             old_lines = src.splitlines()
             new_lines = mutated.splitlines()
             fail_if(len(old_lines) != len(new_lines), "MUT_LEN_" + str(idx))
@@ -666,10 +673,10 @@ def run_mutations():
             tmp.write_bytes(mutated.encode("ascii"))
             cmd = [sys.executable, "-B", "-S"] + (["-O"] if sys.flags.optimize else [])
             proc = subprocess.run(cmd + [str(tmp)], capture_output=True, env=os.environ.copy())
-            ok_kill = proc.returncode == 3 and proc.stdout.startswith(b"REJECT ") and proc.stderr == b""
+            ok_kill = proc.returncode == 3 and proc.stdout == b"" and proc.stderr.startswith(b"ValueError: FAIL: ")
             fail_if(not ok_kill, "MUT_SURVIVED_" + str(idx))
             killed += 1
-    fail_if(killed != len(MUTATION_DELTAS), "MUT_TOTAL")
+    fail_if(killed != len(PROCEDURAL_MUTATIONS), "MUT_TOTAL")
     print("independent physical single-line mutants killed:", killed)
 
 
@@ -689,5 +696,5 @@ if __name__ == "__main__":
     try:
         main()
     except ValueError as err:
-        print("REJECT", err)
+        print("ValueError: FAIL:", err, file=sys.stderr)
         sys.exit(3)
