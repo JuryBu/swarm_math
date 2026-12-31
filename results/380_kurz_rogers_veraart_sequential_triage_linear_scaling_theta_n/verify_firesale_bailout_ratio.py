@@ -11,13 +11,9 @@ sys.stdout.reconfigure(encoding="utf-8", newline="\n")
 sys.stderr.reconfigure(encoding="utf-8", newline="\n")
 
 
-class Failure(Exception):
-    pass
-
-
 def check(ok, tag):
     if not ok:
-        raise Failure(tag)
+        raise ValueError("FAIL: " + tag)
 
 
 def dot(x, y):
@@ -304,18 +300,33 @@ def mutations():
 
 
 def modes(p, arg):
-    return [[sys.executable, "-B", "-S"] + opt + [str(p), arg] for opt in ([], ["-O"])]
+    opt_hi = ["-O"] * max(1, sys.flags.optimize)
+    return [[sys.executable, "-B", "-S"] + opt + [str(p), arg] for opt in ([], opt_hi)]
+
+
+def check_hygiene(raw):
+    check(not raw.startswith(b"#!"), "no-shebang")
+    check(raw.isascii() and b"\r" not in raw and raw.endswith(b"\n"), "source-format")
+    check(max(map(len, raw.splitlines())) <= 115, "line-width")
+    tree = ast.parse(raw.decode("ascii"), feature_version=(3, 9))
+    ok_const = (int, str, bytes, bool, type(None))
+    bad_names = {"flo" + "at"}
+    bad_attrs = {"bit_" + "count", "write_" + "text"}
+    for node in ast.walk(tree):
+        check(not isinstance(node, (ast.Div, ast.Assert)), "source-ast")
+        if isinstance(node, ast.Constant):
+            check(type(node.value) in ok_const, "const-type")
+        if isinstance(node, ast.Name):
+            check(node.id not in bad_names, "banned-name")
+        if isinstance(node, ast.Attribute):
+            check(node.attr not in bad_attrs, "banned-attr")
 
 
 def mutate():
     path = Path(__file__).resolve()
     original = path.read_bytes()
+    check_hygiene(original)
     text = original.decode("ascii")
-    check(b"\r" not in original and not text.startswith("#!"), "source-format")
-    tree = ast.parse(text)
-    check(not any(isinstance(t, (ast.Div, ast.Assert)) or
-                  (isinstance(t, ast.Constant) and isinstance(t.value, float))
-                  for t in ast.walk(tree)), "source-ast")
     production, mark, tail = text.partition("\ndef mutations():")
     check(bool(mark), "section")
     with tempfile.TemporaryDirectory() as tmp:
@@ -329,23 +340,22 @@ def mutate():
         for k, (old, new) in enumerate(mutations()):
             check(production.count(old) == 1, "unique-%d" % k)
             variant = production.replace(old, new) + mark + tail
-            ast.parse(variant)
+            ast.parse(variant, feature_version=(3, 9))
             f.write_bytes(variant.encode("ascii"))
             for r in run():
-                check(r.returncode == 1 and r.stderr.startswith(b"FAIL:") and not r.stdout,
-                      "mutant-%d:%r:%r" % (k, r.stdout, r.stderr))
+                err_lines = r.stderr.splitlines()
+                check(r.returncode == 1 and not r.stdout and bool(err_lines)
+                      and err_lines[-1].startswith(b"ValueError: FAIL: "),
+                      "mutant-%d" % k)
     print("%d physical mutants rejected in both modes; pristine controls passed" % len(mutations()))
 
 
 if __name__ == "__main__":
-    try:
-        if sys.argv[1:] == ["--mutate"]:
-            mutate()
-        elif sys.argv[1:] == ["--quick"]:
-            base(True)
-        else:
-            check(not sys.argv[1:], "arguments")
-            base(False)
-    except Failure as exc:
-        print("FAIL:", exc, file=sys.stderr)
-        sys.exit(1)
+    check_hygiene(Path(__file__).resolve().read_bytes())
+    if sys.argv[1:] == ["--mutate"]:
+        mutate()
+    elif sys.argv[1:] == ["--quick"]:
+        base(True)
+    else:
+        check(not sys.argv[1:], "arguments")
+        base(False)
