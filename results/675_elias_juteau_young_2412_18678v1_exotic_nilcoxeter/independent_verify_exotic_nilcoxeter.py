@@ -1,4 +1,5 @@
 """An exact calculation in a two-sided quotient of twisted affine word space."""
+import ast
 import functools
 import itertools
 import pathlib
@@ -14,13 +15,30 @@ N = (-1,)
 I = (0, 1, 2)
 
 
-class Disagreement(Exception):
-    pass
-
-
 def need(test, name):
+    if not name:
+        raise ValueError("FAIL: missing-label")
     if not test:
-        raise Disagreement(name)
+        raise ValueError("FAIL: " + str(name))
+
+
+def audit_source():
+    raw = pathlib.Path(__file__).read_bytes()
+    need(raw.isascii() and b"\r" not in raw and raw.endswith(b"\n"), "ascii-lf")
+    need(not raw.startswith(b"#!"), "no-shebang")
+    need(max(map(len, raw.splitlines())) <= 115, "line-width")
+    tree = ast.parse(raw, feature_version=(3, 9))
+    bad_wt = "write" + "_text"
+    bad_bc = "bit" + "_count"
+    bad_fl = "fl" + "oat"
+    for node in ast.walk(tree):
+        need(not isinstance(node, (ast.Div, ast.Assert)), "no-div-or-assert")
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == bad_fl:
+            need(False, "no-floats")
+        if isinstance(node, ast.Name) and node.id in (bad_fl, bad_bc, bad_wt):
+            need(False, "forbidden-name")
+        if isinstance(node, ast.Attribute) and node.attr in (bad_bc, bad_wt):
+            need(False, "forbidden-attr")
 
 
 def trim(v):
@@ -218,7 +236,9 @@ class Calc:
         p = read(u, self.words[v])
         if p is None:
             return None
-        a = read(I, self.words[v])[1]
+        base_p = read(I, self.words[v])
+        need(base_p is not None, "mono-base-read")
+        a = base_p[1]
         return p[0], self.f.root(p[1] - a)  # @basis
 
     def times(self, row, i, side):
@@ -429,8 +449,12 @@ def mutate():
             if sys.flags.optimize:
                 args.append("-O")
             p = subprocess.run(args + [str(path)], capture_output=True, check=False)
-            need(p.returncode == 37 and not p.stderr and b"CHECK-FAILED:" in p.stdout, "escaped-" + str(j))
-            print("mutant %02d rejected: %s" % (j, p.stdout.decode("ascii").split("CHECK-FAILED:")[-1].strip()))
+            lines_out = p.stdout.splitlines()
+            ok = (p.returncode == 37 and not p.stderr
+                  and bool(lines_out) and lines_out[-1].startswith(b"ValueError: FAIL: "))
+            need(ok, "escaped-" + str(j))
+            msg = p.stdout.decode("ascii").split("FAIL: ")[-1].strip()
+            print("mutant %02d rejected: %s" % (j, msg))
     print("physical mutants rejected:", len(seen))
 
 
@@ -439,11 +463,15 @@ if __name__ == "__main__":
         stream.reconfigure(encoding="utf-8", newline="\n")
     try:
         if sys.argv[1:] == ["--mutate"]:
+            audit_source()
             mutate()
         elif len(sys.argv) == 1:
+            audit_source()
             run()
         else:
-            raise Disagreement("arguments")
-    except Disagreement as e:
-        print("CHECK-FAILED:", e)
+            need(False, "arguments")
+    except ValueError as e:
+        if not str(e).startswith("FAIL: "):
+            raise
+        print("ValueError: " + str(e))
         sys.exit(37)

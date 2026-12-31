@@ -1,0 +1,35 @@
+{
+  "schema": "swarm_math_public_cert_v1",
+  "dir_name": "675_elias_juteau_young_2412_18678v1_exotic_nilcoxeter",
+  "generated_utc": "2026-12-31T23:49:40Z",
+  "manuscript_file": "manuscript.md",
+  "manuscript_sha256": "de5c38a8276e564a71e994e5136852189cfec94e6c17d4ad00b8fdc494976b4e",
+  "readme_sha256": "6cff7c86a9a6bda5de96b132183a20fb5c2db85cbf4261499ccbb8418bfaa96b",
+  "verifier_files": [
+    {
+      "path": "independent_verify_exotic_nilcoxeter.py",
+      "sha256": "6124579aa8459a3995016297e3dd994641b7888df1674ff814d8832c9e5debfb",
+      "dual_mode_pass": true
+    },
+    {
+      "path": "verify_exotic_nilcoxeter.py",
+      "sha256": "f364b61297810cd8798daea55b42478f2446e3962b62f91d69f89a2f53bae269",
+      "dual_mode_pass": true
+    }
+  ],
+  "verified_tier": "MEDIUM",
+  "problem_nature": "COMPLETE_RESOLUTION",
+  "downgrade_audit_pass": true,
+  "downgrade_report_sha256": "3cf60bbabf078b3258320b03c77e2b5af94fe6942ec126ef3827bf260b459d35",
+  "lean4_status": "VERIFIED_LEAN4",
+  "lean4_sources_sha256": "a0e4b66474a4a531f7cf556584942c07c27c493b6f97afc9573b873f18b4f017",
+  "lean4_sorry_count": 0,
+  "lean4_axiom_count": 0,
+  "lean4_native_decide_count": 0,
+  "lean4_toolchain": "Lean 4.34.1",
+  "non_leanable_dual_review_sha256": null,
+  "major_three_layer_and_g1_g5_sha256": null,
+  "preliminary_timestamp_only": false,
+  "bounty_status": "NONE",
+  "bounty_paid_received_usd": 0
+}

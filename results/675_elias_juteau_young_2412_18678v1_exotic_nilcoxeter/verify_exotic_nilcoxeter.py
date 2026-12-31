@@ -1,4 +1,5 @@
 """Exact presentation quotients and their top pairings; no data files needed."""
+import ast
 import itertools
 import math
 import subprocess
@@ -12,9 +13,30 @@ sys.stdout.reconfigure(encoding="utf-8", newline="\n")
 sys.stderr.reconfigure(encoding="utf-8", newline="\n")
 
 
-def need(test):
+def need(test, label="check"):
+    if not label:
+        raise ValueError("FAIL: missing-label")
     if not test:
-        raise ValueError("mathematical check")
+        raise ValueError("FAIL: " + str(label))
+
+
+def audit_source():
+    raw = Path(__file__).read_bytes()
+    need(raw.isascii() and b"\r" not in raw and raw.endswith(b"\n"), "ascii-lf")
+    need(not raw.startswith(b"#!"), "no-shebang")
+    need(max(map(len, raw.splitlines())) <= 115, "line-width")
+    tree = ast.parse(raw, feature_version=(3, 9))
+    bad_wt = "write" + "_text"
+    bad_bc = "bit" + "_count"
+    bad_fl = "fl" + "oat"
+    for node in ast.walk(tree):
+        need(not isinstance(node, (ast.Div, ast.Assert)), "no-div-or-assert")
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == bad_fl:
+            need(False, "no-floats")
+        if isinstance(node, ast.Name) and node.id in (bad_fl, bad_bc, bad_wt):
+            need(False, "forbidden-name")
+        if isinstance(node, ast.Attribute) and node.attr in (bad_bc, bad_wt):
+            need(False, "forbidden-attr")
 
 
 def addvec(x, y):
@@ -35,7 +57,7 @@ class Field:
         self.pows = [self.one]
         for _ in range(1, n):
             self.pows.append(self.mul(self.pows[-1], self.z))
-        need(self.mul(self.pows[-1], self.z) == self.one and len(set(self.pows)) == n)
+        need(self.mul(self.pows[-1], self.z) == self.one and len(set(self.pows)) == n, "primitive-roots")
 
     @lru_cache(None)
     def mul(self, a, b):
@@ -60,15 +82,17 @@ class Field:
         cols = [self.mul(a, tuple(int(i == k) for i in range(n))) for k in range(n)]
         mat = [list(r) + [int(i == 0)] for i, r in enumerate(zip(*cols))]
         for i in range(n):
-            k = next(k for k in range(i, n) if mat[k][i])
+            k = next((k for k in range(i, n) if mat[k][i]), None)
+            need(k is not None, "field-inv-pivot")
             mat[i], mat[k] = mat[k], mat[i]
+            need(mat[i][i] != 0, "field-inv-nonzero")
             mat[i] = [x * Fraction(1, mat[i][i]) for x in mat[i]]
             for k in range(n):
                 if k != i:
                     c = mat[k][i]
                     mat[k] = [x - c * y for x, y in zip(mat[k], mat[i])]
         b = tuple(row[-1] for row in mat)
-        need(self.mul(a, b) == self.one)
+        need(self.mul(a, b) == self.one, "field-inv-check")
         return b
 
     def axpy(self, dst, row, scale):
@@ -204,8 +228,12 @@ def supports(h, d, dims):
         t = d + n
         if t > 2 * h:
             continue
-        shellmap = {window(turn(a, t - 1 - a, j))[0]: (a, t - 1 - a, j)
-                    for a in range(t) for j in range(3)}
+        shellmap = {}
+        for a in range(t):
+            for j in range(3):
+                wh = window(turn(a, t - 1 - a, j))
+                need(wh is not None, "supports-window")
+                shellmap[wh[0]] = (a, t - 1 - a, j)
         for sign in (1, -1):
             for k in range(3):
                 ctx = circle(k, sign, n)
@@ -214,10 +242,12 @@ def supports(h, d, dims):
                     w = turn(*g)
                     hit = window(ctx + w if sign == 1 else w + ctx)
                     if hit:
-                        for dest in fold(h, *shellmap[hit[0]]):
+                        dest_key = shellmap.get(hit[0])
+                        need(dest_key is not None, "supports-dest")
+                        for dest in fold(h, *dest_key):
                             rows.setdefault(dest, []).append(g)
                 detects.update(v[0] for v in rows.values() if len(v) == 1)
-    need(len(detects) == dims[d])
+    need(len(detects) == dims[d], "supports-dim")
 
 
 def check(m):
@@ -226,26 +256,28 @@ def check(m):
     alg = Quot(f, m)
     dims = list(map(len, alg.words))
     expected = [1] + [3 * d for d in range(1, h)] + [3 * h - 2]
-    need(dims == expected + expected[-2::-1] + [0])
-    need(sum(dims) == 12 * m * m)
+    need(dims == expected + expected[-2::-1] + [0], "hilbert-dims")
+    need(sum(dims) == 12 * m * m, "total-dim")
+    if m == 1:
+        need(dims[2 * m + 1] == 3 and dims[4 * m + 1] == 0, "m1 degree-3 dim 3 and degree-5 vanishing")
     for d in range(1, 2 * h + 2):
         terms = shell(d)
         coords = [window(w) for w in terms]
-        need(None not in coords and len({u for u, z in coords}) == 3 * d)
+        need(None not in coords and len({u for u, z in coords}) == 3 * d, "shell-growth")
         for w in terms:
             for i in range(3):
                 j = (i + 1) % 3
                 l, r = window(w + (i, j, i)), window(w + (j, i, j))
-                need((l is None) == (r is None))
+                need((l is None) == (r is None), "braid-survival")
                 if l is not None:
-                    need(l[0] == r[0] and l[1] + 1 == r[1])
+                    need(l[0] == r[0] and l[1] + 1 == r[1], "braid-cocycle")
     for d in range(1, 2 * h):
         cand = [turn(a, d - 1 - a, j) for a in range(d) for j in range(3)
                 if max(a, d - 1 - a) < h and not (d == h and j == 0 and a in (0, d - 1))]
         tab = Echelon(f)
         for w in cand:
             tab.insert(dict(alg.eval(0, 0, w)))
-        need(len(cand) == len(tab.piv) == dims[d])
+        need(len(cand) == len(tab.piv) == dims[d], "basis-indep")
     for d in range(1, 2 * h):
         supports(h, d, dims)
     for d in range(1, 2 * h + 2):
@@ -254,13 +286,13 @@ def check(m):
             for j in range(3):
                 v = dict(alg.eval(0, 0, turn(a, b, j)))
                 if max(a, b) > h:
-                    need(not v)
+                    need(not v, "fold-vanish")
                 elif a == h:
                     f.axpy(v, alg.eval(0, 0, turn(a - 1, b + 1, j + 1)), f.pows[2 * m])
-                    need(not v)
+                    need(not v, "fold-vanish")
                 elif b == h:
                     f.axpy(v, alg.eval(0, 0, turn(a + 1, b - 1, j + 1)), f.pows[2 * m])
-                    need(not v)
+                    need(not v, "fold-vanish")
     rels = gens(f, m)
     for sign, rel in zip((1, -1), rels[-2:]):
         for i in range(3):
@@ -273,12 +305,14 @@ def check(m):
                     if hit:
                         u, z = hit
                         f.axpy(acc, {u: f.pows[z % (3 * m)]}, t)
-            need(not acc)
-    val = alg.eval(0, 0, turn(h, h - 1, 0))[0]
+            need(not acc, "normality")
+    top_ev = alg.eval(0, 0, turn(h, h - 1, 0))
+    need(0 in top_ev, "top-eval-present")
+    val = top_ev[0]
     for j in range(3):
         want = f.mul(val, f.pows[m * j])
-        need(alg.eval(0, 0, turn(h, h - 1, j)) == {0: want})
-        need(alg.eval(0, 0, turn(h - 1, h, j)) == {0: minus(want)})
+        need(alg.eval(0, 0, turn(h, h - 1, j)) == {0: want}, "hex-P")
+        need(alg.eval(0, 0, turn(h - 1, h, j)) == {0: minus(want)}, "hex-Q")
     mismatch = 0
     for d in range(2 * h + 1):
         e = 2 * h - d
@@ -288,13 +322,13 @@ def check(m):
             for j, b in enumerate(alg.words[e]):
                 u = alg.eval(d, i, b).get(0, f.zero)
                 v = alg.eval(e, j, a).get(0, f.zero)
-                need(u == (minus(v) if d % 2 else v))
+                need(u == (minus(v) if d % 2 else v), "graded-sym")
                 mismatch += int(u != v)
                 if any(u):
                     row[j] = u
             tab.insert(row)
-        need(len(tab.piv) == dims[d] == dims[e])
-    need(mismatch > 0)
+        need(len(tab.piv) == dims[d] == dims[e], "pairing-rank")
+    need(mismatch > 0, "noncyclic-witness")
     print("m=%d dims=%s rank=full noncyclic_entries=%d" % (m, ",".join(map(str, dims)), mismatch))
 
 
@@ -341,31 +375,72 @@ def mutation():
     opts = (["-B"] if sys.dont_write_bytecode else []) + (["-S"] if sys.flags.no_site else [])
     if sys.flags.optimize:
         opts.append("-" + "O" * sys.flags.optimize)
+    sig = ",".join(map(str, flags()))
+    drv_src = (
+        "import importlib.util, sys\n"
+        "sys.stdout.reconfigure(encoding='utf-8', newline='\\n')\n"
+        "sys.stderr.reconfigure(encoding='utf-8', newline='\\n')\n"
+        "sp = importlib.util.spec_from_file_location('cand', sys.argv[1])\n"
+        "m = importlib.util.module_from_spec(sp)\n"
+        "sp.loader.exec_module(m)\n"
+        "if sys.argv[2] != ','.join(map(str, m.flags())):\n"
+        "    sys.exit(8)\n"
+        "try:\n"
+        "    m.main()\n"
+        "except ValueError as err:\n"
+        "    if str(err).startswith('FAIL: '):\n"
+        "        print('ValueError: ' + str(err))\n"
+        "        sys.exit(9)\n"
+        "    raise\n"
+        "print('PASS_BASE')\n"
+    )
     with tempfile.TemporaryDirectory() as folder:
         p = Path(folder).joinpath("candidate.py")
+        drv = Path(folder).joinpath("run_mut.py")
+        drv.write_bytes(drv_src.encode("ascii"))
+        args = [sys.executable] + opts + [str(drv), str(p), sig]
+        p.write_bytes(source.encode("ascii"))
+        base = subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120)
+        need(
+            base.returncode == 0
+            and base.stderr == b""
+            and base.stdout.endswith(b"PASS_BASE\n"),
+            "baseline-failed",
+        )
         for k, (before, after) in enumerate(MUT):
-            need(core.count(before) >= 1)
+            need(core.count(before) >= 1, "mut-anchor-" + str(k + 1))
             mutated = core.replace(before, after, 1) + "MUT = [" + rest
-            need(sum(a != b for a, b in zip(source.splitlines(), mutated.splitlines())) == 1)
+            need(
+                sum(a != b for a, b in zip(source.splitlines(), mutated.splitlines())) == 1,
+                "mut-single-line",
+            )
             p.write_bytes(mutated.encode("ascii"))
-            args = [sys.executable] + opts + [str(p), "--child", ",".join(map(str, flags()))]
             proc = subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120)
-            if (proc.returncode, proc.stderr) != (9, b""):
-                raise ValueError("survivor or nonmathematical failure at mutation " + str(k + 1))
+            lines = proc.stdout.splitlines()
+            ok = (
+                proc.returncode == 9
+                and proc.stderr == b""
+                and bool(lines)
+                and lines[-1].startswith(b"ValueError: FAIL: ")
+            )
+            need(ok, "survivor or nonmath failure at mutation " + str(k + 1))
     print("physical mathematical mutants=%d killed=%d" % (len(MUT), len(MUT)))
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["--child"]:
-        if sys.argv[2] != ",".join(map(str, flags())):
-            sys.exit(8)
-        try:
+    try:
+        if sys.argv[1:] == ["--mutate"]:
+            audit_source()
             main()
-        except ValueError as err:
-            if str(err) == "mathematical check":
-                sys.exit(9)
-            raise
-    else:
-        main()
-        if "--mutate" in sys.argv:
             mutation()
+        elif not sys.argv[1:]:
+            audit_source()
+            main()
+        else:
+            print("ERROR: unexpected CLI arguments", file=sys.stderr)
+            sys.exit(2)
+    except ValueError as err:
+        if str(err).startswith("FAIL: "):
+            print("ValueError: " + str(err))
+            sys.exit(9)
+        raise
