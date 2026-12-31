@@ -4,24 +4,42 @@ Verifies the 7-point integer symplectic witness, 8 disjoint exterior vertices,
 restricted characteristic kernels, 42 off-diagonal support and 300g values,
 interior point, exact finite-difference gradients and Hessians, 127 nonempty
 active masks, lifts to dimensions 4..22, 12 parametric negative controls,
-and 10 true-source physical mutants.
+and 16 true-source physical mutants.
 """
+import ast
 from dataclasses import dataclass, replace
 from fractions import Fraction as Q
 import json
-import os
+from pathlib import Path
 import subprocess
 import sys
 import tempfile
 
 
-class AuditError(Exception):
-    pass
-
-
 def need(condition, label):
+    if not label:
+        raise ValueError("FAIL: missing-label")
     if not condition:
-        raise AuditError(label)
+        raise ValueError("FAIL: " + str(label))
+
+
+def audit_source():
+    raw = Path(__file__).read_bytes()
+    need(raw.isascii() and b"\r" not in raw and raw.endswith(b"\n"), "ascii-lf")
+    need(not raw.startswith(b"#!"), "no-shebang")
+    need(max(map(len, raw.splitlines())) <= 115, "line-width")
+    tree = ast.parse(raw, feature_version=(3, 9))
+    bad_wt = "write" + "_text"
+    bad_bc = "bit" + "_count"
+    bad_fl = "fl" + "oat"
+    for node in ast.walk(tree):
+        need(not isinstance(node, (ast.Div, ast.Assert)), "no-div-or-assert")
+        if isinstance(node, ast.Constant) and type(node.value).__name__ == bad_fl:
+            need(False, "no-floats")
+        if isinstance(node, ast.Name) and node.id in (bad_fl, bad_bc, bad_wt):
+            need(False, "forbidden-name")
+        if isinstance(node, ast.Attribute) and node.attr in (bad_bc, bad_wt):
+            need(False, "forbidden-attr")
 
 
 def idiv(a, b):
@@ -128,7 +146,8 @@ def audit(c):
                 d = lin(1, end, -1, z)
                 need(dot(n, d) + c.eps * dot(d, d) > 0, "exterior via g")
             exits.append(dot(v, v))
-            pivot = next(j for j, k in enumerate(n) if k)
+            pivot = next((j for j, k in enumerate(n) if k), None)
+            need(pivot is not None, "nonzero-normal")
             for j in range(len(n)):
                 if j != pivot:
                     t = tuple(
@@ -260,69 +279,146 @@ def run_core():
     for name, case, expected in parametric_controls():
         try:
             audit(case)
-        except AuditError as fail:
-            need(str(fail) == expected, "wrong rejecting check for " + name + ": " + str(fail))
+        except ValueError as fail:
+            if not str(fail).startswith("FAIL: "):
+                raise
+            need(str(fail) == "FAIL: " + expected, "wrong rejecting check for " + name + ": " + str(fail))
             kills[name] = str(fail)
         else:
-            raise AuditError("surviving negative control: " + name)
+            need(False, "surviving negative control: " + name)
     summary.update(negative_controls=kills, result="PASS")
     print(json.dumps(summary, sort_keys=True, separators=(",", ":")))
 
 
 MUTANTS = [
     ("flip-J-sign", "return u[n:] + mul(-1, u[:n])", "return mul(-1, u[n:]) + u[:n]"),
-    ("corrupt-orbit2-scale", "scale = 2 if ids == IDS[1] and i == 0 else 1", "scale = 1"),
-    ("corrupt-sharp-281", 'need(max(t[0] for t in off) == -281, "tight separation")',
-     'need(max(t[0] for t in off) == -226, "tight separation")'),
-    ("corrupt-diam-74", 'need(max(t[0] for t in dist) == 74, "diameter")',
-     'need(max(t[0] for t in dist) == 54, "diameter")'),
+    ("corrupt-orbit2-vertex", "((0, 0, 4, 0), (0, 0, -4, 0), (-4, 2, 0, -4), (-4, -2, 4, -2)),",
+     "((0, 0, 4, 0), (0, 0, -4, 0), (-4, 2, 0, -4), (-4, -2, 4, -1)),"),
+    ("corrupt-g-sign", "g = h + c.eps * s", "g = h - c.eps * s"),
+    ("corrupt-sq-dist", "s = dot(d, d)", "s = dot(d, d) + 1"),
     ("corrupt-inside-pt", "inside: tuple = (-2, 1, 2, -1)", "inside: tuple = (-2, 1, 2, 0)"),
     ("corrupt-eps", "eps: Q = Q(1, 300)", "eps: Q = Q(1, 10)"),
-    ("corrupt-threshold", "threshold: Q = Q(-1, 4)", "threshold: Q(-1, 1)"),
+    ("corrupt-threshold", "threshold: Q = Q(-1, 4)", "threshold: Q = Q(-1, 1)"),
     ("corrupt-pad", "return u[:2] + (0,) * (n - 2) + u[2:] + (0,) * (n - 2)",
      "return u + (0,) * (2 * n - 4)"),
-    ("corrupt-maximizers", "set((i, j) for g, i, j in off if g == -281) == {(3, 6), (6, 3)}",
-     "set((i, j) for g, i, j in off if g == -281) == {(1, 4), (4, 1)}"),
-    ("corrupt-split-count", 'need(tuple(rescue) == SPLITS, "printed split table")',
-     'need(len(rescue) == 6, "printed split table")'),
+    ("corrupt-omega-sign", "return dot(u[:n], v[n:]) - dot(u[n:], v[:n])",
+     "return dot(u[:n], v[n:]) + dot(u[n:], v[:n])"),
+    ("corrupt-split-a", "a = v[0] * d[2] - v[2] * d[0]", "a = v[0] * d[2] + v[2] * d[0]"),
+    ("corrupt-split-b", "b = v[1] * d[3] - v[3] * d[1]", "b = v[1] * d[3] + v[3] * d[1]"),
+    ("corrupt-orbit2-halfedge", "((0, 0, -4, 0), (-2, 1, 2, -2), (0, -2, 2, 1), (2, 1, 0, 1)),",
+     "((0, 0, -4, 0), (-2, 1, 2, -2), (0, -2, 2, 1), (2, 1, 0, 2)),"),
+    ("corrupt-gamma-quad", "return dot(n, d) + c.eps * dot(d, d)",
+     "return dot(n, d) + 2 * c.eps * dot(d, d)"),
+    ("corrupt-dot-sign", "return sum(x * y for x, y in zip(u, v))",
+     "return sum(x + y for x, y in zip(u, v))"),
+    ("corrupt-lin-sign", "return tuple(a * x + b * y for x, y in zip(u, v))",
+     "return tuple(a * x - b * y for x, y in zip(u, v))"),
+    ("corrupt-interior-val", "interior.append(300 * g)", "interior.append(299 * g)"),
 ]
 
 
+def child_flags():
+    return (
+        int(sys.flags.dont_write_bytecode),
+        int(sys.flags.no_site),
+        int(sys.flags.optimize),
+    )
+
+
 def run_mutants():
-    src = open(__file__, "r", encoding="ascii").read()
-    sep = chr(10) + "MUTANTS = ["
-    head, tail = src.split(sep, 1)
+    raw = Path(__file__).read_bytes()
+    sep = b"\nMUTANTS = ["
+    head, tail = raw.split(sep, 1)
+    fb, fs, fo = child_flags()
+    cmd_base = [sys.executable]
+    if fb:
+        cmd_base.append("-B")
+    if fs:
+        cmd_base.append("-S")
+    if fo:
+        cmd_base.append("-" + "O" * fo)
+    sig = "%d,%d,%d" % (fb, fs, fo)
+    drv_src = (
+        "import importlib.util, sys\n"
+        "sys.stdout.reconfigure(encoding='utf-8', newline='\\n')\n"
+        "sys.stderr.reconfigure(encoding='utf-8', newline='\\n')\n"
+        "sp = importlib.util.spec_from_file_location('cand', sys.argv[1])\n"
+        "m = importlib.util.module_from_spec(sp)\n"
+        "sp.loader.exec_module(m)\n"
+        "fb, fs, fo = m.child_flags()\n"
+        "if sys.argv[2] != '%d,%d,%d' % (fb, fs, fo):\n"
+        "    sys.exit(53)\n"
+        "try:\n"
+        "    m.run_core()\n"
+        "except ValueError as err:\n"
+        "    msg = str(err)\n"
+        "    if not msg.startswith('FAIL: '):\n"
+        "        raise\n"
+        "    print('ValueError: ' + msg)\n"
+        "    sys.exit(23)\n"
+        "print('PASS_CORE')\n"
+    )
     killed = 0
-    for name, old, new in MUTANTS:
-        need(head.count(old) == 1, "mutant anchor not unique " + name)
-        patched = head.replace(old, new, 1) + sep + tail
-        fd, path = tempfile.mkstemp(prefix="sharipova_mut_", suffix=".py")
-        os.close(fd)
-        try:
-            with open(path, "w", encoding="ascii", newline=chr(10)) as fh:
-                fh.write(patched)
-            flags = ["-B", "-S", "-O"] if not __debug__ else ["-B", "-S"]
-            proc = subprocess.run(
-                [sys.executable] + flags + [path, "--probe"],
-                capture_output=True,
-                timeout=30,
+    with tempfile.TemporaryDirectory(prefix="sharipova-mut-") as td:
+        target = Path(td).joinpath("mut_target.py")
+        drv = Path(td).joinpath("run_mut.py")
+        drv.write_bytes(drv_src.encode("ascii"))
+        cmd = cmd_base + [str(drv), str(target), sig]
+        target.write_bytes(raw)
+        base = subprocess.run(cmd, capture_output=True, timeout=30, check=False)
+        need(
+            base.returncode == 0
+            and base.stderr == b""
+            and base.stdout.endswith(b"\nPASS_CORE\n"),
+            "baseline_failed",
+        )
+        for name, old, new in MUTANTS:
+            old_b = old.encode("ascii")
+            new_b = new.encode("ascii")
+            need(head.count(old_b) == 1, "mutant anchor not unique " + name)
+            patched = head.replace(old_b, new_b, 1) + sep + tail
+            diff_lines = sum(
+                1 for x, y in zip(raw.splitlines(), patched.splitlines()) if x != y
             )
-            need(proc.returncode != 0, "mutant survived " + name)
+            need(
+                diff_lines == 1 and raw.count(b"\n") == patched.count(b"\n"),
+                "mutant multiline " + name,
+            )
+            target.write_bytes(patched)
+            proc = subprocess.run(cmd, capture_output=True, timeout=30, check=False)
+            lines = proc.stdout.splitlines()
+            ok = (
+                proc.returncode == 23
+                and proc.stderr == b""
+                and len(lines) == 1
+                and lines[0].startswith(b"ValueError: FAIL: ")
+            )
+            need(ok, "mutant survived or non-semantic " + name)
             killed += 1
-        finally:
-            if os.path.exists(path):
-                os.remove(path)
     print("PHYSICAL_MUTANTS_KILLED", killed, "OF", len(MUTANTS))
 
 
 def main():
-    sys.stdout.reconfigure(encoding="utf-8", newline=chr(10))
-    sys.stderr.reconfigure(encoding="utf-8", newline=chr(10))
-    run_core()
-    if "--probe" not in sys.argv[1:]:
+    sys.stdout.reconfigure(encoding="utf-8", newline="\n")
+    sys.stderr.reconfigure(encoding="utf-8", newline="\n")
+    if sys.argv[1:] == ["--mutate"]:
+        audit_source()
+        run_mutants()
+    elif not sys.argv[1:]:
+        audit_source()
+        run_core()
         run_mutants()
         print("PASS: SHARIPOVA_QUESTION_2_3_VERIFIED")
+    else:
+        print("ERROR: unexpected CLI arguments", file=sys.stderr)
+        sys.exit(2)
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except ValueError as err:
+        if not str(err).startswith("FAIL: "):
+            raise
+        print("ValueError: " + str(err))
+        sys.exit(23)

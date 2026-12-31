@@ -20,7 +20,7 @@ Here $X \subset (\mathbb{R}^{2n}, \omega)$ is a compact strictly convex body wit
 
 - **Dimensional dichotomy and prior-art boundaries**:
   - In the planar case $2n = 2$, under the standing assumption of a smooth **strongly convex** body (`[12]`, Section 2.1, Proposition 2.2), Sharipova proved that every boundary point $z \in \partial X$ belongs to at most one $4$-periodic outer billiard trajectory. Theorem 1 proves that this boundary-uniqueness property fails in every higher even dimension $2n \ge 4$, so the boundary-uniqueness step of Lemma 2.1 / Corollary 2.4 in `arXiv:2612.31983v1` (for $3$-periodic orbits) does not carry over to period $4$ in higher dimensions.
-  - Note on closely related literature: Berezovik and Bialy (*Math. Ann.*, DOI `10.1007/s00208-026-03400-0`, Theorem 3.1; `arXiv:2501.12165v1`, Theorem 3.2) construct on every symplectically self-polar body **one** canonical centrally symmetric $4$-periodic trajectory through each boundary point $z$ (with tangency points $z, f(z), -z, -f(z)$, $f^2 = -\mathrm{id}$); re-indexing those four points only shifts the same orbit and does not yield a second distinct trajectory through $z$. Likewise, for standard ellipsoids in symplectic principal axes, the 4-periodic closure equation forces $t a_j = 1$ on every active $2$-plane, leaving at most one half-edge parameter $t$ at a given $z$. We do not claim that this two-orbit construction produces a positive-measure set of periodic points or refutes Ivrii's conjecture.
+  - Note on closely related literature: Berezovik and Bialy (*Math. Ann.*, DOI `10.1007/s00208-026-03400-0`, Theorem 3.1; `arXiv:2501.12165v1`, Theorem 3.2) construct on every symplectically self-polar body with $C^1$ boundary **one** canonical centrally symmetric $4$-periodic trajectory through each boundary point $z$ (with tangency points $z, f(z), -z, -f(z)$, $f^2 = -\mathrm{id}$); re-indexing those four points only shifts the same orbit and does not yield a second distinct trajectory through $z$. Likewise, for standard ellipsoids in symplectic principal axes, the 4-periodic closure equation forces $t a_j = 1$ on every active $2$-plane, leaving at most one half-edge parameter $t$ at a given $z$. We do not claim that this two-orbit construction produces a positive-measure set of periodic points or refutes Ivrii's conjecture.
 
 ---
 
@@ -137,9 +137,9 @@ Decomposing $\omega = \omega_1 + \omega_2$ along $(q_1, p_1) \oplus (q_2, p_2)$,
 
 ---
 
-## References *(preserving source preprint numbering `[1],[2],[12],[14]`)*
+## References *(local labels `[A],[B]` for the target and Berezovik–Bialy; `[12],[14]` preserve the numbering of `arXiv:2612.31983v1`)*
 
-- [1] A. Sharipova, *Ivrii's Conjecture for 3-periodic multidimensional outer billiards*, `arXiv:2612.31983v1` [math.DS], 19 Dec 2026.
-- [2] M. Berezovik and M. Bialy, *Outer billiards of symplectically self-polar convex bodies*, Math. Ann. **394** (2026), no. 1, Art. 5, DOI `10.1007/s00208-026-03400-0` (`arXiv:2501.12165v2`).
+- [A] A. Sharipova, *Ivrii's Conjecture for 3-periodic multidimensional outer billiards*, `arXiv:2612.31983v1` [math.DS], 19 Dec 2026.
+- [B] M. Berezovik and M. Bialy, *Outer billiards of symplectically self-polar convex bodies*, Math. Ann. **394** (2026), no. 1, Art. 5, DOI `10.1007/s00208-026-03400-0` (`arXiv:2501.12165v2`).
 - [12] A. Sharipova, *Ivrii's conjecture for some cases in outer and symplectic billiards*, Discrete Contin. Dyn. Syst. **45** (2025), no. 3, 896–907, DOI `10.3934/dcds.2024117`.
 - [14] S. Tabachnikov, *Dual billiards*, Russian Math. Surveys **48** (1993), no. 6, 81–109, DOI `10.1070/RM1993v048n06ABEH001092`.
