@@ -1,5 +1,15 @@
 from __future__ import annotations
 from itertools import permutations, product, combinations
+import ast
+from pathlib import Path
+import sys
+import subprocess
+import tempfile
+
+
+def require(value, message):
+    if not value:
+        raise ValueError("FAIL: " + message)
 
 
 def bits(m):
@@ -69,14 +79,21 @@ def generate(level):
     return list(nxt.values())
 
 
+def lookup_mask(pos, val, label):
+    require(val in pos, label)
+    return pos[val]
+
+
 class Lat:
     def __init__(self, D):
         self.D = D
         self.n = n = len(D)
         self.R = range(n)
         self.U = [sum(1 << y for y in self.R if D[y] >> x & 1) for x in self.R]
-        self.M = [[D.index(a & b) for b in D] for a in D]
-        self.J = [[self.U.index(a & b) for b in self.U] for a in self.U]
+        d_pos = {v: i for i, v in enumerate(D)}
+        u_pos = {v: i for i, v in enumerate(self.U)}
+        self.M = [[lookup_mask(d_pos, a & b, "meet table not closed") for b in D] for a in D]
+        self.J = [[lookup_mask(u_pos, a & b, "join table not closed") for b in self.U] for a in self.U]
 
     def dist(self):
         M, J = self.M, self.J
@@ -132,7 +149,6 @@ class Lat:
 
 def classify(D):
     l = Lat(D)
-    R = l.R
     n = l.n
     if l.dist():
         return []
@@ -141,12 +157,9 @@ def classify(D):
     if len(N) < 2:
         return []
     G = l.gaps()
-    # An interval in a partition lattice of cardinality at most ten is
-    # 1, 2, B2, M3, B3, or 2 x M3.
     for x, y in G:
         S = l.U[x] & l.D[y]
         s = size(S)
-        # Cardinality alone is used as a sound necessary filter.
         if s not in [2, 4, 5, 8, 10]:
             return []
     res = []
@@ -171,7 +184,6 @@ def classify(D):
 
 def topfib(l, p):
     roots = sorted(set(p))
-    one = p[-1]
     s = set(roots)
     for z in roots:
         U = {p[x] for x in l.R if p[l.M[x][z]] == z}
@@ -240,6 +252,7 @@ def galois(n, S):
     for ker in P:
         if max(ker) != 1:
             continue
+        require(all(v in (0, 1) for v in ker), "non-binary kernel in galois")
         sm = mask(ker)
         for i, (x, y) in enumerate(combinations(range(n), 2)):
             if any(r & ~sm and not (r >> i & 1) for r in M):
@@ -253,8 +266,6 @@ def galois(n, S):
 
 
 def check5():
-    # normalize the core triple as {0,1,2}; choose all 6 labelings of the
-    # atoms below T, and all 6 labelings of the atoms in the quotient above T.
     P, K = space(5)
     T = mask((0, 0, 0, 1, 2))
     D = diamond()
@@ -263,6 +274,9 @@ def check5():
     l = ideal()
     total = 0
     closed = 0
+    only1 = 0
+    only2 = 0
+    both12 = 0
     for a in permutations(lo[1:4]):
         for b in permutations(hi[1:4]):
             G = [0, *a, T, None, None, *b, hi[-1]]
@@ -283,19 +297,16 @@ def check5():
                 total += 1
                 H, F, k = galois(5, [P[K.index(m)] for m in G])
                 closed += H == set(G)
-    return total, closed
-
-
-import ast
-from pathlib import Path
-import sys
-import subprocess
-import tempfile
-
-
-def require(value, message):
-    if not value:
-        raise ValueError(message)
+                # Count ambient intervals [01,14] (idx 1..7) and [02,24] (idx 2..8)
+                v1 = any(not (G[1] & ~m) and not (m & ~G[7]) and m not in G for m in K)
+                v2 = any(not (G[2] & ~m) and not (m & ~G[8]) and m not in G for m in K)
+                if v1 and v2:
+                    both12 += 1
+                elif v1:
+                    only1 += 1
+                elif v2:
+                    only2 += 1
+    return total, closed, only1, only2, both12
 
 
 def frontier(d):
@@ -313,14 +324,16 @@ def frontier(d):
 def wedge_tests():
     D = diamond()
     pent = [(0, 1, 2, 3), (0, 1, 2, 2), (0, 0, 1, 1), (0, 1, 0, 1), (0, 0, 0, 0)]
-    for P, root in [(D, 0), (pent, 2)]:
+    c1 = [(0,)]
+    c2 = [(0, 1), (0, 0)]
+    c3 = [(0, 1, 2), (0, 0, 1), (0, 0, 0)]
+    for P, root, want in [(c1, 0, 5), (c2, 0, 10), (c3, 0, 15), (D, 0, 25), (pent, 2, 25)]:
         image = [glued(x, y, root, 2) for x in P for y in pent]
         H, ops, count = galois(len(image[0]), image)
-        require(H == set(map(mask, image)) and len(image) == 25, "product")
+        require(H == set(map(mask, image)) and len(image) == want, "product")
     square = [glued(x, y) for x in D for y in D]
     H, ops, count = galois(5, square)
     require(len(H) == 52 and len(set(map(mask, square))) == 25, "diamond product obstruction")
-    # N5 quotient: all nontrivial term gaps are confined to a single cover.
     pf = Lat((1, 3, 7, 9, 31))
     require(pf.gaps() == [(1, 2)], "pentagon gap")
     require(
@@ -373,7 +386,7 @@ def exercise():
         if all(all(v[i] != v[j] or v[f[i]] == v[f[j]] for i, j in combinations(range(6), 2)) for f in F)
     }
     require(con == H, "literal unary congruences")
-    require(check5() == (96, 0), "unrestricted obstruction after pinning five points")
+    require(check5() == (96, 0, 24, 24, 48), "unrestricted obstruction after pinning five points")
     d = (1, 3, 5, 9, 25, 47, 111, 175, 319, 1023)
     exc = frontier(d)
     require(len(exc) == 1 and exc[0][2] == [(3, 8)], "exceptional simultaneous gap")
@@ -381,7 +394,6 @@ def exercise():
     l = Lat(d)
     require(l.quo(a) == (1, 3, 5, 9, 31) and l.quo(b) == (1, 3, 5, 9, 31), "both quotients M3")
     require(a[3] == a[0] and a[8] not in [a[0], a[-1]], "first gap below atom")
-    # Independent concrete realization of the sole exceptional 10-element lattice.
     ra = {v: i for i, v in enumerate(sorted(set(a)))}
     rb = {v: i for i, v in enumerate(sorted(set(b)))}
     witness = [glued(D[ra[x]], D[rb[y]], 2, 0) for x, y in zip(a, b)]
@@ -435,6 +447,19 @@ def hull_edges(n, generators, seed):
             return answer
 
 
+def check_dual_profile(n, K, pairs, rows, chosen):
+    rules = [(e, p) for k, p in chosen for e in range(len(pairs)) if not (1 << e) & k]
+    cg = [hull_edges(n, rules, e) for e in range(len(pairs))]
+    horn = {
+        i
+        for i, (k, p) in enumerate(rows)
+        if all(p in cg[e] for e in range(len(pairs)) if not (1 << e) & k)
+    }
+    model = [r for r in K if all(not r & ~k or r & (1 << p) for k, p in chosen)]
+    direct = {i for i, (k, p) in enumerate(rows) if all(not r & ~k or r & (1 << p) for r in model)}
+    require(horn == direct, "operation-side saturation")
+
+
 def dual_test():
     n = 3
     P, K = space(n)
@@ -442,16 +467,26 @@ def dual_test():
     rows = [(mask(v), p) for v in P if max(v) == 1 for p in range(len(pairs))]
     for selection in range(1 << len(rows)):
         chosen = [r for i, r in enumerate(rows) if (1 << i) & selection]
-        rules = [(e, p) for k, p in chosen for e in range(len(pairs)) if not (1 << e) & k]
-        cg = [hull_edges(n, rules, e) for e in range(len(pairs))]
-        Horn = {
-            i
-            for i, (k, p) in enumerate(rows)
-            if all(p in cg[e] for e in range(len(pairs)) if not (1 << e) & k)
-        }
-        model = [r for r in K if all(not r & ~k or r & (1 << p) for k, p in chosen)]
-        direct = {i for i, (k, p) in enumerate(rows) if all(not r & ~k or r & (1 << p) for r in model)}
-        require(Horn == direct, "operation-side saturation")
+        check_dual_profile(n, K, pairs, rows, chosen)
+
+    n4 = 4
+    P4, K4 = space(n4)
+    pairs4 = list(combinations(range(n4), 2))
+    rows4 = [(mask(v), p) for v in P4 if max(v) == 1 for p in range(len(pairs4))]
+    require(len(rows4) == 42, "four-point profile count")
+    # Deterministic 4-point test bank: empty, full, all 42 singletons, 50 deterministic multi-rule families
+    bank = [[], list(rows4)] + [[r] for r in rows4]
+    state = 20261033305
+    for size_k in range(2, 12):
+        for _ in range(5):
+            idxs = set()
+            while len(idxs) < size_k:
+                state = (state * 1103515245 + 12345) & 0x7FFFFFFF
+                idxs.add(state % len(rows4))
+            bank.append([rows4[i] for i in sorted(idxs)])
+    require(len(bank) == 94, "four-point deterministic bank size")
+    for chosen in bank:
+        check_dual_profile(n4, K4, pairs4, rows4, chosen)
 
 
 def controls():
@@ -479,8 +514,8 @@ MUTATIONS = (
     ("range(1, 1 << (n - 1), 2)", "range(3, 1 << (n - 1), 2)"),
     ("if any(D[i] & ~low", "if not any(D[i] & ~low"),
     ("if any((D[i] & low) not in old", "if any((D[i] & low) in old"),
-    ("D.index(a & b)", "D.index(a | b)"),
-    ("self.U.index(a & b)", "self.U.index(a | b)"),
+    ("lookup_mask(d_pos, a & b,", "lookup_mask(d_pos, a | b,"),
+    ("lookup_mask(u_pos, a & b,", "lookup_mask(u_pos, a | b,"),
     ("zip(m, reversed(j))", "zip(m, j)"),
     ("^ U[x]", "^ D[x]"),
     ("^ D[y]", "^ U[y]"),
@@ -521,17 +556,20 @@ def source_checks(s):
 def mutations(s):
     head, mark, tail = s.partition("\nMUTATIONS =")
     require(bool(mark), "mutation marker")
+    flags = ["-B", "-S"] + (["-O"] if sys.flags.optimize else [])
     with tempfile.TemporaryDirectory() as tmp:
         for i, (old, new) in enumerate(MUTATIONS):
             require(head.count(old) == 1, "mutation anchor " + str(i + 1))
             path = Path(tmp).joinpath("m" + str(i) + ".py")
             path.write_bytes((head.replace(old, new) + mark + tail).encode("ascii"))
             cp = subprocess.run(
-                [sys.executable, "-B", "-S", str(path), "--controls"], capture_output=True, timeout=45
+                [sys.executable, *flags, str(path), "--controls"], capture_output=True, timeout=45
             )
             require(cp.returncode != 0, "surviving mutation " + str(i + 1))
-            require(b"SyntaxError" not in cp.stderr, "nonsemantic mutation " + str(i + 1))
-    print("Physical semantic mutations killed:", len(MUTATIONS), "survivors: 0")
+            require(b"ValueError: FAIL:" in cp.stderr, "non-named failure on mutation " + str(i + 1))
+            for raw in (b"SyntaxError", b"IndexError", b"NameError", b"TypeError", b"KeyError"):
+                require(raw not in cp.stderr, "raw crash on mutation " + str(i + 1))
+    print("Physical semantic mutations killed (named FAIL, 0 raw):", len(MUTATIONS), "survivors: 0")
 
 
 if __name__ == "__main__":
@@ -544,9 +582,11 @@ if __name__ == "__main__":
         source_checks(s)
         exhaustive()
         print(
-            "I11: 96 normalized five-point bounded embeddings, 0 closed; I11+1: 12 congruences on 6 points"
+            "I11: 96 normalized five-point bounded embeddings, 0 closed "
+            "(24/24/48 square split); I11+1: 12 on 6 pts"
         )
         print(
-            "Products M3 x N5 and N5 x N5: 25 exact congruences each; Horn check: all 512 profiles on 3 points"
+            "Products C1/C2/C3/M3/N5 x N5: 5/10/15/25/25 exact; "
+            "Horn: all 512 on 3 pts + 94 deterministic on 4 pts"
         )
         mutations(s)
