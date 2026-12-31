@@ -2,6 +2,7 @@
 import ast
 import itertools as it
 import math
+import os
 import pathlib
 import subprocess
 import sys
@@ -362,30 +363,55 @@ MUTS = [
     ("n // g for i", "n * g for i"),
     ("!= dims[j]:", "== dims[j]:"),
     ("if max(f, default=0) <= 1:", "if max(f, default=0) < 1:"),
+    ("2 * r * s", "r * s"),
+    ("10*t+3", "10*t+1"),
+    ("(-8, -9, -12)[p]", "(-8, -10, -12)[p]"),
+    ("(1+2*r+2*t)**2", "(1+2*r+t)**2"),
+    ("rank == 36", "rank == 32"),
 ]
 
 
 def main():
+    if sys.argv[1:]:
+        sys.stderr.write("ERROR: unexpected CLI arguments\n")
+        sys.exit(2)
+    if (sys.flags.dont_write_bytecode, sys.flags.no_site) != (1, 1) or sys.flags.optimize not in (0, 1):
+        sys.stderr.write("ERROR: run with -B -S (and optional -O)\n")
+        sys.exit(3)
     source = pathlib.Path(__file__).read_bytes()
-    ck(b"\r" not in source and max(map(len, source.splitlines())) <= 115, "source format")
+    ck(
+        b"\r" not in source
+        and source.endswith(b"\n")
+        and not source.startswith(b"#!")
+        and (b"bit_" + b"count") not in source
+        and max(map(len, source.splitlines())) <= 115,
+        "source format",
+    )
     src = source.decode("ascii")
-    tree = ast.parse(src)
+    tree = ast.parse(src, feature_version=(3, 9))
     ck(not any(type(x).__name__ in ("Div", "Assert") for x in ast.walk(tree)), "source syntax")
     ck(not any(type(getattr(x, "value", None)).__name__ == "fl" + "oat" for x in ast.walk(tree)), "numbers")
     answer = math_checks()
-    if sys.argv[1:]:
-        print("survived")
-        return
     prefix, tail = src.split("# Physical mutations", 1)
+    drv_src = (
+        "import importlib.util, sys\n"
+        "sp = importlib.util.spec_from_file_location('mut', sys.argv[1])\n"
+        "m = importlib.util.module_from_spec(sp)\n"
+        "sp.loader.exec_module(m)\n"
+        "m.math_checks()\n"
+        "print('survived')\n"
+    )
     with tempfile.TemporaryDirectory() as td:
         p = pathlib.Path(td).joinpath("mutant.py")
+        drv = pathlib.Path(td).joinpath("run_mut.py")
+        drv.write_bytes(drv_src.encode("ascii"))
         for a, b in MUTS:
             ck(prefix.count(a) == 1 and "\n" not in a+b, "mutation selector " + a)
             p.write_bytes((prefix.replace(a, b) + "# Physical mutations" + tail).encode("ascii"))
             cmd = [sys.executable, "-B", "-S"]
             if not __debug__:
                 cmd.append("-O")
-            cmd.extend([str(p), "child"])
+            cmd.extend([str(drv), str(p)])
             run = subprocess.run(cmd, capture_output=True, timeout=45)
             err = run.stderr.splitlines()[-1:] or [b""]
             ck(run.returncode != 0 and err[0].startswith(b"ValueError: CHECK:"), "mutation survived " + a)

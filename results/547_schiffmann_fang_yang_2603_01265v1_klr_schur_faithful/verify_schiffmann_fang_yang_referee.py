@@ -2,6 +2,7 @@
 import ast
 from itertools import product
 from math import comb, factorial, gcd, prod
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -146,7 +147,7 @@ def test_windows():
         expected = {('u', n) for n in range(2 * B + 1)}
         expected |= {('w', m) for m in range(-B, 3 * B + 1)}
         expected |= {('v', d) for d in range(4 * B + 1)}
-        ck(seen == expected and len(seen) == 10 * B + 3, 'exact window')
+        ck(seen == expected and len(seen) == 10 * B + 3, 'exact window')  # m36
         counts.append(len(seen))
     return counts
 
@@ -402,15 +403,16 @@ def run():
         ar, kr = algebra(parts, vals, t), kernel_rank(parts, t)
         ck((ar, kr) == (dim, km), 'known dimensions')
         if t == 2:
-            ck(kernel_rank(parts, t, True) == 128, 'diagonal kernel dimension')
+            ck(kernel_rank(parts, t, True) == 128, 'diagonal kernel dimension')  # m37
         summary.append((len(lines), sum(lines) + t, npart, ar, kr))
     a = (1, -1)
     src, vals = restrictions(a, 1, 1, (3, 5, 7))
     ck(algebra(src, vals, 1) == 6, 'asymmetric input')
-    ck(kernel_rank(src, 1, outputs=components(a, 1, 0)) == 36, 'rectangular word pair')
+    ck(kernel_rank(src, 1, outputs=components(a, 1, 0)) == 36, 'rectangular word pair')  # m38
     return counts, summary
 
 
+# Physical mutations are applied to the executable prefix only.
 MUT = [
     ('x + y', 'x + 2 * y'), ('j <= k', 'j < k'), ('q + int', 'q - int'),
     ('-b, -c', 'b, -c'), ('(0, x)', '(x, 0)'), ('-x, -x', 'x, -x'),
@@ -423,7 +425,8 @@ MUT = [
     ('n * u', '(n + 1) * u'), ('-n * (n - 1)', 'n * (n - 1)'), ('== 0', '== 1'),
     ('== 1', '== 0'), ('i != j', 'i == j'), ('b - 1', 'b'), ('z > 1', 'z >= 1'),
     ('v, g, i', 'v, g, 0'), ('n <= 1', 'n <= 2'), ('add(h, g)', 'add(h, g, -1)'),
-    ('scale(g, -1)', 'scale(g, 1)'),
+    ('scale(g, -1)', 'scale(g, 1)'), ('10 * B + 3', '10 * B + 2'),
+    ('== 128', '== 64'), ('== 36', '== 18'),
 ]
 
 
@@ -432,8 +435,9 @@ def policy(raw):
         raise RuntimeError('source format')
     if max(map(len, raw.splitlines())) > 115 or b'bit_' + b'count' in raw:
         raise RuntimeError('source limits')
-    for x in ast.walk(ast.parse(raw)):
-        if isinstance(x, (ast.Div, ast.Assert)) or (isinstance(x, ast.Constant) and isinstance(x.value, float)):
+    for x in ast.walk(ast.parse(raw, feature_version=(3, 9))):
+        is_fl = isinstance(x, ast.Constant) and type(x.value).__name__ == 'fl' + 'oat'
+        if isinstance(x, (ast.Div, ast.Assert)) or is_fl:
             raise RuntimeError('source syntax constraints')
 
 
@@ -442,9 +446,24 @@ def flags_ok(lev):
 
 
 def mutate(raw):
-    lines = raw.decode('ascii').splitlines(True)
+    prefix, tail = raw.decode('ascii').split('# Physical mutations', 1)
+    lines = prefix.splitlines(True)
+    drv_src = (
+        "import importlib.util, sys\n"
+        "sp = importlib.util.spec_from_file_location('mut', sys.argv[1])\n"
+        "m = importlib.util.module_from_spec(sp)\n"
+        "sp.loader.exec_module(m)\n"
+        "try:\n"
+        "    m.run()\n"
+        "except m.MathFailure as ex:\n"
+        "    print('MATH_FAIL:', ex)\n"
+        "    sys.exit(17)\n"
+        "sys.exit(0)\n"
+    )
     with tempfile.TemporaryDirectory(prefix='sy_ref_') as tmp:
         p = Path(tmp, 'mutant.py')
+        drv = Path(tmp, 'run_mut.py')
+        drv.write_bytes(drv_src.encode('ascii'))
         lev = sys.flags.optimize
         if lev not in (0, 1) or not flags_ok(lev):
             raise RuntimeError('run with -B -S, optionally -O')
@@ -456,8 +475,8 @@ def mutate(raw):
             copy = lines[:]
             j = hits[0]
             copy[j] = copy[j].replace(old, new)
-            p.write_bytes(''.join(copy).encode('ascii'))
-            args = [sys.executable, '-B', '-S'] + (['-O'] if lev else []) + [str(p), '--child', str(lev)]
+            p.write_bytes((''.join(copy) + '# Physical mutations' + tail).encode('ascii'))
+            args = [sys.executable, '-B', '-S'] + (['-O'] if lev else []) + [str(drv), str(p)]
             res = subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=60)
             if res.returncode != 17 or res.stderr or not res.stdout.startswith(b'MATH_FAIL: '):
                 note = (i, res.stdout[:200], res.stderr[:200])
@@ -466,20 +485,17 @@ def mutate(raw):
 
 
 def main():
-    child = len(sys.argv) == 3 and sys.argv[1] == '--child'
-    if child and not flags_ok(int(sys.argv[2])):
-        return 23
-    if not child and sys.argv[1:] not in ([], ['--mutate']):
+    if sys.argv[1:]:
+        sys.stderr.write('ERROR: unexpected CLI arguments\n')
         return 24
-    if not child and (sys.flags.optimize not in (0, 1) or not flags_ok(sys.flags.optimize)):
+    if sys.flags.optimize not in (0, 1) or not flags_ok(sys.flags.optimize):
+        sys.stderr.write('ERROR: run with -B -S (and optional -O)\n')
         return 25
     try:
         counts, rows = run()
     except MathFailure as ex:
         print('MATH_FAIL:', ex)
         return 17
-    if child:
-        return 0
     raw = Path(__file__).read_bytes()
     policy(raw)
     print('Exact counts B=0..9:', ','.join(map(str, counts)), 'witness grids:', sum(counts))
@@ -491,8 +507,7 @@ def main():
     print('Two supports: diagonal pullback rank 128; two successive line drops: span 6.')
     print('Distinct input/output words over (2,1): source dimension 6; relative kernel rank 36.')
     print('Finite exact tests only; no assertion of general geometric faithfulness or priority.')
-    if sys.argv[1:]:
-        print('One-line physical mathematical mutants rejected:', mutate(raw))
+    print('One-line physical mathematical mutants rejected:', mutate(raw))
     return 0
 
 
