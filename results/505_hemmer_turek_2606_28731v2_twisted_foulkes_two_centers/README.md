@@ -36,7 +36,7 @@ Two completely independent, zero-shared-code standalone Python 3.9 stdlib checke
 
 | File | Size (B) | File SHA-256 | Dual-Mode Checks |
 | :--- | ---: | :--- | :--- |
-| `verify_hemmer_turek_2606_28731v2_two_centers.py` | 16,835 | `547dad234339f53652a70e1dceb21c74e909a77b775a193a5592f56d9f5053d1` | Direct signed partial-matching representation, exact integer $W_D$ triangularity with $\pm 2^{|C|}$ diagonals, and exact modular double-block truncations across 40 cases / 93 fibers (plain stdout `91 B`, SHA-256 `77a36b67ed68ce50...`) + **`26/26`** physical single-line mathematical mutants killed (`--mutations`, `130 B`, SHA-256 `fd87b747222b2973...`) |
+| `verify_hemmer_turek_2606_28731v2_two_centers.py` | 17,063 | `c6b4aa324bd119671dc256794b86fa3ce80d0b96bfdd7ada899c8d74d0c6fb0c` | Direct signed partial-matching representation, exact integer $W_D$ triangularity with $\pm 2^{|C|}$ diagonals, and exact modular double-block truncations across 40 cases / 93 fibers (plain stdout `91 B`, SHA-256 `77a36b67ed68ce50...`) + **`26/26`** physical single-line mathematical mutants killed (`--mutations`, `150 B`, SHA-256 `2d459821bb8c5713...`) |
 | `verify_hemmer_turek_2606_28731v2_referee.py` | 19,076 | `fec842cfc6b062fff6997fe20aa209d3fe80df0d45178a0bb0533ae3011f5f30` | Clean-room involution model, stabilizer-sign solver, Murnaghan–Nakayama $p$-integral block projectors across $(m,k) \in \{(0,0),(0,3),(1,3),(2,0),(2,2),(2,3),(3,0),(3,1)\}$ for $p \in \{3,5\}$ (including the critical no-zero-entry $\theta=(1,1,1)$ case at $p=3, m=1, k=3$ and exhaustive enumeration of all 433 corner elements across 33 nonzero corners; plain stdout `4,017 B`, SHA-256 `c2e8784e66e6663d...`) + **`25/25`** physical single-line mutants killed (`--mutate`, `6,092 B`, SHA-256 `f9889f1fe80b8374...`) |
 
 Total independent dual-mode physical single-line mathematical mutations killed across both verifiers: **`51 / 51`** (`0` survivors).
@@ -51,3 +51,11 @@ python -B -S -O verify_hemmer_turek_2606_28731v2_referee.py
 python -B -S verify_hemmer_turek_2606_28731v2_referee.py --mutate
 python -B -S -O verify_hemmer_turek_2606_28731v2_referee.py --mutate
 ```
+
+- **Mutation classification note**: In `verify_hemmer_turek_2606_28731v2_two_centers.py` (`17,063 B`, dual-mode `-B -S` / `-B -S -O` propagating `-O` with 26/26 named `ValueError: FAIL:` kills and 0 raw crashes), entries `#17` and `#26` are explicit oracle-expectation controls (while `#1–#16, #18–#25` mutate computation/classification/ledger inputs); in `verify_hemmer_turek_2606_28731v2_referee.py`, entry `#20` is an oracle-expectation control.
+
+## Lean 4 Formalization (`Dir505Lean4.tar.gz`)
+
+- `Dir505Lean4.tar.gz`: Self-contained Lean 4.34.1 pure-Init (`PARTIAL_LEAN4_CORE`, zero Mathlib, 11 core modules + `Challenge.lean`, 26 handwritten public theorems, 545 project-owned declarations audited) formalization of the signed orbital triangularity core: complete 45-matching enumeration and all-row signed class-to-orbital coordinate matrix for `(m,k)=(2,2)` (plus stabilizer covariance, integral span parity, and doubling generation), exact 420-term mixed class product triangularity and signed blue-row diagonal (`-1 - 1 = -2`) at `(m,k)=(3,2)`, general unbounded auxiliary filtration/degree-rigidity inequalities, cycle/path fixed-mask `2^#circles` counting, and general recursive signed back-substitution inversion.
+- **Scope boundary**: Certifies the signed orbital triangularity finite/general algebraic core (`PARTIAL_LEAN4_CORE`); general arbitrary-size commuting-algebra surjectivity and modular block-indecomposability theorems remain in `proof.md`.
+- Verified natively on Windows (`Lean 4.34.1`, `LEAN_NUM_THREADS=1`, `-j1 -DautoImplicit=false -DwarningAsError=true -Dwarn.sorry=true`) via `lake --wfail build Dir505Core Challenge` and `lake env leanchecker -v` with zero `sorry`, zero warnings, and standard axioms only.

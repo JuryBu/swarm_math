@@ -13,7 +13,7 @@ from pathlib import Path
 
 def need(test, reason):
     if not test:
-        raise ValueError(reason)
+        raise ValueError("FAIL: " + reason)
 
 
 def parts(n, top=None):
@@ -279,7 +279,7 @@ def frob(cube, p):
         if vec == nxt:
             return rank(nxt, p)
         vec = nxt
-    raise ValueError("not split")
+    raise ValueError("FAIL: not split")
 
 
 def rowbasis(rows, p):
@@ -466,16 +466,19 @@ def mutation_tests():
     need(not any(isinstance(t, (ast.Div, ast.Assert)) for t in ast.walk(tree)), "syntax")
     cover, sep, tail = source.partition(b"EXPECTED = ")
     need(bool(sep), "physical boundary")
+    flags = ["-B", "-S"] + (["-O"] if sys.flags.optimize else [])
     with tempfile.TemporaryDirectory() as tmp:
         for i, (a, b) in enumerate(MUTATIONS, 1):
             old, new = a.encode(), b.encode()
             need(cover.count(old) == 1, "mutation anchor " + str(i))
             mutant = Path(tmp).joinpath("mutant_%02d.py" % i)
             mutant.write_bytes(cover.replace(old, new) + sep + tail)
-            res = subprocess.run([sys.executable, "-B", "-S", str(mutant)], capture_output=True, timeout=60)
-            need(res.returncode != 0 and b"Traceback" in res.stderr, "survivor " + str(i))
-            need(b"SyntaxError" not in res.stderr, "non-mathematical mutant " + str(i))
-    print("Rejected physical one-line mutants:", len(MUTATIONS))
+            res = subprocess.run([sys.executable, *flags, str(mutant)], capture_output=True, timeout=60)
+            need(res.returncode != 0, "survivor " + str(i))
+            need(b"ValueError: FAIL:" in res.stderr, "non-named failure " + str(i))
+            for raw in (b"SyntaxError", b"NameError", b"IndexError", b"TypeError", b"KeyError"):
+                need(raw not in res.stderr, "raw crash " + str(i))
+    print("Rejected physical one-line mutants (named FAIL, 0 raw):", len(MUTATIONS))
 
 
 if __name__ == "__main__":
