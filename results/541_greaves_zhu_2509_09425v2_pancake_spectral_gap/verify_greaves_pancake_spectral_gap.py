@@ -1,4 +1,5 @@
 """Exact colored-prefix spectral diagnostics. Options: --blocks, --fast, --mutate."""
+import ast
 import hashlib
 import itertools
 import math
@@ -9,9 +10,13 @@ from functools import reduce
 from pathlib import Path
 
 
+class MathFailure(Exception):
+    pass
+
+
 def need(test, message):
     if not test:
-        raise ValueError(message)
+        raise MathFailure(message)
 
 
 def rev(p, k):
@@ -131,19 +136,33 @@ def check_bonds(m, n):
         bit = (int(left == b) + a[1]) % 2
         name = (a[0], b[0], (b[1] - a[1]) % m, bit)
         return name, deck[:i] + (a,) + deck[i + 2:]
+    signs = (1,) if m == 2 else (1, -1)
     for p in itertools.permutations(range(n)):
         for colors in itertools.product(range(m), repeat=n):
             deck = tuple(zip(p, colors))
+            move_counts = {}
+            bond_count = 0
             for i in range(n - 1):
+                bond_count += 1
                 name, smaller = compress(deck, i)
                 for k in range(1, n + 1):
                     if k == i + 1:
                         continue
-                    for sign in ((1,) if m == 2 else (1, -1)):
+                    for sign in signs:
                         j = i if k <= i else k - i - 2
                         new, short = compress(flip(deck, k, sign), j)
                         need(name == new, "bond label")
-                        need(short == flip(smaller, k - int(k > i), sign), "compressed move")
+                        need(short == flip(smaller, k - int(k > i + 1), sign), "compressed move")
+                        move_counts[(k, sign)] = move_counts.get((k, sign), 0) + 1
+            bond_count += 1
+            bottom = deck[-1]
+            for k in range(1, n):
+                for sign in signs:
+                    need(flip(deck, k, sign)[-1] == bottom, "bottom bond")
+                    move_counts[(k, sign)] = move_counts.get((k, sign), 0) + 1
+            need(bond_count == n, "bonds per deck")
+            need(len(move_counts) == n * len(signs), "directed moves per deck")
+            need(all(c == n - 1 for c in move_counts.values()), "retained bonds per directed move")
 
 
 def blocks(m, n):
@@ -175,6 +194,7 @@ def blocks(m, n):
                     if lift:
                         for sign in (-1, 1):
                             y = h + (j + sign * s) % m
+                            need(0 <= y < len(ps) * layers, "layer index bound")
                             row[y] = row.get(y, 0) + 1
                     else:
                         val = table[m][s] if m != 5 else 2
@@ -210,6 +230,7 @@ def signed(n):
         z = [int(i == ix) for i in range(n + 1)]
         b = [0] + [(n - j) * z[j] - sum(z[n + 1 - j:]) for j in labels]
         def t(v, p, q):
+            need(1 <= p <= n and 1 <= q <= n, "signed index bound")
             return -v[n + 1 - min(p, q)] + (1 if p > q else -1) * v[abs(p - q)]
         for p, q in itertools.permutations(labels, 2):
             w = sum((-1 if k >= p else 1) * t(z, pos(p, k), pos(q, k)) for k in labels)
@@ -229,6 +250,7 @@ def fast():
     need(sturm_above([1, -4, 5, -2], 1, 1) == 1, "repeated Sturm root")
     for n in range(2, 9):
         signed(n)
+    check_bonds(2, 3)
     need(div([1, -3, 2], [1, -1]) == [1, -2], "quotient")
     need(gcdpoly([1, -3, 2], [1, 0, -1]) == [1, -1], "gcd")
     need(above([1, -3, 2], 3, 2) == 1 and above([1, -3, 2], 1, 1) == 1, "real-root count")
@@ -302,7 +324,15 @@ def lab(m, n, dump):
 
 def mutate():
     src = Path(__file__).read_bytes()
-    rows = src.decode("ascii").splitlines()
+    need(b"\r" not in src, "CR byte present")
+    text = src.decode("ascii")
+    rows = text.splitlines()
+    need(max(len(line) for line in rows) <= 115, "max line length exceeded")
+    tree = ast.parse(text, filename=str(__file__))
+    for node in ast.walk(tree):
+        need(not isinstance(node, (ast.Div, ast.Assert)), "forbidden AST node")
+        if isinstance(node, ast.Constant):
+            need(not isinstance(node.value, float), "float constant forbidden")
     mutants = []
     for k, line in enumerate(rows):
         if line.startswith("def mutate"):
@@ -314,15 +344,21 @@ def mutate():
                 mutants.append((k, line.replace(old, new, 1)))
                 break
     need(len(mutants) >= 30, "mutation count")
+    opt = int(sys.flags.optimize)
+    cmd_base = [sys.executable, "-B", "-S"] + ["-O"] * opt
     with tempfile.TemporaryDirectory() as tmp:
         dest = Path(tmp).joinpath("mutant.py")
         for k, edited in mutants:
             lines = rows[:]
             lines[k] = edited
             dest.write_bytes(("\n".join(lines) + "\n").encode("ascii"))
-            r = subprocess.run([sys.executable, "-B", "-S", str(dest), "--fast"],
-                               capture_output=True, timeout=12)
-            need(r.returncode != 0 and b"SyntaxError" not in r.stderr, "survived line %d" % (k + 1))
+            cmd = cmd_base + [str(dest), "--fast", "--child-opt=%d" % opt]
+            try:
+                r = subprocess.run(cmd, capture_output=True, timeout=12)
+            except subprocess.TimeoutExpired:
+                need(False, "timeout line %d" % (k + 1))
+            need(r.returncode == 73 and r.stdout.startswith(b"MATH-KILL:") and not r.stderr,
+                 "non-math kill line %d rc=%d" % (k + 1, r.returncode))
     print("physical mathematical mutants killed: %d/%d" % (len(mutants), len(mutants)))
 
 
@@ -367,23 +403,33 @@ CHANGES = (
 def main():
     sys.stdout.reconfigure(encoding="utf-8", newline="\n")
     sys.stderr.reconfigure(encoding="utf-8", newline="\n")
-    fast()
-    if "--mutate" in sys.argv:
-        mutate()
-    elif "--fast" not in sys.argv:
-        for m in (2, 4, 6):
-            check_bonds(m, 3)
-        print("bond compression: all internal retained moves m=2,4,6 n=3")
-        for m, size in ((2, 5), (3, 4), (4, 3), (5, 3), (6, 2)):
-            last = None
-            for n in range(2, size + 1):
-                lo, hi = lab(m, n, "--blocks" in sys.argv)
-                degree = n if m == 2 else 2 * n
-                a, b = 4096 * degree - hi, 4096 * degree - lo
-                if last is not None:
-                    need(a > last, "finite quotient gap monotonicity")
-                last = b
+    for arg in sys.argv[1:]:
+        if arg.startswith("--child-opt="):
+            want = int(arg.split("=", 1)[1])
+            need(int(sys.flags.optimize) == want, "child optimize flag mismatch")
+    try:
+        fast()
+        if "--mutate" in sys.argv:
+            mutate()
+        elif "--fast" not in sys.argv:
+            for m in (2, 4, 6):
+                check_bonds(m, 3)
+            print("bond compression: all internal retained moves m=2,4,6 n=3")
+            for m, size in ((2, 5), (3, 4), (4, 3), (5, 3), (6, 2)):
+                last = None
+                for n in range(2, size + 1):
+                    lo, hi = lab(m, n, "--blocks" in sys.argv)
+                    degree = n if m == 2 else 2 * n
+                    a, b = 4096 * degree - hi, 4096 * degree - lo
+                    if last is not None:
+                        need(a > last, "finite quotient gap monotonicity")
+                    last = b
+        print("PASS (finite checks, not an asymptotic proof)")
+        return 0
+    except MathFailure as exc:
+        print("MATH-KILL: %s" % exc)
+        return 73
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
