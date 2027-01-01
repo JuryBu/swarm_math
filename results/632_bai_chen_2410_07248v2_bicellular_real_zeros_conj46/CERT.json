@@ -1,0 +1,35 @@
+{
+  "schema": "swarm_math_public_cert_v1",
+  "dir_name": "632_bai_chen_2410_07248v2_bicellular_real_zeros_conj46",
+  "generated_utc": "2027-01-01T04:58:52Z",
+  "manuscript_file": "proof.md",
+  "manuscript_sha256": "1661cf6fe541d49eff4272689230acbefea8cf309b500a2188271c8b9789da7b",
+  "readme_sha256": "589a12b11c5a37e9e1a0beec383454f0a53f6087c6d6ee3005db1c6a7e92cf6a",
+  "verifier_files": [
+    {
+      "path": "audit_verify_bai_chen_bicellular_real_zeros.py",
+      "sha256": "48a4a979949d5ad1176854d8085da71885e5363cb5a54f163f7a1fee34b386dd",
+      "dual_mode_pass": true
+    },
+    {
+      "path": "verify_bai_chen_bicellular_real_zeros.py",
+      "sha256": "ccd32af2e43acef46c522489b45996db4b4edcf0ddd29ba760cc039dea71b9d9",
+      "dual_mode_pass": true
+    }
+  ],
+  "verified_tier": "MEDIUM",
+  "problem_nature": "COUNTEREXAMPLE",
+  "downgrade_audit_pass": true,
+  "downgrade_report_sha256": "870c97c245236c88d8be8d6dfed8543fc79c1194caf6dc3cea7ec69ebba62b59",
+  "lean4_status": "VERIFIED_LEAN4",
+  "lean4_sources_sha256": "6acf24bb2243895019a5a8d6b16de52de6b546247ce27cfbe87c4bb581856f23",
+  "lean4_sorry_count": 0,
+  "lean4_axiom_count": 0,
+  "lean4_native_decide_count": 0,
+  "lean4_toolchain": "Lean 4.34.1",
+  "non_leanable_dual_review_sha256": null,
+  "major_three_layer_and_g1_g5_sha256": null,
+  "preliminary_timestamp_only": false,
+  "bounty_status": "NONE",
+  "bounty_paid_received_usd": 0
+}

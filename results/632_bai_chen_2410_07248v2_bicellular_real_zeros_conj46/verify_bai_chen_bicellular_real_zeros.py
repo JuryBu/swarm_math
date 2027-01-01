@@ -301,12 +301,12 @@ CHANGES = (
     ("v + m - i - 1 for i", "v + m - i for i"),
     ("h < w < t for w", "h <= w <= t for w"),
     ("k ** v * factorial(v)", "k ** v + factorial(v)"),
-    ("(j - i) * w", "(j + i) * w"),
+    ("q = [v + (j - i) * w", "q = [v + (j + i) * w"),
     ("acc[k] += mul * v", "acc[k] -= mul * v"),
     ("v // d for v in acc", "v // d + 1 for v in acc"),
     ("range(min(cap, n), 0, -1)", "range(min(cap, n), 1, -1)"),
     ("comb(m, t) for (_, m)", "1 for (_, m)"),
-    ("if not ar:", "if ar:"),
+    ("acc[i + j] -= ways * u * v", "acc[i + j] += ways * u * v"),
     ("sum(bl) != sum(al)", "sum(bl) == sum(al)"),
     ("ways * u * v", "ways * u * (v + 1)"),
     ("len(a) + len(b) > n + 1", "len(a) + len(b) >= n + 1"),
@@ -339,7 +339,9 @@ def mutate():
         for index, (old, new) in enumerate(CHANGES):
             old, new = old.encode(), new.encode()
             lines = head.splitlines(keepends=True)
-            idx = next(i for i, line in enumerate(lines) if old in line)
+            hits = [i for i, line in enumerate(lines) if old in line]
+            check(len(hits) == 1, "anchor " + str(index))
+            idx = hits[0]
             lines[idx] = lines[idx].replace(old, new, 1)
             altered = b"".join(lines) + b"\nCHANGES = " + tail
             check(sum(a != b for a, b in zip(original.splitlines(), altered.splitlines())) == 1, "one line")
@@ -347,18 +349,27 @@ def mutate():
             opts = ["-O"] if sys.flags.optimize else []
             args = [sys.executable, "-B", "-S"] + opts + [str(path), "--probe"]
             proc = run(args, capture_output=True, timeout=10)
-            check(proc.returncode != 0, "survivor " + str(index))
+            ok_out = proc.stdout.startswith(b"REJECT: ") and proc.stdout.count(b"\n") == 1
+            check(proc.returncode == 7 and ok_out and not proc.stderr, "survivor " + str(index))
     print("mathematical substitutions rejected:", len(CHANGES))
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["--mutate"]:
-        mutate()
-    else:
-        quick()
-        if sys.argv[1:] != ["--probe"]:
-            lim = 18 if sys.argv[1:] in (["--full"], ["--exhaustive"]) else 12
+    try:
+        args = sys.argv[1:]
+        if args == ["--mutate"]:
+            mutate()
+        elif args == ["--probe"]:
+            quick()
+        elif args in ([], ["--full"], ["--exhaustive"]):
+            quick()
+            lim = 18 if args else 12
             full(lim)
             print("Exact characters, component counts, Sturm, hook and subdivision base: passed.")
             print("All unordered pairs through n =", lim, "; selected pairs through 20.")
+        else:
+            sys.exit(2)
+    except ValueError as err:
+        print("REJECT:", type(err).__name__, err)
+        sys.exit(7)
 

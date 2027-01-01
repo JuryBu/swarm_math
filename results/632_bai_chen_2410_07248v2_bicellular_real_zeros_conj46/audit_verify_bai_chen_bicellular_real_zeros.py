@@ -415,20 +415,25 @@ def mutate():
             for flags in ([], ["-O"]):
                 cmd = [sys.executable, "-B", "-S"] + flags + [str(path), "--probe"]
                 r = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=60)
-                ck(r.returncode == 1 and b"ValueError: " in r.stderr, "survived or invalid kill " + a)
-                receipts.append((r.stdout, r.stderr.splitlines()[-1]))
+                ok_out = r.stdout.startswith(b"AUDIT_REJECT: ") and r.stdout.count(b"\n") == 1
+                ck(r.returncode == 9 and ok_out and not r.stderr, "survived or invalid kill " + a)
+                receipts.append(r.stdout)
             ck(receipts[0] == receipts[1], "mode-dependent kill")
             count += 1
     print("physical single-line mutants:", count, "killed in both normal and optimized interpreters")
 
 
 if __name__ == "__main__":
-    mode = tuple(sys.argv[1:])
-    if mode == ("--census",):
-        census()
-    elif mode == ("--mutate",):
-        mutate()
-    elif mode in ((), ("--probe",)):
-        checks(not mode)
-    else:
-        raise SystemExit("usage: no options, --census, or --mutate")
+    try:
+        mode = tuple(sys.argv[1:])
+        if mode == ("--census",):
+            census()
+        elif mode == ("--mutate",):
+            mutate()
+        elif mode in ((), ("--probe",)):
+            checks(not mode)
+        else:
+            sys.exit(2)
+    except ValueError as err:
+        print("AUDIT_REJECT:", err)
+        sys.exit(9)

@@ -77,7 +77,7 @@ $$
 $$
 (93319366140,161775450837,55079224200,5835345516,221981760,2774772).
 $$
-Their sum is $23!!$. Dividing by $63063$ yields the listed $Q_3$.
+Their sum is $23!! = 316{,}234{,}143{,}225$. Dividing by $63063$ yields the listed $Q_3$.
 
 With $k$ distinguishable bivalent vertices, suppress each maximal chain of them. A connected pairing cannot contain a separate bivalent cycle, so suppression gives exactly a base pairing. Orient each of its twelve edges by its two original dart labels, even for loops. Restoring the chains chooses a weak composition of $k$ into twelve lengths, orders the $k$ distinct vertices, and chooses which dart at each bivalent vertex comes first. This gives exactly $\binom{k+11}{11}k!2^k$ lifts of each base pairing. Subdivision does not change the face walks in number. Normalization changes only the scalar. The third Sturm row finishes the proof. $\square$
 
