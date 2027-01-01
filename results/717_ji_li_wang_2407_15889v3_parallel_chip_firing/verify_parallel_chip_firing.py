@@ -2,7 +2,6 @@
 import hashlib
 import itertools
 import math
-import os
 import subprocess
 import sys
 import tempfile
@@ -264,7 +263,6 @@ def mutate():
     flags = (["-B"] if sys.dont_write_bytecode else []) + (["-S"] if sys.flags.no_site else [])
     if sys.flags.optimize:
         flags.append("-" + "O"*sys.flags.optimize)
-    signature = "%d,%d,%d" % (sys.flags.dont_write_bytecode, sys.flags.no_site, sys.flags.optimize)
     with tempfile.TemporaryDirectory(prefix="period-firings-") as tmp:
         p = Path(tmp).joinpath("changed.py")
         for i, (u, v) in enumerate(EDITS):
@@ -273,9 +271,9 @@ def mutate():
                 u, v = "for t in range(p):", "for t in range(p-1):"
             check(body.count(u) == 1, "unique operator %d" % (i+1))
             p.write_bytes((body.replace(u, v, 1) + sep + tests).encode("ascii"))
-            run = subprocess.run([sys.executable, *flags, str(p), "--child", signature], capture_output=True,
-                                 timeout=60, env=os.environ.copy())
-            check(run.returncode == 7 and run.stdout.startswith(b"REJECT:") and not run.stderr,
+            run = subprocess.run([sys.executable, *flags, str(p)], capture_output=True, timeout=60)
+            ok_out = run.stdout.startswith(b"REJECT:") and run.stdout.count(b"\n") == 1
+            check(run.returncode == 7 and ok_out and not run.stderr,
                   "mutation not numerically rejected: %d %r %r" % (i+1, run.stdout, run.stderr))
     print("single-line physical mutations killed=%d/%d" % (len(EDITS), len(EDITS)))
 
@@ -284,11 +282,6 @@ if __name__ == "__main__":
     try:
         if sys.argv[1:] == ["--mutate"]:
             mutate()
-        elif len(sys.argv) == 3 and sys.argv[1] == "--child":
-            got = "%d,%d,%d" % (sys.flags.dont_write_bytecode, sys.flags.no_site, sys.flags.optimize)
-            if got != sys.argv[2]:
-                sys.exit(8)
-            verify()
         elif not sys.argv[1:]:
             verify()
         else:

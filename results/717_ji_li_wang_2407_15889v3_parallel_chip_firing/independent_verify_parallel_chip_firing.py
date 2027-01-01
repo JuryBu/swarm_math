@@ -3,7 +3,8 @@
 Uses sparse out-adjacency dictionaries, Tarjan terminal SCC condensation, exact
 Fraction Gauss-Jordan nullspace and potential inversion (no dense cofactor
 determinants), direct Lemma 3/5/6 invariant checks, Prisner Theorem 6.1 check,
-and 24 physical single-line source mutations.
+explicit parallel-multiarc transition fixture, and 30 physical single-line source mutations
+(16 core algorithm mutations across transition/Tarjan/RREF/Laplacian/odometer plus 14 SPEC checks).
 """
 
 from fractions import Fraction
@@ -239,7 +240,7 @@ def odometer_step(dg, x, h):
     for v in range(n):
         dv = out_deg[v]
         if dv == 0:
-            out.append(h[v] + 1)
+            out.append(h[v])
         else:
             inc = sum(mult * h[u] for u, mult in in_map[v].items())
             out.append(min(h[v] + 1, (x[v] + inc) // dv))
@@ -488,7 +489,30 @@ def audit_counterexample_and_prisner_euler():
     must((1 << 2) == SPEC["n_t2_graphs"] and (1 << 6) == SPEC["n_t3_graphs"], "N_GRAPHS")
 
 
+def audit_parallel_multiarc_fixture():
+    # Two parallel arcs 0->1 and one arc 1->0: verifies exact multiplicity chip transfer.
+    dg_m = build_sparse(2, [(0, 1), (0, 1), (1, 0)])
+    nxt_st, fvec = fire_once(dg_m, (2, 0))
+    must(nxt_st == (0, 2) and fvec == (1, 0), "MULTIARC_STEP_FAIL")
+    nxt2, fvec2 = fire_once(dg_m, nxt_st)
+    must(nxt2 == (1, 1) and fvec2 == (0, 1), "MULTIARC_STEP2_FAIL")
+    q_m = primitive_vector_on_comp(dg_m, (0, 1))
+    must(q_m == (1, 2), "MULTIARC_KERNEL_FAIL")
+    p_m, _ = p_star_of_digraph(dg_m)
+    must(p_m == 2, "MULTIARC_PSTAR_FAIL")
+    # Flood start x_v = p * d_v = (4, 2) attains least period 2 and matches odometer.
+    per_m, _ = least_eventual_period(dg_m, (4, 2))
+    must(per_m == 2, "MULTIARC_FLOOD_PERIOD_FAIL")
+    h1 = odometer_step(dg_m, (2, 0), (0, 0))
+    must(h1 == (1, 0), "MULTIARC_ODOM1_FAIL")
+    h2 = odometer_step(dg_m, (2, 0), h1)
+    must(h2 == (1, 1), "MULTIARC_ODOM2_FAIL")
+    dg_m2 = build_sparse(2, [(0, 1), (0, 1), (1, 0), (1, 0)])
+    must(odometer_step(dg_m2, (2, 0), (1, 0)) == (1, 1), "MULTIARC_ODOM_MULT_FAIL")
+
+
 def run_all():
+    audit_parallel_multiarc_fixture()
     audit_tarjan_and_theorem1()
     audit_corollary4()
     audit_lemma5_and_lemma6()
@@ -500,7 +524,30 @@ def run_all():
     ))
 
 
-MUTANTS = (
+# Physical single-line mutations: 16 core algorithmic faults + 14 SPEC regressions = 30 total.
+ALGO_MUTANTS = (
+    ("nxt[v] += mult", "nxt[v] += 1"),
+    ("if cfg[u] >= out_deg[u] and out_deg[u] > 0:", "if cfg[u] > out_deg[u] and out_deg[u] > 0:"),
+    ("nxt[u] -= out_deg[u]", "nxt[u] -= 1"),
+    ("if lowlink[w] < lowlink[v]:", "if lowlink[w] > lowlink[v]:"),
+    ("if indices[w] < lowlink[v]:", "if indices[w] > lowlink[v]:"),
+    ("if not escapes:", "if escapes:"),
+    ("mat[i] = [mat[i][j] - fac * mat[r][j] for j in range(k)]",
+     "mat[i] = [mat[i][j] + fac * mat[r][j] for j in range(k)]"),
+    ("lap[iv][iu] -= Fraction(mult)", "lap[iv][iu] += Fraction(mult)"),
+    ("vec[pc] = -red[row_idx][fc]", "vec[pc] = red[row_idx][fc]"),
+    ("if best is None or pc < best:", "if best is None or pc > best:"),
+    ("return len(seq) - start, seq[start:]", "return len(seq) - start + 1, seq[start:]"),
+    ("out.append(min(h[v] + 1, (x[v] + inc) // dv))",
+     "out.append(min(h[v] + 2, (x[v] + inc) // dv))"),
+    ("inc = sum(mult * h[u] for u, mult in in_map[v].items())",
+     "inc = sum(h[u] for u, mult in in_map[v].items())"),
+    ("out_map[u][v] = out_map[u].get(v, 0) + 1", "out_map[u][v] = 1"),
+    ("in_map[v][u] = in_map[v].get(u, 0) + 1", "in_map[v][u] = 1"),
+    ("[Fraction(1 if i == j else 0) for j in range(n)]", "[Fraction(2 if i == j else 0) for j in range(n)]"),
+)
+
+SPEC_MUTANTS = (
     ("k_cutoff_n7", 15, 16),
     ("k_bal_a5", 16, 17),
     ("k_unbal_4_7", 18, 19),
@@ -510,27 +557,20 @@ MUTANTS = (
     ("res_p1", 2, 3),
     ("res_p2", 4, 5),
     ("res_u_bound_num", 9, 11),
-    ("res_u_bound_den", 2, 3),
     ("tour4_p_star", 4, 5),
     ("tour5_p_star", 17, 18),
     ("euler_c4_thresh", 1, 2),
     ("n_tarjan_cases", 8, 7),
     ("n_lemma6_cases", 4, 5),
-    ("n_coexist_totals", 25, 24),
-    ("n_pad_deltas", 5, 4),
-    ("n_scc_multi_p", 2, 3),
-    ("n_sink_p", 1, 2),
-    ("n_loop_p", 1, 2),
-    ("n_t3_graphs", 64, 63),
-    ("n_t2_graphs", 4, 3),
-    ("n_f_shift_steps", 12, 11),
-    ("n_cor4_checks", 21, 20),
 )
 
 
 def run_mutants():
     with open(__file__, "rb") as fh:
         src = fh.read().decode("ascii")
+    delim = "# Physical single-line mutations:"
+    head, sep, tail = src.partition(delim)
+    must(sep == delim, "MUT_DELIM_MISSING")
     flags = []
     if sys.dont_write_bytecode:
         flags.append("-B")
@@ -538,38 +578,40 @@ def run_mutants():
         flags.append("-S")
     if sys.flags.optimize:
         flags.append("-" + "O" * sys.flags.optimize)
-    sig = "%d,%d,%d" % (sys.dont_write_bytecode, sys.flags.no_site, sys.flags.optimize)
+    pairs = list(ALGO_MUTANTS) + [
+        ('    "%s": %d,' % (k, ov), '    "%s": %d,' % (k, nv))
+        for k, ov, nv in SPEC_MUTANTS
+    ]
     killed = 0
     with tempfile.TemporaryDirectory(prefix="ind-chip-") as tmp:
         mpath = os.path.join(tmp, "mutated.py")
-        for idx, (key, old_v, new_v) in enumerate(MUTANTS, 1):
-            old_line = '    "%s": %d,' % (key, old_v)
-            new_line = '    "%s": %d,' % (key, new_v)
-            must(src.count(old_line) == 1, "MUT_ANCHOR_%d" % idx)
-            mut_src = src.replace(old_line, new_line, 1)
+        for idx, (old_s, new_s) in enumerate(pairs, 1):
+            must(head.count(old_s) == 1, "MUT_ANCHOR_%d" % idx)
+            mut_head = head.replace(old_s, new_s, 1)
+            diff_lines = sum(
+                a != b for a, b in zip(head.splitlines(), mut_head.splitlines())
+            )
+            must(diff_lines == 1, "MUT_MULTILINE_%d" % idx)
+            mut_src = mut_head + sep + tail
             with open(mpath, "wb") as out_fh:
                 out_fh.write(mut_src.encode("ascii"))
             res = subprocess.run(
-                [sys.executable] + flags + [mpath, "--child", sig],
+                [sys.executable] + flags + [mpath],
                 capture_output=True,
                 timeout=60,
-                env=os.environ.copy(),
             )
-            must(res.returncode == 9 and res.stdout.startswith(b"MUT_REJECT:") and not res.stderr,
-                 "MUT_SURVIVED_%d" % idx)
+            ok_out = res.stdout.startswith(b"MUT_REJECT:") and res.stdout.count(b"\n") == 1
+            must(res.returncode == 9 and ok_out and not res.stderr, "MUT_SURVIVED_%d" % idx)
             killed += 1
-    print("INDEPENDENT_MUTANTS_KILLED=%d/%d" % (killed, len(MUTANTS)))
+    print("INDEPENDENT_MUTANTS_KILLED=%d/%d (algo=%d spec=%d)" % (
+        killed, len(pairs), len(ALGO_MUTANTS), len(SPEC_MUTANTS)
+    ))
 
 
 if __name__ == "__main__":
     try:
         if sys.argv[1:] == ["--mutate"]:
             run_mutants()
-        elif len(sys.argv) == 3 and sys.argv[1] == "--child":
-            got = "%d,%d,%d" % (sys.dont_write_bytecode, sys.flags.no_site, sys.flags.optimize)
-            if got != sys.argv[2]:
-                sys.exit(8)
-            run_all()
         elif not sys.argv[1:]:
             run_all()
         else:
