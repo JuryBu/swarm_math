@@ -209,7 +209,8 @@ def physical():
             target.write_bytes(body.encode("ascii"))
             opts = ["-B", "-S"] + (["-O"] if sys.flags.optimize else [])
             res = subprocess.run([sys.executable] + opts + [str(target), "--core"], capture_output=True)
-            refused = res.returncode == 23 and res.stdout.startswith(b"REJECT ") and not res.stderr
+            refused = (res.returncode == 23 and res.stdout.startswith(b"REJECT ")
+                       and res.stdout.count(b"\n") == 1 and not res.stderr)
             check(refused, "mutant " + str(i))
             count += 1
     return count

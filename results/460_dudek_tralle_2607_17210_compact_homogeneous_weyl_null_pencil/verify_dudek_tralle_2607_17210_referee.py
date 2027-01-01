@@ -201,12 +201,13 @@ def extra():
     # Full isotropy reflection: H0 trivial, H removes the second covector.
     ref = lambda x: (x[0], -x[1])
     ck("full-isotropy", [x for x in basis(2) if ref(x) == x] == [(1, 0)])
-    # Circle: flat connection with constant Lee vector, at a nonzero and at a zero.
+    # Circle: flat connection with constant Lee vector, at both antipodal zeros and nonzeros.
     e = (1, 0)
-    for w in (e, (Q(3, 5), Q(4, 5)), (0, 1)):
+    zeros = (e, sc(-1, e))
+    for w in (e, sc(-1, e), (Q(3, 5), Q(4, 5)), (0, 1)):
         f = lambda z: sub(sc(dot(e, z), z), e)
         ck("even-field", f(sc(-1, w)) == f(w) and dot(f(w), w) == 0)
-        ck("zero-direction", (f(w) == (0, 0)) == (w == e))
+        ck("zero-direction", (f(w) == (0, 0)) == (w in zeros))
     # Symmetric part has a kernel; the nonsymmetric map need not on algebra alone.
     r = ((-1, 3), (-3, 0))
     z = (0, 1)
@@ -253,6 +254,7 @@ CHANGES = (
     ("h2 = 2*(dot(xp, xp) + dot(x, xpp))", "h2 = 2*(dot(xp, xp) - dot(x, xpp))"),
     ("ref = lambda x: (x[0], -x[1])", "ref = lambda x: (x[0], x[1])"),
     ("f = lambda z: sub(sc(dot(e, z), z), e)", "f = lambda z: add(sc(dot(e, z), z), e)"),
+    ("w in zeros", "w == e"),
 )
 
 
