@@ -33,7 +33,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (715 Entries)
+## Complete Catalog (716 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -752,6 +752,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 728 | [728_ekim_2406_03290v2_tfree_sparse_ramsey](results/728_ekim_2406_03290v2_tfree_sparse_ramsey/README.md) | 728_ekim_2406_03290v2_tfree_sparse_ramsey | 2 Independent Zero-Float Verifiers |
 | 729 | [729_amelotte_2405_19258v2_poly_coprod_delooping](results/729_amelotte_2405_19258v2_poly_coprod_delooping/README.md) | 729_amelotte_2405_19258v2_poly_coprod_delooping | 2 Independent Zero-Float Verifiers |
 | 730 | [730_f02_sl4_massey_dim17](results/730_f02_sl4_massey_dim17/README.md) | F02 Verification Bundle: Restricted-Killing-Radical Triple Massey Obstructions and Exact dim TC = 17 on SL_4(4_1) | Pure-Init Lean 4 Archive + 2 Independent Zero-Float Verifiers |
+| 731 | [731_f01_keller3d_anick_char2](results/731_f01_keller3d_anick_char2/README.md) | F01 Verification Bundle: 3D Char-0 Keller Maps (deg <= 6 / E != 0 deg <= 10) and Char-2 4D Anick Obstructions | Pure-Init Lean 4 Archive + 2 Independent Zero-Float Verifiers |
 
 ## Integrity Checksums
 
