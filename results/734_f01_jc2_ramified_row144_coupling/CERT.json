@@ -1,0 +1,30 @@
+{
+  "schema": "swarm_math_public_cert_v1",
+  "dir_name": "734_f01_jc2_ramified_row144_coupling",
+  "generated_utc": "2027-01-02T10:04:38Z",
+  "manuscript_file": "README.md",
+  "manuscript_sha256": "3bf9ac79e7fd3898220e6fdd0aa241156c42ff8be8f5d2b36c0aeb77d2217a0e",
+  "readme_sha256": "3bf9ac79e7fd3898220e6fdd0aa241156c42ff8be8f5d2b36c0aeb77d2217a0e",
+  "verifier_files": [
+    {
+      "path": "verify_f01_ramified_row144_coupling.py",
+      "sha256": "d2cdeed5f6bba2f8f4ba13ad2d40f5792c46ed794a9907fe375787bf0b0f19e4",
+      "dual_mode_pass": true
+    }
+  ],
+  "verified_tier": "MEDIUM",
+  "problem_nature": "PARTIAL_PROGRESS",
+  "downgrade_audit_pass": true,
+  "downgrade_report_sha256": "f2e8f7b65ed63fceeee7881cba6fcfcf1de94c89ddaaf64dad9465eb7ef0657a",
+  "lean4_status": "VERIFIED_LEAN4",
+  "lean4_sources_sha256": "33f4c3c1b50e697c045653ca81061e464dc9578b7992f0c9be578518f114735a",
+  "lean4_sorry_count": 0,
+  "lean4_axiom_count": 0,
+  "lean4_native_decide_count": 0,
+  "lean4_toolchain": "Lean 4.34.1",
+  "non_leanable_dual_review_sha256": null,
+  "major_three_layer_and_g1_g5_sha256": null,
+  "preliminary_timestamp_only": false,
+  "bounty_status": "NONE",
+  "bounty_paid_received_usd": 0
+}
