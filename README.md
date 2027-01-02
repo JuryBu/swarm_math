@@ -33,7 +33,7 @@ A public, timestamped repository recording independently verified mathematical t
 - **ICM 2022 Schwartz Conjecture 5.11** ([344](results/344_icm2022_schwartz_conj511_orthogonal_billiards/README.md)): Explicit 32-bounce all-irrational-angle counterexample family ($M \ge 200$, length $< 15$) by both unfolding and independent physical-triangle support-line folding with velocity-jump telescope length, arbitrary-length rank-3 exclusion, six-class sharp minima, and a 54-module pure-Init Lean 4 archive.
 - **Seifert 3-Manifold Sharp Real Linearity (Guo `2612.33821v1` / AFW Q7.3.1(2))** ([351](results/351_guo_2612_33821_seifert_faithful_real_linearity/README.md)): Exact minimal faithful real linear dimension $10$ for $\pi_1(\Sigma(2,3,7))$ via non-semisimple $N^2$-quotient trace cup-product budget and uniform $\mathrm{GL}_5(\mathbb{R})$ bound for orientable total spaces over closed non-orientable hyperbolic bases.
 
-## Complete Catalog (717 Entries)
+## Complete Catalog (718 Entries)
 
 | # | Directory | Title / Summary | Verification Artifacts |
 |---:|---|---|---|
@@ -754,6 +754,7 @@ A public, timestamped repository recording independently verified mathematical t
 | 732 | [732_f02_twist_infinite_sl4_nonquadraticity](results/732_f02_twist_infinite_sl4_nonquadraticity/README.md) | Non-Quadraticity of $\mathrm{SL}_4$ Representation Varieties for All Twist Knots, Universal 2-Bridge Simple-Root Obstructions, and the $\zeta^2$-Resonance Boundary | Pure-Init Lean 4 Archive + 2 Independent Zero-Float Verifiers |
 | 733 | [733_f01_char_p_keller_relative_cartier](results/733_f01_char_p_keller_relative_cartier/README.md) | Odd-Characteristic $p = 3, 5$ Three-Dimensional Keller Endomorphisms and Relative Cartier Operator Algebras | Pure-Init Lean 4 Archive + Zero-Float Python Verifier |
 | 734 | [734_f01_jc2_ramified_row144_coupling](results/734_f01_jc2_ramified_row144_coupling/README.md) | The First Odd Omitted Row in the Ramified Zero-Block Coefficient System | Pure-Init Lean 4 Archive + Zero-Float Python Verifier |
+| 735 | [735_f02_ba2010_allr_prime_cubic_obstruction](results/735_f02_ba2010_allr_prime_cubic_obstruction/README.md) | Prime knots with a cyclic Alexander root of any prescribed multiplicity and an obstructed cubic jet | Pure-Init Lean 4 Archive + Zero-Float Python Verifier |
 
 ## Integrity Checksums
 
