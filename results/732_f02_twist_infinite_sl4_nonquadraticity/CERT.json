@@ -1,11 +1,16 @@
 {
   "schema": "swarm_math_public_cert_v1",
   "dir_name": "732_f02_twist_infinite_sl4_nonquadraticity",
-  "generated_utc": "2027-01-01T06:37:12Z",
+  "generated_utc": "2027-01-02T02:24:16Z",
   "manuscript_file": "paper.md",
   "manuscript_sha256": "0bc901c40ef4d466ded55d93403713636abf99e1f45c456c89cf9d43b163da1e",
-  "readme_sha256": "defdb42a669a90903afdb2be4d90da9a609f5b2091376efb7740bcc70b093c16",
+  "readme_sha256": "6336805fee14fd9ae6e8534d161a7aeb910475ca73171366950574155b5e2a4c",
   "verifier_files": [
+    {
+      "path": "verify_dir732_second_proof_sln.py",
+      "sha256": "ca59eb7a514f068f39ad4148b82fb0ab3c6c44a1834aba1db292aca681ad6b74",
+      "dual_mode_pass": true
+    },
     {
       "path": "verify_f02_infinite_family.py",
       "sha256": "df7a61743587a421f6415201611666030ea7cca6acbfe1c3748ed64c57c8be79",
@@ -13,9 +18,9 @@
     }
   ],
   "verified_tier": "MEDIUM",
-  "problem_nature": "COMPLETE_RESOLUTION",
+  "problem_nature": "SHARP_IMPROVEMENT",
   "downgrade_audit_pass": true,
-  "downgrade_report_sha256": "43151c80c5cc8c822321e507901684334f3255d4df94376a32b919a84395274b",
+  "downgrade_report_sha256": "446d9be6876327bcbddaabb35d8c365a911b2d55930c9573d2288e376724910c",
   "lean4_status": "VERIFIED_LEAN4",
   "lean4_sources_sha256": "b28719c03d90d2a9512b50c52e31272bba2fd51696e4177b19fbfa88e615bc18",
   "lean4_sorry_count": 0,
